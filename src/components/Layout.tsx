@@ -8,6 +8,7 @@ import { signOut } from '@/lib/auth'
 import { useSession } from '@/lib/useSession'
 import { submitFeedback } from '@/lib/community'
 import { dialog } from '@/components/Dialog'
+import { showTopupPausedDialog } from '@/components/AiQuotaRing'
 import { Avatar } from '@/components/Avatar'
 import { usePricingAccess } from '@/lib/usePricingAccess'
 import { ContactLinks } from '@/components/ContactLinks'
@@ -107,7 +108,21 @@ export function Header() {
                 <span className="max-xl:hidden">Nạp điểm</span>
               </Button>
             </Link>
-          ) : null}
+          ) : (
+            <span className="hidden lg:block">
+              <Button
+                variant="primary"
+                size="sm"
+                className="whitespace-nowrap max-xl:px-2.5"
+                data-tip="Nạp điểm"
+                aria-label="Nạp điểm"
+                onClick={showTopupPausedDialog}
+              >
+                <Coins className="size-4 xl:hidden" />
+                <span className="max-xl:hidden">Nạp điểm</span>
+              </Button>
+            </span>
+          )}
 
           {session ? (
             <div className="hidden items-center gap-1 md:flex">
@@ -186,7 +201,18 @@ export function Header() {
                   Nạp điểm
                 </Button>
               </Link>
-            ) : null}
+            ) : (
+              <Button
+                variant="primary"
+                className="mt-2 w-full"
+                onClick={() => {
+                  setMenuOpen(false)
+                  showTopupPausedDialog()
+                }}
+              >
+                Nạp điểm
+              </Button>
+            )}
             <div className="mt-2 border-t border-line/70 pt-2 md:hidden">
               {session ? (
                 <>

@@ -63,7 +63,7 @@ globalThis.fetch = (async (input: string | URL, init: RequestInit = {}) => {
   const body = init.body ? JSON.parse(String(init.body)) : null
   if (url.endsWith('/auth/v1/.well-known/jwks.json')) return res200({ keys: [jwk] })
   if (url.includes('/auth/v1/admin/users/')) return res200({ id: url.split('/').pop(), email: `${url.split('/').pop()}@example.com`, banned_until: null })
-  if (url.includes('/rest/v1/user_roles')) return res200(url.includes('admin-1') || url.includes('admin-2') ? [{ role: 'admin' }] : [])
+  if (url.includes('/rest/v1/user_roles')) return res200(url.includes('admin-1') || url.includes('admin-2') || url.includes('user-a') ? [{ role: 'admin' }] : [])
   if (url.includes('/rest/v1/admin_audit')) return (audits.push(body), new Response(null, { status: 201 }))
   if (url.includes('/rest/v1/security_flags') || url.includes('/rest/v1/rpc/security_strike')) return res200([])
   if (url.includes('/rest/v1/app_settings')) return res200([])
@@ -150,7 +150,7 @@ async function call(method: string, path: string, opts: { body?: unknown; auth?:
 const U = 'user-a'
 const tk = token(U)
 
-check('trang nạp mở: người dùng thường tạo đơn → 200', (await call('POST', '/api/pay', { body: { vnd: 10000 }, auth: token('user-b') })).status === 200)
+check('trang nạp đóng: người dùng thường tạo đơn → 403', (await call('POST', '/api/pay', { body: { vnd: 10000 }, auth: token('user-b') })).status === 403)
 check('khách tạo đơn → 401', (await call('POST', '/api/pay', { body: { vnd: 10000 } })).status === 401)
 check('số tiền ngoài khoảng → 400', (await call('POST', '/api/pay', { body: { vnd: 500 }, auth: tk })).status === 400)
 check('số tiền lẻ (không bội 1.000) → 400', (await call('POST', '/api/pay', { body: { vnd: 10500 }, auth: tk })).status === 400)
@@ -319,12 +319,13 @@ check(
     built.months[0].month === '2026-11' && built.months[0].vnd === 70000,
 )
 const o6 = (await call('POST', '/api/pay', { body: { vnd: 2000 }, auth: tk }), orders[orders.length - 1])
+o6.user_id = 'user-b'
 payosStatus = 'PENDING'
-const bal6 = balance.get(U)
+const bal6 = balance.get('user-b') ?? 0
 check('cộng tay thiếu ghi chú → 400', (await admin('payments.credit', { orderCode: o6.order_code })).status === 400)
 const cr = await admin('payments.credit', { orderCode: o6.order_code, note: 'FT999 sao kê' })
-check('cộng tay có ghi chú → cộng đúng điểm đơn + ghi nhật ký', cr.status === 200 && balance.get(U) === bal6! + 50_000 && audits.length === 1)
-check('cộng tay lần hai cùng đơn → 400, không cộng thêm', (await admin('payments.credit', { orderCode: o6.order_code, note: 'x' })).status === 400 && balance.get(U) === bal6! + 50_000)
+check('cộng tay có ghi chú → cộng đúng điểm đơn + ghi nhật ký', cr.status === 200 && balance.get('user-b') === bal6 + 50_000 && audits.length === 1)
+check('cộng tay lần hai cùng đơn → 400, không cộng thêm', (await admin('payments.credit', { orderCode: o6.order_code, note: 'x' })).status === 400 && balance.get('user-b') === bal6 + 50_000)
 for (const owner of ['admin-1', 'admin-2']) {
   const made = await call('POST', '/api/pay', { body: { vnd: 2000 }, auth: token(owner) })
   const order = orders.at(-1)!

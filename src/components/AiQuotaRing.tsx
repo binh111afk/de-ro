@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { dialog } from '@/components/Dialog'
 import { apiFetch } from '@/lib/apiFetch'
 import { cn } from '@/lib/cn'
+import { CONTACT } from '@/lib/contact'
 import { lastAiQuota, reportQuota, TOKENS_PER_POINT, type AiQuota } from '@/lib/llm'
 import { usePricingAccess } from '@/lib/usePricingAccess'
 
@@ -22,10 +24,33 @@ const fromQuota = (q: AiQuota & { base?: number }, granted: number): State => {
   return { left, ref: Math.max(left, (q.base ?? 0) + granted), unlimited: false }
 }
 
-/** Link tới trang nạp điểm; ẩn khi trang nạp chưa mở cho người dùng. */
+/** Mở popup thông báo tạm dừng nạp điểm qua web, hướng dẫn liên hệ Zalo. */
+export function showTopupPausedDialog() {
+  void dialog.show(
+    <p>
+      Tạm dừng nạp điểm — liên hệ Zalo{' '}
+      <a
+        href={CONTACT.zalo}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-semibold text-clay underline underline-offset-2"
+      >
+        {CONTACT.phone}
+      </a>{' '}
+      để nạp
+    </p>,
+    'Tạm dừng nạp điểm',
+  )
+}
+
+/** Link tới trang nạp điểm; khi trang nạp đang đóng thì bấm để mở popup liên hệ Zalo. */
 export function TopupLink({ className }: { className?: string }) {
   const canPay = usePricingAccess() === true
-  return canPay ? <Link to="/bang-gia" className={className}>Nạp điểm</Link> : null
+  return canPay ? (
+    <Link to="/bang-gia" className={className}>Nạp điểm</Link>
+  ) : (
+    <button type="button" onClick={showTopupPausedDialog} className={className}>Nạp điểm</button>
+  )
 }
 
 /** Vòng điểm AI còn lại ở khung chat; bấm mở thanh nổi nhỏ. Ẩn khi chưa biết hạn mức (khách, máy dev). */

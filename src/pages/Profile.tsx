@@ -12,6 +12,7 @@ import { rest } from '@/lib/documents'
 import { currentSession, getSession } from '@/lib/auth'
 import { ProgressBar } from '@/components/ProgressBar'
 import { Avatar } from '@/components/Avatar'
+import { showTopupPausedDialog } from '@/components/AiQuotaRing'
 import { usePricingAccess } from '@/lib/usePricingAccess'
 import { useWelcomePoints } from '@/lib/useWelcomePoints'
 
@@ -294,7 +295,15 @@ function CreditCard() {
             <Link to="/bang-gia" className="text-[13.5px] font-semibold text-clay hover:underline">
               Mua thêm điểm
             </Link>
-          ) : null}
+          ) : (
+            <button
+              type="button"
+              onClick={showTopupPausedDialog}
+              className="text-[13.5px] font-semibold text-clay hover:underline"
+            >
+              Mua thêm điểm
+            </button>
+          )}
         </div>
         <ProgressBar pct={pct} label="Phần trăm điểm AI còn lại" />
         {q.base ? (
