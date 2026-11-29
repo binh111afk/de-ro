@@ -23,6 +23,7 @@ import { getSession } from '@/lib/auth'
 import { isRemoteExamId, loadStudent, saveStudent, submitAttempt } from '@/lib/attempts'
 import { studentKey } from '@/pages/OnlineOpen'
 import { useApp } from '@/store/app'
+import { isGdhPoolId, loadGdhExam } from '@/data/gdh'
 import { QUESTION_STATES } from '@/data/questions'
 import { cn } from '@/lib/cn'
 import { formatPoints } from '@/lib/math'
@@ -218,7 +219,15 @@ export default function Quiz() {
     setConfirm(false)
   }
 
-  const handleRestart = () => {
+  const handleRestart = async () => {
+    if (exam.settings?.poolId && isGdhPoolId(exam.settings.poolId)) {
+      try {
+        const fresh = await loadGdhExam(exam.settings.poolId)
+        useApp.getState().replacePoolExam(fresh)
+      } catch {
+        // Nếu tải kho thất bại thì vẫn cho làm lại bộ hiện tại
+      }
+    }
     resetQuiz()
     setIndex(0)
     setFlagged(new Set())

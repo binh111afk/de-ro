@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "gdh-c3-001",
+    "level": "nb",
+    "prompt": "Theo Điều 4 Luật Giáo dục năm 2019, hệ thống giáo dục quốc dân Việt Nam bao gồm hai phương thức giáo dục nào?",
+    "options": [
+      "Giáo dục bắt buộc và giáo dục tự nguyện",
+      "Giáo dục cơ bản và giáo dục nghề nghiệp",
+      "Giáo dục công lập và giáo dục tư thục",
+      "Giáo dục chính quy và giáo dục thường xuyên"
+    ],
+    "answer": 3,
+    "explanation": "Điều 4 Luật Giáo dục năm 2019 quy định hệ thống giáo dục quốc dân Việt Nam là hệ thống giáo dục mở, liên thông gồm giáo dục chính quy và giáo dục thường xuyên."
+  },
+  {
+    "id": "gdh-c3-002",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, cấp học nào sau đây thuộc bậc giáo dục mầm non?",
+    "options": [
+      "Nhóm trẻ và tiểu học",
+      "Nhà trẻ và dự bị tiểu học",
+      "Tiểu học và mẫu giáo",
+      "Nhà trẻ và mẫu giáo"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 4 Luật Giáo dục năm 2019, giáo dục mầm non gồm nhà trẻ và mẫu giáo nhằm chăm sóc, nuôi dưỡng, giáo dục trẻ em trước khi vào lớp một."
+  },
+  {
+    "id": "gdh-c3-003",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, giáo dục đại học và sau đại học đào tạo những trình độ nào?",
+    "options": [
+      "Cao đẳng, đại học, thạc sĩ và tiến sĩ",
+      "Trung cấp, cao đẳng, đại học và thạc sĩ",
+      "Trung cấp chuyên nghiệp, đại học và tiến sĩ",
+      "Đại học, chuyên khoa, thạc sĩ và tiến sĩ"
+    ],
+    "answer": 0,
+    "explanation": "Luật Giáo dục năm 2019 quy định giáo dục đại học và sau đại học (gọi chung là giáo dục đại học) đào tạo các trình độ cao đẳng, đại học, thạc sĩ và tiến sĩ."
+  },
+  {
+    "id": "gdh-c3-004",
+    "level": "nb",
+    "prompt": "Văn bản nào phê duyệt Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam năm 2016 làm cơ sở thực hiện đổi mới căn bản, toàn diện giáo dục và đào tạo?",
+    "options": [
+      "Thông tư số 14/2017/TT-BGDĐT",
+      "Thông tư số 32/2018/TT-BGDĐT",
+      "Quyết định số 1981/QĐ-TTg",
+      "Nghị quyết số 88/2014/QH13"
+    ],
+    "answer": 2,
+    "explanation": "Quyết định số 1981/QĐ-TTg ngày 18/10/2016 của Thủ tướng Chính phủ phê duyệt Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam làm cơ sở đổi mới căn bản, toàn diện giáo dục."
+  },
+  {
+    "id": "gdh-c3-005",
+    "level": "nb",
+    "prompt": "Theo Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (Quyết định 1981/QĐ-TTg), thời gian đào tạo trình độ tiến sĩ là bao nhiêu năm?",
+    "options": [
+      "Từ 3 đến 4 năm",
+      "Từ 4 đến 5 năm",
+      "Từ 2 đến 3 năm",
+      "Từ 1 đến 2 năm"
+    ],
+    "answer": 0,
+    "explanation": "Theo sơ đồ Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam ban hành kèm theo Quyết định 1981/QĐ-TTg, trình độ tiến sĩ có thời gian đào tạo từ 3 đến 4 năm."
+  },
+  {
+    "id": "gdh-c3-006",
+    "level": "nb",
+    "prompt": "Theo Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (2016), bậc đại học được phân chia theo hai định hướng đào tạo nào?",
+    "options": [
+      "Định hướng hàn lâm và định hướng nghề nghiệp",
+      "Định hướng nghiên cứu và định hướng ứng dụng",
+      "Định hướng cơ bản và định hướng chuyên sâu",
+      "Định hướng lí thuyết và định hướng thực hành"
+    ],
+    "answer": 1,
+    "explanation": "Sơ đồ Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (2016) phân chia đào tạo trình độ đại học và thạc sĩ theo hai định hướng: định hướng nghiên cứu và định hướng ứng dụng."
+  },
+  {
+    "id": "gdh-c3-007",
+    "level": "nb",
+    "prompt": "Nghị quyết số 29-NQ/TW (2013) xác định quan điểm chỉ đạo đổi mới hệ thống giáo dục theo hướng nào?",
+    "options": [
+      "Tách biệt rõ rệt giữa giáo dục phổ thông và giáo dục nghề nghiệp",
+      "Mở, linh hoạt, liên thông giữa các bậc học và phương thức đào tạo",
+      "Phân cấp hoàn toàn cho địa phương tự chủ quản lí",
+      "Tập trung, thống nhất và chuyên môn hóa cao"
+    ],
+    "answer": 1,
+    "explanation": "Nghị quyết 29-NQ/TW (2013) xác định quan điểm chỉ đạo đổi mới hệ thống giáo dục theo hướng mở, linh hoạt, liên thông giữa các bậc học, trình độ và giữa các phương thức giáo dục, đào tạo."
+  },
+  {
+    "id": "gdh-c3-008",
+    "level": "th",
+    "prompt": "Sự khác biệt cơ bản khi hiểu cơ cấu hệ thống giáo dục quốc dân theo nghĩa rộng so với nghĩa hẹp là gì?",
+    "options": [
+      "Nghĩa rộng bao gồm thêm cơ cấu loại hình cơ sở, cơ cấu quản lí và sự phân bố địa lí mạng lưới cơ sở giáo dục",
+      "Nghĩa rộng tập trung vào nội dung chương trình, còn nghĩa hẹp tập trung vào phương pháp giảng dạy",
+      "Nghĩa rộng chỉ xét các bậc học phổ thông, còn nghĩa hẹp xét từ mầm non đến sau đại học",
+      "Nghĩa rộng chỉ đề cập đến giáo dục chính quy, còn nghĩa hẹp bao gồm cả giáo dục thường xuyên"
+    ],
+    "answer": 0,
+    "explanation": "Theo nghĩa hẹp, cơ cấu hệ thống giáo dục quốc dân chỉ là sự sắp xếp thứ bậc các bậc học, cấp học, ngành học từ thấp đến cao; còn theo nghĩa rộng còn bao gồm loại hình cơ sở, cơ cấu quản lí và phân bố địa lí mạng lưới."
+  },
+  {
+    "id": "gdh-c3-009",
+    "level": "th",
+    "prompt": "Nhóm yếu tố nào dưới đây thuộc về yếu tố khách quan tác động đến sự hình thành và phát triển của hệ thống giáo dục quốc dân?",
+    "options": [
+      "Mục đích, nội dung chương trình và phương thức giáo dục của hệ thống",
+      "Trình độ chuyên môn của đội ngũ cán bộ quản lí giáo dục trong hệ thống",
+      "Đặc điểm thời đại, trình độ giáo dục thế giới và chế độ kinh tế - xã hội của quốc gia",
+      "Cơ chế quản lí, kiểm tra và đánh giá bên trong các cơ sở giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Yếu tố khách quan nằm ngoài bản thân hệ thống giáo dục như đặc điểm thời đại, trình độ giáo dục thế giới, chế độ chính trị - xã hội, kinh tế, khoa học kĩ thuật và truyền thống văn hóa dân tộc."
+  },
+  {
+    "id": "gdh-c3-010",
+    "level": "th",
+    "prompt": "Vì sao khi xây dựng hoặc tái cấu trúc hệ thống giáo dục quốc dân cần vừa tiếp cận trình độ giáo dục thế giới vừa phù hợp với điều kiện kinh tế - xã hội của quốc gia?",
+    "options": [
+      "Vì yếu tố chủ quan bên trong nhà trường không có vai trò gì trong quá trình tái cấu trúc",
+      "Vì mọi quốc gia đều phải áp dụng nguyên mẫu một khung chương trình giáo dục quốc tế thống nhất",
+      "Vì mục đích giáo dục của các nước có trình độ kinh tế khác nhau luôn hoàn toàn giống nhau",
+      "Vì hệ thống giáo dục chịu tác động đồng thời của bối cảnh thời đại và thực tiễn phát triển trong nước"
+    ],
+    "answer": 3,
+    "explanation": "Hệ thống giáo dục quốc dân vừa mang đặc điểm chung của giáo dục nhân loại, vừa mang đặc thù riêng của mỗi nước nên phải hài hòa giữa hội nhập xu thế thế giới và phù hợp thực tiễn quốc gia."
+  },
+  {
+    "id": "gdh-c3-011",
+    "level": "th",
+    "prompt": "Trong sơ đồ Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (2016), kí hiệu chuyển tiếp giữa các cấp và chuyển đổi cùng cấp có ý nghĩa gì?",
+    "options": [
+      "Thể hiện tính mở và liên thông, tạo cơ hội học tập suốt đời và phân luồng linh hoạt cho người học",
+      "Thể hiện sự tách rời hoàn toàn giữa giáo dục thường xuyên và hệ thống giáo dục chính quy",
+      "Thể hiện tính khép kín, chỉ cho phép học sinh đi theo một con đường duy nhất từ tiểu học lên đại học",
+      "Thể hiện việc rút ngắn thời gian đào tạo bắt buộc ở tất cả các bậc học phổ thông và nghề nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "Các luồng chuyển tiếp giữa các cấp và chuyển đổi cùng cấp (ví dụ giữa THPT và trung cấp, hoặc với giáo dục thường xuyên) thể hiện tính mở, liên thông và phân luồng linh hoạt của hệ thống."
+  },
+  {
+    "id": "gdh-c3-012",
+    "level": "th",
+    "prompt": "Nhận định nào phản ánh đúng nhất vai trò của các yếu tố chủ quan đối với hệ thống giáo dục quốc dân?",
+    "options": [
+      "Là những yếu tố bên trong như mục đích, nội dung chương trình, phương thức và quản lí giáo dục",
+      "Là những điều kiện tự nhiên, địa lí và truyền thống văn hóa của dân tộc tác động từ bên ngoài",
+      "Là trình độ phát triển kinh tế và khoa học công nghệ toàn cầu chi phối cấu trúc bậc học",
+      "Là xu thế hội nhập quốc tế buộc các quốc gia phải thay đổi hệ thống văn bằng chứng chỉ"
+    ],
+    "answer": 0,
+    "explanation": "Yếu tố chủ quan là các thành tố nội tại của bản thân hệ thống giáo dục như mục đích, nội dung chương trình, phương thức giáo dục và cơ chế quản lí giáo dục."
+  },
+  {
+    "id": "gdh-c3-013",
+    "level": "vd",
+    "prompt": "Một học sinh sau khi tốt nghiệp THCS lựa chọn học hệ trung cấp nghề (3 năm) đồng thời học văn hóa để sau đó liên thông lên trình độ cao đẳng. Lựa chọn này minh họa trực tiếp nguyên tắc nào của hệ thống giáo dục quốc dân?",
+    "options": [
+      "Nguyên tắc đảm bảo tính liên thông và linh hoạt phân luồng sau THCS",
+      "Nguyên tắc duy trì tính ổn định tuyệt đối, không thay đổi cơ cấu bậc học",
+      "Nguyên tắc tách biệt hoàn toàn giữa đào tạo nghề và giáo dục phổ thông",
+      "Nguyên tắc phổ cập bắt buộc trình độ cao đẳng đối với mọi công dân"
+    ],
+    "answer": 0,
+    "explanation": "Theo Khung cơ cấu 2016 và định hướng mở của Nghị quyết 29, học sinh tốt nghiệp THCS có thể phân luồng sang học trung cấp và liên thông lên cao đẳng, thể hiện tính liên thông và linh hoạt."
+  },
+  {
+    "id": "gdh-c3-014",
+    "level": "vd",
+    "prompt": "Một địa phương mở các lớp giáo dục thường xuyên cấp THPT vào buổi tối cho thanh niên đang đi làm ban ngày để họ có thể thi lấy bằng tốt nghiệp THPT và học tiếp lên đại học. Hoạt động này thể hiện quan điểm chỉ đạo nào của Nghị quyết 29-NQ/TW?",
+    "options": [
+      "Thu hẹp quy mô giáo dục chính quy để tập trung toàn bộ ngân sách cho giáo dục nghề nghiệp",
+      "Thay thế hoàn toàn vai trò của trường THPT công lập bằng các trung tâm giáo dục cộng đồng",
+      "Chuẩn hóa điều kiện đầu vào đại học bằng cách chỉ tuyển sinh học sinh tốt nghiệp hệ chính quy",
+      "Xây dựng nền giáo dục mở, liên thông giữa các phương thức giáo dục gắn với xã hội học tập"
+    ],
+    "answer": 3,
+    "explanation": "Tổ chức học tập cho người đang lao động qua giáo dục thường xuyên và tạo cơ hội học lên đại học thể hiện tinh thần xây dựng nền giáo dục mở, thực học, liên thông và xã hội học tập."
+  },
+  {
+    "id": "gdh-c3-015",
+    "level": "vd",
+    "prompt": "Khi cuộc Cách mạng công nghiệp lần thứ tư phát triển mạnh mẽ, Nhà nước điều chỉnh cơ cấu ngành đào tạo đại học và bổ sung kĩ năng số vào chương trình phổ thông. Việc làm này xuất phát từ sự tác động của nhóm yếu tố nào đến hệ thống giáo dục quốc dân?",
+    "options": [
+      "Yếu tố truyền thống văn hóa cổ truyền không chịu ảnh hưởng của kinh tế",
+      "Yếu tố chủ quan từ sở thích cá nhân của hiệu trưởng các trường phổ thông",
+      "Yếu tố ngẫu nhiên trong quá trình phân bố địa lí các cơ sở giáo dục",
+      "Yếu tố khách quan về đặc điểm thời đại, khoa học kĩ thuật và công nghệ"
+    ],
+    "answer": 3,
+    "explanation": "Sự phát triển của khoa học kĩ thuật, công nghệ và đặc điểm thời đại là yếu tố khách quan đòi hỏi hệ thống giáo dục quốc dân phải tái cấu trúc, cập nhật mục tiêu và nội dung đào tạo."
+  },
+  {
+    "id": "gdh-c3-016",
+    "level": "nb",
+    "prompt": "Theo quy định của Luật Giáo dục, giáo dục phổ thông Việt Nam bao gồm những cấp học nào?",
+    "options": [
+      "Tiểu học, trung học cơ sở và trung cấp nghề",
+      "Nhà trẻ, mẫu giáo và tiểu học",
+      "Tiểu học, trung học cơ sở và trung học phổ thông",
+      "Trung học cơ sở, trung học phổ thông và cao đẳng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục phổ thông bao gồm ba cấp học nối tiếp nhau: giáo dục tiểu học, giáo dục trung học cơ sở và giáo dục trung học phổ thông."
+  },
+  {
+    "id": "gdh-c3-017",
+    "level": "nb",
+    "prompt": "Điều 27 Luật Giáo dục năm 2019 quy định mục tiêu của giáo dục phổ thông là giúp học sinh phát triển toàn diện về các mặt nào?",
+    "options": [
+      "Chính trị, tư tưởng, chuyên môn nghề nghiệp và ngoại ngữ",
+      "Thể chất, kĩ thuật sản xuất, tin học và năng lực nghiên cứu",
+      "Đạo đức, kỉ luật quân sự, kĩ năng lao động và thẩm mĩ",
+      "Đạo đức, trí tuệ, thể chất, thẩm mĩ và các kĩ năng cơ bản"
+    ],
+    "answer": 3,
+    "explanation": "Điều 27 Luật Giáo dục 2019 xác định mục tiêu giáo dục phổ thông là giúp học sinh phát triển toàn diện về đạo đức, trí tuệ, thể chất, thẩm mĩ và các kĩ năng cơ bản."
+  },
+  {
+    "id": "gdh-c3-018",
+    "level": "nb",
+    "prompt": "Trong hệ thống giáo dục phổ thông, cấp học nào được xác định là cấp học đầu tiên, cơ sở, nền móng?",
+    "options": [
+      "Giáo dục trung học cơ sở",
+      "Giáo dục mẫu giáo",
+      "Giáo dục tiểu học",
+      "Giáo dục trung học phổ thông"
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục tiểu học là cấp học đầu tiên, cơ sở, nền móng của giáo dục phổ thông, giúp học sinh hình thành những cơ sở ban đầu cho sự phát triển đúng đắn và lâu dài."
+  },
+  {
+    "id": "gdh-c3-019",
+    "level": "nb",
+    "prompt": "Cấp học nào trong giáo dục phổ thông có mục tiêu giúp học sinh có học vấn phổ thông ở trình độ cơ sở và những hiểu biết ban đầu về kĩ thuật và hướng nghiệp?",
+    "options": [
+      "Giáo dục tiểu học",
+      "Giáo dục trung học cơ sở",
+      "Giáo dục trung học phổ thông",
+      "Giáo dục thường xuyên"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục THCS giúp học sinh củng cố và phát triển kết quả của giáo dục tiểu học, có học vấn phổ thông ở trình độ cơ sở và những hiểu biết ban đầu về kĩ thuật, hướng nghiệp."
+  },
+  {
+    "id": "gdh-c3-020",
+    "level": "nb",
+    "prompt": "Nghị quyết số 29-NQ/TW về đổi mới căn bản, toàn diện giáo dục và đào tạo được Ban Chấp hành Trung ương Đảng ban hành vào thời gian nào?",
+    "options": [
+      "Ngày 26 tháng 12 năm 2018",
+      "Ngày 4 tháng 11 năm 2013",
+      "Ngày 28 tháng 11 năm 2014",
+      "Ngày 6 tháng 6 năm 2017"
+    ],
+    "answer": 1,
+    "explanation": "Nghị quyết số 29-NQ/TW về đổi mới căn bản, toàn diện giáo dục và đào tạo được Ban Chấp hành Trung ương Đảng ban hành ngày 4/11/2013."
+  },
+  {
+    "id": "gdh-c3-021",
+    "level": "nb",
+    "prompt": "Văn bản nào của Quốc hội ban hành ngày 28/11/2014 về đổi mới chương trình, sách giáo khoa giáo dục phổ thông?",
+    "options": [
+      "Luật Giáo dục sửa đổi",
+      "Quyết định số 1981/QĐ-TTg",
+      "Nghị quyết số 88/2014/QH13",
+      "Nghị quyết số 29-NQ/TW"
+    ],
+    "answer": 2,
+    "explanation": "Quốc hội đã ban hành Nghị quyết số 88/2014/QH13 ngày 28/11/2014 về đổi mới chương trình, sách giáo khoa giáo dục phổ thông."
+  },
+  {
+    "id": "gdh-c3-022",
+    "level": "nb",
+    "prompt": "Theo Nghị quyết số 88/2014/QH13, mục tiêu đổi mới chương trình, sách giáo khoa giáo dục phổ thông nhằm góp phần chuyển nền giáo dục từ nặng về truyền thụ kiến thức sang nền giáo dục nào?",
+    "options": [
+      "Giảm tối đa thời lượng học tập văn hóa để tăng hoạt động thể thao",
+      "Tập trung hoàn toàn vào kiến thức khoa học tự nhiên và công nghệ",
+      "Chú trọng đào tạo nghề sớm ngay từ bậc tiểu học",
+      "Phát triển toàn diện cả về phẩm chất và năng lực, hài hòa đức, trí, thể, mĩ"
+    ],
+    "answer": 3,
+    "explanation": "Nghị quyết 88/2014/QH13 nêu rõ mục tiêu chuyển nền giáo dục nặng về truyền thụ kiến thức sang nền giáo dục phát triển toàn diện cả về phẩm chất và năng lực, phát huy tốt nhất tiềm năng của mỗi học sinh."
+  },
+  {
+    "id": "gdh-c3-023",
+    "level": "th",
+    "prompt": "Vì sao giáo dục phổ thông được xem là nền tảng văn hóa của đất nước và là đơn vị cơ sở của hệ thống giáo dục quốc dân?",
+    "options": [
+      "Vì trình độ dân trí và những yếu tố cơ bản tạo tiềm năng phát triển cho thế hệ trẻ được khẳng định chủ yếu ở bậc học này",
+      "Vì giáo dục phổ thông là bậc học duy nhất cấp bằng tốt nghiệp có giá trị tuyển dụng trực tiếp",
+      "Vì toàn bộ ngân sách giáo dục của quốc gia chỉ tập trung đầu tư cho ba cấp học phổ thông",
+      "Vì giáo dục phổ thông đào tạo trực tiếp đội ngũ chuyên gia nghiên cứu khoa học trình độ cao"
+    ],
+    "answer": 0,
+    "explanation": "Trình độ dân trí (nền tảng văn hóa chung của dân tộc) và những cơ sở ban đầu cho sự phát triển toàn diện nhân cách thế hệ trẻ được hình thành chủ yếu ở giáo dục phổ thông."
+  },
+  {
+    "id": "gdh-c3-024",
+    "level": "th",
+    "prompt": "Vì sao giáo dục trung học phổ thông được gọi là cấp học \"bản lề\" trong hệ thống giáo dục quốc dân?",
+    "options": [
+      "Vì đây là cấp học bắt buộc phổ cập đối với toàn bộ công dân trong độ tuổi lao động",
+      "Vì đây là cấp học hoàn thiện học vấn phổ thông, vừa nối tiếp THCS vừa liên thông với giáo dục nghề nghiệp và đại học",
+      "Vì đây là cấp học đầu tiên đặt nền móng hình thành nhân cách công dân cho trẻ em",
+      "Vì đây là cấp học chỉ dạy các môn học tự chọn theo sở thích cá nhân của học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục THPT là cấp học cuối của giáo dục phổ thông, hoàn thành việc đào tạo học sinh đã qua tiểu học và THCS, đồng thời tạo nguồn liên thông lên giáo dục nghề nghiệp và giáo dục đại học."
+  },
+  {
+    "id": "gdh-c3-025",
+    "level": "th",
+    "prompt": "Điểm khác biệt cốt lõi trong mục tiêu hiểu biết về kĩ thuật và hướng nghiệp giữa cấp THCS và cấp THPT theo Luật Giáo dục 2019 là gì?",
+    "options": [
+      "Cấp THCS chưa có nội dung hướng nghiệp, chỉ đến cấp THPT mới bắt đầu định hướng nghề nghiệp",
+      "Cấp THCS giúp có hiểu biết ban đầu về kĩ thuật và hướng nghiệp, còn cấp THPT giúp có hiểu biết thông thường để lựa chọn hướng phát triển",
+      "Cấp THCS đào tạo chuyên sâu một nghề cụ thể, còn cấp THPT chỉ ôn thi vào các trường đại học",
+      "Cấp THCS bắt buộc thực tập tại doanh nghiệp, còn cấp THPT chỉ học lí thuyết hướng nghiệp trên lớp"
+    ],
+    "answer": 1,
+    "explanation": "Luật Giáo dục 2019 quy định THCS giúp học sinh có những hiểu biết ban đầu về kĩ thuật và hướng nghiệp, còn THPT giúp có những hiểu biết thông thường về kĩ thuật và hướng nghiệp để phát huy năng lực cá nhân chọn hướng phát triển."
+  },
+  {
+    "id": "gdh-c3-026",
+    "level": "th",
+    "prompt": "Cụm từ \"kết hợp dạy chữ, dạy người và định hướng nghề nghiệp\" trong Nghị quyết 88/2014/QH13 phản ánh yêu cầu nào đối với giáo dục phổ thông?",
+    "options": [
+      "Chỉ tập trung dạy kiến thức văn hóa ở tiểu học và chỉ dạy nghề ở trung học cơ sở",
+      "Phải tích hợp hài hòa giữa trang bị tri thức văn hóa, giáo dục đạo đức nhân cách và chuẩn bị cho học sinh lựa chọn nghề nghiệp",
+      "Xem nhẹ việc dạy kiến thức khoa học để ưu tiên tuyệt đối cho hoạt động hướng nghiệp",
+      "Phải tách riêng trường dạy chữ và trường dạy người để nâng cao hiệu quả quản lí chuyên môn"
+    ],
+    "answer": 1,
+    "explanation": "Đổi mới giáo dục phổ thông đòi hỏi kết hợp đồng bộ ba nhiệm vụ: truyền thụ tri thức (dạy chữ), hình thành phẩm chất nhân cách (dạy người) và phân luồng, định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c3-027",
+    "level": "th",
+    "prompt": "Vì sao đổi mới giáo dục phổ thông được xem là nhu cầu cấp thiết và xu thế mang tính toàn cầu trong bối cảnh hiện nay?",
+    "options": [
+      "Vì bối cảnh thế giới và trong nước biến đổi sâu sắc đòi hỏi nguồn nhân lực có nền tảng văn hóa vững và năng lực thích ứng cao",
+      "Vì các phương pháp giáo dục truyền thống hoàn toàn không còn giá trị trong thời đại công nghệ số",
+      "Vì các quốc gia đều muốn kéo dài thời gian học phổ thông lên 15 năm để giảm tỉ lệ thất nghiệp",
+      "Vì nhu cầu học tập của người dân giảm sút nên nhà trường phải đổi mới để thu hút người học"
+    ],
+    "answer": 0,
+    "explanation": "Trước biến động nhanh của kinh tế - xã hội, khoa học công nghệ và toàn cầu hóa, các quốc gia cần đổi mới giáo dục để nâng cao chất lượng nhân lực và khả năng thích ứng bền vững cho thế hệ trẻ."
+  },
+  {
+    "id": "gdh-c3-028",
+    "level": "vd",
+    "prompt": "Một trường THPT tổ chức ngày hội tư vấn tuyển sinh kết hợp tham quan thực tế tại các trường đại học, cao đẳng và cơ sở dạy nghề giúp học sinh lớp 12 lựa chọn con đường sau tốt nghiệp. Hoạt động này trực tiếp hiện thực hóa mục tiêu nào của giáo dục THPT?",
+    "options": [
+      "Thay thế hoàn toàn chương trình các môn học văn hóa bắt buộc ở học kì cuối năm lớp 12",
+      "Tạo điều kiện phát huy năng lực cá nhân để học sinh lựa chọn hướng phát triển học lên hoặc đi vào cuộc sống lao động",
+      "Hoàn thành chương trình phổ cập giáo dục bắt buộc đối với toàn bộ thanh thiếu niên",
+      "Hình thành những thói quen, nề nếp sinh hoạt ban đầu cho học sinh khi mới chuyển cấp"
+    ],
+    "answer": 1,
+    "explanation": "Theo Luật Giáo dục 2019, mục tiêu của giáo dục THPT là giúp học sinh phát huy năng lực cá nhân để lựa chọn hướng phát triển tiếp tục học đại học, cao đẳng, trung cấp, học nghề hoặc lao động."
+  },
+  {
+    "id": "gdh-c3-029",
+    "level": "vd",
+    "prompt": "Trong giảng dạy môn Giáo dục công dân lớp 8, giáo viên không chỉ yêu cầu học sinh học thuộc lòng các điều luật mà còn tổ chức đóng vai xử lí tình huống giao thông và thảo luận về trách nhiệm công dân. Cách làm này phù hợp với định hướng đổi mới nào của Nghị quyết 88/2014/QH13?",
+    "options": [
+      "Cắt giảm toàn bộ nội dung lí thuyết pháp luật để chuyển sang hoạt động ngoại khóa tự phát",
+      "Chuyển từ truyền thụ kiến thức một chiều sang phát triển toàn diện phẩm chất và năng lực người học",
+      "Áp dụng một khuôn mẫu giảng dạy đồng nhất cho mọi đối tượng học sinh không cần phân hóa",
+      "Tăng cường kiểm tra trí nhớ máy móc để chuẩn bị cho các kì thi học sinh giỏi cấp tỉnh"
+    ],
+    "answer": 1,
+    "explanation": "Tổ chức cho học sinh trải nghiệm, đóng vai xử lí tình huống thực tế giúp chuyển từ lối dạy truyền thụ kiến thức thụ động sang hình thành phẩm chất và năng lực vận dụng."
+  },
+  {
+    "id": "gdh-c3-030",
+    "level": "vd",
+    "prompt": "Một giáo viên tiểu học nhận thấy học sinh lớp 1 còn bỡ ngỡ với nề nếp học tập nên đã dành nhiều tuần đầu rèn cho các em thói quen giữ gìn sách vở, lễ phép với thầy cô và hợp tác với bạn bè. Việc làm này bám sát trọng tâm mục tiêu nào của cấp tiểu học?",
+    "options": [
+      "Bồi dưỡng năng lực nghiên cứu khoa học độc lập theo định hướng hàn lâm",
+      "Hình thành những cơ sở ban đầu cho sự phát triển đúng đắn, lâu dài về đạo đức, trí tuệ và các kĩ năng cơ bản",
+      "Hoàn thiện học vấn phổ thông để học sinh đủ điều kiện tham gia thị trường lao động",
+      "Cung cấp những hiểu biết chuyên sâu về kĩ thuật công nghiệp và định hướng nghề nghiệp tương lai"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục tiểu học đặt nền móng ban đầu về đạo đức, trí tuệ, thể chất, thẩm mĩ, giá trị bản thân, gia đình và thói quen, nề nếp cần thiết trong học tập và sinh hoạt."
+  },
+  {
+    "id": "gdh-c3-031",
+    "level": "nb",
+    "prompt": "Theo Khoản 3 Điều 29 Luật Giáo dục năm 2019, ai là người có thẩm quyền ban hành chương trình giáo dục phổ thông?",
+    "options": [
+      "Thủ tướng Chính phủ",
+      "Chủ tịch Quốc hội",
+      "Bộ trưởng Bộ Giáo dục và Đào tạo",
+      "Giám đốc Sở Giáo dục và Đào tạo"
+    ],
+    "answer": 2,
+    "explanation": "Khoản 3 Điều 29 Luật Giáo dục 2019 quy định Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chương trình giáo dục phổ thông, duyệt sách giáo khoa trên cơ sở thẩm định của Hội đồng quốc gia thẩm định."
+  },
+  {
+    "id": "gdh-c3-032",
+    "level": "nb",
+    "prompt": "Về mặt pháp lí, chương trình giáo dục phổ thông được xác định là loại văn bản nào?",
+    "options": [
+      "Tài liệu hướng dẫn phương pháp giảng dạy do các nhà xuất bản biên soạn",
+      "Văn bản tham khảo chuyên môn nội bộ của từng nhà trường",
+      "Quy ước sinh hoạt chuyên môn của các tổ bộ môn cấp trung học",
+      "Văn bản quy phạm pháp luật do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành"
+    ],
+    "answer": 3,
+    "explanation": "Chương trình giáo dục phổ thông là văn bản quy phạm pháp luật do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành, làm căn cứ viết sách giáo khoa, tổ chức hoạt động giáo dục và đánh giá kết quả."
+  },
+  {
+    "id": "gdh-c3-033",
+    "level": "nb",
+    "prompt": "Chương trình giáo dục phổ thông bao gồm những bộ phận cấu thành nào?",
+    "options": [
+      "Sách giáo khoa bắt buộc và tài liệu tham khảo địa phương",
+      "Quy chế thi tốt nghiệp và chuẩn nghề nghiệp giáo viên phổ thông",
+      "Chương trình tổng thể và các chương trình môn học, hoạt động giáo dục",
+      "Kế hoạch năm học của nhà trường và giáo án của từng giáo viên"
+    ],
+    "answer": 2,
+    "explanation": "Chương trình giáo dục phổ thông bao gồm Chương trình tổng thể (khung chương trình) và các chương trình môn học, hoạt động giáo dục."
+  },
+  {
+    "id": "gdh-c3-034",
+    "level": "nb",
+    "prompt": "Chương trình giáo dục phổ thông năm 2018 được ban hành kèm theo văn bản nào của Bộ Giáo dục và Đào tạo?",
+    "options": [
+      "Thông tư số 32/2018/TT-BGDĐT",
+      "Nghị quyết số 88/2014/QH13",
+      "Thông tư số 14/2017/TT-BGDĐT",
+      "Quyết định số 1981/QĐ-TTg"
+    ],
+    "answer": 0,
+    "explanation": "Ngày 26/12/2018, Bộ Giáo dục và Đào tạo ban hành Thông tư số 32/2018/TT-BGDĐT kèm theo Chương trình giáo dục phổ thông mới."
+  },
+  {
+    "id": "gdh-c3-035",
+    "level": "nb",
+    "prompt": "Theo kế hoạch giáo dục trong Chương trình giáo dục phổ thông 2018, giáo dục phổ thông được chia thành hai giai đoạn nào?",
+    "options": [
+      "Giai đoạn phổ cập tiểu học và giai đoạn chuyên ban trung học",
+      "Giai đoạn giáo dục cơ bản (lớp 1 đến lớp 9) và giai đoạn giáo dục định hướng nghề nghiệp (lớp 10 đến lớp 12)",
+      "Giai đoạn giáo dục bắt buộc (lớp 1 đến lớp 6) và giai đoạn giáo dục tự chọn (lớp 7 đến lớp 12)",
+      "Giai đoạn giáo dục nền tảng (lớp 1 đến lớp 5) và giai đoạn giáo dục phân hóa (lớp 6 đến lớp 12)"
+    ],
+    "answer": 1,
+    "explanation": "Chương trình GDPT 2018 chia làm hai giai đoạn: giai đoạn giáo dục cơ bản từ lớp 1 đến lớp 9 và giai đoạn giáo dục định hướng nghề nghiệp từ lớp 10 đến lớp 12."
+  },
+  {
+    "id": "gdh-c3-036",
+    "level": "nb",
+    "prompt": "Theo kế hoạch giáo dục của Chương trình giáo dục phổ thông 2018, thời gian thực học trong một năm học tương đương bao nhiêu tuần?",
+    "options": [
+      "32 tuần",
+      "30 tuần",
+      "38 tuần",
+      "35 tuần"
+    ],
+    "answer": 3,
+    "explanation": "Kế hoạch giáo dục phổ thông năm 2018 quy định thời gian thực học trong một năm học ở tất cả các cấp học tương đương 35 tuần."
+  },
+  {
+    "id": "gdh-c3-037",
+    "level": "nb",
+    "prompt": "Theo Thông tư số 14/2017/TT-BGDĐT, văn bản nào xác định vị trí, vai trò, mục tiêu, yêu cầu cần đạt và nội dung giáo dục cốt lõi của từng môn học ở mỗi lớp hoặc cấp học?",
+    "options": [
+      "Chương trình giáo dục phổ thông tổng thể",
+      "Sách giáo khoa môn học",
+      "Kế hoạch giáo dục nhà trường",
+      "Chương trình môn học"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 2 Thông tư 14/2017/TT-BGDĐT, Chương trình môn học xác định vị trí, vai trò, mục tiêu, yêu cầu cần đạt và nội dung cốt lõi của môn học ở mỗi lớp hoặc cấp học trên phạm vi toàn quốc."
+  },
+  {
+    "id": "gdh-c3-038",
+    "level": "th",
+    "prompt": "Mối quan hệ giữa Chương trình giáo dục phổ thông và sách giáo khoa theo Luật Giáo dục 2019 là gì?",
+    "options": [
+      "Chương trình giáo dục phổ thông là văn bản pháp lí làm căn cứ để viết sách giáo khoa, tổ chức dạy học và đánh giá",
+      "Sách giáo khoa và chương trình giáo dục phổ thông tồn tại độc lập, không có sự ràng buộc nội dung với nhau",
+      "Giáo viên được quyền tự viết lại chương trình giáo dục phổ thông dựa trên sách giáo khoa địa phương",
+      "Sách giáo khoa là văn bản pháp quy cao nhất quyết định mục tiêu và nội dung của chương trình giáo dục"
+    ],
+    "answer": 0,
+    "explanation": "Chương trình giáo dục phổ thông do Bộ trưởng Bộ GD&ĐT ban hành là căn cứ pháp lí để biên soạn sách giáo khoa, tổ chức hoạt động giáo dục và kiểm tra đánh giá kết quả học tập."
+  },
+  {
+    "id": "gdh-c3-039",
+    "level": "th",
+    "prompt": "Điểm khác nhau về đối tượng điều chỉnh giữa Chương trình tổng thể và Chương trình môn học theo Thông tư 14/2017/TT-BGDĐT là gì?",
+    "options": [
+      "Chương trình tổng thể chỉ áp dụng cho bậc tiểu học, còn Chương trình môn học chỉ áp dụng cho bậc trung học",
+      "Chương trình tổng thể do hiệu trưởng ban hành, còn Chương trình môn học do tổ chuyên môn tự xây dựng",
+      "Chương trình tổng thể quy định những vấn đề chung nhất có tính định hướng cho toàn cấp học, còn Chương trình môn học cụ thể hóa vào từng môn học",
+      "Chương trình tổng thể chỉ quy định thời lượng, còn Chương trình môn học chỉ quy định phương pháp đánh giá"
+    ],
+    "answer": 2,
+    "explanation": "Chương trình tổng thể định hướng chung (quan điểm, mục tiêu, phẩm chất, năng lực cốt lõi, hệ thống môn học, thời lượng), còn Chương trình môn học xác định cụ thể cho từng môn học ở mỗi lớp, cấp học."
+  },
+  {
+    "id": "gdh-c3-040",
+    "level": "th",
+    "prompt": "Theo Thông tư số 32/2018/TT-BGDĐT, điểm mới nổi bật trong mục tiêu của Chương trình giáo dục THPT so với cấp THCS là nhấn mạnh khả năng nào sau đây?",
+    "options": [
+      "Bước đầu tự điều chỉnh bản thân theo chuẩn mực xã hội dưới sự giám sát trực tiếp của gia đình",
+      "Lựa chọn nghề nghiệp phù hợp với năng lực, sở thích và thích ứng với toàn cầu hóa, cách mạng công nghiệp mới",
+      "Làm quen với chữ viết, phép tính cơ bản và các giá trị truyền thống của cộng đồng",
+      "Hình thành những thói quen, nề nếp ban đầu trong học tập và sinh hoạt gia đình"
+    ],
+    "answer": 1,
+    "explanation": "Thông tư 32/2018/TT-BGDĐT nhấn mạnh cấp THPT phát triển phẩm chất, năng lực người lao động, ý thức công dân, tự học suốt đời, chọn nghề phù hợp và thích ứng với toàn cầu hóa, cách mạng công nghiệp mới."
+  },
+  {
+    "id": "gdh-c3-041",
+    "level": "th",
+    "prompt": "Trong kế hoạch giáo dục của Chương trình GDPT 2018, sự khác biệt giữa \"môn học lựa chọn\" và \"môn học tự chọn\" thể hiện ở điểm nào?",
+    "options": [
+      "Môn học lựa chọn là môn học theo định hướng nghề nghiệp ở giai đoạn THPT, còn môn học tự chọn là môn học thêm theo nguyện vọng và điều kiện cơ sở giáo dục",
+      "Môn học lựa chọn chỉ có ở cấp tiểu học, còn môn học tự chọn chỉ dành cho học sinh trung học phổ thông",
+      "Môn học lựa chọn do Bộ GD&ĐT bắt buộc mọi học sinh phải thi tốt nghiệp, còn môn học tự chọn không có trong chương trình",
+      "Môn học lựa chọn không tính điểm đánh giá, còn môn học tự chọn là môn điều kiện xét tốt nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "Kế hoạch giáo dục 2018 phân biệt rõ: các môn học và HĐGD bắt buộc; các môn học lựa chọn theo định hướng nghề nghiệp (ở THPT); và các môn học tự chọn (như tiếng dân tộc thiểu số, ngoại ngữ 2...)."
+  },
+  {
+    "id": "gdh-c3-042",
+    "level": "th",
+    "prompt": "Quy định các cơ sở giáo dục dạy học 1 buổi/ngày và 2 buổi/ngày đều phải thực hiện nội dung giáo dục bắt buộc chung thống nhất trên cả nước nhằm đảm bảo điều gì?",
+    "options": [
+      "Đảm bảo sự công bằng về chuẩn đầu ra và mặt bằng kiến thức, phẩm chất, năng lực cốt lõi cho mọi học sinh",
+      "Giảm bớt vai trò tự chủ chuyên môn của giáo viên khi xây dựng kế hoạch bài dạy",
+      "Buộc tất cả các trường trên toàn quốc phải chuyển sang mô hình dạy học 1 buổi/ngày để tiết kiệm kinh phí",
+      "Hạn chế các trường tổ chức thêm hoạt động trải nghiệm và bồi dưỡng năng khiếu ngoài giờ lên lớp"
+    ],
+    "answer": 0,
+    "explanation": "Dù điều kiện tổ chức dạy học 1 buổi hay 2 buổi/ngày khác nhau, việc thực hiện thống nhất nội dung giáo dục bắt buộc đảm bảo công bằng giáo dục và đạt yêu cầu cần đạt chung trên cả nước."
+  },
+  {
+    "id": "gdh-c3-043",
+    "level": "vd",
+    "prompt": "Một trường tiểu học ở vùng khó khăn hiện chỉ đủ phòng học để tổ chức dạy học 1 buổi/ngày. Nhà trường cần xử lí kế hoạch dạy học như thế nào cho đúng quy định của Chương trình GDPT 2018?",
+    "options": [
+      "Vẫn phải đảm bảo thực hiện đầy đủ nội dung giáo dục bắt buộc chung thống nhất đối với mọi học sinh trong toàn quốc",
+      "Chuyển toàn bộ các tiết học bắt buộc sang hình thức học trực tuyến tại nhà không cần tổ chức trên lớp",
+      "Cắt giảm một nửa số môn học bắt buộc để phù hợp với quỹ thời gian 1 buổi/ngày của nhà trường",
+      "Tự ý thay thế các môn học bắt buộc bằng các môn học tự chọn dễ tổ chức hơn tại địa phương"
+    ],
+    "answer": 0,
+    "explanation": "Chương trình GDPT 2018 quy định cơ sở giáo dục tổ chức dạy học 1 buổi/ngày hay 2 buổi/ngày đều phải thực hiện nội dung giáo dục bắt buộc chung thống nhất đối với tất cả cơ sở giáo dục cả nước."
+  },
+  {
+    "id": "gdh-c3-044",
+    "level": "vd",
+    "prompt": "Khi lập kế hoạch giảng dạy bộ môn, một giáo viên chỉ bám sát mục lục sách giáo khoa mà bỏ qua các yêu cầu cần đạt ghi trong Chương trình môn học. Cách làm này chưa chuẩn xác vì sao?",
+    "options": [
+      "Vì Chương trình giáo dục phổ thông mới là văn bản pháp quy quy định chuẩn đầu ra, còn sách giáo khoa chỉ là tài liệu cụ thể hóa chương trình",
+      "Vì giáo viên phải tự sáng tác toàn bộ nội dung dạy học mà không được phép sử dụng sách giáo khoa",
+      "Vì sách giáo khoa không chứa nội dung kiến thức khoa học mà chỉ gồm các bài tập thực hành",
+      "Vì Chương trình môn học chỉ có giá trị tham khảo đối với cán bộ quản lí cấp sở"
+    ],
+    "answer": 0,
+    "explanation": "Chương trình giáo dục phổ thông (gồm Chương trình tổng thể và Chương trình môn học) là văn bản quy phạm pháp luật, làm căn cứ cao nhất để tổ chức dạy học và đánh giá kết quả giáo dục."
+  },
+  {
+    "id": "gdh-c3-045",
+    "level": "vd",
+    "prompt": "Một học sinh lớp 10 có năng khiếu và định hướng theo ngành Công nghệ thông tin nên đăng kí tổ hợp có môn Tin học và Vật lí thuộc nhóm môn lựa chọn. Việc tổ chức này phản ánh đặc trưng nào của kế hoạch giáo dục cấp THPT?",
+    "options": [
+      "Giai đoạn giáo dục cơ bản nhằm trang bị đồng loạt các tri thức phổ thông nền tảng cho mọi học sinh",
+      "Giai đoạn giáo dục định hướng nghề nghiệp cho phép phân hóa, phát huy sở trường và nguyện vọng cá nhân",
+      "Chương trình tự chọn hoàn toàn, học sinh không cần học bất kì môn học bắt buộc nào",
+      "Chương trình đào tạo nghề trình độ trung cấp thay thế hoàn toàn kiến thức văn hóa phổ thông"
+    ],
+    "answer": 1,
+    "explanation": "Từ lớp 10 đến lớp 12 là giai đoạn giáo dục định hướng nghề nghiệp, kế hoạch giáo dục bố trí các môn học lựa chọn giúp học sinh phát triển năng lực theo sở trường và định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c3-046",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học và trường trung học năm 2020, ai là người chịu trách nhiệm cao nhất trong việc tổ chức, quản lí các hoạt động và chất lượng giáo dục của nhà trường?",
+    "options": [
+      "Hiệu trưởng nhà trường",
+      "Phó hiệu trưởng phụ trách chuyên môn",
+      "Tổ trưởng tổ chuyên môn",
+      "Chủ tịch Hội đồng trường"
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều lệ trường tiểu học và trung học (2020), Hiệu trưởng là người chịu trách nhiệm cao nhất về tổ chức, quản lí các hoạt động và chất lượng giáo dục của nhà trường."
+  },
+  {
+    "id": "gdh-c3-047",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường trung học năm 2020, tổng số thành viên của Hội đồng trường trung học công lập được quy định là bao nhiêu người?",
+    "options": [
+      "Từ 5 đến 7 người",
+      "Từ 9 đến 13 người",
+      "Từ 15 đến 19 người",
+      "Từ 7 đến 9 người"
+    ],
+    "answer": 1,
+    "explanation": "Điều lệ trường trung học quy định Hội đồng trường công lập có chủ tịch, 1 thư kí và các thành viên khác, với tổng số thành viên từ 9 đến 13 người."
+  },
+  {
+    "id": "gdh-c3-048",
+    "level": "nb",
+    "prompt": "Mỗi tổ chuyên môn trong trường phổ thông có cơ cấu lãnh đạo gồm những chức danh nào và do ai bổ nhiệm?",
+    "options": [
+      "Có tổ trưởng và 2 đến 3 tổ phó, do Hội đồng trường bổ nhiệm theo nhiệm kì 5 năm",
+      "Chỉ có duy nhất một tổ trưởng do giáo viên trong tổ tự bầu vĩnh viễn",
+      "Có tổ trưởng và 1 đến 2 tổ phó, do hiệu trưởng bổ nhiệm vào đầu năm học",
+      "Có tổ trưởng và thư kí tổ, do Giám đốc Sở Giáo dục và Đào tạo bổ nhiệm"
+    ],
+    "answer": 2,
+    "explanation": "Mỗi tổ chuyên môn có tổ trưởng và từ 1 đến 2 tổ phó chịu sự quản lí, chỉ đạo của hiệu trưởng, do hiệu trưởng bổ nhiệm trên cơ sở giới thiệu của tổ chuyên môn vào đầu năm học."
+  },
+  {
+    "id": "gdh-c3-049",
+    "level": "nb",
+    "prompt": "Theo quy định về cơ cấu tổ chức nhà trường phổ thông, tổ văn phòng sinh hoạt định kì bao lâu một lần?",
+    "options": [
+      "Mỗi học kì một lần",
+      "Mỗi tuần một lần",
+      "Hai tuần một lần",
+      "Mỗi tháng một lần"
+    ],
+    "answer": 2,
+    "explanation": "Tổ văn phòng gồm viên chức văn thư, kế toán, thủ quỹ, y tế trường học và nhân viên khác; tổ sinh hoạt định kì hai tuần một lần và khi có nhu cầu công việc hoặc yêu cầu của hiệu trưởng."
+  },
+  {
+    "id": "gdh-c3-050",
+    "level": "nb",
+    "prompt": "Hội đồng thi đua khen thưởng trong trường phổ thông được thành lập vào thời điểm nào và do ai làm chủ tịch?",
+    "options": [
+      "Thành lập vào cuối năm học, do Chủ tịch công đoàn làm chủ tịch",
+      "Thành lập vào giữa học kì hai, do Trưởng ban đại diện cha mẹ học sinh làm chủ tịch",
+      "Thành lập vào đầu mỗi năm học, do Hiệu trưởng làm chủ tịch",
+      "Thành lập theo từng vụ việc phát sinh, do Phó hiệu trưởng làm chủ tịch"
+    ],
+    "answer": 2,
+    "explanation": "Hội đồng thi đua khen thưởng được thành lập vào đầu mỗi năm học do Hiệu trưởng quyết định thành lập và làm chủ tịch để tổ chức phong trào thi đua, đề nghị khen thưởng."
+  },
+  {
+    "id": "gdh-c3-051",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học và trung học (2020), sĩ số học sinh tối đa trong mỗi lớp học được quy định như thế nào?",
+    "options": [
+      "Không quá 30 học sinh ở tiểu học và 40 học sinh ở trung học",
+      "Không quá 40 học sinh ở tiểu học và 50 học sinh ở trung học",
+      "Không quá 35 học sinh ở tiểu học và 45 học sinh ở trung học",
+      "Không quá 45 học sinh ở tiểu học và 55 học sinh ở trung học"
+    ],
+    "answer": 2,
+    "explanation": "Ở trường phổ thông, học sinh được tổ chức theo lớp học, mỗi lớp có không quá 35 học sinh ở cấp tiểu học và không quá 45 học sinh ở cấp trung học."
+  },
+  {
+    "id": "gdh-c3-052",
+    "level": "nb",
+    "prompt": "Ở lớp học phổ thông, lớp trưởng và các lớp phó do ai bầu ra và một học sinh được đảm nhận nhiệm vụ này tối đa bao nhiêu học kì trong một cấp học?",
+    "options": [
+      "Do ban đại diện cha mẹ học sinh bầu ra; đảm nhận không quá 3 học kì",
+      "Do giáo viên chủ nhiệm chỉ định đầu năm học; đảm nhận suốt cả cấp học",
+      "Do hiệu trưởng chỉ định; đảm nhận không quá 4 học kì",
+      "Do tập thể học sinh bầu ra vào đầu mỗi học kì; đảm nhận không quá 2 học kì trong một cấp học"
+    ],
+    "answer": 3,
+    "explanation": "Mỗi lớp có 1 lớp trưởng và 1 hoặc 2 lớp phó do tập thể học sinh bầu ra vào đầu mỗi học kì; mỗi học sinh đảm nhận những nhiệm vụ này không quá 2 học kì trong một cấp học."
+  },
+  {
+    "id": "gdh-c3-053",
+    "level": "th",
+    "prompt": "Điểm khác biệt về chức năng giữa Hội đồng trường và Bộ máy lãnh đạo (Hiệu trưởng, Phó hiệu trưởng) trong trường phổ thông công lập là gì?",
+    "options": [
+      "Hội đồng trường chỉ thành lập khi xét kỉ luật học sinh; còn Hiệu trưởng chỉ điều hành công tác của tổ văn phòng",
+      "Hội đồng trường quyết định phương hướng hoạt động, huy động và giám sát nguồn lực; còn Hiệu trưởng trực tiếp tổ chức, quản lí điều hành hoạt động nhà trường",
+      "Hội đồng trường chỉ có ở trường tư thục, còn trường công lập chỉ có Hiệu trưởng và Phó hiệu trưởng",
+      "Hội đồng trường trực tiếp chấm công, trả lương cho giáo viên; còn Hiệu trưởng chỉ phụ trách công tác đối ngoại với phụ huynh"
+    ],
+    "answer": 1,
+    "explanation": "Hội đồng trường (công lập) quyết định phương hướng hoạt động, huy động và giám sát việc sử dụng nguồn lực, gắn nhà trường với cộng đồng; Hiệu trưởng chịu trách nhiệm cao nhất trong tổ chức, quản lí trực tiếp các hoạt động."
+  },
+  {
+    "id": "gdh-c3-054",
+    "level": "th",
+    "prompt": "Trong cơ cấu tổ chức nhà trường phổ thông, vì sao Hội đồng kỉ luật không hoạt động thường xuyên suốt năm học như Hội đồng thi đua khen thưởng?",
+    "options": [
+      "Vì Hội đồng kỉ luật chỉ làm việc một lần duy nhất vào ngày bế giảng năm học",
+      "Vì công tác kỉ luật học sinh thuộc thẩm quyền riêng của tổ trưởng tổ văn phòng",
+      "Vì Hội đồng kỉ luật được thành lập để xét hoặc xóa kỉ luật đối với học sinh theo từng vụ việc cụ thể",
+      "Vì nhà trường phổ thông không được phép thành lập Hội đồng kỉ luật đối với học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Khác với Hội đồng thi đua khen thưởng thành lập đầu mỗi năm học, Hội đồng kỉ luật được hiệu trưởng thành lập để xét hoặc xóa kỉ luật đối với học sinh theo từng vụ việc phát sinh."
+  },
+  {
+    "id": "gdh-c3-055",
+    "level": "th",
+    "prompt": "Nhân sự nào sau đây được xếp vào Tổ chuyên môn chứ không thuộc Tổ văn phòng trong trường phổ thông?",
+    "options": [
+      "Nhân viên kế toán và thủ quỹ nhà trường",
+      "Viên chức làm công tác thư viện, thiết bị giáo dục và tư vấn học sinh",
+      "Nhân viên y tế trường học và văn thư",
+      "Nhân viên bảo vệ và phục vụ hành chính"
+    ],
+    "answer": 1,
+    "explanation": "Tổ chuyên môn gồm hiệu trưởng, phó hiệu trưởng, giáo viên và viên chức làm công tác thư viện, thiết bị giáo dục, cán bộ làm công tác tư vấn cho học sinh; còn văn thư, kế toán, thủ quỹ, y tế thuộc tổ văn phòng."
+  },
+  {
+    "id": "gdh-c3-056",
+    "level": "th",
+    "prompt": "Vai trò của lớp học và tổ học sinh trong cơ cấu tổ chức nhà trường phổ thông là gì?",
+    "options": [
+      "Tổ học sinh là đơn vị hành chính thay thế cho vai trò quản lí của giáo viên chủ nhiệm",
+      "Lớp học là tổ chức học tập cơ sở diễn ra hoạt động học tập và rèn luyện nhân cách, còn tổ là đơn vị cơ sở của lớp",
+      "Lớp học và tổ học sinh do phụ huynh tự thành lập ngoài sự quản lí của hiệu trưởng",
+      "Lớp học chỉ là nơi điểm danh đầu giờ, còn mọi hoạt động giáo dục chỉ diễn ra ở câu lạc bộ toàn trường"
+    ],
+    "answer": 1,
+    "explanation": "Lớp học là tổ chức học tập cơ sở ở trường phổ thông, nơi chủ yếu diễn ra hoạt động học tập và rèn luyện nhân cách; mỗi lớp chia thành các tổ học sinh làm đơn vị cơ sở của lớp."
+  },
+  {
+    "id": "gdh-c3-057",
+    "level": "th",
+    "prompt": "Quy định một học sinh đảm nhận chức vụ lớp trưởng hoặc lớp phó không quá 2 học kì trong một cấp học nhằm mục đích giáo dục gì?",
+    "options": [
+      "Tránh việc học sinh làm cán bộ lớp bị ảnh hưởng kết quả học tập suốt cả cấp học",
+      "Tạo cơ hội công bằng để nhiều học sinh được tham gia trải nghiệm, rèn luyện năng lực tự quản và lãnh đạo tập thể",
+      "Giảm bớt quyền hạn của tập thể học sinh trong việc lựa chọn người đại diện",
+      "Tăng cường quyền chỉ định nhân sự trực tiếp của giáo viên chủ nhiệm ở học kì sau"
+    ],
+    "answer": 1,
+    "explanation": "Luân phiên cán bộ lớp giúp phát huy tính dân chủ, tránh tập trung quyền lực và tạo cơ hội cho nhiều học sinh được rèn luyện kĩ năng tổ chức, điều hành, tự quản."
+  },
+  {
+    "id": "gdh-c3-058",
+    "level": "vd",
+    "prompt": "Một trường THCS chuẩn bị họp Hội đồng kỉ luật để xem xét hành vi vi phạm nghiêm trọng của một học sinh lớp 8A. Theo Điều lệ trường trung học, thành phần nào sau đây cần có mặt trong Hội đồng kỉ luật ngoài Ban giám hiệu và giáo viên có kinh nghiệm?",
+    "options": [
+      "Chỉ gồm hiệu trưởng, phó hiệu trưởng và phụ huynh của riêng học sinh vi phạm",
+      "Giáo viên chủ nhiệm lớp 8A, tổng phụ trách Đội (nếu có), bí thư Đoàn (nếu có) và trưởng ban đại diện cha mẹ học sinh của trường",
+      "Tổ trưởng tổ văn phòng, nhân viên kế toán và toàn thể học sinh lớp 8A",
+      "Toàn bộ giáo viên bộ môn đang giảng dạy tại khối 8 và đại diện chính quyền phường"
+    ],
+    "answer": 1,
+    "explanation": "Thành phần Hội đồng kỉ luật gồm: Hiệu trưởng (chủ tịch), phó hiệu trưởng, bí thư Đoàn TNCSHCM (nếu có), tổng phụ trách Đội (nếu có), GVCN lớp có HS phạm lỗi, một số GV có kinh nghiệm và trưởng ban đại diện CMHS của trường."
+  },
+  {
+    "id": "gdh-c3-059",
+    "level": "vd",
+    "prompt": "Đầu năm học mới, tập thể Tổ Toán - Tin giới thiệu cô Lan làm tổ trưởng. Tuy nhiên, cô Lan chưa từng họp với hiệu trưởng nên tự quyết định nhận chức mà không cần văn bản phân công. Theo quy định hiện hành, quy trình này còn thiếu bước nào?",
+    "options": [
+      "Phải được toàn thể học sinh trong trường biểu quyết thông qua trong lễ khai giảng",
+      "Phải được nhân viên tổ văn phòng xác nhận bằng biên bản sinh hoạt hai tuần một lần",
+      "Phải được Hội đồng thi đua khen thưởng bỏ phiếu tín nhiệm lại vào cuối học kì một",
+      "Phải được hiệu trưởng quyết định bổ nhiệm và giao nhiệm vụ vào đầu năm học trên cơ sở giới thiệu của tổ chuyên môn"
+    ],
+    "answer": 3,
+    "explanation": "Tổ trưởng, tổ phó tổ chuyên môn chịu sự quản lí, chỉ đạo của hiệu trưởng và phải do hiệu trưởng bổ nhiệm trên cơ sở giới thiệu của tổ chuyên môn vào đầu năm học."
+  },
+  {
+    "id": "gdh-c3-060",
+    "level": "vd",
+    "prompt": "Một trường THPT tư thục muốn thành lập tổ chức chịu trách nhiệm quyết định phương hướng hoạt động và giám sát sử dụng nguồn lực của nhà trường. Tổ chức này ở trường tư thục có tên gọi là gì?",
+    "options": [
+      "Hội đồng tư vấn chuyên môn",
+      "Hội đồng quản trị",
+      "Tổ văn phòng",
+      "Hội đồng thi đua khen thưởng"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều lệ trường tiểu học và trung học (2020), tổ chức quyết định phương hướng và giám sát nguồn lực ở trường công lập là Hội đồng trường, còn ở trường tư thục là Hội đồng quản trị."
+  },
+  {
+    "id": "gdh-c3-061",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học và Điều lệ trường trung học (2020), các hoạt động giáo dục trong nhà trường được tổ chức ở những không gian và thời gian nào?",
+    "options": [
+      "Chỉ tổ chức trong giờ lên lớp và trong khuôn viên nhà trường",
+      "Chỉ tổ chức trong phòng học lí thuyết theo thời khóa biểu cố định",
+      "Chỉ tổ chức ngoài giờ lên lớp và tại các cơ sở sản xuất địa phương",
+      "Trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Điều lệ năm 2020 quy định các hoạt động giáo dục thực hiện theo kế hoạch giáo dục của nhà trường, được tổ chức trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường."
+  },
+  {
+    "id": "gdh-c3-062",
+    "level": "nb",
+    "prompt": "Hoạt động giáo dục tổng thể được hiểu là sự thống nhất biện chứng giữa hai mặt hoạt động nào?",
+    "options": [
+      "Hoạt động quản lí hành chính của hiệu trưởng và hoạt động giám sát của phụ huynh",
+      "Hoạt động kiểm tra của nhà trường và hoạt động thi đua của các tổ chức đoàn thể",
+      "Hoạt động giảng dạy của giáo viên bộ môn và hoạt động vui chơi giải trí của học sinh",
+      "Hoạt động chủ đạo của nhà giáo dục và hoạt động tự giác, tích cực tự giáo dục của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động giáo dục là sự thống nhất biện chứng giữa tác động chủ đạo của nhà giáo dục (định hướng, tổ chức, hướng dẫn, đánh giá) và hoạt động tự giác, tích cực, chủ động tự giáo dục của học sinh."
+  },
+  {
+    "id": "gdh-c3-063",
+    "level": "nb",
+    "prompt": "Kết quả cuối cùng của hoạt động giáo dục ở nhà trường phổ thông là gì?",
+    "options": [
+      "Hoàn thành đủ số tiết dạy học lí thuyết theo phân phối chương trình năm học",
+      "Học sinh ghi nhớ thuộc lòng toàn bộ các khái niệm trong sách giáo khoa",
+      "Tỉ lệ học sinh tham gia đầy đủ các câu lạc bộ ngoại khóa của nhà trường",
+      "Sự hình thành và phát triển toàn diện nhân cách (phẩm chất, năng lực) của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Kết quả của hoạt động giáo dục là sự hình thành và phát triển toàn diện nhân cách (phẩm chất và năng lực) của học sinh phù hợp với mục tiêu giáo dục và yêu cầu xã hội."
+  },
+  {
+    "id": "gdh-c3-064",
+    "level": "nb",
+    "prompt": "Trong hoạt động giáo dục, vai trò của học sinh được xác định như thế nào?",
+    "options": [
+      "Chỉ là chủ thể độc lập tự quyết định toàn bộ nội dung giáo dục không cần hướng dẫn",
+      "Chỉ là đối tượng tiếp nhận thụ động mọi tác động từ phía giáo viên",
+      "Vừa là đối tượng tác động sư phạm của nhà giáo dục, vừa là chủ thể tích cực tự giáo dục",
+      "Là khách thể quan sát bên ngoài quá trình tổ chức dạy học của nhà trường"
+    ],
+    "answer": 2,
+    "explanation": "Học sinh mang tính hai mặt trong hoạt động giáo dục: vừa là đối tượng chịu sự tác động định hướng của nhà giáo dục, vừa là chủ thể tự giác, tích cực tự cải biến và hoàn thiện nhân cách."
+  },
+  {
+    "id": "gdh-c3-065",
+    "level": "th",
+    "prompt": "Bản chất chung của hoạt động giáo dục được hiểu là quá trình nào sau đây?",
+    "options": [
+      "Truyền đạt một chiều các quy định kỉ luật để buộc học sinh tuân thủ máy móc",
+      "Loại bỏ hoàn toàn sự ảnh hưởng của môi trường gia đình để nhà trường toàn quyền giáo dục",
+      "Sắp xếp thời khóa biểu học tập hợp lí nhằm nâng cao điểm số các bài kiểm tra định kì",
+      "Chuyển hóa tự giác, tích cực các yêu cầu của chuẩn mực xã hội thành ý thức, thái độ, hành vi và thói quen hành vi tương ứng của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Bản chất của hoạt động giáo dục là quá trình chuyển hóa tự giác, tích cực các yêu cầu khách quan của chuẩn mực xã hội thành nhu cầu chủ quan, ý thức, thái độ, hành vi và thói quen của học sinh dưới tác động chủ đạo của nhà giáo dục."
+  },
+  {
+    "id": "gdh-c3-066",
+    "level": "th",
+    "prompt": "Vì sao không thể đánh giá nhân cách của một học sinh chỉ thông qua mức độ nhận thức hay hiểu biết của em đó về các chuẩn mực đạo đức?",
+    "options": [
+      "Vì kết quả giáo dục chỉ đo lường bằng năng lực giải quyết các bài tập lí thuyết môn học",
+      "Vì vốn hiểu biết về chuẩn mực phải được chuyển hóa thành tình cảm, niềm tin, hành vi và thói quen hành vi thực tế",
+      "Vì nhận thức của học sinh phổ thông chưa bao giờ phản ánh đúng nội dung bài học trên lớp",
+      "Vì chuẩn mực xã hội chỉ áp dụng cho người trưởng thành, không dùng để đánh giá học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Nhân cách không chỉ dừng lại ở nhận thức lí thuyết; thước đo giá trị đích thực là mức độ chuyển hóa hiểu biết ấy thành tình cảm, niềm tin và thói quen hành vi đúng đắn trong đời sống."
+  },
+  {
+    "id": "gdh-c3-067",
+    "level": "th",
+    "prompt": "Vai trò chủ đạo của giáo viên - nhà giáo dục trong hoạt động giáo dục thể hiện tập trung qua những nhiệm vụ nào?",
+    "options": [
+      "Định hướng, tổ chức các hoạt động và giao lưu, kích thích tính tích cực tự giáo dục, xây dựng môi trường và kiểm tra điều chỉnh",
+      "Chỉ đứng trên bục giảng thuyết trình kiến thức mà không cần quan tâm đến giao tiếp của học sinh",
+      "Làm thay toàn bộ các nhiệm vụ học tập và sinh hoạt tập thể để học sinh không mắc sai lầm",
+      "Áp đặt các hình phạt nghiêm khắc để học sinh buộc phải thực hiện đúng chuẩn mực bên ngoài"
+    ],
+    "answer": 0,
+    "explanation": "Vai trò chủ đạo của nhà giáo dục thể hiện ở việc xác định mục tiêu, lựa chọn và tổ chức khoa học các hoạt động, giao lưu, kích thích tự giáo dục, xây dựng môi trường giáo dục và kiểm tra, điều chỉnh."
+  },
+  {
+    "id": "gdh-c3-068",
+    "level": "th",
+    "prompt": "Trong cấu trúc hệ thống của hoạt động giáo dục, mối quan hệ giữa các thành tố (mục tiêu, nội dung, phương pháp, chủ thể, đối tượng, kết quả...) mang tính chất gì?",
+    "options": [
+      "Tương tác biện chứng, khi một thành tố thay đổi sẽ kéo theo sự thay đổi của các thành tố khác",
+      "Thứ bậc một chiều, chỉ có nội dung giáo dục mới quy định mục tiêu và kết quả giáo dục",
+      "Ngẫu nhiên, tùy thuộc vào điều kiện cơ sở vật chất của từng lớp học cụ thể",
+      "Độc lập tuyệt đối, thay đổi một thành tố không ảnh hưởng đến các thành tố khác"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động giáo dục là một hệ thống mà các thành tố có mối quan hệ tương tác biện chứng với nhau; do đó khi tổ chức cần thực hiện đồng bộ, đảm bảo sự thống nhất của toàn hệ thống."
+  },
+  {
+    "id": "gdh-c3-069",
+    "level": "th",
+    "prompt": "Yếu tố nào giữ vai trò cầu nối để biến các yêu cầu khách quan của xã hội thành nhu cầu chủ quan bên trong của học sinh?",
+    "options": [
+      "Việc ban hành thật nhiều điều khoản nội quy xử phạt nghiêm khắc tại phòng giám thị",
+      "Việc yêu cầu học sinh chép phạt nhiều lần các quy tắc ứng xử văn minh",
+      "Việc tăng số lượng bài kiểm tra viết trên giấy trong mỗi học kì",
+      "Việc nhà giáo dục tổ chức khoa học các hoạt động học tập, rèn luyện, giao tiếp và thực tiễn đa dạng cho học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Nhân cách chỉ hình thành và chuyển hóa thông qua việc tổ chức các hoạt động và giao tiếp phong phú; khi tham gia, học sinh tiếp thu thông tin, hình thành tình cảm tích cực và điều chỉnh động cơ, hành vi."
+  },
+  {
+    "id": "gdh-c3-070",
+    "level": "vd",
+    "prompt": "Một học sinh thuộc lòng tất cả các quy định về bảo vệ môi trường và đạt điểm cao môn Giáo dục công dân, nhưng vẫn thường xuyên xả rác bừa bãi ở sân trường. Hiện tượng này cho thấy hoạt động giáo dục chưa đạt được khâu cốt lõi nào trong bản chất của nó?",
+    "options": [
+      "Chưa cung cấp đủ lượng kiến thức lí thuyết về khái niệm ô nhiễm môi trường cho học sinh",
+      "Chưa chuyển hóa được nhận thức về chuẩn mực thành tình cảm, thái độ, động cơ và thói quen hành vi",
+      "Chưa tổ chức đủ số lượng bài kiểm tra trắc nghiệm để đánh giá trí nhớ của học sinh",
+      "Chưa phân biệt được vai trò giữa giáo viên bộ môn và nhân viên y tế trường học"
+    ],
+    "answer": 1,
+    "explanation": "Bản chất của hoạt động giáo dục đòi hỏi tri thức về chuẩn mực phải được chuyển hóa thành tình cảm, niềm tin và thói quen hành vi; trường hợp này học sinh mới dừng ở mức nhận thức bề mặt."
+  },
+  {
+    "id": "gdh-c3-071",
+    "level": "vd",
+    "prompt": "Để giúp học sinh lớp 7 hình thành thói quen trung thực trong thi cử, giáo viên không chỉ giảng giải lí thuyết mà còn tổ chức diễn đàn \"Nói không với gian lận\", giao cho tập thể lớp tự xây dựng cam kết và thi đua thực hiện. Cách làm này vận dụng đúng bản chất nào của hoạt động giáo dục?",
+    "options": [
+      "Chỉ sử dụng biện pháp áp đặt hành chính để học sinh sợ hãi mà không vi phạm",
+      "Tách biệt hoàn toàn tác động của giáo viên khỏi sinh hoạt tự quản của học sinh",
+      "Kết hợp vai trò định hướng, tổ chức của giáo viên với hoạt động tự giác, chủ động tham gia và tự giáo dục của học sinh",
+      "Chuyển toàn bộ trách nhiệm giáo dục đạo đức cho gia đình tự xử lí tại nhà"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên đóng vai trò chủ đạo tổ chức diễn đàn và định hướng, còn học sinh tự giác xây dựng cam kết và rèn luyện, thể hiện sự thống nhất biện chứng giữa giáo dục và tự giáo dục."
+  },
+  {
+    "id": "gdh-c3-072",
+    "level": "vd",
+    "prompt": "Khi nhà trường chuyển đổi mục tiêu giáo dục từ nặng về ghi nhớ kiến thức sang phát triển năng lực giải quyết vấn đề, giáo viên nhận thấy không thể giữ nguyên cách dạy đọc - chép và kiểm tra học thuộc lòng cũ. Điều này minh họa nhận định nào về hoạt động giáo dục?",
+    "options": [
+      "Vai trò chủ thể của học sinh chỉ xuất hiện khi giáo viên ngừng hoàn toàn việc hướng dẫn",
+      "Các thành tố trong cấu trúc hoạt động giáo dục liên hệ biện chứng, mục tiêu thay đổi kéo theo nội dung, phương pháp và đánh giá phải thay đổi theo",
+      "Phương pháp dạy học truyền thống không phụ thuộc vào mục tiêu hay nội dung chương trình giáo dục",
+      "Chỉ cần thay đổi hình thức đề kiểm tra là tự động hình thành được năng lực cho học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Trong hệ thống hoạt động giáo dục, mục tiêu, nội dung, phương pháp, hình thức và đánh giá tương tác biện chứng với nhau; khi mục tiêu đổi mới thì phương pháp và đánh giá bắt buộc phải đổi mới đồng bộ."
+  },
+  {
+    "id": "gdh-c3-073",
+    "level": "nb",
+    "prompt": "Hoạt động giáo dục học sinh ở nhà trường phổ thông có những đặc điểm cơ bản nào?",
+    "options": [
+      "Tính bắt buộc hành chính; tính khép kín trong lớp học; tính đồng nhất về tâm sinh lí; tính thực dụng",
+      "Tính tự phát; tính đơn giản; tính bất biến qua các thời kì; tính độc lập tuyệt đối với gia đình",
+      "Tính ngẫu nhiên; tính ngắn hạn; tính đồng loạt không phân biệt cá nhân; tính tách rời giữa dạy chữ và dạy người",
+      "Tính mục đích; tính phức hợp, lâu dài và liên tục; tính cá biệt; tính thống nhất giữa dạy học, giáo dục, trải nghiệm và tự giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Theo lí luận giáo dục học, hoạt động giáo dục có 4 đặc điểm: tính mục đích; tính phức hợp, lâu dài và liên tục; tính cá biệt; và tính thống nhất giữa dạy học, giáo dục, trải nghiệm, tự giáo dục."
+  },
+  {
+    "id": "gdh-c3-074",
+    "level": "nb",
+    "prompt": "Trong hoạt động giáo dục tổng thể, chức năng trội của hoạt động dạy học là gì?",
+    "options": [
+      "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng, kĩ xảo và phát triển năng lực chuyên môn đặc thù",
+      "Tổ chức cho học sinh vui chơi giải trí thuần túy ngoài khuôn viên nhà trường",
+      "Chỉ tập trung uốn nắn hành vi lệch chuẩn của những học sinh cá biệt trong lớp học",
+      "Thay thế hoàn toàn vai trò của gia đình trong việc chăm sóc sức khỏe thể chất cho học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động dạy học có chức năng trội là tổ chức, hướng dẫn học sinh lĩnh hội tri thức khoa học, kĩ năng, kĩ xảo và phát triển năng lực chuyên môn đặc thù trong các môn học."
+  },
+  {
+    "id": "gdh-c3-075",
+    "level": "nb",
+    "prompt": "Chức năng trội của hoạt động trải nghiệm, hướng nghiệp cùng với các hoạt động giáo dục khác trong nhà trường là gì?",
+    "options": [
+      "Chỉ phục vụ cho việc kiểm tra đánh giá xếp loại thi đua của giáo viên chủ nhiệm",
+      "Truyền thụ hệ thống định lí, công thức toán học và quy luật vật lí chuyên sâu",
+      "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống và phát triển năng lực tâm lí - xã hội",
+      "Thay thế hoàn toàn các môn học văn hóa bắt buộc trong kế hoạch giáo dục phổ thông"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động trải nghiệm, hướng nghiệp và các hoạt động giáo dục khác có chức năng trội là giúp học sinh lĩnh hội giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống và phát triển năng lực tâm lí - xã hội."
+  },
+  {
+    "id": "gdh-c3-076",
+    "level": "nb",
+    "prompt": "Trong quá trình giáo dục, vì sao việc \"giáo dục lại\" đối với một số phẩm chất hoặc một số học sinh được xem là một quá trình khó khăn?",
+    "options": [
+      "Vì nhà trường không được phép áp dụng bất kì biện pháp giáo dục nào đối với học sinh vi phạm",
+      "Vì vừa phải xóa bỏ những thói hư, tật xấu cũ đã hình thành, vừa phải hình thành cái mới phù hợp hơn bằng phương pháp đặc thù",
+      "Vì giáo dục lại chỉ có thể thực hiện được khi học sinh đã tốt nghiệp trung học phổ thông",
+      "Vì học sinh mắc sai lầm không còn khả năng tự giáo dục và tiếp thu tác động sư phạm"
+    ],
+    "answer": 1,
+    "explanation": "Quá trình giáo dục lại rất khó khăn vì nhà giáo dục phải đồng thời xóa bỏ thói quen, nhận thức lệch lạc cũ và xây dựng phẩm chất, hành vi mới phù hợp hơn bằng những phương pháp giáo dục đặc thù."
+  },
+  {
+    "id": "gdh-c3-077",
+    "level": "th",
+    "prompt": "Tính phức hợp của hoạt động giáo dục học sinh được hiểu như thế nào?",
+    "options": [
+      "Quá trình giáo dục phải sử dụng nhiều thiết bị công nghệ thông tin hiện đại trong mỗi tiết dạy",
+      "Nội dung sách giáo khoa phổ thông có quá nhiều môn học khó khiến học sinh không thể tiếp thu hết",
+      "Mỗi giáo viên phải kiêm nhiệm nhiều công việc hành chính khác nhau ngoài giờ lên lớp",
+      "Học sinh luôn chịu sự tác động đan xen của nhiều nhân tố từ nhà trường, gia đình, xã hội, có thể hỗ trợ hoặc tạo thành \"lực nhiễu\" mâu thuẫn nhau"
+    ],
+    "answer": 3,
+    "explanation": "Tính phức hợp thể hiện ở chỗ học sinh chịu tác động đa chiều từ nhà trường, gia đình, bạn bè, cộng đồng, truyền thông; các tác động này có thể cộng hưởng tích cực hoặc gây \"lực nhiễu\" tiêu cực."
+  },
+  {
+    "id": "gdh-c3-078",
+    "level": "th",
+    "prompt": "Tính cá biệt trong hoạt động giáo dục đòi hỏi nhà giáo dục phải tránh thái độ và cách làm nào sau đây?",
+    "options": [
+      "Tránh tìm hiểu hoàn cảnh gia đình và đặc điểm tâm - sinh lí riêng của từng học sinh",
+      "Tránh việc khen ngợi và động viên những tiến bộ nhỏ của từng cá nhân học sinh",
+      "Tránh cách dạy học, giáo dục rập khuôn, máy móc, hình thức mà phải có tác động phù hợp từng đối tượng và tình huống cụ thể",
+      "Tránh phối hợp tác động giáo dục chung cho cả tập thể lớp học với tác động riêng"
+    ],
+    "answer": 2,
+    "explanation": "Vì mỗi học sinh có đặc điểm tâm - sinh lí, vốn sống, hoàn cảnh và phản ứng khác nhau trước tác động bên ngoài, nên nhà giáo dục tuyệt đối tránh rập khuôn, máy móc, hình thức."
+  },
+  {
+    "id": "gdh-c3-079",
+    "level": "th",
+    "prompt": "Mối quan hệ giữa hoạt động dạy học và hoạt động trải nghiệm, hướng nghiệp trong hoạt động giáo dục tổng thể là gì?",
+    "options": [
+      "Hoạt động dạy học bao trùm và xóa bỏ hoàn toàn vai trò của hoạt động trải nghiệm, hướng nghiệp",
+      "Hai hoạt động này tách rời nhau hoàn toàn và hướng tới hai mục đích giáo dục đối lập nhau",
+      "Hoạt động trải nghiệm chỉ là phần phụ không ảnh hưởng đến sự phát triển phẩm chất và năng lực học sinh",
+      "Thống nhất, gắn bó mật thiết, hỗ trợ và thâm nhập vào nhau nhưng không đồng nhất mà có tính độc lập tương đối"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động dạy học và hoạt động trải nghiệm là hai bộ phận của hoạt động giáo dục tổng thể; chúng có chức năng trội khác nhau (tính độc lập tương đối) nhưng hỗ trợ, thâm nhập vào nhau để phát triển toàn diện nhân cách."
+  },
+  {
+    "id": "gdh-c3-080",
+    "level": "th",
+    "prompt": "Vì sao tính lâu dài và liên tục của hoạt động giáo dục đòi hỏi nhà giáo dục không được chủ quan, buông lỏng ở bất kì giai đoạn nào?",
+    "options": [
+      "Vì học sinh sẽ quên ngay kiến thức môn học nếu không làm bài tập về nhà mỗi ngày",
+      "Vì nếu thiếu sự quan tâm chỉ bảo và học sinh thiếu nghị lực trong một giai đoạn, kết quả giáo dục dễ bị mất đi và có thể tiêm nhiễm thói hư tật xấu",
+      "Vì quá trình hình thành nhân cách chỉ diễn ra trong phạm vi ba năm học trung học phổ thông",
+      "Vì nhà trường phải chịu trách nhiệm quản lí học sinh suốt 24 giờ mỗi ngày kể cả kì nghỉ hè"
+    ],
+    "answer": 1,
+    "explanation": "Sự hình thành nhân cách diễn ra suốt đời và có đấu tranh giữa cái mới và cái cũ; nếu buông lỏng ở một giai đoạn, thành quả giáo dục dễ mai một, học sinh dễ nhiễm thói xấu và trở nên khó giáo dục."
+  },
+  {
+    "id": "gdh-c3-081",
+    "level": "vd",
+    "prompt": "Nhà trường giáo dục học sinh lối sống tiết kiệm và giản dị, nhưng về nhà em A thường xuyên được người lớn nuông chiều, đáp ứng mọi đòi hỏi vật chất và xem bạn bè trên mạng khoe đồ hiệu. Hiện tượng này phản ánh rõ nhất khía cạnh nào của hoạt động giáo dục?",
+    "options": [
+      "Tính độc lập tương đối giữa hoạt động dạy học các môn văn hóa và hoạt động tự giáo dục",
+      "Tính cá biệt do sự khác biệt về chỉ số thông minh bẩm sinh giữa các học sinh cùng lứa tuổi",
+      "Tính mục đích vì gia đình và nhà trường đã thống nhất một mô hình nhân cách chung",
+      "Tính phức hợp với các tác động tự phát, mâu thuẫn tạo thành \"lực nhiễu\" làm giảm hiệu quả giáo dục nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Sự thiếu thống nhất giữa giáo dục nhà trường, cách nuông chiều của gia đình và ảnh hưởng tiêu cực từ mạng xã hội tạo ra \"lực nhiễu\", thể hiện tính phức hợp của hoạt động giáo dục."
+  },
+  {
+    "id": "gdh-c3-082",
+    "level": "vd",
+    "prompt": "Cùng một lời nhắc nhở nhẹ nhàng của giáo viên chủ nhiệm về việc đi học muộn, học sinh B tỏ ra hối lỗi và sửa sai ngay, nhưng học sinh C lại phản ứng gay gắt và cho rằng mình bị soi mói. Sự khác biệt này minh họa đặc điểm nào của hoạt động giáo dục?",
+    "options": [
+      "Tính mục đích của hoạt động giáo dục",
+      "Tính lâu dài của hoạt động giáo dục",
+      "Tính phức hợp của hoạt động giáo dục",
+      "Tính cá biệt của hoạt động giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Do đặc điểm tâm - sinh lí, vốn kinh nghiệm, tính cách và hoàn cảnh riêng khác nhau nên từng học sinh có phản ứng rất khác nhau trước cùng một tác động giáo dục, thể hiện tính cá biệt."
+  },
+  {
+    "id": "gdh-c3-083",
+    "level": "vd",
+    "prompt": "Một giáo viên chủ nhiệm nhận thấy sau kì nghỉ hè dài không được nhắc nhở, một số học sinh lớp 9 có dấu hiệu chểnh mảng học tập và nói năng thiếu chuẩn mực theo nhóm bạn xấu ngoài xã hội. Tình huống này cảnh báo điều gì cho nhà giáo dục?",
+    "options": [
+      "Giáo viên không nên can thiệp vào thái độ của học sinh sau mỗi kì nghỉ hè",
+      "Hoạt động giáo dục mang tính lâu dài, liên tục; nếu gián đoạn sự quan tâm định hướng thì kết quả cũ dễ bị mai một",
+      "Việc nói năng thiếu chuẩn mực là biểu hiện bình thường không cần có biện pháp điều chỉnh",
+      "Chỉ cần giáo dục học sinh thật tốt ở bậc tiểu học là đủ dùng cho suốt cả bậc trung học"
+    ],
+    "answer": 1,
+    "explanation": "Nếu thiếu sự quan tâm, định hướng liên tục trong một giai đoạn, kết quả giáo dục thu được có thể bị mất đi và học sinh dễ bị ảnh hưởng tiêu cực, đòi hỏi phải giáo dục thường xuyên, liên tục."
+  },
+  {
+    "id": "gdh-c3-084",
+    "level": "vd",
+    "prompt": "Trong giờ học Lịch sử, ngoài việc truyền đạt kiến thức về chiến thắng Bạch Đằng, giáo viên còn khơi gợi lòng tự hào dân tộc; sau đó phối hợp với Đoàn trường tổ chức tham quan bảo tàng và viết bài thu hoạch cá nhân. Cách tổ chức này thể hiện đặc điểm nào của hoạt động giáo dục tổng thể?",
+    "options": [
+      "Tính cá biệt khi chỉ quan tâm đến sở thích của một vài học sinh giỏi môn Lịch sử",
+      "Sự thay thế hoàn toàn hoạt động dạy học trên lớp bằng các chuyến tham quan dã ngoại",
+      "Sự thống nhất giữa hoạt động dạy học, hoạt động giáo dục trải nghiệm và hoạt động tự giáo dục của học sinh",
+      "Sự tách rời giữa chức năng trang bị tri thức khoa học và chức năng giáo dục giá trị sống"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên đã kết hợp hài hòa giữa hoạt động dạy học (lĩnh hội tri thức lịch sử), hoạt động giáo dục trải nghiệm (tham quan bảo tàng) và tự giáo dục (cảm nhận, viết thu hoạch)."
+  },
+  {
+    "id": "gdh-c3-085",
+    "level": "nb",
+    "prompt": "Nguyên tắc giáo dục được hiểu là gì?",
+    "options": [
+      "Những quy định xử phạt hành chính đối với học sinh vi phạm nội quy trường học",
+      "Những mẹo sư phạm mang tính ngẫu hứng cá nhân của từng giáo viên khi đứng lớp",
+      "Các bước cụ thể trong quy trình soạn giáo án điện tử của một tiết học trên lớp",
+      "Những luận điểm có tính quy luật, giữ vai trò định hướng cho việc lựa chọn, vận dụng nội dung và phương thức tổ chức giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tắc giáo dục là những luận điểm có tính quy luật, được khái quát từ lí thuyết và kinh nghiệm thực tiễn tiên tiến, định hướng cho việc lựa chọn nội dung, phương thức tổ chức giáo dục."
+  },
+  {
+    "id": "gdh-c3-086",
+    "level": "nb",
+    "prompt": "Trong nguyên tắc phối hợp giáo dục nhà trường, gia đình và xã hội, lực lượng nào giữ vai trò chủ đạo?",
+    "options": [
+      "Nhà trường",
+      "Gia đình học sinh",
+      "Các tổ chức xã hội và đoàn thể địa phương",
+      "Các phương tiện thông tin đại chúng"
+    ],
+    "answer": 0,
+    "explanation": "Nhà trường, gia đình và xã hội là ba lực lượng giáo dục không thể thiếu, trong đó nhà trường giữ vai trò chủ đạo phối hợp với gia đình và xã hội theo định hướng giáo dục chung."
+  },
+  {
+    "id": "gdh-c3-087",
+    "level": "nb",
+    "prompt": "Theo nguyên tắc đảm bảo giáo dục trong tập thể và bằng tập thể, tập thể học sinh giữ vai trò gì?",
+    "options": [
+      "Chỉ là nơi tập hợp học sinh để điểm danh và thu học phí",
+      "Chỉ có vai trò hỗ trợ các hoạt động văn nghệ, thể thao cuối năm học",
+      "Là công cụ gây áp lực tinh thần buộc cá nhân từ bỏ mọi sở thích riêng",
+      "Vừa là môi trường, vừa là phương tiện giáo dục hiệu quả nhất"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tắc giáo dục trong tập thể và bằng tập thể khẳng định tập thể (nhóm, tổ, lớp, Đội, câu lạc bộ...) vừa là môi trường, vừa là phương tiện giáo dục hiệu quả nhất đối với học sinh."
+  },
+  {
+    "id": "gdh-c3-088",
+    "level": "nb",
+    "prompt": "Theo nguyên tắc đảm bảo tính hệ thống, tính liên tục trong hoạt động giáo dục, các yêu cầu về phẩm chất và năng lực đối với học sinh cần được nâng dần theo mô hình nào?",
+    "options": [
+      "Theo từng giai đoạn đứt quãng tùy thuộc vào sở thích của giáo viên chủ nhiệm",
+      "Theo vòng xoáy ốc - đồng tâm, liên tục về thời gian và nhất quán về không gian",
+      "Theo chiều giảm dần để học sinh giảm bớt áp lực ở các lớp cuối cấp",
+      "Theo đường thẳng ngang giữ nguyên mức độ yêu cầu từ lớp 1 đến lớp 12"
+    ],
+    "answer": 1,
+    "explanation": "Hiệu quả hoạt động giáo dục gắn liền với kế hoạch tổng thể, thống nhất, nâng dần yêu cầu về phẩm chất và năng lực theo vòng xoáy ốc - đồng tâm, liên tục về thời gian và nhất quán về không gian."
+  },
+  {
+    "id": "gdh-c3-089",
+    "level": "th",
+    "prompt": "Nguyên tắc đảm bảo tính mục đích của hoạt động giáo dục yêu cầu điều gì trong quá trình thiết kế mục tiêu từ cấp quốc gia đến từng bài học?",
+    "options": [
+      "Mỗi giáo viên tự do đặt ra mục tiêu riêng biệt, không cần liên quan đến mục tiêu cấp học và môn học",
+      "Đảm bảo tính nhất quán, như \"sợi chỉ đỏ\" xuyên suốt các cấp độ mục tiêu rộng - hẹp, đồng thời linh hoạt với đối tượng và hoàn cảnh cụ thể",
+      "Chỉ cần xác định mục tiêu cho các môn thi tốt nghiệp, còn các hoạt động giáo dục khác không cần mục tiêu",
+      "Áp dụng nguyên văn mục đích giáo dục tổng quát của Luật Giáo dục vào mọi hoạt động mà không cần cụ thể hóa"
+    ],
+    "answer": 1,
+    "explanation": "Tính mục đích đòi hỏi sự nhất quán xuyên suốt từ mục đích tổng quát, mục tiêu giáo dục phổ thông, cấp học, môn học đến từng bài học và hoạt động cụ thể, gắn với đối tượng học sinh."
+  },
+  {
+    "id": "gdh-c3-090",
+    "level": "th",
+    "prompt": "Theo nguyên tắc đảm bảo tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh, một yêu cầu được xem là \"hợp lí\" cần đáp ứng những tiêu chí nào?",
+    "options": [
+      "Đáp ứng mục tiêu giáo dục, vừa sức, kích thích tính tự giác tích cực, có tính khả thi và mang lại hiệu quả mong muốn",
+      "Càng khó và vượt xa khả năng của học sinh càng tốt để rèn luyện ý chí chịu đựng áp lực",
+      "Chỉ áp dụng cho những học sinh có học lực giỏi và hạnh kiểm tốt trong lớp",
+      "Thật dễ dãi để mọi học sinh đều hoàn thành mà không cần nỗ lực cố gắng"
+    ],
+    "answer": 0,
+    "explanation": "Yêu cầu hợp lí phải đáp ứng mục tiêu giáo dục, vừa sức đối với học sinh, có tính khả thi, kích thích được tính tự giác, tích cực, chủ động thực hiện và mang lại hiệu quả mong muốn."
+  },
+  {
+    "id": "gdh-c3-091",
+    "level": "th",
+    "prompt": "Trong nguyên tắc đảm bảo tôn trọng nhân cách kết hợp yêu cầu hợp lí, hai thái cực sai lầm nào mà nhà giáo dục cần tránh?",
+    "options": [
+      "Khen thưởng học sinh có tiến bộ hoặc tổ chức hoạt động nhóm trong giờ học",
+      "Thô bạo, khắt khe, thiếu tin tưởng học sinh hoặc dễ dãi, nuông chiều quá mức",
+      "Phối hợp với cha mẹ học sinh hoặc xây dựng bầu không khí thân thiện trong lớp",
+      "Giao nhiệm vụ vừa sức cho học sinh hoặc lắng nghe tâm tư nguyện vọng của các em"
+    ],
+    "answer": 1,
+    "explanation": "Tôn trọng nhân cách không có nghĩa là buông lỏng, dễ dãi; ngược lại, đề ra yêu cầu cao hợp lí phải đi đôi với thái độ chân thành, thiện chí, tránh thô bạo, khắt khe hoặc nuông chiều quá mức."
+  },
+  {
+    "id": "gdh-c3-092",
+    "level": "th",
+    "prompt": "Khi phát hiện học sinh có lệch lạc hoặc sai phạm trong nhận thức, hành vi, nguyên tắc phù hợp đặc điểm lứa tuổi và cá nhân yêu cầu điều gì quan trọng nhất trước khi xử lí?",
+    "options": [
+      "Bỏ qua mọi sai phạm vì cho rằng đó là đặc điểm tâm lí bình thường của lứa tuổi",
+      "Áp dụng ngay hình thức kỉ luật cao nhất để làm gương cho các học sinh khác trong trường",
+      "Phê bình công khai trước toàn trường dựa trên cảm tính và sự tức giận nhất thời",
+      "Phân tích cụ thể, tìm ra nguyên nhân xuất hiện sai phạm và tìm biện pháp uốn nắn phù hợp"
+    ],
+    "answer": 3,
+    "explanation": "Đối với bất kì lệch lạc, sai phạm nào của học sinh, điều quan trọng hơn hết là phân tích cụ thể, tìm ra nguyên nhân xuất hiện để có biện pháp uốn nắn phù hợp, tránh cảm tính, thiên vị, tùy tiện."
+  },
+  {
+    "id": "gdh-c3-093",
+    "level": "th",
+    "prompt": "Trong nguyên tắc giáo dục trong tập thể và bằng tập thể, việc giải quyết mối quan hệ giữa lợi ích cá nhân và lợi ích tập thể cần thực hiện như thế nào?",
+    "options": [
+      "Ưu tiên tuyệt đối lợi ích cá nhân dù điều đó làm tổn hại đến kỉ luật và mục tiêu chung của lớp học",
+      "Kết hợp hài hòa lợi ích cá nhân và lợi ích tập thể, tuyệt đối tránh cực đoan hóa hoặc chèn ép nguyện vọng chính đáng của cá nhân",
+      "Luôn đặt lợi ích tập thể lên trên hết bằng cách xóa bỏ mọi quyền lợi và sở thích riêng của từng học sinh",
+      "Tách rời học sinh ra khỏi các hoạt động tập thể để từng em tự do phát triển độc lập"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tắc giáo dục trong tập thể yêu cầu coi trọng đúng mức lợi ích các thành viên trong sự thống nhất với lợi ích chung, tránh đối lập hoặc chèn ép nguyện vọng chính đáng của cá nhân."
+  },
+  {
+    "id": "gdh-c3-094",
+    "level": "th",
+    "prompt": "Vì sao khi tổ chức hoạt động giáo dục, giáo viên cần nắm vững toàn bộ hệ thống các nguyên tắc giáo dục thay vì chỉ áp dụng máy móc một nguyên tắc duy nhất?",
+    "options": [
+      "Vì các nguyên tắc có mối quan hệ hữu cơ, biện chứng, bổ sung cho nhau và cần vận dụng phối hợp linh hoạt theo từng tình huống cụ thể",
+      "Vì mỗi nguyên tắc chỉ có giá trị sử dụng ở một khối lớp nhất định trong trường phổ thông",
+      "Vì các nguyên tắc giáo dục thường mâu thuẫn và triệt tiêu lẫn nhau nếu áp dụng cùng lúc",
+      "Vì chỉ khi thuộc lòng tên các nguyên tắc thì giáo viên mới được phép giảng dạy trên lớp"
+    ],
+    "answer": 0,
+    "explanation": "Hệ thống các nguyên tắc giáo dục có mối quan hệ hữu cơ, biện chứng, bổ sung cho nhau; nhà giáo dục cần quán triệt tổng hợp và vận dụng linh hoạt, sáng tạo tùy tình huống cụ thể."
+  },
+  {
+    "id": "gdh-c3-095",
+    "level": "vd",
+    "prompt": "Khi học sinh lớp 10A thường xuyên vứt rác không đúng nơi quy định, thay vì tự mình dọn dẹp hoặc phạt trực nhật cả tháng, cô giáo chủ nhiệm đã tổ chức cho cả lớp thảo luận xây dựng \"Nội quy lớp xanh\", phân công các tổ tự quản và bình chọn tổ sạch đẹp hằng tuần. Biện pháp này vận dụng chủ yếu nguyên tắc giáo dục nào?",
+    "options": [
+      "Đảm bảo giáo dục trong tập thể và bằng tập thể",
+      "Đảm bảo phối hợp giáo dục nhà trường với gia đình và xã hội",
+      "Đảm bảo tính mục đích của hoạt động giáo dục",
+      "Đảm bảo tính hệ thống theo vòng xoáy ốc - đồng tâm"
+    ],
+    "answer": 0,
+    "explanation": "Cô giáo đã xây dựng dư luận tập thể lành mạnh, lôi cuốn mọi học sinh tham gia tự quản và dùng chính sức mạnh của tập thể lớp để điều chỉnh hành vi từng cá nhân."
+  },
+  {
+    "id": "gdh-c3-096",
+    "level": "vd",
+    "prompt": "Một học sinh có học lực trung bình nhưng rất có năng khiếu dẫn chương trình. Giáo viên chủ nhiệm tin tưởng giao cho em làm MC trong buổi sinh hoạt ngoại khóa của trường, đồng thời hướng dẫn em từng bước chuẩn bị kịch bản để đạt kết quả tốt. Cách ứng xử này thể hiện nguyên tắc nào?",
+    "options": [
+      "Đảm bảo tính nhất quán về không gian giữa nhà trường và cộng đồng",
+      "Đảm bảo hoạt động giáo dục gắn với thực tiễn sản xuất của địa phương",
+      "Đảm bảo tính hệ thống, tính liên tục trong hoạt động giáo dục",
+      "Đảm bảo tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên đã phát hiện, tôn trọng tài năng của học sinh, tin tưởng giao nhiệm vụ vừa sức và có sức kích thích (yêu cầu hợp lí) giúp em phát huy điểm mạnh và tự khẳng định mình."
+  },
+  {
+    "id": "gdh-c3-097",
+    "level": "vd",
+    "prompt": "Phát hiện em H lớp 8B gần đây hay ngủ gật và sa sút học tập, giáo viên chủ nhiệm không vội vàng trách mắng trước lớp mà gặp riêng hỏi thăm, tìm hiểu thì biết hoàn cảnh gia đình em vừa gặp biến cố, ban đêm em phải phụ mẹ bán hàng. Cách xử lí của giáo viên thể hiện đúng tinh thần nguyên tắc nào?",
+    "options": [
+      "Đảm bảo tính đồng tâm trong nâng cao yêu cầu phẩm chất",
+      "Đảm bảo giáo dục trong tập thể và bằng tập thể",
+      "Đảm bảo hoạt động giáo dục phù hợp đặc điểm lứa tuổi và đặc điểm cá nhân học sinh",
+      "Đảm bảo tính mục đích xuyên suốt các cấp độ chương trình"
+    ],
+    "answer": 2,
+    "explanation": "Trước biểu hiện lệch lạc của học sinh, giáo viên không hành động cảm tính mà tìm hiểu hoàn cảnh cá nhân, xác định đúng nguyên nhân để có biện pháp hỗ trợ và uốn nắn phù hợp."
+  },
+  {
+    "id": "gdh-c3-098",
+    "level": "vd",
+    "prompt": "Trong tiết sinh hoạt dưới cờ về chủ đề \"An toàn giao thông\", trường THCS X mời chiến sĩ cảnh sát giao thông đến chia sẻ tình huống thực tế, đồng thời gửi bản cam kết thực hiện đội mũ bảo hiểm về cho cha mẹ học sinh cùng kí và giám sát con em mình. Hoạt động này vận dụng rõ nét nguyên tắc nào?",
+    "options": [
+      "Đảm bảo tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh",
+      "Đảm bảo hoạt động giáo dục gắn với thực tiễn đời sống, phối hợp giáo dục nhà trường với gia đình và xã hội",
+      "Đảm bảo tính cá biệt trong xử lí các tình huống tâm lí phức tạp",
+      "Đảm bảo tính độc lập tương đối giữa hoạt động dạy học và tự học"
+    ],
+    "answer": 1,
+    "explanation": "Nhà trường đã giữ vai trò chủ đạo gắn nội dung giáo dục với vấn đề thực tiễn đời sống và chủ động phối hợp đồng bộ hai lực lượng ngoài nhà trường là gia đình và cơ quan chức năng xã hội."
+  },
+  {
+    "id": "gdh-c3-099",
+    "level": "vd",
+    "prompt": "Nội dung giáo dục lòng yêu nước được thiết kế cho học sinh từ những việc gần gũi như yêu gia đình, giữ gìn vệ sinh lớp học ở tiểu học, đến tìm hiểu lịch sử địa phương ở THCS và ý thức trách nhiệm công dân bảo vệ Tổ quốc ở THPT. Cách sắp xếp này thể hiện nguyên tắc nào?",
+    "options": [
+      "Đảm bảo sự tách biệt giữa giáo dục nhà trường và giáo dục gia đình",
+      "Đảm bảo giáo dục trong tập thể và bằng tập thể",
+      "Đảm bảo tính cá biệt phù hợp với sở thích riêng của từng học sinh",
+      "Đảm bảo tính hệ thống, tính liên tục trong hoạt động giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Việc củng cố và nâng dần mức độ yêu cầu về phẩm chất qua từng cấp học theo vòng xoáy ốc - đồng tâm, liên tục về thời gian là biểu hiện của nguyên tắc đảm bảo tính hệ thống, tính liên tục."
+  },
+  {
+    "id": "gdh-c3-100",
+    "level": "vd",
+    "prompt": "Một giáo viên tổ chức cho học sinh đi tham quan khu di tích lịch sử nhưng chỉ để các em tự do chụp ảnh, vui chơi mà không đặt ra yêu cầu tìm hiểu kiến thức hay phẩm chất, năng lực cần đạt sau chuyến đi. Giáo viên này đã vi phạm nguyên tắc giáo dục nào trước hết?",
+    "options": [
+      "Đảm bảo tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh",
+      "Đảm bảo tính mục đích của hoạt động giáo dục",
+      "Đảm bảo hoạt động giáo dục phù hợp đặc điểm lứa tuổi",
+      "Đảm bảo phối hợp giữa nhà trường với gia đình"
+    ],
+    "answer": 1,
+    "explanation": "Mục đích, mục tiêu là yếu tố định hướng và là cơ sở kiểm tra đánh giá kết quả hoạt động; tổ chức tham quan không xác định rõ mục tiêu cần đạt là vi phạm nguyên tắc đảm bảo tính mục đích."
+  },
+  {
+    "id": "gdh-c3-101",
+    "level": "nb",
+    "prompt": "Trong cấu trúc thành tố của hoạt động giáo dục ở nhà trường phổ thông, các thành tố có mối quan hệ với nhau như thế nào?",
+    "options": [
+      "Tương tác biện chứng với nhau, một thành tố thay đổi kéo theo sự thay đổi của các thành tố khác",
+      "Phụ thuộc hoàn toàn vào điều kiện cơ sở vật chất của nhà trường",
+      "Chỉ có mục tiêu tác động một chiều đến nội dung và phương pháp",
+      "Tồn tại độc lập, tách rời nhau theo từng giai đoạn năm học"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động giáo dục là một hệ thống thống nhất gồm các thành tố tương tác biện chứng; khi một thành tố thay đổi sẽ kéo theo sự biến đổi của các thành tố còn lại, đòi hỏi phải tổ chức đồng bộ."
+  },
+  {
+    "id": "gdh-c3-102",
+    "level": "nb",
+    "prompt": "Thành tố nào sau đây KHÔNG thuộc cấu trúc thành tố của hoạt động giáo dục ở nhà trường phổ thông?",
+    "options": [
+      "Hình thức, phương pháp và phương tiện giáo dục",
+      "Cơ chế tuyển sinh và phân bổ ngân sách quốc gia",
+      "Mục tiêu và nội dung giáo dục",
+      "Chủ thể và đối tượng giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Cấu trúc thành tố của hoạt động giáo dục ở nhà trường phổ thông gồm: chủ thể và đối tượng giáo dục, mục tiêu, nội dung, hình thức, phương pháp, phương tiện, môi trường, điều kiện và kết quả giáo dục."
+  },
+  {
+    "id": "gdh-c3-103",
+    "level": "nb",
+    "prompt": "Theo Chương trình giáo dục phổ thông 2018, học sinh phổ thông cần được hình thành và phát triển mấy phẩm chất chủ yếu?",
+    "options": [
+      "6 phẩm chất chủ yếu",
+      "3 phẩm chất chủ yếu",
+      "5 phẩm chất chủ yếu",
+      "4 phẩm chất chủ yếu"
+    ],
+    "answer": 2,
+    "explanation": "Chương trình giáo dục phổ thông 2018 xác định 5 phẩm chất chủ yếu cần hình thành và phát triển cho học sinh gồm: Yêu nước, Nhân ái, Chăm chỉ, Trung thực và Trách nhiệm."
+  },
+  {
+    "id": "gdh-c3-104",
+    "level": "nb",
+    "prompt": "Nhóm năng lực chung cốt lõi trong Chương trình giáo dục phổ thông 2018 bao gồm những năng lực nào?",
+    "options": [
+      "Tự học; tư duy phản biện; quản lý cảm xúc và hướng nghiệp",
+      "Ngôn ngữ; tính toán; khoa học và công nghệ",
+      "Tin học; thẩm mỹ; thể chất và giao tiếp",
+      "Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo"
+    ],
+    "answer": 3,
+    "explanation": "Chương trình giáo dục phổ thông 2018 quy định 3 năng lực chung cốt lõi được hình thành qua tất cả các môn học và hoạt động giáo dục là: tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo."
+  },
+  {
+    "id": "gdh-c3-105",
+    "level": "nb",
+    "prompt": "Trong Chương trình giáo dục phổ thông 2018, năng lực nào sau đây thuộc nhóm năng lực đặc thù?",
+    "options": [
+      "Năng lực thẩm mỹ và năng lực thể chất",
+      "Năng lực tự chủ và tự học",
+      "Năng lực giải quyết vấn đề và sáng tạo",
+      "Năng lực giao tiếp và hợp tác"
+    ],
+    "answer": 0,
+    "explanation": "Bảy năng lực đặc thù trong Chương trình GDPT 2018 gồm: ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mỹ và thể chất; các năng lực còn lại thuộc nhóm năng lực chung."
+  },
+  {
+    "id": "gdh-c3-106",
+    "level": "nb",
+    "prompt": "Mục tiêu chương trình giáo dục cấp tiểu học định hướng chính vào nội dung nào sau đây?",
+    "options": [
+      "Tự điều chỉnh bản thân theo chuẩn mực xã hội và có ý thức hướng nghiệp",
+      "Giáo dục giá trị bản thân, gia đình, cộng đồng và thói quen, nền nếp cần thiết",
+      "Phát triển khả năng lựa chọn nghề nghiệp phù hợp với sở thích và điều kiện bản thân",
+      "Hoàn thiện học vấn phổ thông và thích ứng với cách mạng công nghiệp mới"
+    ],
+    "answer": 1,
+    "explanation": "Ở cấp tiểu học, mục tiêu tập trung đặt nền móng hài hòa về thể chất, tinh thần, phẩm chất, năng lực; định hướng chính vào giáo dục giá trị bản thân, gia đình, cộng đồng và thói quen, nền nếp học tập, sinh hoạt."
+  },
+  {
+    "id": "gdh-c3-107",
+    "level": "nb",
+    "prompt": "Trong mục tiêu hoạt động giáo dục, yếu tố nào đóng vai trò là tiêu chuẩn để kiểm tra, đánh giá kết quả học tập và rèn luyện của học sinh?",
+    "options": [
+      "Điều kiện cơ sở vật chất của phòng học",
+      "Thời lượng tiết học được phân bổ trong tuần",
+      "Mục tiêu học tập của bài học, chủ đề giáo dục",
+      "Sở thích cá nhân của giáo viên chủ nhiệm"
+    ],
+    "answer": 2,
+    "explanation": "Mục tiêu học tập (kết quả dự kiến thể hiện ở yêu cầu cần đạt về phẩm chất, năng lực) vừa định hướng cho toàn bộ hoạt động dạy học, giáo dục vừa là tiêu chuẩn để kiểm tra, đánh giá kết quả của học sinh."
+  },
+  {
+    "id": "gdh-c3-108",
+    "level": "th",
+    "prompt": "Vì sao trong Chương trình giáo dục phổ thông 2018, các năng lực chung được xếp tách biệt với các năng lực đặc thù?",
+    "options": [
+      "Vì năng lực chung chỉ được rèn luyện ở hoạt động ngoại khóa, không có trong môn học",
+      "Vì năng lực chung do gia đình giáo dục, còn năng lực đặc thù do nhà trường đảm nhiệm",
+      "Vì năng lực chung chỉ đánh giá ở cấp THPT, còn năng lực đặc thù đánh giá ở tiểu học",
+      "Vì năng lực chung được hình thành qua tất cả các môn học và hoạt động giáo dục, còn năng lực đặc thù gắn với một số môn học nhất định"
+    ],
+    "answer": 3,
+    "explanation": "Năng lực chung (tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo) được hình thành xuyên suốt ở mọi môn học và HĐGD; còn năng lực đặc thù hình thành chủ yếu qua một số môn học/HĐGD nhất định."
+  },
+  {
+    "id": "gdh-c3-109",
+    "level": "th",
+    "prompt": "Sự phát triển tiếp nối về mục tiêu giáo dục giữa cấp THCS và cấp THPT được thể hiện rõ nhất ở điểm nào?",
+    "options": [
+      "THCS giúp có hiểu biết ban đầu về ngành nghề và ý thức hướng nghiệp, còn THPT giúp lựa chọn nghề nghiệp phù hợp năng lực, sở thích",
+      "THCS mới hình thành thói quen nền nếp, còn THPT mới bắt đầu học tri thức khoa học",
+      "THCS tập trung vào năng lực đặc thù, còn THPT chuyển hoàn toàn sang năng lực chung",
+      "THCS giáo dục giá trị gia đình là chính, còn THPT chỉ tập trung kiến thức thi đại học"
+    ],
+    "answer": 0,
+    "explanation": "Mục tiêu giáo dục phát triển theo lộ trình: THCS giúp hoàn chỉnh tri thức nền tảng, có hiểu biết ban đầu về ngành nghề và ý thức hướng nghiệp; THPT nâng lên thành khả năng lựa chọn nghề nghiệp phù hợp và thích ứng với biến đổi xã hội."
+  },
+  {
+    "id": "gdh-c3-110",
+    "level": "th",
+    "prompt": "Tại sao khi một thành tố trong cấu trúc hoạt động giáo dục thay đổi thì nhà giáo dục phải điều chỉnh đồng bộ các thành tố khác?",
+    "options": [
+      "Để đáp ứng yêu cầu kiểm tra hành chính của hội đồng trường",
+      "Do các thành tố liên kết biện chứng trong một chỉnh thể thống nhất, cùng hướng tới mục tiêu giáo dục",
+      "Để đảm bảo số tiết giảng dạy của giáo viên không bị thay đổi",
+      "Nhằm giảm bớt khối lượng kiến thức trong sách giáo khoa"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động giáo dục là một hệ thống mà các thành tố (mục tiêu, nội dung, phương pháp, hình thức, đánh giá...) tác động qua lại lẫn nhau; thay đổi mục tiêu hoặc đối tượng tất yếu đòi hỏi điều chỉnh nội dung, phương pháp và cách đánh giá tương ứng."
+  },
+  {
+    "id": "gdh-c3-111",
+    "level": "th",
+    "prompt": "Ý nghĩa cốt lõi của việc xác định rõ ràng các yêu cầu cần đạt về phẩm chất và năng lực trong mục tiêu bài học, chủ đề giáo dục là gì?",
+    "options": [
+      "Giúp học sinh ghi nhớ máy móc toàn bộ nội dung sách giáo khoa trước khi lên lớp",
+      "Giúp thay thế hoàn toàn vai trò hướng dẫn của giáo viên bằng tự học trực tuyến",
+      "Giúp giáo viên định hướng lựa chọn nội dung, phương pháp và có căn cứ khách quan để đánh giá học sinh",
+      "Giúp nhà trường giảm bớt số lượng các hoạt động trải nghiệm ngoài giờ lên lớp"
+    ],
+    "answer": 2,
+    "explanation": "Mục tiêu bài học, chủ đề giáo dục rõ ràng giúp giáo viên tổ chức nội dung, chọn phương pháp, hình thức, phương tiện phù hợp, đồng thời là chuẩn mực để kiểm tra, đánh giá mức độ tiến bộ của học sinh."
+  },
+  {
+    "id": "gdh-c3-112",
+    "level": "th",
+    "prompt": "Điểm khác biệt cơ bản trong định hướng mục tiêu của Chương trình giáo dục phổ thông 2018 so với chương trình nặng về truyền thụ kiến thức trước đây là gì?",
+    "options": [
+      "Chỉ chú trọng đào tạo kỹ năng nghề nghiệp ngay từ bậc tiểu học",
+      "Tăng thời lượng học lý thuyết trên lớp và giảm hoạt động thực hành",
+      "Loại bỏ hoàn toàn việc trang bị kiến thức khoa học cho học sinh",
+      "Chuyển từ truyền thụ kiến thức một chiều sang giúp học sinh làm chủ kiến thức và vận dụng giải quyết vấn đề thực tiễn để phát triển phẩm chất, năng lực"
+    ],
+    "answer": 3,
+    "explanation": "Mục tiêu GDPT 2018 chú trọng phát triển phẩm chất và năng lực, giúp học sinh làm chủ kiến thức phổ thông, biết vận dụng hiệu quả kiến thức, kỹ năng vào đời sống và tự học suốt đời."
+  },
+  {
+    "id": "gdh-c3-113",
+    "level": "vd",
+    "prompt": "Khi thiết kế chủ đề giáo dục \"An toàn giao thông\" cho học sinh lớp 7, giáo viên xác định mục tiêu: học sinh nhận diện được biển báo, phân tích nguyên nhân tai nạn và thực hành đi xe đạp điện an toàn. Mục tiêu này tập trung phát triển năng lực chung nào?",
+    "options": [
+      "Năng lực giải quyết vấn đề và sáng tạo gắn với thực tiễn đời sống",
+      "Năng lực thẩm mỹ trong thiết kế biển báo giao thông",
+      "Năng lực tính toán và phân tích số liệu thống kê",
+      "Năng lực tin học và lập trình mô phỏng giao thông"
+    ],
+    "answer": 0,
+    "explanation": "Việc nhận diện tình huống thực tế, phân tích nguyên nhân và thực hành xử lý hành vi tham gia giao thông an toàn hướng trực tiếp tới năng lực giải quyết vấn đề và năng lực tự chủ trong đời sống."
+  },
+  {
+    "id": "gdh-c3-114",
+    "level": "vd",
+    "prompt": "Trong một tiết sinh hoạt chủ đề \"Tôn sư trọng đạo\" ở lớp 4, giáo viên đặt mục tiêu học sinh biết bày tỏ lòng biết ơn thầy cô qua những việc làm cụ thể hằng ngày. Mục tiêu này hướng trực tiếp vào phẩm chất chủ yếu nào?",
+    "options": [
+      "Phẩm chất Yêu nước và Sáng tạo",
+      "Phẩm chất Nhân ái và Trách nhiệm",
+      "Phẩm chất Trung thực và Tự chủ",
+      "Phẩm chất Chăm chỉ và Trung thực"
+    ],
+    "answer": 1,
+    "explanation": "Biết yêu thương, kính trọng, biết ơn thầy cô và thể hiện bằng hành động cụ thể hằng ngày là biểu hiện trực tiếp của phẩm chất Nhân ái và Trách nhiệm ở học sinh tiểu học."
+  },
+  {
+    "id": "gdh-c3-115",
+    "level": "vd",
+    "prompt": "Một giáo viên chủ nhiệm lớp 10 nhận thấy học sinh lớp mình còn lúng túng khi xác định sở trường để chọn tổ hợp nghề nghiệp tương lai. Dựa vào mục tiêu cấp THPT, giáo viên cần ưu tiên tổ chức hoạt động nào?",
+    "options": [
+      "Yêu cầu toàn bộ lớp đăng ký cùng một tổ hợp môn để dễ quản lý",
+      "Chỉ tập trung ôn luyện các môn thi bắt buộc mà bỏ qua hoạt động ngoại khóa",
+      "Tổ chức hoạt động trải nghiệm, hướng nghiệp giúp học sinh khám phá năng lực, sở thích cá nhân và tìm hiểu yêu cầu nghề nghiệp",
+      "Giao cho phụ huynh tự quyết định hoàn toàn hướng đi của con em"
+    ],
+    "answer": 2,
+    "explanation": "Mục tiêu cấp THPT đòi hỏi phát triển khả năng lựa chọn nghề nghiệp phù hợp với năng lực, sở thích, điều kiện bản thân; do đó giáo viên cần tổ chức trải nghiệm, tư vấn hướng nghiệp sát thực tế."
+  },
+  {
+    "id": "gdh-c3-116",
+    "level": "nb",
+    "prompt": "Trong cấu trúc hoạt động giáo dục ở nhà trường phổ thông, nội dung giáo dục được hiểu là gì?",
+    "options": [
+      "Hệ thống các bài kiểm tra định kỳ cuối học kỳ và cuối năm học",
+      "Toàn bộ các quy định hành chính về kỷ luật học sinh trong nhà trường",
+      "Danh sách các thiết bị dạy học và phòng chức năng tối thiểu của trường phổ thông",
+      "Hệ thống kinh nghiệm xã hội, giá trị xã hội, tri thức và kỹ năng khoa học được chọn lọc, gia công sư phạm phù hợp mục tiêu và tâm lý học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Nội dung giáo dục là hệ thống kinh nghiệm xã hội, giá trị xã hội, tri thức và kỹ năng khoa học do loài người tích lũy, được các nhà giáo dục chọn lọc và gia công sư phạm phù hợp với mục tiêu giáo dục và đặc điểm tâm lý học sinh."
+  },
+  {
+    "id": "gdh-c3-117",
+    "level": "nb",
+    "prompt": "Trong Chương trình giáo dục phổ thông 2018, giai đoạn giáo dục cơ bản (từ lớp 1 đến lớp 9) thực hiện nội dung giáo dục theo định hướng nào?",
+    "options": [
+      "Giáo dục toàn diện và tích hợp, trang bị tri thức, kỹ năng phổ thông nền tảng",
+      "Giáo dục phân hóa sâu theo sở trường nghề nghiệp",
+      "Giáo dục chuyên biệt hoàn toàn theo từng môn khoa học độc lập",
+      "Giáo dục hướng nghiệp chuyên sâu thay thế các môn văn hóa"
+    ],
+    "answer": 0,
+    "explanation": "Giai đoạn giáo dục cơ bản (lớp 1–9) thực hiện nội dung giáo dục toàn diện và tích hợp, bảo đảm trang bị tri thức, kỹ năng nền tảng, phát triển phẩm chất, năng lực cốt lõi và đáp ứng phân luồng sau THCS."
+  },
+  {
+    "id": "gdh-c3-118",
+    "level": "nb",
+    "prompt": "Trong Chương trình giáo dục phổ thông 2018, giai đoạn giáo dục định hướng nghề nghiệp (từ lớp 10 đến lớp 12) thực hiện nội dung giáo dục theo định hướng nào?",
+    "options": [
+      "Giáo dục đồng loạt không có môn học lựa chọn",
+      "Giáo dục phân hóa, bảo đảm phát triển năng lực học sinh theo sở trường, nguyện vọng",
+      "Giáo dục đại cương không gắn với tiếp cận nghề nghiệp",
+      "Giáo dục tích hợp toàn bộ các môn khoa học tự nhiên và xã hội thành một môn"
+    ],
+    "answer": 1,
+    "explanation": "Giai đoạn giáo dục định hướng nghề nghiệp (cấp THPT) thực hiện nội dung giáo dục phân hóa, giúp học sinh phát triển năng lực theo sở trường, nguyện vọng và tiếp cận nghề nghiệp."
+  },
+  {
+    "id": "gdh-c3-119",
+    "level": "nb",
+    "prompt": "Ở cấp tiểu học trong Chương trình giáo dục phổ thông 2018, nội dung giáo dục của địa phương được tổ chức thực hiện như thế nào?",
+    "options": [
+      "Tổ chức thành một môn học bắt buộc riêng với 35 tiết/năm học",
+      "Chỉ tổ chức dưới hình thức môn học tự chọn ở lớp 4 và lớp 5",
+      "Tích hợp vào trong Hoạt động trải nghiệm",
+      "Không đưa vào kế hoạch giáo dục cấp tiểu học"
+    ],
+    "answer": 2,
+    "explanation": "Theo kế hoạch giáo dục cấp tiểu học (GDPT 2018), Hoạt động trải nghiệm có thời lượng 105 tiết/năm học và tích hợp nội dung giáo dục của địa phương."
+  },
+  {
+    "id": "gdh-c3-120",
+    "level": "nb",
+    "prompt": "Trong kế hoạch giáo dục cấp THCS (Chương trình GDPT 2018), hai môn học tự chọn là những môn nào?",
+    "options": [
+      "Âm nhạc và Mỹ thuật",
+      "Tin học và Công nghệ",
+      "Giáo dục công dân và Giáo dục địa phương",
+      "Tiếng dân tộc thiểu số và Ngoại ngữ 2"
+    ],
+    "answer": 3,
+    "explanation": "Ở cấp THCS và THPT trong Chương trình GDPT 2018, hai môn học tự chọn gồm Tiếng dân tộc thiểu số và Ngoại ngữ 2."
+  },
+  {
+    "id": "gdh-c3-121",
+    "level": "nb",
+    "prompt": "Theo kế hoạch giáo dục cấp THPT trong Chương trình GDPT 2018, học sinh chọn mấy môn học từ 3 nhóm môn học lựa chọn?",
+    "options": [
+      "Chọn 5 môn học từ 3 nhóm môn, mỗi nhóm chọn ít nhất 1 môn học",
+      "Chọn 4 môn học thuộc cùng một nhóm môn khoa học tự nhiên hoặc xã hội",
+      "Chọn 6 môn học từ 3 nhóm môn, không bắt buộc đủ cả 3 nhóm",
+      "Chọn 3 môn học bất kỳ trong 3 nhóm môn"
+    ],
+    "answer": 0,
+    "explanation": "Kế hoạch giáo dục cấp THPT quy định 3 nhóm môn lựa chọn (KHXH, KHTN, Công nghệ và Nghệ thuật); học sinh chọn 5 môn từ 3 nhóm này, trong đó mỗi nhóm chọn ít nhất 1 môn học."
+  },
+  {
+    "id": "gdh-c3-122",
+    "level": "nb",
+    "prompt": "Thời lượng dành cho Hoạt động trải nghiệm (ở tiểu học) hoặc Hoạt động trải nghiệm, hướng nghiệp (ở THCS, THPT) trong một năm học là bao nhiêu tiết?",
+    "options": [
+      "140 tiết/năm học",
+      "105 tiết/năm học",
+      "70 tiết/năm học",
+      "35 tiết/năm học"
+    ],
+    "answer": 1,
+    "explanation": "Theo các bảng tổng hợp kế hoạch giáo dục của Chương trình GDPT 2018, Hoạt động trải nghiệm (tiểu học) và Hoạt động trải nghiệm, hướng nghiệp (THCS, THPT) đều có thời lượng 105 tiết/năm học."
+  },
+  {
+    "id": "gdh-c3-123",
+    "level": "nb",
+    "prompt": "Ở mỗi lớp 10, 11, 12 trong Chương trình GDPT 2018, học sinh chọn bao nhiêu cụm chuyên đề học tập?",
+    "options": [
+      "1 cụm chuyên đề học tập (35 tiết/năm học)",
+      "5 cụm chuyên đề học tập (175 tiết/năm học)",
+      "3 cụm chuyên đề học tập (105 tiết/năm học)",
+      "2 cụm chuyên đề học tập (70 tiết/năm học)"
+    ],
+    "answer": 2,
+    "explanation": "Ở mỗi lớp 10, 11, 12, học sinh chọn 3 cụm chuyên đề học tập của 3 môn học phù hợp nguyện vọng bản thân và khả năng tổ chức của trường, mỗi cụm 35 tiết, tổng 105 tiết/năm học."
+  },
+  {
+    "id": "gdh-c3-124",
+    "level": "th",
+    "prompt": "Mối quan hệ giữa mục tiêu giáo dục và nội dung giáo dục trong cấu trúc hoạt động giáo dục được thể hiện đúng nhất qua nhận định nào?",
+    "options": [
+      "Mục tiêu có thể thay đổi liên tục mà nội dung không cần điều chỉnh",
+      "Nội dung và mục tiêu tồn tại song song, không chi phối lẫn nhau",
+      "Nội dung giáo dục quyết định hoàn toàn mục tiêu giáo dục, mục tiêu chỉ là yếu tố phụ",
+      "Mục tiêu giáo dục quy định trực tiếp nội dung giáo dục, đồng thời nội dung tác động trở lại việc thực hiện mục tiêu"
+    ],
+    "answer": 3,
+    "explanation": "Trong cấu trúc HĐGD, nội dung chịu sự quy định trực tiếp của mục tiêu giáo dục, nhưng chất lượng nội dung giáo dục lại quy định chất lượng HĐGD và ảnh hưởng trở lại đến việc đạt được mục tiêu."
+  },
+  {
+    "id": "gdh-c3-125",
+    "level": "th",
+    "prompt": "Tại sao tri thức, kinh nghiệm xã hội của nhân loại cần phải được \"chọn lọc và gia công sư phạm\" trước khi đưa vào nội dung giáo dục phổ thông?",
+    "options": [
+      "Để nội dung phù hợp với mục tiêu giáo dục, đặc điểm tâm sinh lý lứa tuổi và khả năng tiếp nhận của học sinh",
+      "Để giảm số lượng môn học bắt buộc ở tất cả các cấp học",
+      "Để loại bỏ hoàn toàn các kiến thức thực tiễn khỏi chương trình học",
+      "Để rút ngắn thời gian đào tạo của giáo viên tại trường đại học"
+    ],
+    "answer": 0,
+    "explanation": "Kho tàng tri thức nhân loại vô cùng rộng lớn; nhà giáo dục phải chọn lọc giá trị cốt lõi và gia công sư phạm (hệ thống hóa, vừa sức) để phù hợp mục tiêu giáo dục và đặc điểm tâm lý học sinh."
+  },
+  {
+    "id": "gdh-c3-126",
+    "level": "th",
+    "prompt": "Việc đưa các cụm chuyên đề học tập vào chương trình cấp THPT nhằm đáp ứng yêu cầu nào của giáo dục phổ thông?",
+    "options": [
+      "Thay thế hoạt động trải nghiệm, hướng nghiệp trong nhà trường",
+      "Thực hiện phân hóa sâu, tăng cường kiến thức, kỹ năng thực hành, vận dụng giải quyết vấn đề thực tiễn và định hướng nghề nghiệp",
+      "Giảm tải hoàn toàn các môn học bắt buộc ở lớp 10, 11, 12",
+      "Bắt buộc mọi học sinh THPT phải học đồng đều tất cả các môn khoa học"
+    ],
+    "answer": 1,
+    "explanation": "Các cụm chuyên đề học tập ở THPT nhằm thực hiện yêu cầu phân hóa sâu, giúp học sinh tăng cường kiến thức, kỹ năng thực hành và vận dụng giải quyết vấn đề thực tiễn, đáp ứng định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c3-127",
+    "level": "th",
+    "prompt": "Ý nghĩa của việc quy định môn học tích hợp (như Tự nhiên và Xã hội, Lịch sử và Địa lý, Khoa học tự nhiên) ở giai đoạn giáo dục cơ bản là gì?",
+    "options": [
+      "Giảm số tiết học của học sinh tiểu học xuống dưới 20 tiết/tuần",
+      "Giúp nhà trường chỉ cần tuyển dụng một giáo viên dạy tất cả các môn",
+      "Giúp học sinh tiếp cận tri thức một cách toàn diện, liên thông, tránh chồng chéo và gắn với đời sống thực tiễn",
+      "Loại bỏ hoàn toàn tính đặc thù của từng lĩnh vực khoa học"
+    ],
+    "answer": 2,
+    "explanation": "Dạy học tích hợp ở giai đoạn giáo dục cơ bản giúp học sinh có cái nhìn tổng thể về tự nhiên và xã hội, phát triển năng lực nền tảng và vận dụng kiến thức liên môn vào thực tiễn."
+  },
+  {
+    "id": "gdh-c3-128",
+    "level": "vd",
+    "prompt": "Một trường THPT ở vùng sâu không đủ giáo viên để mở lớp dạy môn Nghệ thuật (Âm nhạc, Mỹ thuật) theo nguyện vọng của một nhóm học sinh. Theo quy định của Chương trình GDPT 2018, nhà trường có thể hướng dẫn học sinh giải quyết như thế nào?",
+    "options": [
+      "Miễn hoàn toàn việc đánh giá môn học lựa chọn cho nhóm học sinh đó",
+      "Tự ý cắt bỏ số tiết môn học lựa chọn của học sinh trong năm học",
+      "Bắt buộc học sinh chuyển sang môn Vật lý dù không có nguyện vọng",
+      "Tạo điều kiện cho học sinh đăng ký học môn học hoặc chuyên đề học tập đó tại một cơ sở giáo dục khác"
+    ],
+    "answer": 3,
+    "explanation": "Theo Chương trình GDPT 2018, đối với những môn học và chuyên đề học tập mà nhà trường không đủ điều kiện tổ chức dạy, học sinh có thể đăng ký học ở một cơ sở giáo dục khác."
+  },
+  {
+    "id": "gdh-c3-129",
+    "level": "vd",
+    "prompt": "Khi xây dựng kế hoạch dạy học chủ đề \"Văn hóa làng nghề truyền thống\" trong Nội dung giáo dục của địa phương lớp 8 (35 tiết/năm), tổ chuyên môn cần thực hiện theo nguyên tắc nào?",
+    "options": [
+      "Chủ động phát triển mạch nội dung, học liệu phù hợp với đối tượng học sinh và đặc điểm nhà trường, địa phương",
+      "Sao chép nguyên văn tài liệu của tỉnh khác để tiết kiệm thời gian",
+      "Chỉ giảng lý thuyết trên lớp, không cho học sinh tìm hiểu thực tế địa phương",
+      "Gộp toàn bộ 35 tiết vào một tuần cuối năm học"
+    ],
+    "answer": 0,
+    "explanation": "Trên cơ sở chương trình quy định, nhà trường, tổ chuyên môn và giáo viên chủ động phát triển mạch nội dung, chủ đề giáo dục và học liệu phù hợp với đối tượng học sinh, đặc điểm nhà trường và địa phương."
+  },
+  {
+    "id": "gdh-c3-130",
+    "level": "vd",
+    "prompt": "Một học sinh lớp 10 dự định thi vào ngành Thiết kế đồ họa và muốn chọn các môn lựa chọn thuộc Chương trình GDPT 2018. Phương án nào sau đây đúng quy định về cơ cấu 3 nhóm môn lựa chọn?",
+    "options": [
+      "Chọn Vật lý, Hóa học, Sinh học, Tin học, Mỹ thuật",
+      "Chọn Địa lý, Vật lý, Tin học, Công nghệ, Mỹ thuật",
+      "Chọn Địa lý, Giáo dục kinh tế và pháp luật, Vật lý, Hóa học, Sinh học",
+      "Chọn Tin học, Công nghệ, Âm nhạc, Mỹ thuật, Giáo dục kinh tế và pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Quy định yêu cầu chọn 5 môn từ 3 nhóm môn, mỗi nhóm ít nhất 1 môn. Phương án chọn Địa lý (nhóm KHXH), Vật lý (nhóm KHTN), cùng Tin học, Công nghệ, Mỹ thuật (nhóm Công nghệ và Nghệ thuật) vừa đủ cả 3 nhóm vừa phục vụ tốt định hướng Thiết kế đồ họa."
+  },
+  {
+    "id": "gdh-c3-131",
+    "level": "nb",
+    "prompt": "Hình thức tổ chức giáo dục ở nhà trường phổ thông được hiểu là gì?",
+    "options": [
+      "Hệ thống các văn bản pháp quy quy định tiêu chuẩn giáo viên phổ thông",
+      "Danh mục các đồ dùng dạy học tối thiểu trong từng phòng bộ môn",
+      "Cách tổ chức, sắp xếp hoạt động giáo dục theo một trật tự và chế độ nhất định nhằm thực hiện tốt các nhiệm vụ giáo dục",
+      "Quy trình kiểm tra đánh giá cuối năm học do Bộ Giáo dục và Đào tạo ban hành"
+    ],
+    "answer": 2,
+    "explanation": "Hình thức tổ chức giáo dục là cách tổ chức, sắp xếp hoạt động giáo dục theo một trật tự và chế độ nhất định (về không gian, thời gian, quy mô, tương tác) nhằm thực hiện tốt các nhiệm vụ giáo dục."
+  },
+  {
+    "id": "gdh-c3-132",
+    "level": "nb",
+    "prompt": "Phương pháp giáo dục được định nghĩa là gì?",
+    "options": [
+      "Kế hoạch phân phối chương trình theo từng tuần học của tổ chuyên môn",
+      "Hình thức xếp loại học lực và hạnh kiểm của học sinh vào cuối kỳ",
+      "Các phương tiện kỹ thuật hiện đại hỗ trợ giáo viên giảng bài trên lớp",
+      "Cách thức hoạt động phối hợp thống nhất của nhà giáo dục và người được giáo dục dưới vai trò chủ đạo của nhà giáo dục nhằm thực hiện tốt nhiệm vụ giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp giáo dục là cách thức hoạt động phối hợp thống nhất giữa nhà giáo dục và người được giáo dục, được tiến hành dưới vai trò chủ đạo của nhà giáo dục nhằm thực hiện tốt các nhiệm vụ và mục tiêu giáo dục."
+  },
+  {
+    "id": "gdh-c3-133",
+    "level": "nb",
+    "prompt": "Theo Chương trình giáo dục phổ thông 2018, các hoạt động học tập của học sinh bao gồm ba dạng hoạt động cơ bản nào?",
+    "options": [
+      "Khám phá vấn đề, luyện tập và thực hành",
+      "Thuyết trình, kiểm tra viết và đánh giá chéo",
+      "Đọc sách giáo khoa, làm bài tập về nhà và thi cử",
+      "Nghe giảng, ghi chép và học thuộc lòng"
+    ],
+    "answer": 0,
+    "explanation": "Chương trình GDPT 2018 định hướng áp dụng phương pháp tích cực hóa hoạt động của học sinh thông qua các hoạt động học tập gồm: khám phá vấn đề, luyện tập và thực hành ứng dụng vào thực tiễn."
+  },
+  {
+    "id": "gdh-c3-134",
+    "level": "th",
+    "prompt": "Yêu cầu chung khi vận dụng các hình thức tổ chức giáo dục (cá nhân, nhóm, lớp, trong và ngoài trường, trực tiếp và trực tuyến) ở trường phổ thông là gì?",
+    "options": [
+      "Chỉ sử dụng một hình thức cố định trong suốt năm học để giữ ổn định nền nếp",
+      "Kết hợp đa dạng các hình thức nhằm tạo điều kiện và cơ hội tối đa cho học sinh thực hiện nhiệm vụ học tập và trải nghiệm thực tế",
+      "Ưu tiên tuyệt đối hình thức trực tuyến để thay thế hoàn toàn học trực tiếp",
+      "Chỉ tổ chức hoạt động cá nhân nhằm hạn chế sự trao đổi giữa học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Dù tổ chức học sinh làm việc độc lập, theo nhóm hay theo lớp, yêu cầu chung là kết hợp đa dạng các hình thức tổ chức giáo dục để tạo cơ hội tối đa cho học sinh học tập và trải nghiệm thực tế."
+  },
+  {
+    "id": "gdh-c3-135",
+    "level": "th",
+    "prompt": "Trong định hướng phương pháp giáo dục tích cực hóa hoạt động của học sinh, vai trò của giáo viên thể hiện chủ yếu ở điểm nào?",
+    "options": [
+      "Giao hoàn toàn việc học cho học sinh tự xoay xở mà không cần định hướng",
+      "Chỉ làm nhiệm vụ chấm điểm các bài kiểm tra định kỳ",
+      "Tổ chức, hướng dẫn hoạt động, tạo môi trường thân thiện và tình huống có vấn đề để học sinh tự lực khám phá",
+      "Truyền đạt toàn bộ kiến thức có sẵn để học sinh ghi chép đầy đủ"
+    ],
+    "answer": 2,
+    "explanation": "Trong dạy học, giáo dục tích cực, giáo viên đóng vai trò tổ chức, hướng dẫn hoạt động, tạo môi trường học tập thân thiện và các tình huống có vấn đề để khuyến khích học sinh chủ động phát hiện và phát triển năng lực."
+  },
+  {
+    "id": "gdh-c3-136",
+    "level": "nb",
+    "prompt": "Trong giáo trình Giáo dục học, các phương pháp giáo dục ở nhà trường phổ thông được phân chia thành mấy nhóm chính?",
+    "options": [
+      "5 nhóm tương ứng với 5 phẩm chất chủ yếu của học sinh",
+      "2 nhóm: nhóm truyền thống và nhóm hiện đại",
+      "4 nhóm: thuyết trình, trực quan, thực hành và đánh giá",
+      "3 nhóm: sử dụng ngôn ngữ; khám phá, thực hành, trải nghiệm; kích thích và điều chỉnh hoạt động của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Giáo trình phân loại phương pháp giáo dục thành 3 nhóm chính: (1) Nhóm phương pháp sử dụng ngôn ngữ, (2) Nhóm phương pháp khám phá, thực hành, trải nghiệm, (3) Nhóm phương pháp kích thích và điều chỉnh hoạt động của học sinh."
+  },
+  {
+    "id": "gdh-c3-137",
+    "level": "nb",
+    "prompt": "Nhóm phương pháp sử dụng ngôn ngữ trong nhà trường phổ thông gồm hai phương pháp cụ thể nào?",
+    "options": [
+      "Thuyết trình – giảng giải và đàm thoại",
+      "Hợp tác trong nhóm và tổ chức dự án",
+      "Thi đua và khen thưởng",
+      "Giải quyết vấn đề và thực hành"
+    ],
+    "answer": 0,
+    "explanation": "Nhóm phương pháp sử dụng ngôn ngữ bao gồm hai phương pháp cụ thể là thuyết trình – giảng giải và đàm thoại, nhằm truyền đạt và trao đổi thông tin, tri thức, chuẩn mực bằng ngôn ngữ."
+  },
+  {
+    "id": "gdh-c3-138",
+    "level": "nb",
+    "prompt": "Mục đích cơ bản của nhóm phương pháp sử dụng ngôn ngữ là gì?",
+    "options": [
+      "Tạo ra các sản phẩm vật chất cụ thể phục vụ cộng đồng địa phương",
+      "Tác động trực tiếp đến nhận thức và tình cảm của học sinh qua phân tích, so sánh, dẫn chứng, kết luận về tri thức hay chuẩn mực giáo dục",
+      "Thay thế hoàn toàn các hoạt động thực hành và thí nghiệm trong môn học",
+      "Đánh giá năng lực thể chất của học sinh qua các hoạt động ngoài trời"
+    ],
+    "answer": 1,
+    "explanation": "Nhóm phương pháp sử dụng ngôn ngữ tác động trực tiếp đến nhận thức và tình cảm học sinh, giúp học sinh chuyển biến từ chưa biết đến biết, từ biết đến hiểu, tin và có thái độ tích cực."
+  },
+  {
+    "id": "gdh-c3-139",
+    "level": "th",
+    "prompt": "Khi sử dụng phương pháp thuyết trình – giảng giải, vì sao giáo viên cần kết hợp ví dụ thực tế, tranh ảnh và gương điển hình gần gũi với đời sống học sinh?",
+    "options": [
+      "Để học sinh không cần đặt câu hỏi trao đổi lại với giáo viên",
+      "Để thay thế hoàn toàn hệ thống lập luận khoa học trong bài giảng",
+      "Để minh họa sinh động, tăng sức thuyết phục, giúp học sinh dễ hiểu, liên hệ bản thân và hình thành niềm tin",
+      "Để kéo dài thời gian trình bày cho đủ tiết học"
+    ],
+    "answer": 2,
+    "explanation": "Thuyết trình – giảng giải đòi hỏi lập luận chính xác, dễ hiểu kết hợp minh họa bằng tranh ảnh, ví dụ thực tế, gương điển hình gần gũi nhằm tăng sức hấp dẫn, thuyết phục và giúp học sinh liên hệ thực tiễn."
+  },
+  {
+    "id": "gdh-c3-140",
+    "level": "th",
+    "prompt": "Trong quá trình sử dụng phương pháp đàm thoại, giáo viên đóng vai trò gì để định hướng tư duy cho học sinh?",
+    "options": [
+      "Người ra lệnh bắt buộc học sinh trả lời theo một đáp án duy nhất có sẵn",
+      "Người thay mặt học sinh trả lời toàn bộ các câu hỏi đã đặt ra",
+      "Người quan sát thụ động, không nhận xét hay kết luận sau buổi trao đổi",
+      "Cố vấn, trọng tài khoa học định hướng suy nghĩ, phân tích và tổng kết khắc sâu vấn đề"
+    ],
+    "answer": 3,
+    "explanation": "Trong đàm thoại, nhà giáo dục giữ vai trò cố vấn, trọng tài khoa học định hướng học sinh suy nghĩ, phân tích, đánh giá tình huống, đồng thời tổng kết và rút ra kết luận giúp học sinh hiểu và tin hơn."
+  },
+  {
+    "id": "gdh-c3-141",
+    "level": "th",
+    "prompt": "Khi tiến hành đàm thoại riêng với học sinh có vấn đề hoặc hoàn cảnh đặc biệt, yêu cầu sư phạm quan trọng nhất đối với giáo viên là gì?",
+    "options": [
+      "Giao tiếp khéo léo, tế nhị, thận trọng, xuất phát từ tình thương yêu và tôn trọng nhân cách học sinh",
+      "Nghiêm khắc phê bình công khai trước tập thể để răn đe",
+      "Áp đặt ngay hình thức kỷ luật trước khi lắng nghe học sinh trình bày",
+      "So sánh học sinh đó với các bạn học giỏi khác để tạo áp lực"
+    ],
+    "answer": 0,
+    "explanation": "Đàm thoại riêng với học sinh đặc biệt đòi hỏi giáo viên giao tiếp khéo léo, tế nhị, tìm hiểu cặn kẽ, đánh giá có lý có tình, thật sự thương yêu và tôn trọng nhân cách, tuyệt đối tránh xúc phạm hay thô bạo."
+  },
+  {
+    "id": "gdh-c3-142",
+    "level": "vd",
+    "prompt": "Một học sinh lớp 8 thường xuyên đi học muộn và tỏ thái độ chống đối khi bị nhắc nhở trước lớp. Để tìm hiểu nguyên nhân và giúp em thay đổi, giáo viên chủ nhiệm nên vận dụng phương pháp nào trước tiên?",
+    "options": [
+      "Thuyết trình – giảng giải về nội quy nhà trường trong tiết chào cờ",
+      "Đàm thoại riêng với thái độ thân mật, tế nhị, lắng nghe để tìm hiểu hoàn cảnh của học sinh",
+      "Đề nghị hội đồng kỷ luật ra quyết định cảnh cáo ngay lập tức",
+      "Giao cho lớp trưởng công khai phê bình học sinh đó mỗi đầu tuần"
+    ],
+    "answer": 1,
+    "explanation": "Đàm thoại riêng trong không khí thân mật, tế nhị giúp học sinh cởi mở chia sẻ nguyên nhân thật sự (hoàn cảnh gia đình, tâm lý...), từ đó giáo viên có biện pháp hỗ trợ và điều chỉnh phù hợp."
+  },
+  {
+    "id": "gdh-c3-143",
+    "level": "vd",
+    "prompt": "Trong giờ Giáo dục công dân, khi trình bày chủ đề \"Phòng chống bạo lực học đường\", giáo viên nhận thấy học sinh chỉ ngồi nghe thụ động và ít chú ý. Giáo viên nên điều chỉnh cách sử dụng nhóm phương pháp ngôn ngữ như thế nào?",
+    "options": [
+      "Đọc chậm lại toàn bộ tài liệu để học sinh chép đầy đủ vào vở",
+      "Chuyển sang im lặng và yêu cầu học sinh tự đọc sách giáo khoa đến hết giờ",
+      "Kết hợp thuyết trình ngắn gọn với đàm thoại, nêu ví dụ thực tế và đặt câu hỏi gợi mở để học sinh bày tỏ quan điểm",
+      "Tăng âm lượng giọng nói và kiểm tra vở ghi chép của từng học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Kết hợp thuyết trình súc tích với đàm thoại gợi mở và dẫn chứng gần gũi đời sống giúp học sinh tích cực tham gia vào quá trình nhận thức, tránh sự nhàm chán của độc thoại một chiều."
+  },
+  {
+    "id": "gdh-c3-144",
+    "level": "nb",
+    "prompt": "Nhóm phương pháp khám phá, thực hành, trải nghiệm bao gồm những phương pháp cụ thể nào?",
+    "options": [
+      "Thuyết trình – giảng giải, đàm thoại, thi đua và khen thưởng",
+      "Quan sát, vấn đáp, kiểm tra viết và đánh giá hồ sơ học tập",
+      "Thi đua, khen thưởng, trách phạt và nêu gương",
+      "Giải quyết vấn đề, thực hành, hợp tác trong nhóm và tổ chức dự án"
+    ],
+    "answer": 3,
+    "explanation": "Nhóm phương pháp khám phá, thực hành, trải nghiệm gồm 4 phương pháp cụ thể: phương pháp giải quyết vấn đề, phương pháp thực hành, phương pháp hợp tác trong nhóm và phương pháp tổ chức dự án."
+  },
+  {
+    "id": "gdh-c3-145",
+    "level": "nb",
+    "prompt": "Bước đầu tiên trong quy trình thực hiện phương pháp giải quyết vấn đề là gì?",
+    "options": [
+      "Nhận biết vấn đề và phát biểu vấn đề dưới dạng mâu thuẫn nhận thức",
+      "Lập kế hoạch và đề xuất giả thuyết giải quyết vấn đề",
+      "Tổ chức giải quyết vấn đề và chọn phương án tối ưu",
+      "Kiểm tra, đánh giá và rút ra kết luận"
+    ],
+    "answer": 0,
+    "explanation": "Phương pháp giải quyết vấn đề gồm 4 bước theo trình tự: (1) Nhận biết vấn đề (mâu thuẫn giữa cái đã biết và cái chưa biết), (2) Lập kế hoạch giải quyết, (3) Tổ chức giải quyết vấn đề, (4) Kiểm tra, đánh giá và kết luận."
+  },
+  {
+    "id": "gdh-c3-146",
+    "level": "nb",
+    "prompt": "Phương pháp tổ chức dự án có ba đặc điểm cơ bản nào sau đây?",
+    "options": [
+      "Định hướng thi cử, định hướng cá nhân và định hướng kỷ luật",
+      "Định hướng thực tiễn, định hướng học sinh và định hướng sản phẩm",
+      "Định hướng ghi nhớ, định hướng đồng loạt và định hướng nội quy",
+      "Định hướng lý thuyết, định hướng giáo viên và định hướng điểm số"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp tổ chức dự án mang ba đặc điểm đặc trưng là: định hướng thực tiễn (gắn với đời sống xã hội), định hướng học sinh (phát huy tự lực, hứng thú) và định hướng sản phẩm (tạo ra sản phẩm có thể công bố, áp dụng)."
+  },
+  {
+    "id": "gdh-c3-147",
+    "level": "nb",
+    "prompt": "Phương pháp tổ chức dự án được triển khai theo ba giai đoạn nào?",
+    "options": [
+      "Nhận biết vấn đề; đề xuất giả thuyết; chứng minh giả thuyết",
+      "Phát động dự án; thi đua thực hiện; khen thưởng kết thúc",
+      "Chuẩn bị dự án; thực hiện dự án; báo cáo và đánh giá dự án",
+      "Thuyết trình lý thuyết; làm bài tập mẫu; kiểm tra viết"
+    ],
+    "answer": 2,
+    "explanation": "Tiến trình tổ chức dự án gồm 3 giai đoạn: Giai đoạn 1: Chuẩn bị dự án (chọn chủ đề, chia nhóm, lập kế hoạch); Giai đoạn 2: Thực hiện dự án; Giai đoạn 3: Báo cáo và đánh giá dự án."
+  },
+  {
+    "id": "gdh-c3-148",
+    "level": "nb",
+    "prompt": "Tiến trình thực hiện phương pháp hợp tác trong nhóm gồm mấy bước chính?",
+    "options": [
+      "4 bước: thuyết trình mẫu, chia nhóm, làm bài cá nhân và thu bài",
+      "5 bước tương ứng với quy trình xử lý tình huống sư phạm",
+      "2 bước: chia nhóm và chấm điểm",
+      "3 bước: tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp hợp tác trong nhóm gồm 3 bước: (1) Tổ chức nhóm học tập, (2) Tổ chức hoạt động hợp tác trong nhóm, (3) Tổ chức trình bày và đánh giá kết quả hoạt động hợp tác nhóm."
+  },
+  {
+    "id": "gdh-c3-149",
+    "level": "th",
+    "prompt": "Bản chất của \"mâu thuẫn nhận thức\" trong bước nhận biết vấn đề của phương pháp giải quyết vấn đề là gì?",
+    "options": [
+      "Sự xung đột giữa \"cái đã biết\" và \"cái chưa biết\", kích thích học sinh muốn tìm tòi giải quyết",
+      "Sự bất đồng ý kiến gay gắt giữa giáo viên và học sinh trong giờ học",
+      "Sự khác biệt về trình độ giữa các nhóm học tập trong lớp",
+      "Việc học sinh quên hết kiến thức đã học ở các tiết trước"
+    ],
+    "answer": 0,
+    "explanation": "Tình huống có vấn đề chứa đựng mâu thuẫn nhận thức giữa vốn hiểu biết hiện có (cái đã biết) và yêu cầu nhiệm vụ mới (cái chưa biết), tạo động lực để học sinh tự lực tìm tòi cách giải quyết."
+  },
+  {
+    "id": "gdh-c3-150",
+    "level": "th",
+    "prompt": "Trong phương pháp thực hành, vì sao giáo viên cần tổ chức cho học sinh nắm vững lý thuyết và quy tắc hành vi trước khi luyện tập thực hành?",
+    "options": [
+      "Để học sinh không cần phải thực hành nhiều lần sau đó",
+      "Vì nắm vững cách thức, quy tắc giúp học sinh thực hành đúng hướng, tránh sai lệch và hình thành kỹ năng chuẩn xác",
+      "Vì lý thuyết là yếu tố duy nhất dùng để xếp loại học sinh",
+      "Để kéo dài thời gian phần mở đầu của tiết học"
+    ],
+    "answer": 1,
+    "explanation": "Nắm vững lý thuyết, quy tắc và mẫu hành vi là cơ sở định hướng cho hành động thực hành chính xác; sau đó việc luyện tập thường xuyên trong nhiều tình huống giúp củng cố thành kỹ năng, kỹ xảo bền vững."
+  },
+  {
+    "id": "gdh-c3-151",
+    "level": "th",
+    "prompt": "Đặc trưng quan trọng nhất tạo nên sự phụ thuộc tích cực giữa các thành viên trong phương pháp hợp tác trong nhóm là gì?",
+    "options": [
+      "Các thành viên trong nhóm phải có cùng một mức học lực như nhau",
+      "Nhóm trưởng làm toàn bộ nhiệm vụ thay cho các thành viên yếu hơn",
+      "Mỗi thành viên có trách nhiệm cá nhân gắn với nhiệm vụ chung, thành công cá nhân góp phần tạo nên thành công của cả nhóm",
+      "Mỗi học sinh tự làm riêng phần việc của mình và không cần trao đổi với bạn khác"
+    ],
+    "answer": 2,
+    "explanation": "Trong hợp tác nhóm, học sinh vừa có trách nhiệm cá nhân vừa phụ thuộc, tương tác tích cực với nhau để giải quyết nhiệm vụ chung; thành công của cá nhân chỉ có ý nghĩa khi góp phần vào thành công của nhóm."
+  },
+  {
+    "id": "gdh-c3-152",
+    "level": "th",
+    "prompt": "Vai trò chủ yếu của nhà giáo dục trong giai đoạn thực hiện dự án của phương pháp tổ chức dự án là gì?",
+    "options": [
+      "Chỉ xuất hiện ở buổi báo cáo cuối cùng để chấm điểm sản phẩm",
+      "Làm thay các công đoạn khó để sản phẩm của học sinh đạt điểm cao",
+      "Quyết định toàn bộ nội dung sản phẩm mà không cần tham khảo ý kiến nhóm",
+      "Tôn trọng kế hoạch của nhóm, giữ vai trò tư vấn, hướng dẫn, hỗ trợ và tạo điều kiện cho học sinh làm chủ hoạt động"
+    ],
+    "answer": 3,
+    "explanation": "Trong giai đoạn thực hiện dự án, học sinh là chủ thể tự lực thực hiện nhiệm vụ; giáo viên tôn trọng kế hoạch của nhóm và đóng vai trò tư vấn, hướng dẫn, giúp đỡ phù hợp với năng lực học sinh."
+  },
+  {
+    "id": "gdh-c3-153",
+    "level": "th",
+    "prompt": "Điểm khác biệt nổi bật giữa sản phẩm của phương pháp tổ chức dự án so với bài tập lý thuyết thông thường là gì?",
+    "options": [
+      "Sản phẩm dự án thường gắn với hoạt động thực tiễn, thực hành, có thể công bố, giới thiệu và áp dụng vào đời sống",
+      "Sản phẩm dự án không cần đánh giá hay nhận xét trước tập thể lớp",
+      "Sản phẩm dự án chỉ là bản tóm tắt lý thuyết chép từ sách giáo khoa",
+      "Sản phẩm dự án chỉ thực hiện cá nhân trong thời gian một tiết học"
+    ],
+    "answer": 0,
+    "explanation": "Đặc điểm định hướng sản phẩm của phương pháp tổ chức dự án là tạo ra sản phẩm không chỉ giới hạn ở thu hoạch lý thuyết mà thường là sản phẩm thực tiễn có thể sử dụng, công bố, giới thiệu."
+  },
+  {
+    "id": "gdh-c3-154",
+    "level": "vd",
+    "prompt": "Trong tiết Hoạt động trải nghiệm chủ đề \"Bảo vệ môi trường trường học\", giáo viên chia lớp thành 4 nhóm khảo sát rác thải nhựa, lập kế hoạch tái chế, chế tạo sản phẩm hữu ích và triển lãm trước trường. Giáo viên đã vận dụng phương pháp nào?",
+    "options": [
+      "Phương pháp đàm thoại",
+      "Phương pháp tổ chức dự án",
+      "Phương pháp trách phạt",
+      "Phương pháp thuyết trình – giảng giải"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động có chủ đề xuất phát từ thực tiễn, chia nhóm lập kế hoạch, thực hiện nhiệm vụ phức hợp kết hợp lý thuyết với thực hành và tạo ra sản phẩm triển lãm là đặc trưng của phương pháp tổ chức dự án."
+  },
+  {
+    "id": "gdh-c3-155",
+    "level": "vd",
+    "prompt": "Khi tổ chức hoạt động hợp tác nhóm ở lớp 6, giáo viên nhận thấy một số nhóm chỉ có 1–2 học sinh khá giỏi làm việc, các bạn khác ỷ lại. Để khắc phục, ở bước tổ chức nhóm và giao nhiệm vụ, giáo viên nên điều chỉnh thế nào?",
+    "options": [
+      "Không nhận xét kết quả làm việc nhóm để tránh làm học sinh mất hứng thú",
+      "Giải tán hoạt động nhóm và chuyển sang học cá nhân hoàn toàn",
+      "Phân công rõ trách nhiệm cá nhân cho từng thành viên trong phiếu giao nhiệm vụ và thiết kế tiêu chí đánh giá gắn với đóng góp từng em",
+      "Chỉ cho các học sinh khá giỏi ngồi cùng một nhóm với nhau"
+    ],
+    "answer": 2,
+    "explanation": "Hợp tác nhóm hiệu quả đòi hỏi kết hợp trách nhiệm cá nhân với phụ thuộc tích cực; việc phân công vai trò cụ thể trong phiếu hướng dẫn và đánh giá đóng góp cá nhân sẽ hạn chế tình trạng ỷ lại."
+  },
+  {
+    "id": "gdh-c3-156",
+    "level": "nb",
+    "prompt": "Nhóm phương pháp kích thích và điều chỉnh hoạt động của học sinh gồm những phương pháp nào?",
+    "options": [
+      "Thực hành, hợp tác nhóm và tổ chức dự án",
+      "Thuyết trình, đàm thoại và giải quyết vấn đề",
+      "Quan sát, vấn đáp và kiểm tra viết",
+      "Thi đua, khen thưởng và trách phạt"
+    ],
+    "answer": 3,
+    "explanation": "Nhóm phương pháp kích thích và điều chỉnh hoạt động của học sinh bao gồm ba phương pháp cụ thể: phương pháp thi đua, phương pháp khen thưởng và phương pháp trách phạt."
+  },
+  {
+    "id": "gdh-c3-157",
+    "level": "th",
+    "prompt": "Vì sao khi sử dụng phương pháp thi đua, nhà giáo dục phải quan tâm đầy đủ cả ba giai đoạn: phát động, tiến hành và tổng kết, đánh giá thi đua?",
+    "options": [
+      "Vì phát động tạo động lực, tiến hành duy trì nề nếp theo dõi uốn nắn, còn tổng kết công bằng mới củng cố niềm tin và ý nghĩa giáo dục",
+      "Để chọn ra duy nhất một cá nhân xuất sắc và phê bình toàn bộ các em còn lại",
+      "Vì đây là thủ tục hành chính bắt buộc để báo cáo lên cấp trên",
+      "Để kéo dài phong trào thi đua suốt cả năm học không cần dừng lại"
+    ],
+    "answer": 0,
+    "explanation": "Ba giai đoạn của thi đua tạo thành chu trình khép kín: phát động với mục đích rõ ràng giúp lôi cuốn học sinh; theo dõi uốn nắn trong quá trình giúp duy trì đúng hướng; sơ kết, tổng kết công bằng giúp củng cố động cơ và giá trị giáo dục."
+  },
+  {
+    "id": "gdh-c3-158",
+    "level": "th",
+    "prompt": "Trong phương pháp khen thưởng, tại sao giáo viên không chỉ căn cứ vào kết quả cuối cùng mà còn phải chú ý đến động cơ và phương thức đạt được kết quả đó?",
+    "options": [
+      "Để chỉ khen thưởng những học sinh có điểm số cao nhất lớp",
+      "Để tránh khen thưởng nhầm những thành tích đạt được bằng động cơ vụ lợi hoặc hành vi thiếu trung thực, qua đó giáo dục giá trị đúng đắn",
+      "Để giảm số lượng giấy khen phải trao vào cuối năm học",
+      "Để thay thế hoàn toàn hình thức khen thưởng bằng hiện vật"
+    ],
+    "answer": 1,
+    "explanation": "Khen thưởng dựa trên quá trình tiến bộ, chú ý cả động cơ và phương thức thực hiện nhằm khẳng định hành vi đúng chuẩn mực, củng cố niềm tin khoa học và tránh khuyến khích lối chạy theo thành tích hình thức."
+  },
+  {
+    "id": "gdh-c3-159",
+    "level": "th",
+    "prompt": "Nguyên tắc quan trọng hàng đầu khi vận dụng phương pháp trách phạt đối với học sinh là gì?",
+    "options": [
+      "Phải áp dụng đồng loạt cho cả tập thể lớp dù chỉ có một vài em vi phạm",
+      "Phải gây áp lực tâm lý mạnh mẽ nhất có thể để học sinh sợ hãi",
+      "Phải mang tính giáo dục, đảm bảo nguyên tắc tôn trọng nhân cách học sinh",
+      "Phải lặp lại thường xuyên hằng tuần để duy trì kỷ luật nghiêm khắc"
+    ],
+    "answer": 2,
+    "explanation": "Trách phạt là phương pháp điều chỉnh hành vi sai lệch nhưng bắt buộc phải mang tính giáo dục, tôn trọng nhân cách học sinh, giúp các em nhận ra lỗi và tự nguyện sửa chữa, không làm tổn thương danh dự."
+  },
+  {
+    "id": "gdh-c3-160",
+    "level": "th",
+    "prompt": "Vì sao nhà giáo dục không nên sử dụng phương pháp trách phạt một cách thường xuyên đối với học sinh?",
+    "options": [
+      "Vì quy định của nhà trường cấm mọi hình thức nhắc nhở, phê bình học sinh",
+      "Vì trách phạt thường xuyên tốn nhiều thời gian ghi biên bản của giáo viên",
+      "Vì trách phạt thường xuyên làm tăng gánh nặng tài chính cho nhà trường",
+      "Vì trách phạt thường xuyên sẽ gây ra sức ỳ tâm lý, khiến học sinh chai sạn và phương pháp không còn hiệu quả giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Theo yêu cầu sử dụng phương pháp trách phạt, không nên trách phạt thường xuyên vì sẽ tạo nên sức ỳ tâm lý ở học sinh, làm giảm hiệu quả điều chỉnh hành vi và dễ gây phản ứng tiêu cực."
+  },
+  {
+    "id": "gdh-c3-161",
+    "level": "vd",
+    "prompt": "Sau một tuần phát động phong trào \"Hoa điểm tốt\", cô giáo chủ nhiệm công bố kết quả và trao lời khen kịp thời cho nhóm có tiến bộ rõ rệt nhất, đồng thời động viên các nhóm khác cố gắng ở chặng sau. Việc làm này thể hiện sự kết hợp phương pháp nào?",
+    "options": [
+      "Phương pháp thi đua và phương pháp khen thưởng",
+      "Phương pháp giải quyết vấn đề và phương pháp thực hành",
+      "Phương pháp đàm thoại và phương pháp trách phạt",
+      "Phương pháp thuyết trình và phương pháp dự án"
+    ],
+    "answer": 0,
+    "explanation": "Phát động phong trào phấn đấu là phương pháp thi đua; sơ kết công bằng và biểu dương kịp thời sự tiến bộ của nhóm là phương pháp khen thưởng, giúp duy trì động lực tích cực."
+  },
+  {
+    "id": "gdh-c3-162",
+    "level": "vd",
+    "prompt": "Trong giờ học, có hai học sinh ngồi bàn cuối nói chuyện riêng làm ảnh hưởng đến lớp. Giáo viên chủ nhiệm yêu cầu cả lớp ở lại trực nhật cuối buổi để chịu phạt thay cho hai bạn. Cách xử lý này vi phạm yêu cầu nào của phương pháp trách phạt?",
+    "options": [
+      "Không được nhắc nhở học sinh trong giờ học",
+      "Không được trách phạt cả tập thể khi chỉ có cá nhân vi phạm",
+      "Phải mời phụ huynh ngay trong tiết học đó",
+      "Phải sử dụng khen thưởng thay cho mọi hình thức nhắc nhở"
+    ],
+    "answer": 1,
+    "explanation": "Một trong những yêu cầu cốt lõi của phương pháp trách phạt là phải khách quan, đúng người đúng lỗi và không trách phạt cả tập thể; phạt oan cả lớp sẽ gây bất mãn và mất công bằng."
+  },
+  {
+    "id": "gdh-c3-163",
+    "level": "vd",
+    "prompt": "Một học sinh từng mắc lỗi nói dối đã nhận lỗi, tích cực sửa chữa và tiến bộ rõ rệt trong học kỳ sau. Giáo viên cần ứng xử như thế nào theo đúng yêu cầu sau khi trách phạt?",
+    "options": [
+      "Ghi chú lỗi cũ vào tất cả các bản nhận xét cuối năm học suốt cấp học",
+      "Thường xuyên nhắc lại lỗi cũ trước lớp để học sinh không quên bài học",
+      "Theo dõi chuyển biến tích cực, tạo điều kiện cho học sinh sửa chữa và không nhắc lại lỗi lầm trước đây của em",
+      "Hạn chế giao nhiệm vụ tập thể cho học sinh đó vì lo ngại tái phạm"
+    ],
+    "answer": 2,
+    "explanation": "Sau khi trách phạt, nhà giáo dục cần theo dõi chuyển biến, tạo điều kiện cho học sinh sửa sai và tuyệt đối không nhắc lại lỗi lầm trước đây để bảo vệ lòng tự trọng và khuyến khích sự tiến bộ."
+  },
+  {
+    "id": "gdh-c3-164",
+    "level": "vd",
+    "prompt": "Khi dạy kỹ năng sơ cứu vết thương phần mềm cho học sinh lớp 9, giáo viên không chỉ giảng lý thuyết mà còn làm mẫu thao tác băng bó rồi cho từng nhóm học sinh thực hành trực tiếp trên tình huống giả định. Sự lựa chọn này xuất phát chủ yếu từ cơ sở khoa học nào?",
+    "options": [
+      "Yêu cầu bắt buộc của hội đồng thi đua khen thưởng nhà trường",
+      "Sở thích cá nhân của giáo viên muốn giảm bớt thời gian nói trên lớp",
+      "Thiếu tài liệu sách giáo khoa nên phải chuyển sang hoạt động nhóm",
+      "Mục tiêu và nội dung giáo dục đòi hỏi hình thành kỹ năng hành động thực tiễn"
+    ],
+    "answer": 3,
+    "explanation": "Không có phương pháp nào vạn năng; giáo viên lựa chọn phương pháp thực hành dựa trên mục tiêu, nội dung giáo dục (rèn kỹ năng sơ cứu) và đặc điểm của phương pháp thực hành nhằm hình thành kỹ năng thực tiễn."
+  },
+  {
+    "id": "gdh-c3-165",
+    "level": "vd",
+    "prompt": "Một giáo viên tiểu học muốn hình thành cho học sinh lớp 2 thói quen xếp hàng ngay ngắn khi ra về. Phương án phối hợp phương pháp nào sau đây phù hợp nhất với đặc điểm lứa tuổi?",
+    "options": [
+      "Hướng dẫn quy tắc cụ thể, tổ chức thực hành hằng ngày kết hợp thi đua giữa các tổ và khen thưởng kịp thời",
+      "Phê bình gay gắt trước toàn trường nếu có một học sinh đứng lệch hàng",
+      "Giao cho học sinh làm dự án nghiên cứu nguyên nhân ùn tắc cổng trường",
+      "Thuyết trình chuyên đề về văn hóa xếp hàng dài 45 phút"
+    ],
+    "answer": 0,
+    "explanation": "Với học sinh lớp 2, tư duy trực quan và nhu cầu được khích lệ rất cao; việc hướng dẫn mẫu, luyện tập thực hành thường xuyên kết hợp thi đua nhẹ nhàng và khen thưởng kịp thời là lựa chọn tối ưu."
+  },
+  {
+    "id": "gdh-c3-166",
+    "level": "nb",
+    "prompt": "Hiện nay, việc đánh giá học sinh tiểu học và học sinh trung học được thực hiện theo các văn bản quy phạm pháp luật nào được nêu trong giáo trình?",
+    "options": [
+      "Thông tư số 32/2018/TT-BGDĐT (tiểu học) và Thông tư số 14/2017/TT-BGDĐT (trung học)",
+      "Thông tư số 27/2020/TT-BGDĐT (tiểu học) và Thông tư số 22/2021/TT-BGDĐT (trung học)",
+      "Quyết định số 1981/QĐ-TTg (tiểu học) và Nghị quyết số 29/NQ-TW (trung học)",
+      "Nghị quyết số 88/2014/QH13 (tiểu học) và Luật Giáo dục 2019 (trung học)"
+    ],
+    "answer": 1,
+    "explanation": "Theo giáo trình Giáo dục học (mục Đánh giá kết quả hoạt động giáo dục), quy chế đánh giá, xếp loại học sinh tiểu học thực hiện theo Thông tư 27/2020/TT-BGDĐT và học sinh trung học theo Thông tư 22/2021/TT-BGDĐT."
+  },
+  {
+    "id": "gdh-c3-167",
+    "level": "nb",
+    "prompt": "Căn cứ để đánh giá kết quả hoạt động giáo dục học sinh phổ thông theo Chương trình GDPT 2018 là gì?",
+    "options": [
+      "Ý kiến đánh giá chủ quan của ban đại diện cha mẹ học sinh",
+      "Mức độ ghi nhớ nguyên văn nội dung sách giáo khoa của học sinh",
+      "Các yêu cầu cần đạt về phẩm chất và năng lực được quy định trong chương trình tổng thể và chương trình môn học, hoạt động giáo dục",
+      "Điểm trung bình của các kỳ thi tuyển sinh đầu cấp"
+    ],
+    "answer": 2,
+    "explanation": "Căn cứ đánh giá kết quả giáo dục học sinh phổ thông là các yêu cầu cần đạt về phẩm chất chủ yếu và năng lực cốt lõi được quy định trong chương trình tổng thể và từng chương trình môn học, hoạt động giáo dục."
+  },
+  {
+    "id": "gdh-c3-168",
+    "level": "nb",
+    "prompt": "Đối tượng của hoạt động đánh giá kết quả giáo dục học sinh phổ thông bao gồm những gì?",
+    "options": [
+      "Chỉ đánh giá thái độ kỷ luật trong giờ sinh hoạt lớp",
+      "Hồ sơ giảng dạy và giáo án của giáo viên bộ môn",
+      "Chỉ đánh giá điểm số bài thi viết cuối năm học",
+      "Sản phẩm và quá trình học tập, rèn luyện của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Đối tượng đánh giá kết quả giáo dục học sinh phổ thông bao gồm cả sản phẩm và quá trình học tập, rèn luyện của học sinh nhằm ghi nhận và khích lệ sự tiến bộ."
+  },
+  {
+    "id": "gdh-c3-169",
+    "level": "nb",
+    "prompt": "Trong hoạt động đánh giá thường xuyên học sinh, sự đánh giá của chủ thể nào giữ vai trò quan trọng nhất?",
+    "options": [
+      "Giáo viên phụ trách môn học, hoạt động giáo dục",
+      "Cha mẹ học sinh",
+      "Bản thân học sinh được đánh giá",
+      "Các bạn học sinh khác trong lớp"
+    ],
+    "answer": 0,
+    "explanation": "Đánh giá thường xuyên do giáo viên phụ trách môn học tổ chức, kết hợp đánh giá của giáo viên, cha mẹ, bản thân học sinh và bạn học; trong đó đánh giá của giáo viên là quan trọng nhất."
+  },
+  {
+    "id": "gdh-c3-170",
+    "level": "nb",
+    "prompt": "Phương pháp đánh giá theo tiếp cận năng lực học sinh bao gồm những phương pháp nào sau đây?",
+    "options": [
+      "Chỉ sử dụng bài kiểm tra trắc nghiệm khách quan trên máy tính",
+      "Quan sát, vấn đáp, kiểm tra viết (trắc nghiệm, tự luận hoặc kết hợp) và đánh giá qua hồ sơ học tập, sản phẩm, hoạt động",
+      "Chỉ sử dụng phương pháp vấn đáp đầu giờ và thi cuối kỳ",
+      "Chỉ dựa vào nhận xét của tổ trưởng tổ dân phố nơi học sinh cư trú"
+    ],
+    "answer": 1,
+    "explanation": "Đánh giá theo tiếp cận năng lực phối hợp đa dạng phương pháp: quan sát, vấn đáp, kiểm tra viết (trắc nghiệm, tự luận hoặc kết hợp) và đánh giá qua hồ sơ học tập, sản phẩm, hoạt động của học sinh."
+  },
+  {
+    "id": "gdh-c3-171",
+    "level": "nb",
+    "prompt": "Công cụ nào sau đây thường được sử dụng trong đánh giá thường xuyên kết quả hoạt động giáo dục của học sinh?",
+    "options": [
+      "Đề thi tuyển sinh đại học và chứng chỉ ngoại ngữ quốc tế",
+      "Biên bản họp hội đồng kỷ luật và quyết định khen thưởng cuối năm",
+      "Phiếu quan sát, bảng kiểm tra, nhật ký ghi chép, hỏi – đáp nhanh, bài thực hành, dự án học tập",
+      "Sổ theo dõi thiết bị dạy học và sổ kế toán tài chính nhà trường"
+    ],
+    "answer": 2,
+    "explanation": "Đánh giá thường xuyên sử dụng đa dạng công cụ như phiếu quan sát, bảng kiểm tra, nhật ký ghi chép, hỏi – đáp nhanh, sản phẩm học sinh, bài trắc nghiệm, bài thực hành, dự án, báo cáo, trình diễn thực, phiếu hỏi, phỏng vấn."
+  },
+  {
+    "id": "gdh-c3-172",
+    "level": "th",
+    "prompt": "Mục tiêu cốt lõi của việc đánh giá kết quả giáo dục học sinh phổ thông theo định hướng phát triển phẩm chất, năng lực là gì?",
+    "options": [
+      "Tạo áp lực điểm số nhằm buộc học sinh học thêm ngoài giờ",
+      "Phân loại học sinh giỏi và yếu để tách lớp ngay từ đầu năm học",
+      "Thay thế hoàn toàn vai trò giảng dạy của giáo viên bằng kiểm tra",
+      "Cung cấp thông tin chính xác, kịp thời về mức độ đáp ứng yêu cầu cần đạt và sự tiến bộ của học sinh để hướng dẫn học tập và điều chỉnh dạy học"
+    ],
+    "answer": 3,
+    "explanation": "Đánh giá nhằm cung cấp thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt và sự tiến bộ của học sinh, từ đó hướng dẫn học tập, điều chỉnh dạy học, quản lý và nâng cao chất lượng giáo dục."
+  },
+  {
+    "id": "gdh-c3-173",
+    "level": "th",
+    "prompt": "Tại sao trong đánh giá kết quả giáo dục theo Chương trình GDPT 2018 cần kết hợp giữa đánh giá định tính (nhận xét) và đánh giá định lượng (điểm số)?",
+    "options": [
+      "Vì điểm số chỉ đo được một phần kiến thức, còn nhận xét giúp phản ánh sâu sự tiến bộ về thái độ, hành vi và quá trình rèn luyện",
+      "Để giáo viên có thể tự ý nâng hoặc hạ điểm trung bình môn của học sinh",
+      "Vì các môn học bắt buộc chỉ dùng điểm số, còn môn lựa chọn chỉ dùng nhận xét",
+      "Vì nhận xét chỉ dùng cho học sinh yếu, còn điểm số dùng cho học sinh giỏi"
+    ],
+    "answer": 0,
+    "explanation": "Kết hợp nhận xét (đánh giá sự tiến bộ về thái độ, hành vi, quá trình thực hiện nhiệm vụ) và điểm số (đánh giá mức độ đạt chuẩn kiến thức, kỹ năng) giúp bức tranh đánh giá toàn diện và khích lệ học sinh."
+  },
+  {
+    "id": "gdh-c3-174",
+    "level": "th",
+    "prompt": "Việc thu hút học sinh tự đánh giá và đánh giá lẫn nhau trong đánh giá thường xuyên mang lại ý nghĩa sư phạm gì?",
+    "options": [
+      "Giúp giáo viên giảm bớt hoàn toàn trách nhiệm theo dõi lớp học",
+      "Giúp học sinh tham gia tích cực vào quá trình đánh giá, phát triển năng lực tự chủ, tự nhận thức và kỹ năng phản hồi khách quan",
+      "Giúp học sinh tự cho điểm cao để cải thiện kết quả cuối năm",
+      "Thay thế cho việc tổ chức kiểm tra định kỳ của nhà trường"
+    ],
+    "answer": 1,
+    "explanation": "Tạo cơ hội cho học sinh tự đánh giá và đánh giá bạn học giúp các em trở thành chủ thể tích cực, hiểu rõ tiêu chí cần đạt, biết tự điều chỉnh cách học và rèn luyện phẩm chất trung thực, trách nhiệm."
+  },
+  {
+    "id": "gdh-c3-175",
+    "level": "th",
+    "prompt": "Sự khác biệt về chủ thể tổ chức giữa đánh giá thường xuyên và đánh giá định kỳ ở trường phổ thông là gì?",
+    "options": [
+      "Đánh giá thường xuyên do phụ huynh tổ chức, còn đánh giá định kỳ do học sinh tự tổ chức",
+      "Đánh giá thường xuyên chỉ áp dụng ở tiểu học, đánh giá định kỳ chỉ áp dụng ở THPT",
+      "Đánh giá thường xuyên do giáo viên phụ trách môn học tổ chức, còn đánh giá định kỳ do cơ sở giáo dục tổ chức",
+      "Cả hai hình thức đều do Sở Giáo dục và Đào tạo trực tiếp ra đề và chấm bài"
+    ],
+    "answer": 2,
+    "explanation": "Theo quy định đánh giá, đánh giá thường xuyên do giáo viên phụ trách môn học tổ chức; còn đánh giá định kỳ do cơ sở giáo dục tổ chức nhằm phục vụ quản lý hoạt động dạy học, bảo đảm chất lượng và phát triển chương trình."
+  },
+  {
+    "id": "gdh-c3-176",
+    "level": "th",
+    "prompt": "Phạm vi đánh giá kết quả học tập chung của học sinh trong năm học theo Chương trình GDPT 2018 bao gồm những nội dung nào?",
+    "options": [
+      "Chỉ tính kết quả các môn học bắt buộc",
+      "Chỉ tính kết quả Hoạt động trải nghiệm, hướng nghiệp và Giáo dục thể chất",
+      "Chỉ tính kết quả môn Toán, Ngữ văn và Ngoại ngữ",
+      "Kết quả các môn học, hoạt động giáo dục bắt buộc, các môn học và chuyên đề học tập lựa chọn, cùng kết quả các môn học tự chọn"
+    ],
+    "answer": 3,
+    "explanation": "Phạm vi đánh giá kết quả học tập chung của học sinh bao gồm đầy đủ kết quả các môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn, cũng như các môn học tự chọn."
+  },
+  {
+    "id": "gdh-c3-177",
+    "level": "vd",
+    "prompt": "Sau khi học sinh lớp 7 thực hiện chuỗi hoạt động trải nghiệm phục vụ cộng đồng trong một tháng, giáo viên muốn đánh giá sự hình thành phẩm chất trách nhiệm và năng lực hợp tác của từng em. Cách đánh giá nào phù hợp nhất?",
+    "options": [
+      "Kết hợp phiếu quan sát quá trình tham gia, bảng kiểm sản phẩm/nhiệm vụ, nhận xét của nhóm bạn và tự đánh giá của học sinh",
+      "Cho học sinh làm bài kiểm tra trắc nghiệm 15 phút về khái niệm trách nhiệm",
+      "Lấy điểm kiểm tra môn Giáo dục công dân để thay thế kết quả trải nghiệm",
+      "Chỉ chấm điểm dựa trên mức độ sạch đẹp của bản báo cáo viết tay"
+    ],
+    "answer": 0,
+    "explanation": "Phẩm chất trách nhiệm và năng lực hợp tác bộc lộ qua quá trình hành động thực tế; do đó cần phối hợp quan sát, bảng kiểm, đánh giá sản phẩm, tự đánh giá và đánh giá đồng đẳng."
+  },
+  {
+    "id": "gdh-c3-178",
+    "level": "vd",
+    "prompt": "Một học sinh lớp 5 có điểm kiểm tra viết môn Tiếng Việt chưa cao nhưng rất tích cực phát biểu, tiến bộ rõ rệt về kỹ năng đọc hiểu và thái độ hợp tác nhóm. Giáo viên nên đánh giá thường xuyên học sinh này như thế nào?",
+    "options": [
+      "Chỉ ghi nhận điểm số bài kiểm tra viết và xếp loại chưa đạt",
+      "Ghi nhận sự tiến bộ qua lời nhận xét khích lệ cụ thể, đồng thời tư vấn cách rèn luyện thêm kỹ năng viết để em tự tin vươn lên",
+      "Bỏ qua kết quả bài kiểm tra viết để không làm học sinh buồn",
+      "Phê bình công khai trước lớp vì điểm viết còn thấp"
+    ],
+    "answer": 1,
+    "explanation": "Đánh giá kết quả giáo dục nhằm ghi nhận, khích lệ sự tiến bộ và tư vấn, hướng dẫn học sinh; việc kết hợp nhận xét tích cực về sự cố gắng cùng hướng dẫn khắc phục điểm yếu giúp học sinh tiến bộ bền vững."
+  },
+  {
+    "id": "gdh-c3-179",
+    "level": "vd",
+    "prompt": "Trong giờ thực hành thí nghiệm Vật lý lớp 10, giáo viên muốn đánh giá năng lực thực nghiệm của học sinh ngay trong quá trình làm việc nhóm. Công cụ nào sau đây phát huy hiệu quả cao nhất?",
+    "options": [
+      "Bảng tổng hợp chuyên cần của lớp trưởng cuối tháng",
+      "Phiếu khảo sát nguyện vọng chọn nghề của học sinh",
+      "Bảng kiểm các bước thao tác thí nghiệm kết hợp phiếu quan sát quá trình thực hành",
+      "Bài thi tự luận cuối học kỳ về lịch sử ngành Vật lý"
+    ],
+    "answer": 2,
+    "explanation": "Để đánh giá năng lực thực hành thí nghiệm ngay tại lớp, bảng kiểm tiêu chí thao tác và phiếu quan sát trực tiếp quá trình thực hiện là công cụ chính xác, kịp thời nhất."
+  },
+  {
+    "id": "gdh-c3-180",
+    "level": "vd",
+    "prompt": "Khi đánh giá hồ sơ học tập (portfolio) của học sinh cuối học kỳ, giáo viên cần chú trọng điều gì để phản ánh đúng tinh thần đánh giá năng lực?",
+    "options": [
+      "Chỉ đếm số lượng trang giấy có trong hồ sơ của mỗi học sinh",
+      "Chỉ giữ lại bài kiểm tra đạt điểm cao và loại bỏ các bản nháp ban đầu",
+      "Chỉ chấm điểm những hồ sơ được trang trí màu sắc đẹp mắt nhất",
+      "Xem xét sự tiến bộ của học sinh qua chuỗi sản phẩm, minh chứng hoạt động và những tự phản hồi của các em theo thời gian"
+    ],
+    "answer": 3,
+    "explanation": "Đánh giá qua hồ sơ học tập tập trung vào quá trình và sản phẩm, cho thấy dấu ấn tiến bộ, nỗ lực tự điều chỉnh và sự phát triển năng lực của học sinh qua từng giai đoạn."
+  },
+  {
+    "id": "gdh-c3-181",
+    "level": "nb",
+    "prompt": "Những điều kiện cơ bản để tổ chức hoạt động giáo dục ở nhà trường phổ thông bao gồm mấy nhóm điều kiện chính?",
+    "options": [
+      "4 nhóm: tổ chức và quản lý nhà trường; đội ngũ cán bộ quản lý, giáo viên, nhân viên; nguồn lực kinh phí, cơ sở vật chất, thiết bị; xã hội hóa giáo dục",
+      "5 nhóm tương ứng với 5 phẩm chất chủ yếu của học sinh",
+      "2 nhóm: cơ sở vật chất và học sinh",
+      "3 nhóm: chương trình, sách giáo khoa và thiết bị dạy học"
+    ],
+    "answer": 0,
+    "explanation": "Giáo trình xác định 4 điều kiện tổ chức hoạt động giáo dục gồm: (1) Tổ chức và quản lý nhà trường phổ thông, (2) Đội ngũ CBQL, GV, nhân viên, (3) Nguồn lực kinh phí, CSVC, thiết bị dạy học, giáo dục, (4) Xã hội hóa giáo dục."
+  },
+  {
+    "id": "gdh-c3-182",
+    "level": "nb",
+    "prompt": "Trong các điều kiện tổ chức hoạt động giáo dục, lực lượng nào giữ vai trò chủ đạo trong quản lý và tổ chức hoạt động giáo dục ở nhà trường phổ thông?",
+    "options": [
+      "Các tổ chức thiện nguyện tại địa phương",
+      "Đội ngũ cán bộ quản lý, giáo viên và nhân viên nhà trường",
+      "Đội ngũ cộng tác viên truyền thông bên ngoài nhà trường",
+      "Ban đại diện cha mẹ học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Đội ngũ cán bộ quản lý, giáo viên, nhân viên là lực lượng chủ đạo trực tiếp quản lý và tổ chức các hoạt động giáo dục trong nhà trường phổ thông."
+  },
+  {
+    "id": "gdh-c3-183",
+    "level": "nb",
+    "prompt": "Theo yêu cầu về điều kiện đội ngũ để thực hiện chương trình giáo dục phổ thông, tỷ lệ giáo viên phải có trình độ được đào tạo đạt chuẩn hoặc trên chuẩn là bao nhiêu?",
+    "options": [
+      "Ít nhất 95% giáo viên",
+      "Ít nhất 70% giáo viên",
+      "100% giáo viên",
+      "Ít nhất 85% giáo viên"
+    ],
+    "answer": 2,
+    "explanation": "Điều kiện về đội ngũ quy định 100% giáo viên phải có trình độ được đào tạo đạt chuẩn hoặc trên chuẩn và xếp loại Đạt trở lên theo Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
+  },
+  {
+    "id": "gdh-c3-184",
+    "level": "nb",
+    "prompt": "Việc tổ chức và quản lý hoạt động giáo dục ở nhà trường phổ thông phải tuân thủ trực tiếp văn bản nào của Bộ Giáo dục và Đào tạo?",
+    "options": [
+      "Quy chế tuyển sinh đại học và cao đẳng",
+      "Quy chế đào tạo trình độ thạc sĩ và tiến sĩ",
+      "Luật Doanh nghiệp và Luật Thương mại",
+      "Điều lệ trường tiểu học, Điều lệ trường trung học và Quy chế dân chủ ở cơ sở"
+    ],
+    "answer": 3,
+    "explanation": "Tổ chức và quản lý nhà trường phổ thông phải tuân theo quy định pháp luật, thực hiện Quy chế dân chủ ở cơ sở và cơ cấu tổ chức, quản lý theo Điều lệ trường tiểu học, Điều lệ trường trung học."
+  },
+  {
+    "id": "gdh-c3-185",
+    "level": "th",
+    "prompt": "Vì sao điều kiện về đội ngũ cán bộ quản lý, giáo viên, nhân viên không chỉ đòi hỏi đủ về số lượng mà còn phải đồng bộ về cơ cấu?",
+    "options": [
+      "Để đảm bảo có đủ giáo viên cho tất cả các môn học và hoạt động giáo dục theo chương trình, tránh tình trạng thừa cục bộ, thiếu cục bộ",
+      "Để nhà trường không cần tổ chức bồi dưỡng chuyên môn hằng năm",
+      "Để mọi giáo viên đều có thể dạy thay thế cho nhân viên y tế và kế toán",
+      "Để giảm bớt nhu cầu đầu tư cơ sở vật chất và thiết bị dạy học"
+    ],
+    "answer": 0,
+    "explanation": "Chương trình GDPT có nhiều môn học bắt buộc, lựa chọn và hoạt động giáo dục đặc thù; đội ngũ đủ số lượng và đồng bộ cơ cấu mới bảo đảm triển khai đầy đủ, có chất lượng mọi nội dung giáo dục."
+  },
+  {
+    "id": "gdh-c3-186",
+    "level": "th",
+    "prompt": "Nội dung cốt lõi của công tác xã hội hóa giáo dục với tư cách là một điều kiện tổ chức hoạt động giáo dục ở trường phổ thông là gì?",
+    "options": [
+      "Chuyển toàn bộ trách nhiệm giảng dạy các môn văn hóa sang cho phụ huynh học sinh",
+      "Nhà trường chủ động tham mưu cấp ủy, chính quyền và phối hợp với cá nhân, tổ chức địa phương huy động đa dạng nguồn lực, xây dựng môi trường giáo dục an toàn, lành mạnh",
+      "Miễn trách nhiệm quản lý nhà nước đối với hoạt động giáo dục của nhà trường",
+      "Thu học phí cao để thay thế hoàn toàn ngân sách đầu tư của Nhà nước"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục là sự nghiệp của Đảng, Nhà nước và toàn dân; xã hội hóa giáo dục là sự phối hợp nhà trường – gia đình – xã hội, huy động đa dạng nguồn lực tham gia HĐGD và hỗ trợ kinh phí, cơ sở vật chất, xây dựng môi trường an toàn."
+  },
+  {
+    "id": "gdh-c3-187",
+    "level": "th",
+    "prompt": "Trong điều kiện về cơ sở vật chất của nhà trường phổ thông, ngoài khối phòng học tập, vì sao cần có khối phòng hỗ trợ học tập, thư viện và khu sân chơi, thể dục thể thao?",
+    "options": [
+      "Để cho các đơn vị bên ngoài thuê lại tăng nguồn thu tài chính",
+      "Để tăng diện tích đất xây dựng nhằm xếp hạng thi đua hành chính",
+      "Để đáp ứng yêu cầu phát triển toàn diện đức, trí, thể, mỹ và tổ chức đa dạng hình thức trải nghiệm, thực hành cho học sinh",
+      "Để thay thế hoàn toàn việc học tập trong lớp học chính khóa"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động giáo dục toàn diện đòi hỏi không gian đa dạng: phòng học, phòng hỗ trợ học tập, thư viện, sân chơi, khu TDTT và thiết bị dạy học tối thiểu để tổ chức hiệu quả cả dạy học lẫn trải nghiệm, rèn luyện."
+  },
+  {
+    "id": "gdh-c3-188",
+    "level": "vd",
+    "prompt": "Một trường THCS muốn tổ chức ngày hội STEM và hướng nghiệp cho học sinh toàn trường nhưng kinh phí nhà trường còn hạn hẹp và thiếu chuyên gia tư vấn nghề nghiệp. Biện pháp nào vận dụng đúng điều kiện xã hội hóa giáo dục?",
+    "options": [
+      "Hủy bỏ hoàn toàn ngày hội vì nhà trường không đủ kinh phí tự chi trả",
+      "Chỉ cho học sinh đọc tài liệu hướng nghiệp tại lớp thay cho ngày hội",
+      "Bắt buộc mỗi học sinh phải đóng một khoản tiền lớn ngoài quy định",
+      "Tham mưu chính quyền địa phương, phối hợp hội cha mẹ học sinh, doanh nghiệp và cơ sở đào tạo nghề cùng hỗ trợ chuyên gia, nguồn lực tổ chức"
+    ],
+    "answer": 3,
+    "explanation": "Chủ động tham mưu chính quyền và phối hợp với các tổ chức, cá nhân, doanh nghiệp, cha mẹ học sinh để huy động nguồn lực chuyên môn và vật chất tổ chức hoạt động trải nghiệm là vận dụng đúng tinh thần xã hội hóa giáo dục."
+  },
+  {
+    "id": "gdh-c3-189",
+    "level": "nb",
+    "prompt": "Tình huống giáo dục (tình huống sư phạm) được hiểu là gì?",
+    "options": [
+      "Những sự việc, hiện tượng, sự kiện, hoàn cảnh có vấn đề nảy sinh trong hoạt động và quan hệ giáo dục đòi hỏi nhà giáo dục tìm cách giải quyết tối ưu",
+      "Quy trình bổ nhiệm tổ trưởng chuyên môn đầu năm học",
+      "Các bài tập trắc nghiệm kiểm tra kiến thức môn học cuối kỳ",
+      "Kế hoạch tổ chức lễ khai giảng và bế giảng năm học của nhà trường"
+    ],
+    "answer": 0,
+    "explanation": "Tình huống giáo dục là toàn bộ những sự việc, hiện tượng, sự kiện, hoàn cảnh có vấn đề nảy sinh trong hoạt động và quan hệ giáo dục, đòi hỏi nhà giáo dục suy nghĩ tìm cách giải quyết tối ưu hướng tới mục đích giáo dục."
+  },
+  {
+    "id": "gdh-c3-190",
+    "level": "nb",
+    "prompt": "Kỹ năng giải quyết tình huống giáo dục của người giáo viên là gì?",
+    "options": [
+      "Khả năng soạn thảo văn bản hành chính nhanh chóng và chính xác",
+      "Khả năng vận dụng tri thức khoa học và kinh nghiệm giáo dục để giải quyết tối ưu những tình huống nảy sinh trong hoạt động và quan hệ giáo dục",
+      "Khả năng giảng bài liên tục không cần sử dụng phương tiện dạy học",
+      "Khả năng ghi nhớ toàn bộ các điều khoản trong Điều lệ trường học"
+    ],
+    "answer": 1,
+    "explanation": "Kỹ năng giải quyết tình huống giáo dục là khả năng vận dụng tri thức khoa học (tâm lý học, giáo dục học...) và kinh nghiệm giáo dục để giải quyết tối ưu các tình huống nảy sinh trong thực tiễn giáo dục."
+  },
+  {
+    "id": "gdh-c3-191",
+    "level": "nb",
+    "prompt": "Quy trình giải quyết tình huống giáo dục theo giáo trình gồm 5 bước theo trình tự nào sau đây?",
+    "options": [
+      "Quan sát tình huống; đàm thoại với phụ huynh; lập biên bản; họp hội đồng; công bố quyết định",
+      "Nêu giả thuyết; phân tích dữ kiện; xử lý kỷ luật; báo cáo hiệu trưởng; rút kinh nghiệm",
+      "Phân tích dữ kiện; biểu đạt vấn đề; nêu giả thuyết và chọn phương án tối ưu; chứng minh giả thuyết; rút ra kết luận sư phạm",
+      "Biểu đạt vấn đề; rút ra kết luận sư phạm; phân tích dữ kiện; chọn phương án; chứng minh giả thuyết"
+    ],
+    "answer": 2,
+    "explanation": "Quy trình giải quyết tình huống giáo dục gồm 5 bước logic: (1) Phân tích dữ kiện và xác định dữ kiện chủ yếu, (2) Biểu đạt vấn đề cần giải quyết, (3) Nêu giả thuyết các phương án và chọn phương án tối ưu, (4) Chứng minh giả thuyết, (5) Rút ra kết luận sư phạm."
+  },
+  {
+    "id": "gdh-c3-192",
+    "level": "th",
+    "prompt": "Vì sao trong bước đầu tiên của quy trình xử lý tình huống giáo dục, người giáo viên phải phân tích kỹ và xác định đâu là \"dữ kiện quan trọng, chủ yếu\"?",
+    "options": [
+      "Để bỏ qua hoàn cảnh, thời gian, không gian diễn ra sự việc",
+      "Để quy trách nhiệm cho một cá nhân duy nhất trước khi tìm hiểu nguyên nhân",
+      "Để kéo dài thời gian trì hoãn việc giải quyết vấn đề",
+      "Vì tình huống sư phạm chứa nhiều chi tiết phức tạp; xác định đúng chủ thể, đối tượng, hoàn cảnh và mâu thuẫn cốt lõi giúp nhận diện trúng bản chất vấn đề"
+    ],
+    "answer": 3,
+    "explanation": "Bước 1 đòi hỏi làm rõ ai là chủ thể, đối tượng, thuộc tính tâm lý, mối quan hệ và bối cảnh diễn ra; lọc ra dữ kiện chủ yếu giúp tránh phán xét cảm tính và xác định đúng vấn đề cần giải quyết."
+  },
+  {
+    "id": "gdh-c3-193",
+    "level": "th",
+    "prompt": "Trong bước \"Nêu giả thuyết về các phương án giải quyết và lựa chọn phương án tối ưu\", vì sao giáo viên nên dự kiến nhiều phương án (kể cả những cách chưa hay) trước khi chọn phương án tối ưu?",
+    "options": [
+      "Để có cơ sở so sánh ưu, nhược điểm và hệ quả sư phạm của từng cách xử lý, từ đó chọn giải pháp hợp lý nhất",
+      "Để giao cho học sinh tự chọn bất kỳ phương án nào các em thích",
+      "Để chứng minh rằng tình huống giáo dục không thể giải quyết dứt điểm",
+      "Để áp dụng lần lượt tất cả các phương án đó lên học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Việc liệt kê nhiều phương án khả thi giúp nhà giáo dục cân nhắc đa chiều, nhận diện mặt hạn chế của cách ứng xử cảm tính hoặc cứng nhắc, từ đó chọn được phương án tối ưu nhất về mặt sư phạm."
+  },
+  {
+    "id": "gdh-c3-194",
+    "level": "th",
+    "prompt": "Bước \"Chứng minh giả thuyết\" trong quy trình xử lý tình huống giáo dục đòi hỏi người giáo viên phải làm gì?",
+    "options": [
+      "Chờ đến cuối năm học mới kiểm tra lại kết quả xử lý",
+      "Vận dụng tri thức tâm lý học, giáo dục học và kinh nghiệm thực tiễn để phân tích, lý giải cơ sở khoa học của phương án tối ưu đã chọn",
+      "Thu thập chữ ký đồng ý của toàn bộ phụ huynh trong lớp",
+      "Kể lại diễn biến tình huống cho toàn trường nghe trong giờ chào cờ"
+    ],
+    "answer": 1,
+    "explanation": "Chứng minh giả thuyết là bước giải thích vì sao phương án được chọn là tối ưu dựa trên cơ sở khoa học tâm lý học, giáo dục học, các nguyên tắc giáo dục và kinh nghiệm sư phạm."
+  },
+  {
+    "id": "gdh-c3-195",
+    "level": "th",
+    "prompt": "Ý nghĩa của bước cuối cùng \"Rút ra kết luận sư phạm\" sau khi giải quyết một tình huống giáo dục là gì?",
+    "options": [
+      "Khép lại sự việc và không bao giờ xem xét lại các tình huống tương tự",
+      "Chuyển toàn bộ trách nhiệm giáo dục tiếp theo cho giáo viên khác",
+      "Khái quát thành bài học kinh nghiệm nghề nghiệp cho bản thân để chủ động, bản lĩnh hơn trong công tác giáo dục học sinh",
+      "Lưu giữ hồ sơ để làm căn cứ trừ điểm thi đua của học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Rút ra kết luận sư phạm giúp người giáo viên đúc kết bài học kinh nghiệm, nâng cao năng lực ứng xử sư phạm và hoàn thiện phương pháp giáo dục trong những tình huống tương lai."
+  },
+  {
+    "id": "gdh-c3-196",
+    "level": "vd",
+    "prompt": "Đang giảng bài ở lớp 10, thầy giáo phát hiện một học sinh lén sử dụng điện thoại dưới ngăn bàn. Để xử lý tình huống này vừa giữ kỷ luật lớp học vừa tôn trọng nhân cách học sinh, phương án nào tối ưu nhất?",
+    "options": [
+      "Dừng ngay tiết dạy, lớn tiếng quát mắng và thu điện thoại trước cả lớp",
+      "Làm ngơ như không thấy để tránh làm gián đoạn tiết dạy",
+      "Yêu cầu học sinh đó ra khỏi lớp đứng hành lang đến hết tiết",
+      "Ra hiệu nhẹ nhàng hoặc tiến lại gần nhắc nhở kín đáo để học sinh cất điện thoại, tiếp tục bài giảng và trao đổi riêng sau giờ học"
+    ],
+    "answer": 3,
+    "explanation": "Nhắc nhở kín đáo giúp duy trì nhịp điệu tiết học, không làm bẽ mặt học sinh trước tập thể (tôn trọng nhân cách), sau đó đàm thoại riêng để tìm hiểu lý do và điều chỉnh hành vi hợp lý."
+  },
+  {
+    "id": "gdh-c3-197",
+    "level": "vd",
+    "prompt": "Trong lớp 7 do cô H chủ nhiệm, một học sinh có hoàn cảnh khó khăn đột ngột nghỉ học không phép hai ngày và có tin đồn em sắp bỏ học đi làm phụ gia đình. Theo bước đầu tiên của quy trình xử lý tình huống, cô H cần làm gì trước hết?",
+    "options": [
+      "Xác minh thông tin, liên hệ gia đình và tìm hiểu kỹ hoàn cảnh, nguyên nhân thực tế dẫn đến việc học sinh nghỉ học",
+      "Phê bình học sinh trước lớp vì vi phạm nội quy chuyên cần",
+      "Đề nghị nhà trường xóa tên học sinh khỏi danh sách lớp",
+      "Giao cho ban cán sự lớp tự đến nhà khuyên bạn đi học lại"
+    ],
+    "answer": 0,
+    "explanation": "Trong bước phân tích dữ kiện, giáo viên cần kiểm chứng thông tin, nắm chắc nguyên nhân và hoàn cảnh cụ thể từ gia đình và học sinh, tránh suy đoán theo tin đồn để có phương án hỗ trợ kịp thời."
+  },
+  {
+    "id": "gdh-c3-198",
+    "level": "vd",
+    "prompt": "Hai học sinh lớp 9 xảy ra xích mích trên mạng xã hội và hẹn gặp giải quyết mâu thuẫn sau giờ tan học. Khi phát hiện kịp thời, giáo viên chủ nhiệm nên lựa chọn phương án xử lý nào?",
+    "options": [
+      "Tịch thu tài khoản mạng xã hội của cả hai học sinh trước lớp",
+      "Kịp thời ngăn chặn xô xát, mời riêng hai em đàm thoại lắng nghe nguyên nhân, giúp các em nhận ra sai sót, hòa giải và phối hợp gia đình theo dõi",
+      "Yêu cầu cả hai em viết bản kiểm điểm công khai đọc trước toàn trường",
+      "Mời công an đến trường ngay lập tức để răn đe toàn khối"
+    ],
+    "answer": 1,
+    "explanation": "Ưu tiên hàng đầu là bảo đảm an toàn, ngăn chặn bạo lực; tiếp đó vận dụng đàm thoại tế nhị, phân tích có lý có tình giúp học sinh tự nhận thức, hòa giải và phối hợp gia đình đồng hành."
+  },
+  {
+    "id": "gdh-c3-199",
+    "level": "vd",
+    "prompt": "Một học sinh lớp 11 công khai phản bác nhận định của giáo viên ngay trong giờ thảo luận với thái độ khá gay gắt nhưng lập luận của em có một phần hợp lý. Cách ứng xử thể hiện bản lĩnh sư phạm vững vàng là gì?",
+    "options": [
+      "Cho học sinh điểm kém ngay lập tức để lập lại trật tự",
+      "Bỏ qua ý kiến đó và chuyển sang nội dung khác để tránh tranh luận",
+      "Bình tĩnh lắng nghe hết ý kiến, ghi nhận điểm hợp lý, gợi mở lớp cùng phân tích khoa học và nhẹ nhàng góp ý về cách diễn đạt tôn trọng",
+      "Yêu cầu học sinh im lặng vì dám cãi lại thầy cô giáo"
+    ],
+    "answer": 2,
+    "explanation": "Bản lĩnh sư phạm và thái độ tôn trọng nhân cách học sinh thể hiện ở việc bình tĩnh tiếp thu điểm đúng, biến tình huống thành cơ hội đối thoại khoa học, đồng thời uốn nắn thái độ giao tiếp văn minh."
+  },
+  {
+    "id": "gdh-c3-200",
+    "level": "vd",
+    "prompt": "Cuối học kỳ I, một phụ huynh bức xúc đến gặp giáo viên chủ nhiệm vì cho rằng kết quả đánh giá rèn luyện của con mình chưa tương xứng. Giáo viên cần xử lý tình huống này như thế nào?",
+    "options": [
+      "Lập tức sửa lại kết quả đánh giá theo yêu cầu của phụ huynh để giữ hòa khí",
+      "Từ chối tiếp phụ huynh và khẳng định quyết định của giáo viên là không thể bàn cãi",
+      "Đổ lỗi cho ban cán sự lớp đã ghi nhận sai sót về học sinh đó",
+      "Bình tĩnh lắng nghe, cung cấp minh chứng cụ thể từ quá trình quan sát, sổ theo dõi, giải thích rõ tiêu chí đánh giá và cùng phụ huynh thống nhất biện pháp hỗ trợ học sinh tiến bộ"
+    ],
+    "answer": 3,
+    "explanation": "Xử lý tình huống cần dựa trên cơ sở khoa học, khách quan và tinh thần hợp tác nhà trường – gia đình: lắng nghe thiện chí, đối thoại bằng minh chứng đánh giá cụ thể và thống nhất hướng giúp học sinh tiến bộ."
+  }
+]

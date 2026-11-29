@@ -10,6 +10,7 @@ export type Subject =
   | 'Địa lí'
   | 'Tin học'
   | 'GDKT&PL'
+  | 'Giáo dục học'
 
 export type QuestionType = 'trac-nghiem' | 'dung-sai' | 'tra-loi-ngan' | 'tu-luan' | 'tu-luan-dong'
 
@@ -78,6 +79,8 @@ export interface ExamSettings {
   roster?: string[]
   /** đề chỉ-link: trước khi làm chỉ hỏi họ tên, không hỏi lớp và số thứ tự */
   nameOnly?: boolean
+  /** id kho đề nguồn (ví dụ bộ Giáo dục học): mỗi lượt Làm lại rút 40 câu mới từ kho */
+  poolId?: string
 }
 
 export interface Exam {
@@ -115,6 +118,7 @@ export const SUBJECTS: Subject[] = [
   'Địa lí',
   'Tin học',
   'GDKT&PL',
+  'Giáo dục học',
 ]
 
 export const GRADES = [
@@ -128,6 +132,7 @@ export const GRADES = [
   'Lớp 10',
   'Lớp 11',
   'Lớp 12',
+  'Đại học',
 ]
 
 export const TYPE_LABEL: Record<QuestionType, string> = {

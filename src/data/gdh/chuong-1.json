@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "gdh-c1-001",
+    "level": "nb",
+    "prompt": "Theo phiên âm Hán Việt, hai từ \"sư\" và \"phạm\" trong thuật ngữ \"sư phạm\" lần lượt có nghĩa là gì?",
+    "options": [
+      "\"Sư\" là người học; \"phạm\" là quy tắc ứng xử học đường",
+      "\"Sư\" là nhà trường; \"phạm\" là chuẩn mực đạo đức xã hội",
+      "\"Sư\" là tri thức; \"phạm\" là phương pháp truyền đạt",
+      "\"Sư\" là người thầy; \"phạm\" là khuôn thước, mẫu mực"
+    ],
+    "answer": 3,
+    "explanation": "Theo từ nguyên Hán Việt trong giáo trình Giáo dục học, \"sư\" chỉ người thầy, còn \"phạm\" có nghĩa là khuôn thước, mẫu mực để người khác noi theo."
+  },
+  {
+    "id": "gdh-c1-002",
+    "level": "nb",
+    "prompt": "Theo nghĩa thông thường, thuật ngữ \"sư phạm\" dùng để chỉ đối tượng nào sau đây?",
+    "options": [
+      "Các bộ sách giáo khoa và tài liệu hướng dẫn giảng dạy phổ thông",
+      "Quá trình kiểm tra, đánh giá năng lực học tập của học sinh",
+      "Hệ thống các cơ quan quản lý hành chính ngành giáo dục",
+      "Người thầy mẫu mực, khuôn phép, tấm gương sáng cho người học noi theo"
+    ],
+    "answer": 3,
+    "explanation": "Theo nghĩa thông thường, \"sư phạm\" chỉ người thầy mẫu mực, khuôn phép, là tấm gương sáng về đạo đức và lối sống cho người học noi theo."
+  },
+  {
+    "id": "gdh-c1-003",
+    "level": "nb",
+    "prompt": "Theo nghĩa \"khoa học sư phạm\", sư phạm được định nghĩa là gì?",
+    "options": [
+      "Kỹ thuật sử dụng phương tiện nghe nhìn trong lớp học hiện đại",
+      "Nghệ thuật giao tiếp ứng xử trong môi trường hành chính công",
+      "Hệ thống quy định pháp luật về quyền lợi của viên chức giáo dục",
+      "Khoa học giáo dục con người"
+    ],
+    "answer": 3,
+    "explanation": "Theo nghĩa khoa học, \"khoa học sư phạm\" là khoa học nghiên cứu và thực hành việc giáo dục con người một cách có cơ sở lý luận và thực tiễn."
+  },
+  {
+    "id": "gdh-c1-004",
+    "level": "nb",
+    "prompt": "Hoạt động sư phạm của giáo viên được hiểu là loại hoạt động như thế nào?",
+    "options": [
+      "Hoạt động quản lý hồ sơ, sổ sách và cơ sở vật chất của nhà trường",
+      "Hoạt động tự phát diễn ra trong sinh hoạt hằng ngày của gia đình",
+      "Hoạt động chỉ tập trung truyền đạt kiến thức sách vở để học sinh vượt qua các kỳ thi",
+      "Hoạt động được tổ chức có mục đích, có kế hoạch khoa học hướng vào việc hình thành và phát triển toàn diện nhân cách con người"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động sư phạm là hoạt động được tổ chức có mục đích, có kế hoạch khoa học nhằm hình thành và phát triển toàn diện nhân cách con người, đào tạo nguồn nhân lực cho xã hội."
+  },
+  {
+    "id": "gdh-c1-005",
+    "level": "nb",
+    "prompt": "Nhà giáo dục vĩ đại J.A. Cômenxki đã ví người giáo viên là gì?",
+    "options": [
+      "\"Người chuyển giao ngọn đuốc của nền văn minh\" và \"sợi dây chuyền giữa các thế hệ\"",
+      "\"Người bảo vệ chân lý khoa học\" và \"chiến sĩ trên mặt trận tư tưởng\"",
+      "\"Kỹ sư của những công trình văn hóa\" và \"người gieo mầm nhân ái\"",
+      "\"Người mở đường của nền kinh tế tri thức\" và \"người giữ kho tàng tri thức\""
+    ],
+    "answer": 0,
+    "explanation": "J.A. Cômenxki tôn vinh người giáo viên là người \"chuyển giao ngọn đuốc của nền văn minh\", \"sợi dây chuyền giữa các thế hệ\" và coi đó là chức vụ quang vinh nhất dưới ánh mặt trời."
+  },
+  {
+    "id": "gdh-c1-006",
+    "level": "nb",
+    "prompt": "Đối với xã hội, giáo viên giữ vai trò là lực lượng như thế nào trong sự nghiệp giáo dục thế hệ trẻ?",
+    "options": [
+      "Lực lượng giám sát hành chính đối với việc thực hiện nội quy của học sinh",
+      "Lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ - thế hệ tương lai của đất nước",
+      "Lực lượng cung cấp nguồn tài chính cho các hoạt động ngoại khóa",
+      "Lực lượng hỗ trợ gián tiếp bên cạnh các tổ chức đoàn thể địa phương"
+    ],
+    "answer": 1,
+    "explanation": "Đối với xã hội, giáo viên là lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ — thế hệ tương lai của đất nước theo mục đích giáo dục."
+  },
+  {
+    "id": "gdh-c1-007",
+    "level": "nb",
+    "prompt": "Trong mối quan hệ với nền văn hóa nhân loại và dân tộc, người giáo viên được ví là gì?",
+    "options": [
+      "\"Người sáng lập\" toàn bộ hệ thống giá trị văn hóa của một quốc gia",
+      "\"Người lưu giữ\" nguyên bản các di sản vật thể trong bảo tàng",
+      "\"Người kiểm duyệt\" các trào lưu văn hóa đại chúng du nhập từ bên ngoài",
+      "\"Dấu nối\" giữa nền văn hóa xã hội và việc tái sản xuất nền văn hóa đó ở thế hệ trẻ"
+    ],
+    "answer": 3,
+    "explanation": "Nền văn hóa chỉ được bảo tồn và phát triển qua sự lĩnh hội, sáng tạo của thế hệ trẻ theo phương thức giáo dục nhà trường; do đó giáo viên là \"dấu nối\" giữa nền văn hóa xã hội và việc tái sản xuất nền văn hóa đó ở thế hệ trẻ."
+  },
+  {
+    "id": "gdh-c1-008",
+    "level": "nb",
+    "prompt": "Nhà thơ Ấn Độ R. Tagore đã viết: \"Giáo dục một người đàn ông được một người đàn ông, giáo dục một người đàn bà được cả một gia đình, giáo dục một người Thầy được...\"?",
+    "options": [
+      "cả một ngôi trường",
+      "cả một xã hội",
+      "cả một dân tộc",
+      "cả một thế hệ học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Câu nói nổi tiếng của nhà thơ Ấn Độ Tagore là: \"Giáo dục một người đàn ông được một người đàn ông, giáo dục một người đàn bà được cả một gia đình, giáo dục một người Thầy được cả một xã hội\", khẳng định sức lan tỏa to lớn của người thầy."
+  },
+  {
+    "id": "gdh-c1-009",
+    "level": "nb",
+    "prompt": "Nhận định: \"Không một hệ thống giáo dục nào có thể vươn cao quá tầm những giáo viên làm việc cho nó\" là của tác giả nào?",
+    "options": [
+      "J.A. Cômenxki",
+      "V.A. Xu-khôm-lin-xki",
+      "A.F. Đixtecvec",
+      "Raja Roy Singh"
+    ],
+    "answer": 3,
+    "explanation": "Raja Roy Singh (1994) khẳng định thành công của cải cách giáo dục phụ thuộc dứt khoát vào chất lượng giáo viên: \"Không một hệ thống giáo dục nào có thể vươn cao quá tầm những giáo viên làm việc cho nó\"."
+  },
+  {
+    "id": "gdh-c1-010",
+    "level": "nb",
+    "prompt": "Nhà sư phạm - dân chủ người Đức A.F. Đixtecvec đã phân biệt người giáo viên bình thường và người giáo viên giỏi qua câu nói nào?",
+    "options": [
+      "\"Người giáo viên bình thường mang chân lí đến cho trò, người giáo viên giỏi biết dạy cho trò đi tìm chân lí\"",
+      "\"Người giáo viên bình thường dạy kiến thức cũ, người giáo viên giỏi sáng tạo kiến thức mới\"",
+      "\"Người giáo viên bình thường quản lý lớp học chặt chẽ, người giáo viên giỏi tạo không khí vui tươi\"",
+      "\"Người giáo viên bình thường truyền đạt sách vở, người giáo viên giỏi truyền đạt kinh nghiệm sống\""
+    ],
+    "answer": 0,
+    "explanation": "A.F. Đixtecvec nhấn mạnh vai trò định hướng, tổ chức của người thầy giỏi qua câu nói: \"Người giáo viên bình thường mang chân lí đến cho trò, người giáo viên giỏi biết dạy cho trò đi tìm chân lí\"."
+  },
+  {
+    "id": "gdh-c1-011",
+    "level": "nb",
+    "prompt": "Chủ tịch Hồ Chí Minh đã dùng hình ảnh cao đẹp nào để ca ngợi những người thầy giáo tốt?",
+    "options": [
+      "\"Những anh hùng vô danh\"",
+      "\"Những chiến sĩ văn hóa\"",
+      "\"Những người lái đò cần mẫn\"",
+      "\"Những người thợ rèn tâm hồn\""
+    ],
+    "answer": 0,
+    "explanation": "Chủ tịch Hồ Chí Minh khẳng định: \"Người thầy giáo tốt - thầy giáo xứng đáng là thầy giáo - là người vẻ vang nhất. Dù là tên tuổi không đăng trên báo, không được thưởng huân chương, song những người thầy giáo tốt là những anh hùng vô danh\"."
+  },
+  {
+    "id": "gdh-c1-012",
+    "level": "nb",
+    "prompt": "Hoàn thành câu nói của Chủ tịch Hồ Chí Minh: \"Nếu không có thầy giáo thì không có giáo dục, không có giáo dục, không có cán bộ thì nói gì đến...\"?",
+    "options": [
+      "chính trị và xã hội",
+      "kinh tế và văn hóa",
+      "khoa học và kỹ thuật",
+      "đạo đức và pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Chủ tịch Hồ Chí Minh đã chỉ rõ mối liên hệ mật thiết giữa đội ngũ nhà giáo với sự phát triển đất nước: không có thầy giáo thì không có giáo dục, không có giáo dục và cán bộ thì không thể nói đến kinh tế và văn hóa."
+  },
+  {
+    "id": "gdh-c1-013",
+    "level": "nb",
+    "prompt": "Nghị quyết Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa VIII khẳng định vai trò nào của đội ngũ giáo viên?",
+    "options": [
+      "Đội ngũ giáo viên là lực lượng hỗ trợ công tác quản lý giáo dục địa phương",
+      "Đội ngũ giáo viên giữ vai trò quyết định chất lượng giáo dục và được xã hội tôn vinh",
+      "Đội ngũ giáo viên chịu trách nhiệm chính về cơ sở vật chất của nhà trường",
+      "Đội ngũ giáo viên là lực lượng duy nhất thực hiện xã hội hóa giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Nghị quyết Hội nghị lần thứ hai BCH TW Đảng khóa VIII khẳng định rõ: \"đội ngũ giáo viên giữ vai trò quyết định chất lượng giáo dục và được xã hội tôn vinh\"."
+  },
+  {
+    "id": "gdh-c1-014",
+    "level": "nb",
+    "prompt": "Trong hệ thống các nhân tố tham gia vào quá trình giáo dục (nhà trường, gia đình, xã hội), giáo dục nhà trường và đội ngũ giáo viên giữ vị trí nào?",
+    "options": [
+      "Giáo dục nhà trường đóng vai trò thứ yếu, giáo viên là lực lượng tư vấn tự nguyện",
+      "Giáo dục nhà trường và gia đình có vai trò ngang nhau, giáo viên chỉ truyền đạt kiến thức",
+      "Giáo dục nhà trường đóng vai trò chủ đạo và giáo viên là lực lượng nòng cốt",
+      "Giáo dục nhà trường đóng vai trò bổ trợ, giáo viên là lực lượng thực thi hành chính"
+    ],
+    "answer": 2,
+    "explanation": "Dù có nhiều nhân tố tham gia vào quá trình giáo dục, giáo dục nhà trường luôn đóng vai trò chủ đạo và giáo viên là lực lượng nòng cốt, chủ đạo trong hoạt động giáo dục ở nhà trường."
+  },
+  {
+    "id": "gdh-c1-015",
+    "level": "nb",
+    "prompt": "Câu nói: \"Đảng và nhân dân ta giao phó việc dạy dỗ con em mình cho các giáo viên, cũng là phó thác cho họ sứ mệnh đào tạo thế hệ tương lai cho cả dân tộc ta\" là của ai?",
+    "options": [
+      "Đại tướng Võ Nguyên Giáp",
+      "Cố Tổng Bí thư Lê Duẩn",
+      "Chủ tịch Hồ Chí Minh",
+      "Cố Thủ tướng Phạm Văn Đồng"
+    ],
+    "answer": 1,
+    "explanation": "Đây là câu nói nổi tiếng của cố Tổng Bí thư Lê Duẩn nhằm nhấn mạnh sứ mệnh vẻ vang và trách nhiệm to lớn mà Đảng và nhân dân giao phó cho đội ngũ giáo viên."
+  },
+  {
+    "id": "gdh-c1-016",
+    "level": "nb",
+    "prompt": "Giai đoạn nào trong cuộc đời con người được xác định là giai đoạn phát triển mạnh mẽ nhất của nhân cách?",
+    "options": [
+      "Giai đoạn sau khi nghỉ hưu và tham gia sinh hoạt cộng đồng",
+      "Giai đoạn sơ sinh trước khi đến tuổi đi học",
+      "Giai đoạn được giáo dục ở nhà trường",
+      "Giai đoạn mới bước vào thị trường lao động"
+    ],
+    "answer": 2,
+    "explanation": "Việc hình thành và phát triển nhân cách diễn ra lâu dài, nhưng giai đoạn được giáo dục ở nhà trường là giai đoạn phát triển mạnh mẽ nhất của nhân cách, nơi tác động của giáo viên có ý nghĩa đặt nền móng và định hướng."
+  },
+  {
+    "id": "gdh-c1-017",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, nhiệm vụ nào sau đây thuộc về nhiệm vụ chung của nhà giáo?",
+    "options": [
+      "Giáo dục, giảng dạy theo mục tiêu, nguyên lý giáo dục, thực hiện đầy đủ và có chất lượng chương trình giáo dục",
+      "Chỉ tập trung giảng dạy học sinh có học lực khá giỏi để nâng cao thành tích",
+      "Trực tiếp ban hành các văn bản quy phạm pháp luật về chế độ tiền lương",
+      "Tự ý thay đổi mục tiêu và nguyên lý giáo dục quốc gia theo ý muốn cá nhân"
+    ],
+    "answer": 0,
+    "explanation": "Khoản 1 (điểm a) quy định nhiệm vụ chung của giáo viên trong Luật Giáo dục 2019 là giáo dục, giảng dạy theo mục tiêu, nguyên lý giáo dục, thực hiện đầy đủ và có chất lượng chương trình giáo dục."
+  },
+  {
+    "id": "gdh-c1-018",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, trong đối xử với người học, giáo viên có nhiệm vụ nào sau đây?",
+    "options": [
+      "Áp dụng các biện pháp kỷ luật nghiêm khắc bằng hình phạt thể chất khi học sinh mắc lỗi",
+      "Tôn trọng nhân cách của người học, đối xử công bằng với người học, bảo vệ các quyền, lợi ích chính đáng của người học",
+      "Ưu tiên quan tâm riêng những học sinh có hoàn cảnh gia đình khá giả",
+      "Giữ khoảng cách tuyệt đối và không tham gia bảo vệ quyền lợi của người học"
+    ],
+    "answer": 1,
+    "explanation": "Luật Giáo dục 2019 quy định giáo viên phải giữ gìn phẩm chất, uy tín, danh dự của nhà giáo, tôn trọng nhân cách, đối xử công bằng và bảo vệ các quyền, lợi ích chính đáng của người học."
+  },
+  {
+    "id": "gdh-c1-019",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, nhà giáo được hưởng quyền nào dưới đây trong hoạt động chuyên môn?",
+    "options": [
+      "Được giảng dạy mọi môn học bất kể chuyên ngành đào tạo",
+      "Được giảng dạy theo chuyên ngành đào tạo",
+      "Được miễn toàn bộ các đợt bồi dưỡng chuyên môn, nghiệp vụ định kỳ",
+      "Được tự ý cắt giảm thời lượng chương trình giáo dục của Bộ"
+    ],
+    "answer": 1,
+    "explanation": "Luật Giáo dục 2019 quy định một trong các quyền cơ bản của nhà giáo là được giảng dạy theo chuyên ngành đào tạo của mình."
+  },
+  {
+    "id": "gdh-c1-020",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, nhà giáo được quyền hợp đồng thỉnh giảng và nghiên cứu khoa học tại cơ sở khác với điều kiện nào?",
+    "options": [
+      "Phải chuyển hẳn biên chế sang cơ sở nghiên cứu khoa học đó",
+      "Chỉ cần thông báo miệng cho tổ trưởng chuyên môn trước một ngày",
+      "Không cần bất kỳ điều kiện nào miễn là có bằng cấp phù hợp",
+      "Bảo đảm thực hiện đầy đủ nhiệm vụ nơi mình công tác"
+    ],
+    "answer": 3,
+    "explanation": "Luật Giáo dục 2019 quy định nhà giáo được hợp đồng thỉnh giảng và nghiên cứu khoa học tại các trường, cơ sở giáo dục khác và cơ sở nghiên cứu khoa học với điều kiện bảo đảm thực hiện đầy đủ nhiệm vụ nơi mình công tác."
+  },
+  {
+    "id": "gdh-c1-021",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học năm 2020, nhiệm vụ nào sau đây là quy định dành cho giáo viên tiểu học?",
+    "options": [
+      "Tham gia công tác phổ cập giáo dục trung học cơ sở tại địa phương",
+      "Tự quyết định mức học phí của học sinh trong lớp mình chủ nhiệm",
+      "Tham gia thực hiện giáo dục bắt buộc, phổ cập giáo dục và xóa mù chữ ở địa phương",
+      "Phối hợp với Đoàn Thanh niên Cộng sản Hồ Chí Minh và Hội Liên hiệp Thanh niên Việt Nam để giáo dục học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định giáo viên tiểu học có nhiệm vụ tham gia thực hiện giáo dục bắt buộc, phổ cập giáo dục và xóa mù chữ ở địa phương, đồng thời phối hợp với Đội Thiếu niên Tiền phong Hồ Chí Minh."
+  },
+  {
+    "id": "gdh-c1-022",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học năm 2020, giáo viên tiểu học tham gia lựa chọn tài liệu nào theo quy định?",
+    "options": [
+      "Lựa chọn quy chế tuyển sinh đại học",
+      "Lựa chọn đề thi tốt nghiệp trung học phổ thông",
+      "Lựa chọn sách giáo khoa theo quy định",
+      "Lựa chọn chương trình khung quốc gia"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định giáo viên tiểu học có nhiệm vụ tham gia lựa chọn sách giáo khoa theo quy định và đề nghị nhà trường trang bị các xuất bản phẩm tham khảo, thiết bị dạy học phù hợp."
+  },
+  {
+    "id": "gdh-c1-023",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học năm 2020, giáo viên trung học phối hợp với những tổ chức chính trị - xã hội nào của thanh thiếu niên?",
+    "options": [
+      "Chỉ phối hợp với Hội Cha mẹ học sinh và Hội Khuyến học",
+      "Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh và Hội Liên hiệp Thanh niên Việt Nam",
+      "Chỉ phối hợp với Đội Thiếu niên Tiền phong Hồ Chí Minh",
+      "Công đoàn cơ sở và Hội Cựu chiến binh địa phương"
+    ],
+    "answer": 1,
+    "explanation": "Điều lệ trường trung học (2020) quy định giáo viên trung học phối hợp với Đội TNTP Hồ Chí Minh, Đoàn TNCS Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam, gia đình học sinh và các tổ chức xã hội liên quan để tổ chức hoạt động giáo dục."
+  },
+  {
+    "id": "gdh-c1-024",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học năm 2020, để hợp đồng thỉnh giảng hoặc nghiên cứu khoa học ở cơ sở khác, giáo viên trung học phải đáp ứng thêm yêu cầu nào?",
+    "options": [
+      "Phải có thâm niên công tác trên mười lăm năm",
+      "Được sự đồng ý của toàn thể phụ huynh lớp chủ nhiệm",
+      "Được sự đồng ý của hiệu trưởng bằng văn bản",
+      "Phải được Bộ trưởng Bộ Giáo dục và Đào tạo phê duyệt trực tiếp"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ trường trung học (2020) quy định giáo viên trung học được hợp đồng thỉnh giảng, nghiên cứu khoa học với điều kiện bảo đảm hoàn thành nhiệm vụ nơi công tác và được sự đồng ý của hiệu trưởng bằng văn bản."
+  },
+  {
+    "id": "gdh-c1-025",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, chế độ nghỉ hằng năm của nhà giáo bao gồm những khoảng thời gian nào?",
+    "options": [
+      "Chỉ được nghỉ hè tối đa mười lăm ngày trong một năm học",
+      "Chỉ được nghỉ các ngày lễ quốc gia theo quy định chung, không có nghỉ hè",
+      "Nghỉ theo lịch tự chọn của từng giáo viên mà không cần quy định của Bộ",
+      "Nghỉ hè, nghỉ Tết âm lịch, nghỉ học kỳ theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo và các ngày nghỉ khác theo Bộ luật Lao động"
+    ],
+    "answer": 3,
+    "explanation": "Luật Giáo dục 2019 quy định nhà giáo có quyền được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kỳ theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo và các ngày nghỉ khác theo quy định của Bộ luật Lao động."
+  },
+  {
+    "id": "gdh-c1-026",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học năm 2020, khi được phân công quản lý và tổ chức thực hiện kế hoạch giáo dục tại điểm trường, giáo viên tiểu học có trách nhiệm thực hiện theo sự phân công của ai?",
+    "options": [
+      "Trưởng ban đại diện cha mẹ học sinh",
+      "Chủ tịch Ủy ban nhân dân xã",
+      "Tổ trưởng tổ văn phòng",
+      "Hiệu trưởng nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định giáo viên tiểu học có nhiệm vụ quản lý, tổ chức thực hiện kế hoạch giáo dục tại điểm trường khi được hiệu trưởng phân công."
+  },
+  {
+    "id": "gdh-c1-027",
+    "level": "nb",
+    "prompt": "Theo Luật Giáo dục năm 2019, nhà giáo có quyền được bảo vệ những giá trị nào sau đây?",
+    "options": [
+      "Nhân phẩm, danh dự",
+      "Quyền miễn trừ mọi hình thức kiểm tra chuyên môn",
+      "Quyền giữ bí mật tuyệt đối kết quả giảng dạy với nhà trường",
+      "Quyền từ chối mọi nhiệm vụ do hiệu trưởng phân công"
+    ],
+    "answer": 0,
+    "explanation": "Luật Giáo dục 2019 quy định rõ nhà giáo có quyền được bảo vệ nhân phẩm, danh dự; trong Điều lệ trường phổ thông (2020) còn nêu cụ thể bảo vệ nhân phẩm, danh dự, sức khỏe và thân thể."
+  },
+  {
+    "id": "gdh-c1-028",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học và Điều lệ trường trung học năm 2020, khi được cấp có thẩm quyền cử đi học tập, bồi dưỡng, giáo viên được hưởng chế độ gì?",
+    "options": [
+      "Phải tự túc toàn bộ chi phí và không được tính thâm niên công tác",
+      "Bị tạm dừng chi trả lương trong suốt thời gian đi học",
+      "Được hưởng lương, phụ cấp theo lương và các chế độ chính sách khác theo quy định",
+      "Chỉ được nhận một nửa mức lương cơ bản"
+    ],
+    "answer": 2,
+    "explanation": "Cả Điều lệ trường tiểu học và Điều lệ trường trung học (2020) đều quy định giáo viên được tạo điều kiện học tập nâng cao trình độ, được hưởng lương (nguyên lương), phụ cấp theo lương và các chế độ chính sách khác khi được cấp có thẩm quyền cử đi học."
+  },
+  {
+    "id": "gdh-c1-029",
+    "level": "nb",
+    "prompt": "Hoạt động sư phạm của giáo viên được xem xét thông qua năm đặc điểm cơ bản nào?",
+    "options": [
+      "Phẩm chất, năng lực, học vị, thâm niên, thu nhập của hoạt động sư phạm",
+      "Mục đích, đối tượng, công cụ, sản phẩm, môi trường và điều kiện của hoạt động sư phạm",
+      "Nhà trường, gia đình, xã hội, đoàn thể, pháp luật của hoạt động sư phạm",
+      "Kế hoạch, giáo án, phương pháp, kiểm tra, đánh giá của hoạt động sư phạm"
+    ],
+    "answer": 1,
+    "explanation": "Giáo trình Giáo dục học phân tích 5 đặc điểm cơ bản của hoạt động sư phạm gồm: mục đích, đối tượng, công cụ, sản phẩm, môi trường và điều kiện của hoạt động sư phạm."
+  },
+  {
+    "id": "gdh-c1-030",
+    "level": "nb",
+    "prompt": "Mục đích của hoạt động sư phạm là gì?",
+    "options": [
+      "Duy trì kỷ luật hành chính tuyệt đối trong khuôn viên trường học",
+      "Tạo ra sản phẩm vật chất trực tiếp và lợi nhuận tài chính cho nhà trường",
+      "Truyền đạt một chiều các kiến thức lý thuyết hàn lâm mà không cần gắn với thực tiễn",
+      "Hình thành và phát triển toàn diện nhân cách cho người học, chuẩn bị năng lực và phẩm chất cần thiết theo yêu cầu xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Mục đích của hoạt động sư phạm là hình thành và phát triển toàn diện nhân cách cho người học, chuẩn bị cho họ các năng lực và phẩm chất cần thiết theo yêu cầu của xã hội."
+  },
+  {
+    "id": "gdh-c1-031",
+    "level": "nb",
+    "prompt": "Cố Thủ tướng Phạm Văn Đồng đã khẳng định đặc trưng sáng tạo của nghề dạy học bằng câu nói nào?",
+    "options": [
+      "\"Nghề dạy học là nghề đòi hỏi sự chính xác tuyệt đối như toán học\"",
+      "\"Nghề dạy học là nghề giữ gìn nguyên vẹn những giá trị truyền thống của quá khứ\"",
+      "\"Nghề dạy học là một nghề sáng tạo bậc nhất trong các nghề sáng tạo... vì nó sáng tạo ra những con người sáng tạo\"",
+      "\"Nghề dạy học là nghề cao quý nhưng không cần đổi mới phương pháp\""
+    ],
+    "answer": 2,
+    "explanation": "Cố Thủ tướng Phạm Văn Đồng nhấn mạnh: \"Nghề dạy học là một nghề sáng tạo bậc nhất trong các nghề sáng tạo... Nghề dạy học là nghề sáng tạo bậc nhất vì nó sáng tạo ra những con người sáng tạo\"."
+  },
+  {
+    "id": "gdh-c1-032",
+    "level": "nb",
+    "prompt": "Đối tượng trực tiếp của hoạt động sư phạm là gì?",
+    "options": [
+      "Các văn bản chỉ đạo chuyên môn của ngành giáo dục",
+      "Hệ thống giáo trình, sách giáo khoa và thiết bị dạy học",
+      "Cơ sở vật chất và cảnh quan môi trường của nhà trường",
+      "Người học - thế hệ trẻ đang lớn lên và trong giai đoạn bắt đầu hình thành, phát triển nhân cách"
+    ],
+    "answer": 3,
+    "explanation": "Đối tượng của hoạt động sư phạm là con người — cụ thể là người học, thế hệ trẻ đang lớn lên và đang trong giai đoạn hình thành, phát triển nhân cách."
+  },
+  {
+    "id": "gdh-c1-033",
+    "level": "nb",
+    "prompt": "Trong các công cụ của hoạt động sư phạm, loại công cụ nào giữ vai trò quan trọng nhất, chủ yếu nhất?",
+    "options": [
+      "Hệ thống máy chiếu và phần mềm trình chiếu hiện đại",
+      "Bảng viết và mô hình trực quan trong phòng thí nghiệm",
+      "Sách giáo khoa và tài liệu tham khảo chuyên ngành",
+      "Nhân cách của người giáo viên"
+    ],
+    "answer": 3,
+    "explanation": "Bên cạnh hệ thống tri thức, kỹ năng, hoạt động giao lưu và phương tiện dạy học, nhân cách của giáo viên là loại công cụ quan trọng nhất, chủ yếu nhất vì thầy dùng nhân cách của mình tác động vào nhân cách người học."
+  },
+  {
+    "id": "gdh-c1-034",
+    "level": "nb",
+    "prompt": "Sản phẩm của hoạt động sư phạm là gì?",
+    "options": [
+      "Nhân cách toàn diện của người học",
+      "Các công trình nghiên cứu lý thuyết của giáo viên",
+      "Số lượng bài giảng điện tử được thiết kế trong năm học",
+      "Tỷ lệ học sinh đạt giải trong các kỳ thi học sinh giỏi"
+    ],
+    "answer": 0,
+    "explanation": "Sản phẩm của hoạt động sư phạm là nhân cách toàn diện của người học — sự biến đổi sâu xa về chất trong phẩm chất, năng lực và thể chất để bước vào cuộc sống."
+  },
+  {
+    "id": "gdh-c1-035",
+    "level": "nb",
+    "prompt": "Hoạt động sư phạm được xếp vào dạng lao động sản xuất nào?",
+    "options": [
+      "Lao động sản xuất \"phi vật chất\", không tạo ra sản phẩm vật chất và lợi nhuận trực tiếp nhưng đem lại hiệu quả kinh tế to lớn",
+      "Lao động sản xuất vật chất trực tiếp tạo ra hàng hóa tiêu dùng",
+      "Lao động hành chính thuần túy không tạo ra giá trị kinh tế - xã hội",
+      "Lao động thủ công đơn giản lặp đi lặp lại theo dây chuyền cố định"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động sư phạm là một dạng lao động sản xuất \"phi vật chất\", không tạo ra sản phẩm vật chất hay lợi nhuận trực tiếp, nhưng nhân cách và năng lực người học lại mang đến hiệu quả kinh tế to lớn lâu dài."
+  },
+  {
+    "id": "gdh-c1-036",
+    "level": "nb",
+    "prompt": "Câu nói: \"Người thầy giáo phải lao động từ năm này sang năm khác để thấy được đối tượng sáng tạo của mình, từng mười năm trôi qua bạn mới hiểu được điều đó...\" là của nhà sư phạm nổi tiếng nào?",
+    "options": [
+      "A.F. Đixtecvec",
+      "J.A. Cômenxki",
+      "K.D. Usinxki",
+      "V.A. Xu-khôm-lin-xki"
+    ],
+    "answer": 3,
+    "explanation": "Nhà sư phạm V.A. Xu-khôm-lin-xki đã nói câu trên để nhấn mạnh tính chất lâu dài, khó đánh giá ngay tức thì và hệ trọng của sản phẩm lao động sư phạm."
+  },
+  {
+    "id": "gdh-c1-037",
+    "level": "nb",
+    "prompt": "Trong hoạt động giáo dục, quan điểm đối với \"phế phẩm\" (sản phẩm hỏng) là như thế nào?",
+    "options": [
+      "Có thể chấp nhận với tỷ lệ nhất định giống như sản xuất công nghiệp",
+      "Chấp nhận ở cấp tiểu học nhưng không chấp nhận ở cấp trung học",
+      "Tùy thuộc vào điều kiện kinh tế của từng địa phương để xem xét",
+      "Không chấp nhận phế phẩm trong mọi trường hợp"
+    ],
+    "answer": 3,
+    "explanation": "Sản phẩm của lao động sư phạm là nhân cách con người; sai lầm và thất bại dẫn đến hậu quả nặng nề cho cả một đời người và xã hội, nên trong giáo dục không thể chấp nhận phế phẩm."
+  },
+  {
+    "id": "gdh-c1-038",
+    "level": "nb",
+    "prompt": "Thời gian hoạt động sư phạm của người giáo viên bao gồm những khoảng thời gian nào?",
+    "options": [
+      "Chỉ tính thời gian đứng lớp theo thời khóa biểu chính khóa",
+      "Thời gian trong quy chế và thời gian ngoài quy chế",
+      "Chỉ tính thời gian chấm bài và họp hội đồng sư phạm",
+      "Chỉ tính thời gian làm việc hành chính tám giờ mỗi ngày tại trường"
+    ],
+    "answer": 1,
+    "explanation": "Do đặc thù nghề nghiệp (soạn bài, nghiên cứu, tìm hiểu học sinh, tự bồi dưỡng, phối hợp gia đình...), thời gian hoạt động sư phạm của giáo viên gồm cả thời gian trong quy chế và thời gian ngoài quy chế."
+  },
+  {
+    "id": "gdh-c1-039",
+    "level": "nb",
+    "prompt": "Mối quan hệ tương tác giữa giáo viên, người học với môi trường sư phạm mang tính chất nào sau đây?",
+    "options": [
+      "Tương tác biện chứng giữa yếu tố bên trong cơ thể, tâm hồn người học với các yếu tố bên ngoài",
+      "Tương tác ngẫu nhiên, không cần có định hướng sư phạm",
+      "Tương tác một chiều từ môi trường áp đặt lên người học",
+      "Tương tác tách biệt hoàn toàn với đời sống xã hội thực tế"
+    ],
+    "answer": 0,
+    "explanation": "Sự tương tác giữa giáo viên - người học với môi trường là sự tương tác biện chứng của những yếu tố bên trong cơ thể, tâm hồn người học với những yếu tố bên ngoài đang diễn ra xung quanh."
+  },
+  {
+    "id": "gdh-c1-040",
+    "level": "nb",
+    "prompt": "Xét về bản chất chung, hoạt động sư phạm của giáo viên là dạng hoạt động có sự kết hợp giữa hai tính chất nào?",
+    "options": [
+      "Vừa mang tính hành chính, vừa mang tính cưỡng chế",
+      "Vừa mang tính khoa học, vừa mang tính nghệ thuật cao",
+      "Vừa mang tính tự phát, vừa mang tính ngẫu hứng",
+      "Vừa mang tính kinh doanh, vừa mang tính từ thiện"
+    ],
+    "answer": 1,
+    "explanation": "Do tính đặc thù về mục đích, đối tượng, công cụ, sản phẩm và môi trường, hoạt động sư phạm là dạng hoạt động đặc biệt, vừa mang tính khoa học, vừa mang tính nghệ thuật cao."
+  },
+  {
+    "id": "gdh-c1-041",
+    "level": "th",
+    "prompt": "Vì sao xu hướng đổi mới giáo dục hiện đại \"lấy người học làm trung tâm\" không làm giảm nhẹ vai trò chủ đạo của người giáo viên?",
+    "options": [
+      "Vì giáo viên vẫn giữ độc quyền thuyết giảng và kiểm soát toàn bộ suy nghĩ của học sinh",
+      "Vì giáo viên phải có trình độ chuyên môn, nghiệp vụ cao hơn để định hướng, tổ chức, kích thích, tham vấn và điều chỉnh hoạt động học tập của người học",
+      "Vì người học ở bậc phổ thông chưa có khả năng tự học nên phải phụ thuộc hoàn toàn vào thầy",
+      "Vì mọi phương tiện công nghệ trong lớp học chỉ có giáo viên mới được phép sử dụng"
+    ],
+    "answer": 1,
+    "explanation": "\"Lấy người học làm trung tâm\" không phủ nhận vai trò chủ đạo của giáo viên mà đòi hỏi giáo viên nâng cao trình độ để chuyển từ truyền thụ một chiều sang định hướng, tổ chức, hướng dẫn, tham vấn và đánh giá."
+  },
+  {
+    "id": "gdh-c1-042",
+    "level": "th",
+    "prompt": "Vì sao trong thời đại bùng nổ khoa học công nghệ và trí tuệ nhân tạo, công nghệ vẫn không thể thay thế hoàn toàn vai trò của người giáo viên?",
+    "options": [
+      "Vì chi phí đầu tư thiết bị công nghệ luôn cao hơn chi phí đào tạo giáo viên",
+      "Vì các thiết bị công nghệ không thể lưu trữ được tri thức khoa học cơ bản",
+      "Vì giáo viên không chỉ truyền đạt tri thức mà còn bồi dưỡng thế giới quan, lý tưởng, đạo đức và giáo dục nhân cách học sinh bằng chính nhân cách mẫu mực của mình",
+      "Vì học sinh phổ thông thường xuyên từ chối sử dụng các phương tiện học tập kỹ thuật số"
+    ],
+    "answer": 2,
+    "explanation": "Công nghệ chỉ hỗ trợ cung cấp thông tin, còn giáo viên trực tiếp bồi dưỡng thế giới quan, niềm tin, phẩm chất đạo đức và dùng chính nhân cách mẫu mực, sự thấu cảm của mình để giáo dục nhân cách người học."
+  },
+  {
+    "id": "gdh-c1-043",
+    "level": "th",
+    "prompt": "Nhận định giáo viên là \"kỹ sư thiết kế tâm hồn\" người học phản ánh khía cạnh nào trong vai trò của giáo viên đối với xã hội?",
+    "options": [
+      "Giáo viên là người trực tiếp xây dựng cơ sở hạ tầng vật chất cho trường học",
+      "Giáo viên chỉ chịu trách nhiệm về kết quả học tập các môn khoa học tự nhiên",
+      "Tác động giáo dục của giáo viên vừa đặt nền móng, vừa định hướng, dẫn dắt quá trình hình thành và phát triển nhân cách tương lai của thế hệ trẻ",
+      "Giáo viên có quyền quyết định nghề nghiệp tương lai thay cho gia đình và học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Giai đoạn ở nhà trường là thời kỳ nhân cách phát triển mạnh mẽ nhất; những tác động khoa học, có mục đích của giáo viên vừa đặt nền móng, vừa định hướng dẫn dắt sự phát triển tâm hồn, nhân cách người học."
+  },
+  {
+    "id": "gdh-c1-044",
+    "level": "th",
+    "prompt": "Báo cáo của Ủy ban quốc tế về giáo dục thế kỷ XXI nhấn mạnh vai trò quyết định của giáo viên trong việc rèn luyện cho thế hệ trẻ những phẩm chất cốt lõi nào để xây dựng tương lai nhân loại?",
+    "options": [
+      "Khả năng cạnh tranh cá nhân tuyệt đối và tách biệt khỏi cộng đồng",
+      "Kỹ năng ghi nhớ máy móc các văn bản pháp quy quốc tế",
+      "Trí tuệ nghiêm túc, tình cảm sâu sắc, sự thông cảm lẫn nhau cùng tính độc lập ngày càng cao để sống hòa bình, bao dung",
+      "Thái độ phục tùng thụ động trước mọi biến đổi của toàn cầu hóa"
+    ],
+    "answer": 2,
+    "explanation": "Ủy ban quốc tế về giáo dục thế kỷ XXI khẳng định giáo viên phải rèn luyện cho thế hệ trẻ trí tuệ nghiêm túc, tình cảm sâu sắc, thông cảm lẫn nhau và tính độc lập cao nhằm hướng tới hòa bình, đoàn kết, bao dung."
+  },
+  {
+    "id": "gdh-c1-045",
+    "level": "th",
+    "prompt": "Vì sao trong ba lực lượng giáo dục (gia đình, nhà trường, xã hội), đội ngũ giáo viên được xem là có trách nhiệm to lớn nhất đối với việc hình thành nhân cách thế hệ trẻ?",
+    "options": [
+      "Vì giáo viên là những người chuyên trách công việc giáo dục, tác động có mục đích, kế hoạch, chương trình và phương pháp khoa học",
+      "Vì gia đình và xã hội không có bất kỳ ảnh hưởng nào đến sự phát triển của trẻ em",
+      "Vì giáo viên là người ở bên cạnh học sinh nhiều giờ hơn cha mẹ trong suốt cuộc đời",
+      "Vì pháp luật chỉ quy định trách nhiệm giáo dục cho nhà trường mà không quy định cho gia đình"
+    ],
+    "answer": 0,
+    "explanation": "Việc giáo dục thế hệ trẻ là trách nhiệm chung, nhưng đội ngũ giáo viên là lực lượng chuyên trách, thực hiện tác động có mục đích, kế hoạch, nội dung và phương pháp khoa học phù hợp từng lứa tuổi."
+  },
+  {
+    "id": "gdh-c1-046",
+    "level": "th",
+    "prompt": "Ý nghĩa sâu xa trong nhận định của A.F. Đixtecvec: \"Người giáo viên giỏi biết dạy cho trò đi tìm chân lí\" là gì?",
+    "options": [
+      "Giáo viên giỏi rèn luyện cho học sinh phương pháp tự học, tư duy độc lập và năng lực tự khám phá tri thức thay vì tiếp thu thụ động",
+      "Giáo viên giỏi chỉ giao bài tập về nhà để học sinh tự giải quyết hoàn toàn",
+      "Giáo viên giỏi chỉ dạy các môn triết học và khoa học xã hội",
+      "Giáo viên giỏi không cần chuẩn bị bài giảng trước khi lên lớp"
+    ],
+    "answer": 0,
+    "explanation": "Dạy cho trò đi tìm chân lý có nghĩa là giáo viên giữ vai trò tổ chức, hướng dẫn, khơi gợi để học sinh làm chủ phương pháp nhận thức, tự lực khám phá và kiến tạo tri thức."
+  },
+  {
+    "id": "gdh-c1-047",
+    "level": "th",
+    "prompt": "Vì sao giáo dục nhà trường được coi là phương thức đặc biệt để bảo tồn và phát triển nền văn hóa dân tộc và nhân loại?",
+    "options": [
+      "Vì nhà trường là nơi duy nhất trưng bày các hiện vật lịch sử của quốc gia",
+      "Vì giáo dục nhà trường loại bỏ hoàn toàn ảnh hưởng của văn hóa gia đình",
+      "Vì văn hóa chỉ tồn tại dưới dạng văn bản viết trong thư viện trường học",
+      "Vì thông qua vai trò của giáo viên, thế hệ trẻ được tổ chức lĩnh hội tinh hoa văn hóa một cách có hệ thống và phát triển khả năng sáng tạo trên nền tảng đó"
+    ],
+    "answer": 3,
+    "explanation": "Nền văn hóa chỉ được bảo tồn và phát triển thông qua sự lĩnh hội và sáng tạo của thế hệ trẻ; phương thức giáo dục nhà trường qua vai trò người thầy giúp biến nền văn hóa thành cơ sở xây dựng nhân cách cho các em."
+  },
+  {
+    "id": "gdh-c1-048",
+    "level": "th",
+    "prompt": "Chức năng giáo dục của người giáo viên trong nhà trường hiện đại khác với cách hiểu truyền thống chỉ \"truyền thụ tri thức\" ở điểm nào?",
+    "options": [
+      "Giáo viên hiện đại chỉ làm nhiệm vụ chấm điểm trên phần mềm tự động",
+      "Giáo viên vừa truyền đạt tri thức, vừa định hướng, kích thích, tham vấn, hỗ trợ và giáo dục nhân cách toàn diện cho người học",
+      "Giáo viên hiện đại chỉ tập trung tổ chức vui chơi, không cần truyền thụ tri thức khoa học",
+      "Giáo viên hiện đại không cần quan tâm đến đạo đức và lý tưởng của học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Trong nhà trường hiện đại, giáo viên đồng thời thực hiện hai chức năng dạy học và giáo dục: vừa phát triển trí tuệ, vừa định hướng, tham vấn, kích thích, bồi dưỡng thế giới quan, đạo đức và năng lực sáng tạo."
+  },
+  {
+    "id": "gdh-c1-049",
+    "level": "th",
+    "prompt": "Hàm ý của câu nói \"Không một hệ thống giáo dục nào có thể vươn cao quá tầm những giáo viên làm việc cho nó\" (Raja Roy Singh) đối với công cuộc đổi mới giáo dục là gì?",
+    "options": [
+      "Cải cách giáo dục nên tiến hành độc lập, không cần sự tham gia của giáo viên phổ thông",
+      "Chỉ cần thay đổi sách giáo khoa mới thì chất lượng giáo dục tự động tăng lên",
+      "Đầu tư vào cơ sở vật chất phòng học là yếu tố duy nhất quyết định thành công cải cách",
+      "Chất lượng, tầm nhìn và ý chí đổi mới của đội ngũ giáo viên là nhân tố quyết định trần giới hạn thành công của mọi hệ thống và cải cách giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Raja Roy Singh chỉ ra rằng mọi chương trình hay cải cách giáo dục đều do giáo viên trực tiếp hiện thực hóa trên lớp học; do đó chất lượng hệ thống giáo dục phụ thuộc quyết định vào trình độ và phẩm chất đội ngũ giáo viên."
+  },
+  {
+    "id": "gdh-c1-050",
+    "level": "th",
+    "prompt": "Khi Chủ tịch Hồ Chí Minh khẳng định \"Vấn đề then chốt, quyết định chất lượng giáo dục là phải xây dựng được đội ngũ đông đảo những người làm công tác giáo dục yêu nghề, yêu trường, hết lòng thương yêu học sinh\", Người muốn nhấn mạnh điều gì?",
+    "options": [
+      "Số lượng giáo viên là yếu tố duy nhất quan trọng, không cần chú trọng phẩm chất",
+      "Công tác giáo dục chỉ thành công khi giáo viên sống tách biệt khỏi cộng đồng",
+      "Sự kết hợp giữa quy mô đội ngũ với tâm huyết nghề nghiệp và tình thương yêu học sinh là nền tảng bảo đảm chất lượng giáo dục",
+      "Giáo viên chỉ cần yêu trường lớp, không cần trau dồi chuyên môn nghiệp vụ"
+    ],
+    "answer": 2,
+    "explanation": "Chủ tịch Hồ Chí Minh nhấn mạnh chất lượng giáo dục không chỉ cần đủ về số lượng đội ngũ mà cốt lõi phải là những nhà giáo có đạo đức nghề nghiệp, yêu nghề, yêu trường và hết lòng thương yêu, chăm sóc học sinh."
+  },
+  {
+    "id": "gdh-c1-051",
+    "level": "th",
+    "prompt": "Tại sao nói sự phát triển tương lai của thế hệ trẻ phụ thuộc nhiều vào kết quả giáo dục của giáo viên trong nhà trường?",
+    "options": [
+      "Vì học sinh dành toàn bộ hai mươi bốn giờ mỗi ngày ở trong trường học",
+      "Vì kết quả học tập ở bậc phổ thông quyết định hoàn toàn thu nhập suốt đời của mỗi người",
+      "Vì tác động giáo dục ở nhà trường có kế hoạch khoa học, diễn ra vào giai đoạn nhân cách phát triển mạnh mẽ nhất, đặt nền móng cho sự trưởng thành sau này",
+      "Vì giáo viên có quyền định đoạt mọi lựa chọn cuộc sống của học sinh khi trưởng thành"
+    ],
+    "answer": 2,
+    "explanation": "Tác động của giáo viên có mục đích, nội dung, phương pháp khoa học phù hợp lứa tuổi và diễn ra đúng giai đoạn phát triển mạnh mẽ nhất của nhân cách, tạo nền tảng cho sự phát triển lâu dài của người học."
+  },
+  {
+    "id": "gdh-c1-052",
+    "level": "th",
+    "prompt": "Trong Điều lệ trường tiểu học (2020), quy định giáo viên \"tự chủ thực hiện nhiệm vụ chuyên môn\" đi đôi với \"tự chịu trách nhiệm\" thể hiện nguyên tắc quản lý sư phạm nào?",
+    "options": [
+      "Miễn trừ việc kiểm tra, đánh giá chuyên môn của hiệu trưởng đối với giáo viên",
+      "Chuyển toàn bộ trách nhiệm học tập của học sinh sang phụ huynh",
+      "Trao quyền linh hoạt cho giáo viên gắn liền với trách nhiệm giải trình về chất lượng và hiệu quả giáo dục từng học sinh",
+      "Cho phép giáo viên tự ý bỏ qua chương trình giáo dục phổ thông của Bộ"
+    ],
+    "answer": 2,
+    "explanation": "Quyền tự chủ chuyên môn (lựa chọn phương pháp, điều chỉnh nội dung phù hợp đối tượng HS) luôn đi kèm trách nhiệm bảo đảm quy định chương trình và chịu trách nhiệm về chất lượng giáo dục học sinh lớp mình phụ trách."
+  },
+  {
+    "id": "gdh-c1-053",
+    "level": "th",
+    "prompt": "So sánh quy định giữa Luật Giáo dục (2019) và Điều lệ trường trung học (2020) về việc giáo viên hợp đồng thỉnh giảng, nghiên cứu khoa học tại cơ sở khác, điểm cụ thể hóa thêm ở Điều lệ trường trung học là gì?",
+    "options": [
+      "Điều lệ trường trung học chỉ cho phép thỉnh giảng vào các ngày nghỉ hè",
+      "Điều lệ trường trung học cấm hoàn toàn giáo viên tham gia thỉnh giảng",
+      "Điều lệ trường trung học yêu cầu giáo viên phải có bằng tiến sĩ mới được nghiên cứu khoa học",
+      "Điều lệ trường trung học yêu cầu phải được sự đồng ý của hiệu trưởng bằng văn bản ngoài điều kiện hoàn thành nhiệm vụ nơi công tác"
+    ],
+    "answer": 3,
+    "explanation": "Luật Giáo dục 2019 nêu điều kiện chung là bảo đảm thực hiện đầy đủ nhiệm vụ nơi công tác; Điều lệ trường trung học (2020) cụ thể hóa thêm điều kiện phải được sự đồng ý của hiệu trưởng bằng văn bản."
+  },
+  {
+    "id": "gdh-c1-054",
+    "level": "th",
+    "prompt": "Quy định giáo viên phải \"tôn trọng nhân cách, đối xử công bằng với người học\" trong Luật Giáo dục (2019) có ý nghĩa sư phạm trực tiếp nào?",
+    "options": [
+      "Bảo đảm môi trường giáo dục dân chủ, nhân văn, tôn trọng sự khác biệt và bảo vệ phẩm giá của từng học sinh",
+      "Buộc giáo viên phải cho điểm bằng nhau đối với mọi học sinh trong lớp",
+      "Giúp giảm bớt khối lượng bài tập cần chấm cho giáo viên",
+      "Hạn chế quyền nhận xét, góp ý của giáo viên khi học sinh mắc khuyết điểm"
+    ],
+    "answer": 0,
+    "explanation": "Đối xử công bằng và tôn trọng nhân cách là nền tảng đạo đức nhà giáo, tạo môi trường an toàn, dân chủ, giúp mọi học sinh được phát triển bình đẳng mà không bị phân biệt đối xử hay xúc phạm."
+  },
+  {
+    "id": "gdh-c1-055",
+    "level": "th",
+    "prompt": "Sự khác biệt về đối tượng tổ chức phối hợp giáo dục giữa nhiệm vụ giáo viên tiểu học và giáo viên trung học trong các Điều lệ năm 2020 phản ánh điều gì?",
+    "options": [
+      "Sự khác nhau về đặc điểm lứa tuổi học sinh và các tổ chức đoàn thể tương ứng ở từng cấp học",
+      "Giáo viên trung học không cần phối hợp với cộng đồng địa phương",
+      "Giáo viên tiểu học không cần phối hợp với gia đình học sinh",
+      "Sự thay đổi về cơ quan chủ quản quản lý các cấp học"
+    ],
+    "answer": 0,
+    "explanation": "Ở tiểu học, học sinh sinh hoạt trong Đội TNTP Hồ Chí Minh; còn ở trung học (THCS, THPT), học sinh lớn hơn nên mở rộng thêm Đoàn TNCS Hồ Chí Minh và Hội Liên hiệp Thanh niên Việt Nam."
+  },
+  {
+    "id": "gdh-c1-056",
+    "level": "th",
+    "prompt": "Trong nhiệm vụ của giáo viên theo Luật Giáo dục (2019), vì sao \"không ngừng học tập, rèn luyện, đổi mới phương pháp giảng dạy\" vừa là nghĩa vụ pháp lý vừa là yêu cầu tất yếu của nghề nghiệp?",
+    "options": [
+      "Vì đây là điều kiện duy nhất để giáo viên được nghỉ hè theo quy định",
+      "Vì tri thức khoa học và yêu cầu xã hội luôn biến đổi, nếu không cập nhật giáo viên sẽ lạc hậu và không giữ được vai trò chủ đạo",
+      "Vì chương trình giáo dục không quy định nội dung nên giáo viên phải tự viết lại toàn bộ",
+      "Vì giáo viên chỉ cần học lại kiến thức cũ đã học ở trường sư phạm"
+    ],
+    "answer": 1,
+    "explanation": "Sự phát triển nhanh của khoa học, công nghệ và đòi hỏi đổi mới giáo dục khiến giáo viên phải liên tục học tập, bồi dưỡng để nâng cao trình độ, đổi mới phương pháp và nêu gương tự học cho học sinh."
+  },
+  {
+    "id": "gdh-c1-057",
+    "level": "th",
+    "prompt": "Nội dung nào sau đây thể hiện đúng mối quan hệ giữa \"nhiệm vụ\" và \"quyền hạn\" của giáo viên theo các văn bản pháp quy hiện hành?",
+    "options": [
+      "Nhiệm vụ và quyền hạn thống nhất với nhau: quyền hạn tạo điều kiện pháp lý và vật chất để giáo viên hoàn thành tốt nhiệm vụ được giao",
+      "Quyền hạn nhiều hơn nhiệm vụ và giáo viên có thể hưởng quyền mà không cần thực hiện nhiệm vụ",
+      "Nhiệm vụ chỉ áp dụng cho giáo viên mới vào nghề, còn quyền hạn chỉ dành cho giáo viên lâu năm",
+      "Quyền hạn của giáo viên chỉ tồn tại trong phạm vi lớp học, không liên quan đến đời sống nghề nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "Các quyền về tự chủ chuyên môn, lương, phụ cấp, bồi dưỡng, bảo vệ danh dự và nghỉ ngơi là điều kiện bảo đảm để nhà giáo yên tâm, đủ năng lực thực hiện tốt các nhiệm vụ giảng dạy và giáo dục."
+  },
+  {
+    "id": "gdh-c1-058",
+    "level": "th",
+    "prompt": "Theo Điều lệ trường tiểu học (2020), việc quy định giáo viên tham gia xây dựng kế hoạch giáo dục của tổ chuyên môn và nhà trường có ý nghĩa gì?",
+    "options": [
+      "Cho phép mỗi lớp học sử dụng một chương trình giáo dục hoàn toàn khác nhau",
+      "Giúp tăng thêm thủ tục hành chính không cần thiết cho giáo viên",
+      "Phát huy trí tuệ tập thể, bảo đảm tính thống nhất, sát thực tiễn đối tượng học sinh và điều kiện cụ thể của nhà trường",
+      "Thay thế hoàn toàn vai trò quản lý của hiệu trưởng và phó hiệu trưởng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên là người trực tiếp giảng dạy và hiểu rõ học sinh; việc tham gia xây dựng kế hoạch giáo dục tổ chuyên môn và nhà trường giúp kế hoạch sát thực tế, khả thi và phát huy dân chủ chuyên môn."
+  },
+  {
+    "id": "gdh-c1-059",
+    "level": "th",
+    "prompt": "Theo Điều lệ trường trung học (2020), quy định giáo viên chịu sự kiểm tra, đánh giá của hiệu trưởng và các cấp quản lý giáo dục nhằm mục đích chính nào?",
+    "options": [
+      "Tước bỏ quyền tự chủ chuyên môn của giáo viên trong giờ lên lớp",
+      "Chỉ để xếp loại thi đua cuối năm học mà không có giá trị chuyên môn",
+      "Bảo đảm kỷ cương, chuẩn mực nghề nghiệp, kịp thời điều chỉnh và nâng cao chất lượng, hiệu quả hoạt động giáo dục",
+      "Gây áp lực tâm lý để giáo viên không dám đổi mới phương pháp dạy học"
+    ],
+    "answer": 2,
+    "explanation": "Tự chủ chuyên môn phải gắn với kiểm tra, đánh giá của hiệu trưởng và cơ quan quản lý nhằm bảo đảm việc thực hiện đúng chương trình, quy định pháp luật và không ngừng cải thiện chất lượng giáo dục."
+  },
+  {
+    "id": "gdh-c1-060",
+    "level": "th",
+    "prompt": "Vì sao Điều lệ trường tiểu học (2020) đặc biệt nhấn mạnh nhiệm vụ \"sáng tạo, linh hoạt trong việc tự làm đồ dùng dạy học\" và \"ứng dụng công nghệ thông tin\"?",
+    "options": [
+      "Vì đồ dùng dạy học tự làm có thể thay thế hoàn toàn vai trò hướng dẫn của giáo viên",
+      "Vì học sinh tiểu học chủ yếu tư duy trực quan, cần phương tiện sinh động để tiếp thu hiệu quả và tăng hứng thú học tập",
+      "Vì giáo viên tiểu học không cần sử dụng sách giáo khoa khi giảng dạy",
+      "Vì trường tiểu học không được phép mua sắm thiết bị dạy học theo quy định"
+    ],
+    "answer": 1,
+    "explanation": "Đặc điểm tâm lý lứa tuổi tiểu học gắn với tư duy trực quan cụ thể; việc ứng dụng CNTT và linh hoạt tự làm đồ dùng dạy học giúp bài học sinh động, phù hợp điều kiện thực tế nhà trường."
+  },
+  {
+    "id": "gdh-c1-061",
+    "level": "th",
+    "prompt": "Ý nghĩa của quy định \"xây dựng mối quan hệ thân thiện, dân chủ giữa giáo viên với học sinh, với cha mẹ học sinh và cộng đồng\" trong Điều lệ trường tiểu học (2020) là gì?",
+    "options": [
+      "Giúp giáo viên giảm nhẹ trách nhiệm giảng dạy trên lớp",
+      "Biến quan hệ thầy trò thành quan hệ giao tiếp ngang hàng không còn chuẩn mực sư phạm",
+      "Cho phép cha mẹ học sinh can thiệp vào việc chấm điểm thi của nhà trường",
+      "Tạo sự đồng thuận, phối hợp chặt chẽ giữa các lực lượng giáo dục và giúp học sinh tự tin, chủ động, sáng tạo trong học tập, rèn luyện"
+    ],
+    "answer": 3,
+    "explanation": "Mối quan hệ thân thiện, dân chủ tạo tâm lý an toàn, khuyến khích học sinh chủ động, tự tin, đồng thời huy động được sự đồng hành hiệu quả của gia đình và cộng đồng."
+  },
+  {
+    "id": "gdh-c1-062",
+    "level": "th",
+    "prompt": "Trong hệ thống nhiệm vụ của giáo viên, việc \"gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường\" có tác động như thế nào đến học sinh?",
+    "options": [
+      "Chỉ có ý nghĩa về mặt hành chính đối với hồ sơ viên chức của giáo viên",
+      "Chỉ cần thiết đối với giáo viên dạy môn Giáo dục công dân",
+      "Không liên quan đến quá trình hình thành nhân cách của người học",
+      "Tạo sức thuyết phục bằng hành động thực tế, góp phần giáo dục ý thức công dân và thượng tôn pháp luật cho học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Tính gương mẫu của giáo viên trong chấp hành pháp luật và nghĩa vụ công dân là bài học trực quan sống động, giúp học sinh noi theo và hình thành ý thức kỷ luật, trách nhiệm công dân."
+  },
+  {
+    "id": "gdh-c1-063",
+    "level": "th",
+    "prompt": "Vì sao mục đích của hoạt động sư phạm luôn vận động và biến đổi theo các giai đoạn phát triển của xã hội?",
+    "options": [
+      "Vì học sinh ở mỗi năm học đều có chương trình học hoàn toàn tách rời với xã hội",
+      "Vì giáo viên thường xuyên thay đổi sở thích cá nhân trong quá trình giảng dạy",
+      "Vì mục đích giáo dục không có tính ổn định và không cần định hướng dài hạn",
+      "Vì hoạt động sư phạm nhằm chuẩn bị năng lực, phẩm chất cho người học đáp ứng yêu cầu thực tiễn và trình độ phát triển kinh tế - xã hội của từng thời kỳ"
+    ],
+    "answer": 3,
+    "explanation": "Xã hội phát triển đặt ra những yêu cầu mới về nguồn nhân lực và nhân cách công dân; do đó mục đích hoạt động sư phạm phải vận động, điều chỉnh kịp thời để phù hợp với tiến bộ xã hội."
+  },
+  {
+    "id": "gdh-c1-064",
+    "level": "th",
+    "prompt": "Vì sao hoạt động sư phạm phải thực hiện nhiệm vụ \"điều chỉnh và thống nhất mọi tác động\" đến người học theo một mục đích, phương hướng đúng đắn?",
+    "options": [
+      "Vì giáo viên cần ngăn cấm học sinh tiếp xúc với mọi thông tin bên ngoài nhà trường",
+      "Vì người học là đối tượng thụ động, hoàn toàn không có khả năng nhận thức",
+      "Vì ngoài giáo viên, người học còn chịu tác động đa chiều, nhiều mức độ từ gia đình, bạn bè, truyền thông và xã hội",
+      "Vì mọi tác động bên ngoài nhà trường đều mang tính chất tiêu cực đối với học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Người học chịu ảnh hưởng đồng thời của nhiều nhân tố khác nhau (gia đình, môi trường xã hội, mạng thông tin...) với chiều hướng phức tạp; hoạt động sư phạm cần sàng lọc, điều chỉnh và thống nhất các tác động đó."
+  },
+  {
+    "id": "gdh-c1-065",
+    "level": "th",
+    "prompt": "Điều kiện tiên quyết để mọi tác động sư phạm của giáo viên đạt hiệu quả thực sự đối với người học là gì?",
+    "options": [
+      "Giáo viên áp đặt kỷ luật khắt khe để học sinh tuân thủ tuyệt đối không thắc mắc",
+      "Sử dụng phương pháp giảng dạy giống hệt nhau cho mọi đối tượng học sinh",
+      "Tăng tối đa số lượng bài tập về nhà để học sinh không có thời gian giải trí",
+      "Phát huy được tính tích cực, chủ động, sáng tạo của người học, tạo sự thống nhất giữa giáo dục và tự giáo dục, tự hoàn thiện"
+    ],
+    "answer": 3,
+    "explanation": "Người học là một chủ thể năng động, sáng tạo, thực thể xã hội có ý thức; vì vậy giáo dục chỉ phát huy tác dụng khi khơi dậy được nội lực tự giác, thống nhất giữa giáo dục của thầy và tự giáo dục của trò."
+  },
+  {
+    "id": "gdh-c1-066",
+    "level": "th",
+    "prompt": "Vì sao trong hoạt động sư phạm, giáo viên bắt buộc phải nắm vững các quy luật hình thành và phát triển nhân cách cũng như quy luật tâm lý, nhận thức?",
+    "options": [
+      "Vì đây là yêu cầu hình thức để hoàn thiện hồ sơ thi đua cuối năm",
+      "Để có thể soạn thảo các văn bản luật về giáo dục",
+      "Vì tác động sư phạm chỉ mang lại hiệu quả khi phù hợp với các quy luật khách quan về tâm lý, nhận thức và lứa tuổi của người học",
+      "Để thay thế hoàn toàn vai trò của bác sĩ tâm lý trong trường học"
+    ],
+    "answer": 2,
+    "explanation": "Sự phát triển của người học tuân theo các quy luật tâm lý, nhận thức và hình thành nhân cách; mọi tác động sư phạm trái quy luật sẽ kém hiệu quả hoặc phản tác dụng."
+  },
+  {
+    "id": "gdh-c1-067",
+    "level": "th",
+    "prompt": "Tại sao nhân cách của người giáo viên được khẳng định là công cụ quan trọng nhất, chủ yếu nhất của hoạt động sư phạm?",
+    "options": [
+      "Vì trong dạy học và giáo dục, giáo viên dùng chính phẩm chất, đạo đức, tình cảm, phong cách và tri thức của mình để trực tiếp cảm hóa, tác động vào nhân cách người học",
+      "Vì các phương tiện dạy học hiện đại không có tác dụng hỗ trợ học sinh tiếp thu bài",
+      "Vì nhân cách giáo viên có giá trị kinh tế thấp hơn các thiết bị công nghệ",
+      "Vì nhân cách giáo viên là công cụ duy nhất có thể đo lường bằng điểm số"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động sư phạm tác động đến tư tưởng, tình cảm, thái độ con người; mọi phương tiện kỹ thuật chỉ là hỗ trợ, còn chính nhân cách sống động của người thầy mới trực tiếp cảm hóa và định hình nhân cách trò."
+  },
+  {
+    "id": "gdh-c1-068",
+    "level": "th",
+    "prompt": "Vì sao việc đánh giá chất lượng và hiệu quả sản phẩm của hoạt động sư phạm lại rất khó khăn và mang tính lâu dài?",
+    "options": [
+      "Vì sản phẩm là sự chuyển biến sâu xa về chất trong nhân cách con người, không thể cân đo ngay tức thì mà cần thời gian kiểm nghiệm qua cuộc sống và lao động",
+      "Vì giáo viên không được phép đánh giá học sinh trong quá trình học tập",
+      "Vì học sinh thường thay đổi nơi cư trú sau khi tốt nghiệp",
+      "Vì nhà trường không có hệ thống sổ sách theo dõi kết quả học tập"
+    ],
+    "answer": 0,
+    "explanation": "Nhân cách toàn diện của người học là sản phẩm tinh thần phức tạp; sự biến đổi về phẩm chất, năng lực thường bộc lộ bền vững qua nhiều năm tháng học tập và trải nghiệm thực tiễn xã hội."
+  },
+  {
+    "id": "gdh-c1-069",
+    "level": "th",
+    "prompt": "Mặc dù hoạt động sư phạm là lao động sản xuất \"phi vật chất\", vì sao thực tiễn lại chứng minh hoạt động này đem lại hiệu quả kinh tế to lớn?",
+    "options": [
+      "Vì hoạt động sư phạm không tốn chi phí đầu tư ngân sách của Nhà nước",
+      "Vì giáo viên đồng thời là người điều hành các doanh nghiệp sản xuất",
+      "Vì giáo dục đào tạo ra sức lao động có tri thức, kỹ năng và phẩm chất cao, nâng cao năng suất lao động và thúc đẩy tăng trưởng kinh tế xã hội",
+      "Vì các trường học trực tiếp sản xuất hàng hóa công nghiệp bán ra thị trường"
+    ],
+    "answer": 2,
+    "explanation": "Thông qua việc hình thành năng lực, tri thức và phẩm chất cho người lao động tương lai, hoạt động sư phạm tái sản xuất sức lao động chất lượng cao — nguồn động lực quyết định năng suất và phát triển kinh tế."
+  },
+  {
+    "id": "gdh-c1-070",
+    "level": "th",
+    "prompt": "Biểu hiện nào sau đây phản ánh rõ \"tính khoa học\" trong hoạt động sư phạm của người giáo viên?",
+    "options": [
+      "Vận dụng kiến thức chuyên môn đã được kiểm chứng, nguyên lý giáo dục hiện đại và kỹ thuật giảng dạy phù hợp với đặc điểm tâm sinh lý học sinh",
+      "Ứng biến hoàn toàn theo cảm tính cá nhân mà không cần chuẩn bị kế hoạch bài dạy",
+      "Sử dụng giọng nói truyền cảm và cử chỉ biểu cảm để thu hút sự chú ý của lớp",
+      "Tạo không khí lớp học vui vẻ bằng các câu chuyện hài hước không liên quan bài học"
+    ],
+    "answer": 0,
+    "explanation": "Tính khoa học của hoạt động sư phạm thể hiện ở việc nắm vững tri thức chuyên môn, quy luật tâm lý - giáo dục, vận dụng nguyên lý và phương pháp dạy học có cơ sở khoa học, phù hợp đối tượng."
+  },
+  {
+    "id": "gdh-c1-071",
+    "level": "th",
+    "prompt": "Biểu hiện nào sau đây phản ánh rõ \"tính nghệ thuật\" trong hoạt động sư phạm của người giáo viên?",
+    "options": [
+      "Thuộc lòng nguyên văn các điều khoản trong Điều lệ trường phổ thông",
+      "Linh hoạt, sáng tạo trong thiết kế bài giảng, khéo léo sử dụng ngôn ngữ, cử chỉ và ứng xử tinh tế để khơi gợi hứng thú học tập",
+      "Áp dụng rập khuôn, máy móc một giáo án cố định cho tất cả các lớp học",
+      "Chỉ sử dụng phương pháp đọc - chép để bảo đảm tiến độ thời gian tiết học"
+    ],
+    "answer": 1,
+    "explanation": "Tính nghệ thuật thể hiện ở sự không máy móc: giáo viên linh hoạt, sáng tạo trong tổ chức hoạt động, khéo léo truyền cảm hứng qua ngôn ngữ, điệu bộ và xử lý tinh tế các tình huống sư phạm."
+  },
+  {
+    "id": "gdh-c1-072",
+    "level": "th",
+    "prompt": "Đặc điểm \"môi trường sư phạm là môi trường thực nhưng có sự định hướng tới tương lai\" được hiểu như thế nào?",
+    "options": [
+      "Môi trường sư phạm chỉ bao gồm không gian vật lý bên trong phòng học truyền thống",
+      "Môi trường sư phạm tách biệt hoàn toàn với những vấn đề thực tế của xã hội hiện tại",
+      "Môi trường sư phạm gắn với điều kiện thực tế hiện tại nhưng được chọn lọc, tổ chức để phản ánh và chuẩn bị cho người học đáp ứng những yêu cầu của cuộc sống tương lai",
+      "Môi trường sư phạm chỉ tồn tại trong trí tưởng tượng và các mô hình giả lập"
+    ],
+    "answer": 2,
+    "explanation": "Môi trường sư phạm không xa rời thực tế cuộc sống, được xây dựng từ điều kiện hiện tại nhưng mang tầm nhìn định hướng tương lai nhằm chuẩn bị hành trang cho thế hệ trẻ bước vào đời."
+  },
+  {
+    "id": "gdh-c1-073",
+    "level": "th",
+    "prompt": "Vì sao không gian hoạt động sư phạm của người giáo viên không chỉ giới hạn trong bốn bức tường lớp học?",
+    "options": [
+      "Vì gia đình giao khoán toàn bộ việc chăm sóc trẻ em ngoài giờ học cho giáo viên",
+      "Vì mọi hoạt động học tập chính khóa đều phải tổ chức ngoài trời",
+      "Vì giáo viên không được phép tổ chức dạy học ở trong phòng học",
+      "Vì môi trường sư phạm còn mở rộng ra không gian toàn trường, gia đình và cộng đồng nơi diễn ra các hoạt động giáo dục, giao tiếp và phối hợp lực lượng"
+    ],
+    "answer": 3,
+    "explanation": "Môi trường sư phạm hiện diện cả ở nhà trường, gia đình và cộng đồng; hoạt động của giáo viên bao gồm cả trong lớp và ngoài lớp, trong trường và ngoài trường (tham quan, trải nghiệm, phối hợp phụ huynh...)."
+  },
+  {
+    "id": "gdh-c1-074",
+    "level": "th",
+    "prompt": "Nhận định của V.A. Xu-khôm-lin-xki: \"Không có một thứ lao động nào mà những sai lầm và thất bại lại dẫn đến những hậu quả nặng nề như lao động của người giáo viên\" nhấn mạnh điều gì?",
+    "options": [
+      "Giáo viên phải chịu mức phạt hành chính cao nhất trong mọi ngành nghề",
+      "Sai lầm sư phạm có thể làm tổn thương hoặc lệch lạc nhân cách cả một thế hệ con người, khó sửa chữa và ảnh hưởng lâu dài đến xã hội",
+      "Lao động sư phạm là nghề có tỷ lệ tai nạn lao động vật lý cao nhất",
+      "Giáo viên không nên thử nghiệm bất kỳ phương pháp dạy học mới nào vì sợ sai"
+    ],
+    "answer": 1,
+    "explanation": "Đối tượng và sản phẩm của hoạt động sư phạm là con người đang hình thành nhân cách; một sai lầm trong ứng xử hay giáo dục có thể để lại vết hằn tâm lý và hậu quả xã hội nặng nề kéo dài nhiều năm."
+  },
+  {
+    "id": "gdh-c1-075",
+    "level": "th",
+    "prompt": "Sự thống nhất giữa \"mục đích của hoạt động sư phạm\" và \"phương pháp, hình thức tổ chức giáo dục\" thể hiện ở điểm nào?",
+    "options": [
+      "Chỉ cần chọn hình thức tổ chức hấp dẫn mà không cần quan tâm đến mục đích giáo dục",
+      "Mục đích hoạt động sư phạm quy định phương hướng, nội dung, cách thức tổ chức, đánh giá và các mối quan hệ trong giáo dục",
+      "Phương pháp và hình thức tổ chức quyết định mục đích giáo dục của quốc gia",
+      "Mục đích và phương pháp là hai yếu tố độc lập, không có sự chi phối lẫn nhau"
+    ],
+    "answer": 1,
+    "explanation": "Mục đích của hoạt động sư phạm giữ vai trò định hướng cao nhất, quy định phương hướng, tổ chức, phương pháp, đánh giá và các mối quan hệ trong toàn bộ quá trình giáo dục."
+  },
+  {
+    "id": "gdh-c1-076",
+    "level": "vd",
+    "prompt": "Trong giờ dạy môn Lịch sử theo định hướng \"lấy người học làm trung tâm\", cô H chỉ giao tài liệu rồi ngồi chấm bài riêng, để học sinh tự thảo luận mà không định hướng hay tổng kết kiến thức. Cách làm này sai lệch với tinh thần sư phạm nào?",
+    "options": [
+      "Làm mất đi tính tự giác của học sinh khi không được thầy cô đọc chép toàn bộ bài",
+      "Xem nhẹ vai trò chủ đạo của giáo viên trong việc tổ chức, hướng dẫn, tham vấn và điều chỉnh hoạt động học tập của học sinh",
+      "Không phù hợp với quy định về trang phục sư phạm khi đứng lớp",
+      "Vi phạm quy định về quyền được nghỉ ngơi giữa giờ của giáo viên"
+    ],
+    "answer": 1,
+    "explanation": "Dạy học lấy người học làm trung tâm không có nghĩa là giáo viên buông lỏng hay phó mặc; giáo viên vẫn phải giữ vai trò chủ đạo: định hướng, tổ chức, khích lệ, tham vấn và chốt kiến thức khoa học."
+  },
+  {
+    "id": "gdh-c1-077",
+    "level": "vd",
+    "prompt": "Một học sinh cho rằng: \"Hiện nay chỉ cần hỏi trí tuệ nhân tạo là có ngay lời giải chi tiết, nên vai trò của thầy cô giáo không còn cần thiết nữa\". Nếu đứng trên lập trường Giáo dục học để phản biện thuyết phục, ý kiến nào sau đây là chuẩn xác nhất?",
+    "options": [
+      "Nhà trường cần cấm tuyệt đối học sinh tiếp cận internet và thiết bị thông minh",
+      "Trí tuệ nhân tạo thường xuyên trả lời sai mọi kiến thức phổ thông nên học sinh không nên sử dụng",
+      "Vai trò duy nhất của giáo viên hiện nay là trông coi kỷ luật phòng thi",
+      "Công nghệ có thể cung cấp thông tin nhanh nhưng không thể thay thế giáo viên trong việc định hướng phương pháp tư duy, khơi gợi đam mê và giáo dục nhân cách bằng tình cảm, tấm gương sống động"
+    ],
+    "answer": 3,
+    "explanation": "Thành tựu khoa học công nghệ chỉ là phương tiện hỗ trợ; giáo viên giữ vai trò không thể thay thế trong việc dạy cách học, bồi dưỡng thế giới quan, đạo đức, tình cảm và tương tác nhân cách với người học."
+  },
+  {
+    "id": "gdh-c1-078",
+    "level": "vd",
+    "prompt": "Thầy T áp dụng câu nói của A.F. Đixtecvec vào giảng dạy môn Sinh học bằng cách thiết kế bài toán thực tiễn để học sinh tự quan sát mẫu vật, tranh luận và rút ra quy luật thay vì thầy đọc sẵn kết luận. Thầy T đang hiện thực hóa điều gì?",
+    "options": [
+      "Cắt giảm nội dung chương trình để tiết kiệm thời gian giảng dạy",
+      "Thay thế hoàn toàn vai trò của sách giáo khoa bằng kinh nghiệm cá nhân",
+      "Dạy cho học sinh cách đi tìm chân lý, phát huy tính chủ động và tư duy khoa học",
+      "Chuyển toàn bộ trách nhiệm giảng dạy sang nhóm học sinh khá giỏi"
+    ],
+    "answer": 2,
+    "explanation": "Thay vì \"mang chân lý đến\" một cách áp đặt, thầy T đã tổ chức tình huống nhận thức để học sinh tự khám phá, đúng với tinh thần \"người giáo viên giỏi biết dạy cho trò đi tìm chân lý\"."
+  },
+  {
+    "id": "gdh-c1-079",
+    "level": "vd",
+    "prompt": "Khi giảng dạy môn Ngữ văn ở vùng đồng bào dân tộc thiểu số, cô M chủ động tìm hiểu phong tục địa phương để lồng ghép giảng giải giá trị văn hóa dân tộc song song với tinh hoa văn học nhân loại. Việc làm của cô M thể hiện rõ nhất vai trò nào của người giáo viên?",
+    "options": [
+      "Là người thay mặt chính quyền ban hành quy ước văn hóa tại địa phương",
+      "Là người chỉ tập trung nâng cao điểm số môn thi tốt nghiệp cho học sinh",
+      "Là người thực hiện nhiệm vụ phổ cập giáo dục xóa mù chữ cho người lớn tuổi",
+      "Là \"dấu nối\" giữa nền văn hóa xã hội và việc tái sản xuất, gìn giữ nền văn hóa đó ở thế hệ trẻ"
+    ],
+    "answer": 3,
+    "explanation": "Cô M giúp học sinh lĩnh hội và trân trọng cả bản sắc văn hóa dân tộc lẫn giá trị văn hóa chung của nhân loại, thể hiện đúng vai trò \"dấu nối\" bảo tồn và phát triển văn hóa ở thế hệ trẻ."
+  },
+  {
+    "id": "gdh-c1-080",
+    "level": "vd",
+    "prompt": "Nhận thấy một số học sinh lớp mình có biểu hiện kỳ thị bạn có hoàn cảnh khó khăn, thầy K đã tổ chức chuyên đề sinh hoạt lớp về sự tôn trọng, lòng bao dung và tinh thần đoàn kết. Hành động của thầy K đáp ứng trực tiếp yêu cầu nào được nêu trong Báo cáo của Ủy ban quốc tế về giáo dục thế kỷ XXI?",
+    "options": [
+      "Đào tạo kỹ năng cạnh tranh kinh tế cho học sinh ngay từ bậc phổ thông",
+      "Rèn luyện cho thế hệ trẻ tình cảm sâu sắc, biết thông cảm, tôn trọng lẫn nhau và sống trong hòa bình, bao dung",
+      "Thực hiện quy định về kiểm định chất lượng cơ sở vật chất của nhà trường",
+      "Áp dụng biện pháp kỷ luật hành chính để răn đe toàn thể học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Báo cáo của Ủy ban quốc tế về giáo dục thế kỷ XXI nhấn mạnh vai trò giáo viên trong việc chuẩn bị thế hệ trẻ sống đoàn kết, hiểu biết, tôn trọng lẫn nhau, thông cảm và bao dung."
+  },
+  {
+    "id": "gdh-c1-081",
+    "level": "vd",
+    "prompt": "Trong một buổi họp phụ huynh, một số cha mẹ cho rằng việc giáo dục đạo đức cho con cái hoàn toàn là trách nhiệm của nhà trường. Dựa trên vai trò các lực lượng giáo dục, giáo viên chủ nhiệm nên giải thích như thế nào?",
+    "options": [
+      "Pháp luật quy định phụ huynh phải chịu trách nhiệm chính, nhà trường chỉ hỗ trợ khi được yêu cầu",
+      "Nhà trường chỉ chịu trách nhiệm dạy chữ, còn việc giáo dục đạo đức thuộc hoàn toàn về gia đình",
+      "Giáo viên đồng ý nhận toàn bộ trách nhiệm để phụ huynh yên tâm làm việc",
+      "Hình thành nhân cách thế hệ trẻ là trách nhiệm chung của gia đình, nhà trường và xã hội; trong đó nhà trường và giáo viên giữ vai trò chủ đạo, nhưng cần sự phối hợp đồng bộ từ gia đình để đạt hiệu quả bền vững"
+    ],
+    "answer": 3,
+    "explanation": "Theo lý luận giáo dục học, phát triển nhân cách thế hệ trẻ là trách nhiệm của toàn xã hội, gia đình và nhà trường; nhà trường giữ vai trò chủ đạo nhưng không thể thiếu sự phối hợp chặt chẽ của gia đình."
+  },
+  {
+    "id": "gdh-c1-082",
+    "level": "vd",
+    "prompt": "Cô N là giáo viên mới ra trường, luôn trăn trở vì kết quả học tập của học sinh vùng khó khăn còn thấp. Nhớ lời khuyên về vai trò quyết định của đội ngũ giáo viên, cô N đã chủ động đổi mới cách dạy, kiên trì phụ đạo và khích lệ học sinh tiến bộ từng ngày. Cách ứng xử của cô N minh họa cho nhận định nào?",
+    "options": [
+      "\"Chất lượng giáo dục hoàn toàn do bộ sách giáo khoa quyết định\"",
+      "\"Môi trường giáo dục chỉ phụ thuộc vào điều kiện kinh tế của gia đình học sinh\"",
+      "\"Giáo viên mới ra trường chưa thể đảm nhận vai trò chủ đạo trong lớp học\"",
+      "\"Không một hệ thống giáo dục nào có thể vươn cao quá tầm những giáo viên làm việc cho nó\""
+    ],
+    "answer": 3,
+    "explanation": "Nỗ lực nâng tầm chuyên môn và tâm huyết của cô N đã trực tiếp nâng cao chất lượng giáo dục tại nơi công tác, minh họa sinh động cho luận điểm chất lượng giáo dục phụ thuộc vào tầm vóc và ý chí đổi mới của người giáo viên."
+  },
+  {
+    "id": "gdh-c1-083",
+    "level": "vd",
+    "prompt": "Thầy P là giáo viên dạy môn Toán tại một trường THPT công lập. Một trường tư thục mời thầy P thỉnh giảng vào các buổi tối cuối tuần. Theo Điều lệ trường trung học (2020), thầy P cần làm gì để thực hiện đúng quy định pháp luật?",
+    "options": [
+      "Chỉ cần báo cáo miệng với tổ trưởng tổ Toán trước khi đi dạy",
+      "Bảo đảm hoàn thành đầy đủ nhiệm vụ tại trường đang công tác và xin ý kiến đồng ý của hiệu trưởng bằng văn bản",
+      "Từ chối ngay vì giáo viên công lập bị cấm tuyệt đối việc thỉnh giảng",
+      "Tự ý ký hợp đồng giảng dạy vì thời gian buổi tối nằm ngoài giờ hành chính"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều lệ trường trung học (2020), giáo viên trung học có quyền hợp đồng thỉnh giảng với điều kiện bảo đảm hoàn thành nhiệm vụ nơi công tác và được sự đồng ý của hiệu trưởng bằng văn bản."
+  },
+  {
+    "id": "gdh-c1-084",
+    "level": "vd",
+    "prompt": "Trong lớp 4A có một học sinh thường xuyên đi học muộn và không làm bài tập, nhưng do là con của một người quen nên cô giáo bỏ qua không nhắc nhở, trong khi lại phê bình gay gắt các học sinh khác mắc lỗi tương tự. Cách làm này vi phạm nhiệm vụ nào của giáo viên trong Luật Giáo dục (2019)?",
+    "options": [
+      "Ứng dụng công nghệ thông tin trong giảng dạy",
+      "Tham gia phổ cập giáo dục ở địa phương",
+      "Đối xử công bằng với người học",
+      "Tham gia lựa chọn sách giáo khoa theo quy định"
+    ],
+    "answer": 2,
+    "explanation": "Luật Giáo dục 2019 quy định rõ giáo viên phải tôn trọng nhân cách và đối xử công bằng với người học; việc thiên vị vì quan hệ cá nhân là vi phạm chuẩn mực đạo đức và nhiệm vụ pháp lý của nhà giáo."
+  },
+  {
+    "id": "gdh-c1-085",
+    "level": "vd",
+    "prompt": "Phát hiện một học sinh lớp mình phụ trách bị bạn bè tung tin đồn sai sự thật trên mạng xã hội gây hoảng loạn tinh thần, cô Q lập tức phối hợp với nhà trường và gia đình để can thiệp, bảo vệ em. Việc làm của cô Q thực hiện đúng nhiệm vụ nào theo Luật Giáo dục (2019)?",
+    "options": [
+      "Bảo vệ các quyền, lợi ích chính đáng của người học",
+      "Thực hiện nghĩa vụ thỉnh giảng tại cơ sở giáo dục khác",
+      "Đề nghị trang bị xuất bản phẩm tham khảo cho thư viện",
+      "Tham gia kiểm định chất lượng giáo dục nhà trường"
+    ],
+    "answer": 0,
+    "explanation": "Cô Q đã kịp thời bảo vệ danh dự, tâm lý và sự an toàn cho học sinh, thực hiện đúng nhiệm vụ bảo vệ các quyền và lợi ích chính đáng của người học theo Luật Giáo dục 2019."
+  },
+  {
+    "id": "gdh-c1-086",
+    "level": "vd",
+    "prompt": "Thầy H là giáo viên tiểu học nhận thấy một bài học trong kế hoạch có ngữ liệu chưa phù hợp với bối cảnh học sinh miền núi nơi thầy giảng dạy. Căn cứ quyền hạn trong Điều lệ trường tiểu học (2020), thầy H có thể xử lý như thế nào?",
+    "options": [
+      "Bỏ hẳn tiết học đó để dạy sang môn học khác",
+      "Tự chủ điều chỉnh nội dung, vận dụng hình thức và phương pháp phù hợp với đối tượng học sinh và điều kiện nhà trường với sự hỗ trợ của tổ chuyên môn",
+      "Tự ý thay thế toàn bộ sách giáo khoa đã được phê duyệt mà không báo cáo",
+      "Giữ nguyên ngữ liệu xa lạ vì giáo viên không có quyền điều chỉnh phương pháp hay nội dung"
+    ],
+    "answer": 1,
+    "explanation": "Điều lệ trường tiểu học (2020) trao quyền cho giáo viên được tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường trong lựa chọn, điều chỉnh nội dung và phương pháp phù hợp đối tượng học sinh."
+  },
+  {
+    "id": "gdh-c1-087",
+    "level": "vd",
+    "prompt": "Cô L được Sở Giáo dục và Đào tạo cử đi học lớp bồi dưỡng nâng cao trình độ chuyên môn trong hai tháng. Trong thời gian này, kế toán nhà trường thông báo cắt toàn bộ phụ cấp ưu đãi nghề của cô. Thông báo này đúng hay sai theo Điều lệ trường phổ thông (2020)?",
+    "options": [
+      "Đúng, vì giáo viên không trực tiếp đứng lớp trong hai tháng đó",
+      "Sai, vì giáo viên được quyền nhận gấp đôi mức lương trong thời gian đi học",
+      "Đúng, vì quyền hưởng phụ cấp chỉ áp dụng cho giáo viên tiểu học",
+      "Sai, vì khi được cấp có thẩm quyền cử đi học tập, bồi dưỡng, giáo viên được hưởng lương, phụ cấp theo lương và các chế độ chính sách khác theo quy định"
+    ],
+    "answer": 3,
+    "explanation": "Cả Điều lệ trường tiểu học và Điều lệ trường trung học (2020) đều quy định giáo viên khi được cấp có thẩm quyền cử đi học tập, bồi dưỡng vẫn được hưởng lương, phụ cấp theo lương và các chế độ chính sách khác theo quy định."
+  },
+  {
+    "id": "gdh-c1-088",
+    "level": "vd",
+    "prompt": "Một phụ huynh bức xúc vì con bị điểm kém đã xông vào lớp học lăng mạ, xúc phạm danh dự cô giáo trước mặt học sinh. Theo Luật Giáo dục (2019) và Điều lệ trường phổ thông (2020), cô giáo có quyền yêu cầu nhà trường và cơ quan chức năng thực hiện điều gì?",
+    "options": [
+      "Từ chối giảng dạy toàn bộ các lớp khác trong vòng một học kỳ",
+      "Tự ý đuổi học sinh đó ra khỏi trường ngay lập tức mà không cần hội đồng kỷ luật",
+      "Yêu cầu phụ huynh phải đóng một khoản tiền bồi thường trực tiếp cho tổ chuyên môn",
+      "Bảo vệ nhân phẩm, danh dự và thân thể của nhà giáo theo quy định của pháp luật"
+    ],
+    "answer": 3,
+    "explanation": "Nhà giáo có quyền được tôn trọng, bảo vệ nhân phẩm, danh dự và thân thể; nhà trường và cơ quan chức năng có trách nhiệm bảo vệ quyền lợi hợp pháp này của giáo viên."
+  },
+  {
+    "id": "gdh-c1-089",
+    "level": "vd",
+    "prompt": "Tại một xã vùng sâu, đầu năm học mới vẫn còn một số trẻ em trong độ tuổi đến trường phải nghỉ học theo cha mẹ đi làm ăn xa. Khi được phân công cùng nhà trường đến vận động các em trở lại lớp, giáo viên tiểu học đang thực hiện nhiệm vụ nào theo Điều lệ trường tiểu học (2020)?",
+    "options": [
+      "Tự chủ lựa chọn xuất bản phẩm tham khảo cho thư viện",
+      "Tham gia thực hiện giáo dục bắt buộc, phổ cập giáo dục và xóa mù chữ ở địa phương",
+      "Thực hiện hợp đồng thỉnh giảng tại cơ sở giáo dục khác",
+      "Tham gia kiểm định chất lượng giáo dục cấp quốc gia"
+    ],
+    "answer": 1,
+    "explanation": "Vận động trẻ em trong độ tuổi ra lớp để bảo đảm quyền học tập thuộc nhiệm vụ tham gia thực hiện giáo dục bắt buộc, phổ cập giáo dục và xóa mù chữ ở địa phương của giáo viên tiểu học."
+  },
+  {
+    "id": "gdh-c1-090",
+    "level": "vd",
+    "prompt": "Khi tổ chức hoạt động giáo dục phòng chống tệ nạn xã hội cho học sinh lớp 10, thầy V chủ động liên hệ và phối hợp với Đoàn Thanh niên Cộng sản Hồ Chí Minh của nhà trường cùng gia đình học sinh. Cách làm của thầy V phù hợp với nhiệm vụ nào trong Điều lệ trường trung học (2020)?",
+    "options": [
+      "Phối hợp với Đoàn Thanh niên Cộng sản Hồ Chí Minh, gia đình học sinh và các tổ chức xã hội liên quan để tổ chức hoạt động giáo dục",
+      "Quản lý, tổ chức thực hiện kế hoạch giáo dục tại điểm trường tiểu học",
+      "Thực hiện công tác xóa mù chữ cho người dân ngoài nhà trường",
+      "Tham gia lựa chọn sách giáo khoa cho cấp học mầm non"
+    ],
+    "answer": 0,
+    "explanation": "Điều lệ trường trung học (2020) quy định rõ giáo viên trung học có nhiệm vụ phối hợp với Đội TNTP, Đoàn TNCS Hồ Chí Minh, Hội LHTN Việt Nam, gia đình và các tổ chức xã hội để tổ chức hoạt động giáo dục."
+  },
+  {
+    "id": "gdh-c1-091",
+    "level": "vd",
+    "prompt": "Một số học sinh lớp 8 bị ảnh hưởng bởi các video độc hại trên mạng xã hội nên có thái độ thiếu tôn trọng người lớn. Giáo viên chủ nhiệm phối hợp với cha mẹ học sinh để trao đổi, định hướng nhận thức và tổ chức các hoạt động tập thể lành mạnh. Việc làm này vận dụng đặc điểm nào về đối tượng của hoạt động sư phạm?",
+    "options": [
+      "Đối tượng của hoạt động sư phạm hoàn toàn không chịu ảnh hưởng từ môi trường bên ngoài",
+      "Đối tượng chịu tác động đa chiều từ nhiều nhân tố nên hoạt động sư phạm phải điều chỉnh và thống nhất các tác động theo mục đích đúng đắn",
+      "Công cụ duy nhất của hoạt động sư phạm là các thiết bị công nghệ thông tin",
+      "Sản phẩm của hoạt động sư phạm là các sản phẩm vật chất có thể sửa chữa ngay lập tức"
+    ],
+    "answer": 1,
+    "explanation": "Người học chịu tác động từ nhiều nguồn thông tin và môi trường khác nhau; giáo viên cần chủ động điều chỉnh, sàng lọc và thống nhất các tác động giữa nhà trường và gia đình để bảo vệ sự phát triển nhân cách học sinh."
+  },
+  {
+    "id": "gdh-c1-092",
+    "level": "vd",
+    "prompt": "Thầy G thường xuyên nhắc nhở học sinh phải trung thực trong thi cử, nhưng bản thân thầy lại cho phép học sinh lớp mình chép tài liệu để lấy thành tích thi đua. Hành vi của thầy G đi ngược lại đặc điểm nào của hoạt động sư phạm?",
+    "options": [
+      "Môi trường sư phạm không liên quan đến chuẩn mực đạo đức xã hội",
+      "Mục đích của hoạt động sư phạm là tạo ra lợi nhuận kinh tế trực tiếp cho nhà trường",
+      "Thời gian hoạt động sư phạm chỉ giới hạn trong giờ lên lớp chính khóa",
+      "Nhân cách của giáo viên là công cụ quan trọng nhất, chủ yếu nhất; giáo viên phải dùng chính nhân cách mẫu mực của mình để tác động vào người học"
+    ],
+    "answer": 3,
+    "explanation": "Lời nói thiếu nhất quán với hành động làm mất giá trị của \"công cụ\" quan trọng nhất là nhân cách người thầy, khiến việc giáo dục đạo đức cho học sinh trở nên phản tác dụng."
+  },
+  {
+    "id": "gdh-c1-093",
+    "level": "vd",
+    "prompt": "Sau hai tháng áp dụng biện pháp giáo dục cá biệt cho một học sinh hay cáu gắt, cô M thấy em vẫn chưa tiến bộ rõ rệt nên nảy sinh tâm lý chán nản, muốn bỏ cuộc. Nếu vận dụng hiểu biết về đặc điểm sản phẩm của hoạt động sư phạm, cô M cần nhận thức lại điều gì?",
+    "options": [
+      "Giáo viên chỉ cần quan tâm đến điểm số môn học, không cần giáo dục hành vi cho học sinh",
+      "Sản phẩm là sự chuyển biến nhân cách nên việc đánh giá và thấy kết quả rất lâu dài, đòi hỏi sự kiên trì bền bỉ qua nhiều tháng năm chứ không thể nóng vội",
+      "Học sinh đã không thay đổi sau hai tháng thì thuộc nhóm phế phẩm không thể giáo dục",
+      "Nên chuyển ngay học sinh sang lớp khác để tránh ảnh hưởng đến thời gian của giáo viên"
+    ],
+    "answer": 1,
+    "explanation": "Sản phẩm của hoạt động sư phạm là nhân cách con người — quá trình chuyển biến sâu xa về chất cần thời gian dài và sự kiên nhẫn bền bỉ (như V.A. Xu-khôm-lin-xki từng nhấn mạnh), không thể đo đếm vội vàng."
+  },
+  {
+    "id": "gdh-c1-094",
+    "level": "vd",
+    "prompt": "Trong giờ học, khi hai học sinh bất ngờ tranh cãi gay gắt, thầy D không quát mắng hay đuổi ra khỏi lớp mà bình tĩnh lắng nghe, khéo léo chuyển cuộc tranh luận thành bài học về kỹ năng phản biện tôn trọng lẫn nhau. Cách xử lý của thầy D thể hiện sự kết hợp hài hòa giữa yếu tố nào?",
+    "options": [
+      "Tính khoa học (hiểu tâm lý lứa tuổi, nguyên tắc sư phạm) và tính nghệ thuật (linh hoạt, khéo léo ứng biến tình huống)",
+      "Tính hành chính cưỡng chế và tính tự phát ngẫu nhiên",
+      "Tính thương mại và tính cạnh tranh trong giáo dục",
+      "Tính bảo thủ và tính áp đặt một chiều từ người dạy"
+    ],
+    "answer": 0,
+    "explanation": "Thầy D vừa nắm vững nguyên tắc tâm lý lứa tuổi (tính khoa học), vừa ứng biến linh hoạt, tinh tế để biến xung đột thành cơ hội giáo dục tích cực (tính nghệ thuật)."
+  },
+  {
+    "id": "gdh-c1-095",
+    "level": "vd",
+    "prompt": "Để giúp học sinh rèn luyện thói quen bảo vệ môi trường, cô T không chỉ giảng lý thuyết mà còn cùng lớp cải tạo góc sân trường thành vườn cây xanh và hướng dẫn các em tự phân công chăm sóc hằng ngày. Việc làm của cô T vận dụng đặc điểm nào của hoạt động sư phạm?",
+    "options": [
+      "Xây dựng môi trường sư phạm được chọn lựa có mục đích giáo dục và phát huy tính tích cực, tự giác của người học",
+      "Biến học sinh thành lực lượng lao động tạo lợi nhuận tài chính cho nhà trường",
+      "Thu hẹp không gian hoạt động sư phạm chỉ còn trong sách giáo khoa",
+      "Tách rời hoạt động dạy học khỏi thực tế cuộc sống xung quanh"
+    ],
+    "answer": 0,
+    "explanation": "Cô T đã chủ động kiến tạo môi trường sư phạm thực tế có mục đích giáo dục rõ ràng, đồng thời tổ chức để học sinh tự giác tham gia, thống nhất giữa giáo dục và tự rèn luyện."
+  },
+  {
+    "id": "gdh-c1-096",
+    "level": "vd",
+    "prompt": "Một giáo viên chủ nhiệm lập bảng theo dõi hành vi của học sinh rồi tự mình đặt ra mọi hình phạt mà không cho học sinh tự đánh giá hay đề xuất cách khắc phục. Cách làm này chưa phát huy được đặc điểm nào của đối tượng hoạt động sư phạm?",
+    "options": [
+      "Giáo viên không cần đặt ra mục tiêu giáo dục cho tập thể lớp",
+      "Đối tượng của hoạt động sư phạm không chịu tác động của tâm lý lứa tuổi",
+      "Người học là đối tượng thụ động hoàn toàn do giáo viên nhào nặn",
+      "Người học là chủ thể năng động, có ý thức; tác động sư phạm chỉ hiệu quả khi có sự thống nhất giữa giáo dục và tự giáo dục, tự hoàn thiện"
+    ],
+    "answer": 3,
+    "explanation": "Nếu chỉ áp đặt từ bên ngoài mà bỏ qua vai trò chủ thể tự giác của người học, học sinh sẽ đối phó hình thức; giáo dục chỉ bền vững khi kích thích được quá trình tự giáo dục và tự hoàn thiện của các em."
+  },
+  {
+    "id": "gdh-c1-097",
+    "level": "vd",
+    "prompt": "Nhận thấy học sinh thời đại mới cần năng lực thích ứng với chuyển đổi số, thầy B đã chủ động cập nhật mục tiêu bài học môn Tin học theo hướng giải quyết vấn đề thực tiễn thay vì chỉ dạy gõ văn bản đơn thuần như mười năm trước. Quyết định của thầy B xuất phát từ đặc điểm nào của mục đích hoạt động sư phạm?",
+    "options": [
+      "Mục đích của hoạt động sư phạm không liên quan đến yêu cầu phát triển nguồn nhân lực",
+      "Mục đích của hoạt động sư phạm là bất biến qua mọi thời đại lịch sử",
+      "Mục đích của hoạt động sư phạm luôn vận động và biến đổi theo từng giai đoạn phát triển của xã hội",
+      "Mục đích của hoạt động sư phạm hoàn toàn phụ thuộc vào sở thích riêng của từng giáo viên"
+    ],
+    "answer": 2,
+    "explanation": "Mục đích hoạt động sư phạm phải phản ánh yêu cầu phát triển của xã hội trong từng giai đoạn; thầy B đã kịp thời điều chỉnh mục tiêu dạy học để chuẩn bị năng lực phù hợp cho người học trong bối cảnh mới."
+  },
+  {
+    "id": "gdh-c1-098",
+    "level": "vd",
+    "prompt": "Trong kỳ nghỉ hè hoặc buổi tối cuối tuần, cô Y vẫn dành thời gian đọc thêm tài liệu tâm lý học lứa tuổi, chuẩn bị đồ dùng dạy học và trao đổi qua điện thoại với phụ huynh về tiến bộ của học sinh. Điều này phản ánh đặc điểm nào của lao động sư phạm?",
+    "options": [
+      "Giáo viên bị buộc phải làm việc hai mươi bốn giờ mỗi ngày không có ngày nghỉ",
+      "Thời gian hoạt động sư phạm của giáo viên bao gồm cả thời gian trong quy chế và thời gian ngoài quy chế",
+      "Giáo viên vi phạm quy định về quyền được nghỉ hè theo Luật Giáo dục",
+      "Không gian hoạt động sư phạm chỉ tồn tại khi có mặt trực tiếp tại phòng học"
+    ],
+    "answer": 1,
+    "explanation": "Do đặc thù đối tượng là con người và yêu cầu chuẩn bị công phu cho từng tiết dạy, lao động sư phạm không đóng khung cứng nhắc trong giờ hành chính mà diễn ra cả trong và ngoài quy chế."
+  },
+  {
+    "id": "gdh-c1-099",
+    "level": "vd",
+    "prompt": "Khi một học sinh học lực yếu có ý định bỏ học, cả hội đồng sư phạm và giáo viên chủ nhiệm đã kiên trì đến nhà động viên, xây dựng kế hoạch phụ đạo riêng để giúp em theo kịp bạn bè. Việc làm này thể hiện quan điểm nhân văn nào về sản phẩm của hoạt động sư phạm?",
+    "options": [
+      "Đánh giá hiệu quả hoạt động sư phạm chỉ dựa trên tỷ lệ học sinh đạt giải thưởng",
+      "Chấp nhận loại bỏ những học sinh yếu để nâng cao thành tích thi đua chung của lớp",
+      "Chỉ đầu tư giáo dục cho những học sinh có khả năng tạo ra lợi nhuận kinh tế cao",
+      "Không chấp nhận \"phế phẩm\" trong giáo dục, coi trọng giá trị nhân cách và tương lai của từng người học"
+    ],
+    "answer": 3,
+    "explanation": "Mỗi học sinh là một nhân cách đang hình thành; thái độ kiên trì nâng đỡ học sinh yếu thế hiện nguyên tắc không chấp nhận \"phế phẩm\" và tinh thần trách nhiệm cao cả của lao động sư phạm."
+  },
+  {
+    "id": "gdh-c1-100",
+    "level": "vd",
+    "prompt": "Một giáo viên khi giảng dạy chỉ đọc nguyên văn slide trình chiếu với giọng đều đều, thiếu tương tác ánh mắt và không điều chỉnh cách giảng khi thấy học sinh ngơ ngác. Hạn chế lớn nhất của giáo viên này nằm ở khía cạnh nào của hoạt động sư phạm?",
+    "options": [
+      "Thiếu tuân thủ quy định về trang phục khi lên lớp",
+      "Thiếu tính nghệ thuật sư phạm (linh hoạt, khéo léo trong ngôn ngữ, cử chỉ và tương tác) và thiếu sự điều chỉnh theo phản hồi của đối tượng học sinh",
+      "Không thực hiện nhiệm vụ tham gia phổ cập giáo dục ở địa phương",
+      "Vi phạm quyền được hợp đồng thỉnh giảng tại các cơ sở giáo dục khác"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động sư phạm không phải là sự truyền đạt máy móc; giáo viên cần kết hợp tính khoa học với tính nghệ thuật trong giao tiếp, ngôn ngữ, cử chỉ và nhạy bén điều chỉnh theo trạng thái tiếp thu của học sinh."
+  },
+  {
+    "id": "gdh-c1-101",
+    "level": "nb",
+    "prompt": "Theo Điều 67 Luật Giáo dục năm 2019, nhà giáo phải đáp ứng bao nhiêu nhóm tiêu chuẩn cơ bản?",
+    "options": [
+      "Sáu nhóm tiêu chuẩn",
+      "Năm nhóm tiêu chuẩn",
+      "Bốn nhóm tiêu chuẩn",
+      "Ba nhóm tiêu chuẩn"
+    ],
+    "answer": 2,
+    "explanation": "Điều 67 Luật Giáo dục năm 2019 quy định nhà giáo phải đáp ứng 4 tiêu chuẩn: có phẩm chất, tư tưởng, đạo đức tốt; đáp ứng chuẩn nghề nghiệp theo vị trí việc làm; có kỹ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ; bảo đảm sức khỏe theo yêu cầu nghề nghiệp."
+  },
+  {
+    "id": "gdh-c1-102",
+    "level": "nb",
+    "prompt": "Tiêu chuẩn nào sau đây thuộc quy định đối với nhà giáo tại Điều 67 Luật Giáo dục năm 2019?",
+    "options": [
+      "Có ít nhất hai năm kinh nghiệm thực tập sư phạm tại địa phương",
+      "Có chứng chỉ tin học ứng dụng nâng cao và ngoại ngữ bậc bốn",
+      "Có bằng thạc sĩ trở lên đúng chuyên ngành giảng dạy",
+      "Có kỹ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ"
+    ],
+    "answer": 3,
+    "explanation": "Điều 67 Luật Giáo dục năm 2019 quy định một trong bốn tiêu chuẩn bắt buộc của nhà giáo là có kỹ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ để đáp ứng yêu cầu phát triển giáo dục."
+  },
+  {
+    "id": "gdh-c1-103",
+    "level": "nb",
+    "prompt": "Phẩm chất nghề nghiệp của người giáo viên phổ thông được hiểu là gì?",
+    "options": [
+      "Tư tưởng, đạo đức, lối sống của giáo viên trong thực hiện nhiệm vụ dạy học, giáo dục",
+      "Khả năng thiết kế bài giảng và tổ chức hoạt động học tập trên lớp",
+      "Năng lực nghiên cứu khoa học sư phạm ứng dụng và viết sáng kiến kinh nghiệm",
+      "Hệ thống tri thức khoa học bộ môn và kỹ năng sử dụng thiết bị dạy học"
+    ],
+    "answer": 0,
+    "explanation": "Phẩm chất nghề nghiệp của giáo viên phổ thông là hệ thống tư tưởng, đạo đức, lối sống của người giáo viên thể hiện trong quá trình thực hiện công việc, nhiệm vụ dạy học và giáo dục học sinh."
+  },
+  {
+    "id": "gdh-c1-104",
+    "level": "nb",
+    "prompt": "Trong cơ cấu phẩm chất nghề nghiệp của giáo viên phổ thông, yếu tố tình cảm trong sáng và cao thượng bao gồm những phương diện nào?",
+    "options": [
+      "Sự đồng cảm với phụ huynh, tinh thần kỷ luật và ý thức tiết kiệm tài sản công",
+      "Tình yêu con người nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh",
+      "Lòng tự tôn nghề nghiệp, tinh thần thi đua và khát vọng thăng tiến cá nhân",
+      "Tình cảm gia đình, tình cảm quê hương và tình đồng nghiệp trong tổ chuyên môn"
+    ],
+    "answer": 1,
+    "explanation": "Giáo trình Giáo dục học xác định tình cảm trong sáng và cao thượng của người giáo viên phổ thông bao gồm tình yêu con người nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh nói riêng."
+  },
+  {
+    "id": "gdh-c1-105",
+    "level": "nb",
+    "prompt": "Những phẩm chất nhân cách đặc thù của người giáo viên phổ thông trong hoạt động nghề nghiệp gồm:",
+    "options": [
+      "Khép kín, nguyên tắc cứng nhắc, ưu tiên thành tích cá nhân",
+      "Linh hoạt tài chính, đa nhiệm quản lý, hướng ngoại giao lưu",
+      "Quyết đoán, cạnh tranh, nhạy bén thị trường, thực dụng",
+      "Gương mẫu, trách nhiệm, tận tâm, kỷ luật, khoa học"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động sư phạm đòi hỏi giáo viên phải có các phẩm chất nhân cách đặc thù như tính gương mẫu, tinh thần trách nhiệm, sự tận tâm, tính kỷ luật và tác phong khoa học."
+  },
+  {
+    "id": "gdh-c1-106",
+    "level": "nb",
+    "prompt": "Năng lực nghề nghiệp của người giáo viên phổ thông được hình thành và phát triển trên cơ sở nào?",
+    "options": [
+      "Năng khiếu giao tiếp bẩm sinh và sự hỗ trợ từ gia đình học sinh",
+      "Chỉ dựa vào kinh nghiệm giảng dạy tích lũy tự phát qua các năm công tác",
+      "Việc sao chép nguyên mẫu giáo án của đồng nghiệp đi trước",
+      "Vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết của người giáo viên"
+    ],
+    "answer": 3,
+    "explanation": "Năng lực nghề nghiệp là khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục của giáo viên, được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết."
+  },
+  {
+    "id": "gdh-c1-107",
+    "level": "nb",
+    "prompt": "Theo giáo trình Giáo dục học, hệ thống năng lực nghề nghiệp của người giáo viên phổ thông gồm bao nhiêu nhóm năng lực cơ bản?",
+    "options": [
+      "Sáu nhóm năng lực",
+      "Bốn nhóm năng lực",
+      "Năm nhóm năng lực",
+      "Ba nhóm năng lực"
+    ],
+    "answer": 2,
+    "explanation": "Hệ thống năng lực nghề nghiệp của giáo viên phổ thông gồm 5 nhóm: tìm hiểu và nắm vững đặc điểm học sinh; tổ chức dạy học và giáo dục; nghiên cứu khoa học sư phạm ứng dụng; hoạt động xã hội; tự học, tự bồi dưỡng, phát triển bản thân."
+  },
+  {
+    "id": "gdh-c1-108",
+    "level": "nb",
+    "prompt": "Thành tố nào sau đây KHÔNG thuộc nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh?",
+    "options": [
+      "Lập kế hoạch cụ thể để tìm hiểu học sinh",
+      "Công bố và đánh giá kết quả nghiên cứu khoa học sư phạm ứng dụng",
+      "Thu thập và xử lý thông tin về học sinh",
+      "Xác định nội dung tìm hiểu học sinh và tập thể học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Công bố và đánh giá kết quả nghiên cứu thuộc nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng; nhóm năng lực tìm hiểu học sinh gồm xác định nội dung, xác định cách thức, lập kế hoạch, thu thập xử lý thông tin và vận dụng phương pháp tác động phù hợp."
+  },
+  {
+    "id": "gdh-c1-109",
+    "level": "nb",
+    "prompt": "Nhóm năng lực tổ chức dạy học và giáo dục của giáo viên phổ thông bao gồm những thành tố nào?",
+    "options": [
+      "Thiết kế kế hoạch dạy học và giáo dục; tổ chức hoạt động theo kế hoạch; đánh giá kết quả dạy học và giáo dục",
+      "Phát triển khả năng thích ứng; ứng dụng công nghệ thông tin; sử dụng thành thạo ngoại ngữ",
+      "Phối hợp các lực lượng giáo dục; tham vấn tâm lý phụ huynh; xử lý tình huống truyền thông",
+      "Phát hiện vấn đề nghiên cứu; lập đề cương nghiên cứu; tổ chức thu thập số liệu thực nghiệm"
+    ],
+    "answer": 0,
+    "explanation": "Nhóm năng lực tổ chức dạy học và giáo dục gồm ba khâu cốt lõi của quá trình sư phạm: thiết kế kế hoạch dạy học và giáo dục học sinh, tổ chức thực hiện theo kế hoạch và đánh giá kết quả."
+  },
+  {
+    "id": "gdh-c1-110",
+    "level": "nb",
+    "prompt": "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng của giáo viên phổ thông gồm các thành tố theo trình tự nào?",
+    "options": [
+      "Thiết kế kế hoạch bài dạy; tổ chức dạy học trên lớp; kiểm tra định kỳ; tổng kết thi đua học kỳ",
+      "Lập kế hoạch tìm hiểu học sinh; thu thập thông tin học sinh; xử lý số liệu; điều chỉnh phương pháp dạy học",
+      "Tự đánh giá bản thân; xác định mục tiêu bồi dưỡng; tham gia tập huấn; chia sẻ học liệu số",
+      "Phát hiện vấn đề nghiên cứu; lập đề cương, kế hoạch nghiên cứu; tổ chức nghiên cứu; trình bày, công bố, đánh giá kết quả"
+    ],
+    "answer": 3,
+    "explanation": "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng bao gồm quy trình khép kín: phát hiện vấn đề nghiên cứu, lập đề cương và kế hoạch, tổ chức nghiên cứu, cuối cùng là trình bày, công bố và đánh giá kết quả nghiên cứu."
+  },
+  {
+    "id": "gdh-c1-111",
+    "level": "nb",
+    "prompt": "Thành tố nào sau đây thuộc nhóm năng lực hoạt động xã hội của người giáo viên phổ thông?",
+    "options": [
+      "Xác định cách thức tìm hiểu học sinh; lập kế hoạch thu thập thông tin cá nhân của học sinh",
+      "Thiết kế đề kiểm tra đánh giá định kỳ theo hướng phát triển phẩm chất và năng lực",
+      "Phối hợp các lực lượng giáo dục; giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội; xử lý tình huống giáo dục",
+      "Tự học ngoại ngữ và khai thác các phần mềm thí nghiệm mô phỏng trong dạy học"
+    ],
+    "answer": 2,
+    "explanation": "Nhóm năng lực hoạt động xã hội thể hiện qua khả năng phối hợp các lực lượng giáo dục, giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội và xử lý tình huống giáo dục."
+  },
+  {
+    "id": "gdh-c1-112",
+    "level": "nb",
+    "prompt": "Phát triển năng lực thích ứng với sự thay đổi và phát triển kỹ năng sống thuộc nhóm năng lực nghề nghiệp nào của giáo viên phổ thông?",
+    "options": [
+      "Nhóm năng lực tổ chức dạy học và giáo dục",
+      "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh",
+      "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "Nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân"
+    ],
+    "answer": 3,
+    "explanation": "Nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân gồm: phát triển năng lực thích ứng với sự thay đổi; tự học, tự bồi dưỡng chuyên môn nghiệp vụ; phát triển kỹ năng sống, ứng dụng CNTT và sử dụng ngoại ngữ."
+  },
+  {
+    "id": "gdh-c1-113",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học năm 2020, trình độ chuẩn được đào tạo của giáo viên tiểu học là:",
+    "options": [
+      "Có bằng tốt nghiệp trung cấp sư phạm tiểu học trở lên",
+      "Có bằng tốt nghiệp cao đẳng sư phạm tiểu học trở lên",
+      "Có bằng cử nhân ngành đào tạo giáo viên tiểu học hoặc bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
+      "Có bằng thạc sĩ khoa học giáo dục hoặc bằng cử nhân bất kỳ ngành nào kèm chứng chỉ tin học"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định trình độ chuẩn đào tạo của giáo viên tiểu học là bằng cử nhân ngành đào tạo giáo viên tiểu học, hoặc bằng cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học."
+  },
+  {
+    "id": "gdh-c1-114",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học năm 2020, giáo viên trung học có bằng cử nhân chuyên ngành phù hợp ngoài ngành sư phạm cần có thêm điều kiện gì để đạt trình độ chuẩn?",
+    "options": [
+      "Chứng chỉ quản lý hành chính nhà nước ngạch chuyên viên",
+      "Giấy chứng nhận hoàn thành thực tập tại trường tiểu học",
+      "Bằng tốt nghiệp trung cấp lý luận chính trị",
+      "Chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học"
+    ],
+    "answer": 3,
+    "explanation": "Điều lệ trường trung học (2020) quy định giáo viên trung học phải có bằng cử nhân ngành đào tạo giáo viên trung học hoặc có bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học."
+  },
+  {
+    "id": "gdh-c1-115",
+    "level": "nb",
+    "prompt": "Thông tư số 20/2018/TT-BGDĐT quy định Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm bao nhiêu tiêu chuẩn và bao nhiêu tiêu chí?",
+    "options": [
+      "5 tiêu chuẩn và 20 tiêu chí",
+      "5 tiêu chuẩn và 15 tiêu chí",
+      "6 tiêu chuẩn và 18 tiêu chí",
+      "4 tiêu chuẩn và 12 tiêu chí"
+    ],
+    "answer": 1,
+    "explanation": "Thông tư số 20/2018/TT-BGDĐT ban hành quy định Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông bao gồm 5 tiêu chuẩn và 15 tiêu chí."
+  },
+  {
+    "id": "gdh-c1-116",
+    "level": "nb",
+    "prompt": "Trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông (Thông tư 20/2018/TT-BGDĐT), Tiêu chuẩn 1 có tên gọi là gì?",
+    "options": [
+      "Phát triển chuyên môn, nghiệp vụ",
+      "Phẩm chất nhà giáo",
+      "Đạo đức nghề nghiệp",
+      "Xây dựng môi trường giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Tiêu chuẩn 1 của Thông tư 20/2018/TT-BGDĐT là 'Phẩm chất nhà giáo', bao gồm hai tiêu chí là Tiêu chí 1 (Đạo đức nhà giáo) và Tiêu chí 2 (Phong cách nhà giáo)."
+  },
+  {
+    "id": "gdh-c1-117",
+    "level": "nb",
+    "prompt": "Tiêu chuẩn 1 (Phẩm chất nhà giáo) trong Thông tư 20/2018/TT-BGDĐT gồm những tiêu chí nào?",
+    "options": [
+      "Phát triển chuyên môn bản thân và Tư vấn, hỗ trợ học sinh",
+      "Xây dựng văn hóa nhà trường và Thực hiện quyền dân chủ",
+      "Lập trường tư tưởng chính trị và Tình yêu thương học sinh",
+      "Đạo đức nhà giáo và Phong cách nhà giáo"
+    ],
+    "answer": 3,
+    "explanation": "Tiêu chuẩn 1 (Phẩm chất nhà giáo) gồm 2 tiêu chí: Tiêu chí 1. Đạo đức nhà giáo và Tiêu chí 2. Phong cách nhà giáo."
+  },
+  {
+    "id": "gdh-c1-118",
+    "level": "nb",
+    "prompt": "Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) trong Thông tư 20/2018/TT-BGDĐT bao gồm bao nhiêu tiêu chí?",
+    "options": [
+      "Năm tiêu chí",
+      "Ba tiêu chí",
+      "Bốn tiêu chí",
+      "Sáu tiêu chí"
+    ],
+    "answer": 0,
+    "explanation": "Tiêu chuẩn 2 gồm 5 tiêu chí (từ Tiêu chí 3 đến Tiêu chí 7): Phát triển chuyên môn bản thân; Xây dựng kế hoạch dạy học và giáo dục; Sử dụng phương pháp dạy học và giáo dục; Kiểm tra, đánh giá; Tư vấn và hỗ trợ học sinh."
+  },
+  {
+    "id": "gdh-c1-119",
+    "level": "nb",
+    "prompt": "Tiêu chí 'Tư vấn và hỗ trợ học sinh' (Tiêu chí 7) thuộc tiêu chuẩn nào trong Thông tư 20/2018/TT-BGDĐT?",
+    "options": [
+      "Tiêu chuẩn 1: Phẩm chất nhà giáo",
+      "Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ",
+      "Tiêu chuẩn 3: Xây dựng môi trường giáo dục",
+      "Tiêu chuẩn 4: Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Tiêu chí 7 (Tư vấn và hỗ trợ học sinh) là tiêu chí cuối cùng thuộc Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) trong Thông tư 20/2018/TT-BGDĐT."
+  },
+  {
+    "id": "gdh-c1-120",
+    "level": "nb",
+    "prompt": "Trong Thông tư 20/2018/TT-BGDĐT, các tiêu chí 4, 5, 6 về xây dựng kế hoạch, sử dụng phương pháp và kiểm tra đánh giá đều được định hướng theo mục tiêu nào?",
+    "options": [
+      "Chuẩn hóa đồng loạt tốc độ học tập của mọi học sinh",
+      "Truyền thụ đầy đủ kiến thức hàn lâm trong sách giáo khoa",
+      "Phát triển phẩm chất và năng lực học sinh",
+      "Tăng cường số lượng bài kiểm tra viết trên lớp"
+    ],
+    "answer": 2,
+    "explanation": "Tiêu chí 4, 5, 6 của Tiêu chuẩn 2 đều nhấn mạnh việc xây dựng kế hoạch, sử dụng phương pháp và kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh."
+  },
+  {
+    "id": "gdh-c1-121",
+    "level": "nb",
+    "prompt": "Tiêu chuẩn 3 trong Thông tư 20/2018/TT-BGDĐT có tên gọi là gì?",
+    "options": [
+      "Phát triển chuyên môn, nghiệp vụ",
+      "Xây dựng văn hóa học đường an toàn",
+      "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
+      "Xây dựng môi trường giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Tiêu chuẩn 3 trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là 'Xây dựng môi trường giáo dục', gồm các tiêu chí 8, 9, 10."
+  },
+  {
+    "id": "gdh-c1-122",
+    "level": "nb",
+    "prompt": "Tiêu chí nào sau đây thuộc Tiêu chuẩn 3 (Xây dựng môi trường giáo dục) theo Thông tư 20/2018/TT-BGDĐT?",
+    "options": [
+      "Phát triển chuyên môn bản thân",
+      "Ứng dụng công nghệ thông tin trong dạy học và giáo dục",
+      "Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh",
+      "Thực hiện quyền dân chủ trong nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Tiêu chuẩn 3 gồm 3 tiêu chí: Tiêu chí 8 (Xây dựng văn hóa nhà trường), Tiêu chí 9 (Thực hiện quyền dân chủ trong nhà trường) và Tiêu chí 10 (Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường)."
+  },
+  {
+    "id": "gdh-c1-123",
+    "level": "nb",
+    "prompt": "Tiêu chí 10 trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông quy định nội dung gì?",
+    "options": [
+      "Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường",
+      "Xây dựng văn hóa nhà trường",
+      "Sử dụng ngoại ngữ hoặc tiếng dân tộc",
+      "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học"
+    ],
+    "answer": 0,
+    "explanation": "Tiêu chí 10 thuộc Tiêu chuẩn 3 có nội dung là 'Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường'."
+  },
+  {
+    "id": "gdh-c1-124",
+    "level": "nb",
+    "prompt": "Tiêu chuẩn 4 (Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội) gồm những tiêu chí nào?",
+    "options": [
+      "Sử dụng ngoại ngữ hoặc tiếng dân tộc; ứng dụng công nghệ thông tin trong dạy học",
+      "Xây dựng văn hóa nhà trường; thực hiện quyền dân chủ; phòng chống bạo lực học đường",
+      "Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ và các bên liên quan; phối hợp thực hiện hoạt động dạy học; phối hợp thực hiện giáo dục đạo đức, lối sống",
+      "Đạo đức nhà giáo; phong cách nhà giáo; tư vấn và hỗ trợ học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Tiêu chuẩn 4 gồm 3 tiêu chí (11, 12, 13): tạo dựng mối quan hệ hợp tác với cha mẹ/người giám hộ và các bên liên quan; phối hợp thực hiện hoạt động dạy học; phối hợp thực hiện giáo dục đạo đức, lối sống cho học sinh."
+  },
+  {
+    "id": "gdh-c1-125",
+    "level": "nb",
+    "prompt": "Trong Thông tư 20/2018/TT-BGDĐT, Tiêu chuẩn 5 gồm những tiêu chí nào?",
+    "options": [
+      "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh; Phối hợp giáo dục đạo đức, lối sống",
+      "Sử dụng ngoại ngữ hoặc tiếng dân tộc; Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục",
+      "Xây dựng kế hoạch dạy học; Kiểm tra, đánh giá kết quả học tập của học sinh",
+      "Phát triển chuyên môn bản thân; Nghiên cứu khoa học sư phạm ứng dụng"
+    ],
+    "answer": 1,
+    "explanation": "Tiêu chuẩn 5 gồm Tiêu chí 14 (Sử dụng ngoại ngữ hoặc tiếng dân tộc) và Tiêu chí 15 (Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục)."
+  },
+  {
+    "id": "gdh-c1-126",
+    "level": "nb",
+    "prompt": "Theo Thông tư 20/2018/TT-BGDĐT, mỗi tiêu chí trong 15 tiêu chí của Chuẩn nghề nghiệp giáo viên được đánh giá theo mấy mức độ đạt chuẩn?",
+    "options": [
+      "Bốn mức: Yếu, Trung bình, Khá, Tốt",
+      "Hai mức: Chưa đạt và Đạt",
+      "Năm mức: Từ mức 1 đến mức 5",
+      "Ba mức: Mức đạt, Mức khá, Mức tốt"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 3 Thông tư 20/2018/TT-BGDĐT, mỗi tiêu chí được đánh giá theo 3 mức tăng dần là Mức đạt, Mức khá và Mức tốt (nếu không đạt yêu cầu tối thiểu của mức đạt thì bị đánh giá là chưa đạt)."
+  },
+  {
+    "id": "gdh-c1-127",
+    "level": "nb",
+    "prompt": "Trong Thông tư 20/2018/TT-BGDĐT, kết quả đánh giá chung theo chuẩn nghề nghiệp giáo viên được xếp thành mấy loại?",
+    "options": [
+      "Hai loại",
+      "Ba loại",
+      "Bốn loại",
+      "Năm loại"
+    ],
+    "answer": 2,
+    "explanation": "Khoản 2 Điều 10 Thông tư 20/2018/TT-BGDĐT quy định xếp loại kết quả đánh giá chung thành 4 mức: Đạt chuẩn ở mức tốt, Đạt chuẩn ở mức khá, Đạt chuẩn ở mức đạt và Chưa đạt chuẩn nghề nghiệp giáo viên."
+  },
+  {
+    "id": "gdh-c1-128",
+    "level": "nb",
+    "prompt": "Theo quy định của Thông tư 20/2018/TT-BGDĐT, để xếp loại 'Đạt chuẩn nghề nghiệp giáo viên ở mức Đạt', giáo viên cần đáp ứng điều kiện gì?",
+    "options": [
+      "Có tất cả 15 tiêu chí đạt từ mức khá trở lên",
+      "Có tất cả 15 tiêu chí đạt từ mức đạt trở lên",
+      "Chỉ cần các tiêu chí thuộc Tiêu chuẩn 1 đạt từ mức đạt trở lên",
+      "Có ít nhất 10 tiêu chí đạt mức đạt và 5 tiêu chí chưa đạt"
+    ],
+    "answer": 1,
+    "explanation": "Theo Khoản 2 Điều 10 Thông tư 20/2018/TT-BGDĐT, giáo viên được xếp loại Đạt chuẩn nghề nghiệp ở mức Đạt khi có tất cả 15 tiêu chí đạt từ mức đạt trở lên."
+  },
+  {
+    "id": "gdh-c1-129",
+    "level": "nb",
+    "prompt": "Theo Thông tư 20/2018/TT-BGDĐT, điều kiện về số lượng tiêu chí đạt mức tốt để giáo viên được xếp loại chung 'Đạt chuẩn nghề nghiệp giáo viên ở mức Tốt' là:",
+    "options": [
+      "Có ít nhất 8 tiêu chí đạt mức tốt và không có tiêu chí nào chưa đạt",
+      "Tất cả 15 tiêu chí đạt mức khá trở lên, trong đó có tối thiểu 2/3 tiêu chí (từ 10 tiêu chí) đạt mức tốt và các tiêu chí thuộc Tiêu chuẩn 2 đạt mức tốt",
+      "Có tối thiểu 1/2 tiêu chí đạt mức tốt và các tiêu chí thuộc Tiêu chuẩn 1 đạt mức tốt",
+      "Tất cả 15 tiêu chí đều bắt buộc phải đạt mức tốt không có ngoại lệ"
+    ],
+    "answer": 1,
+    "explanation": "Khoản 2 Điều 10 Thông tư 20/2018/TT-BGDĐT quy định mức Tốt đòi hỏi cả 15 tiêu chí đạt từ mức khá trở lên, trong đó tối thiểu 2/3 tiêu chí đạt mức tốt và toàn bộ các tiêu chí tại Điều 5 (Tiêu chuẩn 2) phải đạt mức tốt."
+  },
+  {
+    "id": "gdh-c1-130",
+    "level": "nb",
+    "prompt": "Trong xếp loại chung theo Thông tư 20/2018/TT-BGDĐT, nhóm tiêu chí thuộc tiêu chuẩn nào đóng vai trò điều kiện bắt buộc nâng mức riêng cho xếp loại Khá và Tốt?",
+    "options": [
+      "Tiêu chuẩn 5: Sử dụng ngoại ngữ, công nghệ thông tin",
+      "Tiêu chuẩn 1: Phẩm chất nhà giáo",
+      "Tiêu chuẩn 3: Xây dựng môi trường giáo dục",
+      "Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ"
+    ],
+    "answer": 3,
+    "explanation": "Khi xếp loại Khá, các tiêu chí thuộc Điều 5 (Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ) phải đạt từ mức khá trở lên; khi xếp loại Tốt, các tiêu chí này bắt buộc phải đạt mức tốt."
+  },
+  {
+    "id": "gdh-c1-131",
+    "level": "nb",
+    "prompt": "Theo giáo trình Giáo dục học, phát triển nghề nghiệp giáo viên được xác định có tính chất gì trong quá trình hoạt động nghề nghiệp?",
+    "options": [
+      "Là hoạt động tự nguyện chỉ dành cho giáo viên mới vào nghề",
+      "Là tiêu chuẩn phụ chỉ áp dụng khi giáo viên đăng ký thi giáo viên dạy giỏi",
+      "Là yêu cầu và nhiệm vụ bắt buộc mà mỗi giáo viên phải thực hiện trong suốt quá trình hoạt động nghề nghiệp",
+      "Là trách nhiệm riêng của ban giám hiệu nhà trường đối với giáo viên hợp đồng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình khẳng định phát triển nghề nghiệp giáo viên là yêu cầu và nhiệm vụ bắt buộc mà mỗi người giáo viên phải thực hiện trong suốt quá trình hoạt động nghề nghiệp của mình."
+  },
+  {
+    "id": "gdh-c1-132",
+    "level": "nb",
+    "prompt": "Phát triển nghề nghiệp giáo viên là hệ thống biện pháp nhằm mục đích cốt lõi nào sau đây?",
+    "options": [
+      "Thay thế hoàn toàn vai trò của giáo viên bằng các phần mềm dạy học trực tuyến",
+      "Tạo ra sự thay đổi trong phẩm chất, năng lực nghề nghiệp của giáo viên và gia tăng khả năng thích ứng với những thay đổi trong lao động nghề nghiệp",
+      "Chuẩn hóa đồng nhất phong cách giảng dạy cá nhân của mọi giáo viên",
+      "Giảm tải số giờ lên lớp của giáo viên để chuyển sang công tác hành chính"
+    ],
+    "answer": 1,
+    "explanation": "Phát triển nghề nghiệp giáo viên là hệ thống biện pháp tạo ra sự thay đổi trong phẩm chất, năng lực nghề nghiệp của giáo viên, gia tăng khả năng thích ứng với thay đổi nghề nghiệp, góp phần thực hiện mục tiêu giáo dục nhà trường."
+  },
+  {
+    "id": "gdh-c1-133",
+    "level": "nb",
+    "prompt": "Theo quan điểm của OECD (2009) được trích dẫn trong giáo trình, việc phát triển nghề nghiệp giáo viên có thể được thực hiện thông qua:",
+    "options": [
+      "Chỉ các khóa đào tạo tập trung cấp bằng tại trường đại học sư phạm",
+      "Chỉ các kỳ thi thăng hạng chức danh nghề nghiệp",
+      "Cả các hoạt động chính thức và không chính thức",
+      "Chỉ hoạt động tự đọc sách giáo khoa tại nhà"
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình dẫn OECD (2009) nêu rõ việc phát triển nghề nghiệp giáo viên có thể được thực hiện bằng nhiều cách thức khác nhau, bao gồm cả các hoạt động chính thức và không chính thức, thông qua quá trình đào tạo và bồi dưỡng lâu dài."
+  },
+  {
+    "id": "gdh-c1-134",
+    "level": "nb",
+    "prompt": "Giáo trình Giáo dục học đề cập bao nhiêu định hướng hình thức phát triển nghề nghiệp giáo viên phổ thông?",
+    "options": [
+      "Bốn định hướng hình thức",
+      "Sáu định hướng hình thức",
+      "Ba định hướng hình thức",
+      "Năm định hướng hình thức"
+    ],
+    "answer": 3,
+    "explanation": "Có 5 định hướng hình thức phát triển nghề nghiệp giáo viên phổ thông: tự định hướng tự bồi dưỡng; sinh hoạt tổ/nhóm chuyên môn; tham gia chương trình bồi dưỡng tập huấn thường xuyên; kết nối hợp tác chia sẻ hỗ trợ đồng nghiệp; ứng dụng CNTT."
+  },
+  {
+    "id": "gdh-c1-135",
+    "level": "nb",
+    "prompt": "Trong định hướng giáo viên tự định hướng, tự bồi dưỡng, bước đầu tiên giáo viên cần thực hiện là gì?",
+    "options": [
+      "Tự đánh giá phẩm chất, năng lực nghề nghiệp bản thân",
+      "Đăng ký ngay lớp bồi dưỡng trực tuyến có cấp chứng chỉ",
+      "Xin giảm tiết dạy để dành thời gian nghiên cứu tài liệu",
+      "Đề nghị tổ trưởng chuyên môn viết kế hoạch học tập thay mình"
+    ],
+    "answer": 0,
+    "explanation": "Định hướng tự bồi dưỡng yêu cầu giáo viên trước hết phải tự đánh giá phẩm chất, năng lực nghề nghiệp bản thân để từ đó đặt ra mục tiêu, xây dựng kế hoạch cá nhân và thực hiện tự học, tự bồi dưỡng."
+  },
+  {
+    "id": "gdh-c1-136",
+    "level": "nb",
+    "prompt": "Trong bộ máy tổ chức của trường phổ thông, bộ phận nào là nơi trực tiếp thực hiện hoạt động bồi dưỡng, phát hiện điểm mạnh, điểm yếu của từng giáo viên?",
+    "options": [
+      "Tổ, nhóm chuyên môn",
+      "Ban đại diện cha mẹ học sinh",
+      "Đội Thiếu niên Tiền phong",
+      "Tổ văn phòng hành chính"
+    ],
+    "answer": 0,
+    "explanation": "Tổ chuyên môn là nơi trực tiếp thực hiện hoạt động bồi dưỡng giáo viên, phát hiện những điểm mạnh, điểm yếu, thuận lợi và khó khăn của từng giáo viên để rèn luyện và phát triển năng lực chuyên môn, nghiệp vụ."
+  },
+  {
+    "id": "gdh-c1-137",
+    "level": "nb",
+    "prompt": "Hình thức sinh hoạt chuyên môn nào sau đây được giáo trình nêu như hoạt động đặc trưng trong tổ, nhóm chuyên môn để phát triển nghề nghiệp?",
+    "options": [
+      "Sinh hoạt chuyên môn theo hướng nghiên cứu bài học",
+      "Phân công trực ban an ninh trật tự cổng trường",
+      "Bình xét khen thưởng học sinh giỏi cấp tỉnh",
+      "Họp kiểm điểm thi đua tài chính cuối quý"
+    ],
+    "answer": 0,
+    "explanation": "Giáo trình nêu các hoạt động sinh hoạt tổ, nhóm chuyên môn gồm sinh hoạt chuyên môn theo hướng nghiên cứu bài học, sinh hoạt chuyên đề, nghiên cứu khoa học sư phạm ứng dụng, dự giờ và học hỏi kinh nghiệm đồng nghiệp."
+  },
+  {
+    "id": "gdh-c1-138",
+    "level": "nb",
+    "prompt": "Mô hình cộng đồng học tập gồm các nhóm cố vấn, huấn luyện mà giáo trình nhắc đến đang phổ biến ở Việt Nam có đặc điểm gì?",
+    "options": [
+      "Các giáo viên có kinh nghiệm đóng vai trò là người quan sát, huấn luyện cho giáo viên mới",
+      "Chỉ mời giảng viên đại học về giảng lý thuyết một chiều mỗi năm một lần",
+      "Các giáo viên mới tự lập nhóm tách biệt hoàn toàn với giáo viên lâu năm",
+      "Các học sinh lớp trên trực tiếp đánh giá giờ dạy của giáo viên mới"
+    ],
+    "answer": 0,
+    "explanation": "Trong định hướng kết nối, hợp tác, chia sẻ và hỗ trợ đồng nghiệp, mô hình nhóm cố vấn, huấn luyện để giáo viên nhiều kinh nghiệm quan sát, huấn luyện giáo viên mới là mô hình hiệu quả đang phổ biến."
+  },
+  {
+    "id": "gdh-c1-139",
+    "level": "nb",
+    "prompt": "Theo giáo trình Giáo dục học, khái niệm 'học liệu số' được hiểu là gì?",
+    "options": [
+      "Toàn bộ sách giáo khoa giấy và vở bài tập in ấn được lưu trữ tại thư viện trường",
+      "Các thiết bị phần cứng như máy chiếu, bảng tương tác và hệ thống loa phòng học",
+      "Các tài liệu, dữ liệu thông tin, tài nguyên được số hóa, lưu trữ phục vụ cho việc dạy học và giáo dục học sinh",
+      "Các phần mềm quản lý tài chính và điểm danh hành chính của nhà trường"
+    ],
+    "answer": 2,
+    "explanation": "Học liệu số là các tài liệu, dữ liệu thông tin, tài nguyên được số hóa, lưu trữ phục vụ cho việc dạy học và giáo dục học sinh, bao gồm giáo trình điện tử, sách giáo khoa điện tử, bài giảng điện tử, thí nghiệm mô phỏng..."
+  },
+  {
+    "id": "gdh-c1-140",
+    "level": "nb",
+    "prompt": "Ứng dụng công nghệ thông tin nào sau đây thuộc nhóm công cụ cho phép chia sẻ dữ liệu chung phục vụ phát triển nghề nghiệp giáo viên?",
+    "options": [
+      "Máy chấm công vân tay điện tử",
+      "Phần mềm kế toán hành chính sự nghiệp",
+      "Hệ thống camera giám sát hành lang lớp học",
+      "Google Drive và OneNote"
+    ],
+    "answer": 3,
+    "explanation": "Giáo trình nêu rõ các ứng dụng cho phép chia sẻ dữ liệu chung như Google Drive, OneNote hỗ trợ đắc lực cho việc trao đổi tài liệu và hỗ trợ lẫn nhau giữa các giáo viên trong nhóm chuyên môn."
+  },
+  {
+    "id": "gdh-c1-141",
+    "level": "th",
+    "prompt": "Vì sao trong phẩm chất nghề nghiệp của giáo viên phổ thông cần có sự thống nhất giữa lý tưởng cách mạng và lý tưởng nghề nghiệp?",
+    "options": [
+      "Vì giúp giáo viên nhận thức đúng đường lối giáo dục của Đảng, Nhà nước và biến mục tiêu đào tạo thế hệ trẻ thành động lực cống hiến tự giác",
+      "Vì đây là điều kiện duy nhất để học sinh đạt điểm cao trong các kỳ thi học sinh giỏi quốc gia",
+      "Vì giúp giáo viên dễ dàng chuyển sang làm công tác quản lý hành chính ở các cơ quan ngoài ngành giáo dục",
+      "Vì giúp giáo viên giảm bớt thời gian chuẩn bị giáo án và không cần đổi mới phương pháp dạy học"
+    ],
+    "answer": 0,
+    "explanation": "Sự thống nhất giữa lý tưởng cách mạng và lý tưởng nghề nghiệp tạo nên thế giới quan khoa học và lập trường tư tưởng vững vàng, giúp giáo viên kiên định mục tiêu giáo dục và tận tâm đào tạo thế hệ công dân có ích."
+  },
+  {
+    "id": "gdh-c1-142",
+    "level": "th",
+    "prompt": "Trong các phẩm chất nghề nghiệp của giáo viên phổ thông, vì sao 'tình yêu thương học sinh' giữ vị trí đặc biệt quan trọng?",
+    "options": [
+      "Là động lực tinh thần giúp giáo viên bao dung, kiên nhẫn, thấu hiểu và tận tâm vì sự tiến bộ của từng học sinh",
+      "Là điều kiện để phụ huynh tự nguyện đóng góp tài chính cho hoạt động của lớp",
+      "Là yếu tố giúp giáo viên dễ dàng bỏ qua mọi vi phạm kỷ luật của học sinh để giữ hòa khí",
+      "Là tiêu chí thay thế hoàn toàn yêu cầu về trình độ chuyên môn và nghiệp vụ sư phạm"
+    ],
+    "answer": 0,
+    "explanation": "Tình yêu thương học sinh xuất phát từ tình yêu con người và tình yêu nghề nghiệp; nó giúp nhà giáo kiên nhẫn, thấu cảm, tôn trọng nhân cách và tìm ra giải pháp giáo dục nhân văn cho từng đối tượng học sinh."
+  },
+  {
+    "id": "gdh-c1-143",
+    "level": "th",
+    "prompt": "Ý nghĩa cốt lõi của nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh đối với hiệu quả hoạt động sư phạm là gì?",
+    "options": [
+      "Là cơ sở khoa học để giáo viên lựa chọn và vận dụng phương pháp tác động phù hợp với từng cá nhân và tập thể học sinh",
+      "Là công cụ để giáo viên so sánh thành tích giữa các gia đình học sinh với nhau",
+      "Giúp giáo viên phân loại học sinh thành các nhóm cố định để giảm bớt khối lượng giảng dạy",
+      "Giúp giáo viên hoàn thành hồ sơ sổ sách quản lý lớp học đúng thời hạn quy định"
+    ],
+    "answer": 0,
+    "explanation": "Việc xác định nội dung, lập kế hoạch, thu thập và xử lý thông tin về học sinh nhằm giúp giáo viên hiểu đúng đặc điểm tâm sinh lý, hoàn cảnh của học sinh để từ đó tác động sư phạm chính xác, phù hợp."
+  },
+  {
+    "id": "gdh-c1-144",
+    "level": "th",
+    "prompt": "Mối quan hệ giữa các thành tố trong nhóm năng lực tổ chức dạy học và giáo dục thể hiện quy trình sư phạm như thế nào?",
+    "options": [
+      "Thiết kế kế hoạch là khâu định hướng, tổ chức hoạt động là khâu hiện thực hóa và đánh giá là khâu phản hồi để điều chỉnh",
+      "Tổ chức hoạt động có thể thực hiện ngẫu hứng mà không cần gắn với kế hoạch đã thiết kế",
+      "Đánh giá kết quả diễn ra trước khi thiết kế kế hoạch nhằm loại bỏ những nội dung khó",
+      "Ba thành tố hoạt động độc lập hoàn toàn và do ba bộ phận khác nhau trong trường đảm nhiệm"
+    ],
+    "answer": 0,
+    "explanation": "Nhóm năng lực tổ chức dạy học và giáo dục vận hành theo chu trình khép kín: thiết kế kế hoạch làm căn cứ, tổ chức triển khai thực tiễn và đánh giá kết quả để đo lường mức độ đạt mục tiêu và điều chỉnh kịp thời."
+  },
+  {
+    "id": "gdh-c1-145",
+    "level": "th",
+    "prompt": "Việc trang bị nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng mang lại giá trị gì trực tiếp cho giáo viên phổ thông?",
+    "options": [
+      "Giúp giáo viên chuyển hướng nghề nghiệp sang làm nghiên cứu viên thuần túy tại các viện hàn lâm",
+      "Giúp giáo viên phát hiện các vấn đề thực tiễn trong lớp học và tìm kiếm giải pháp cải tiến chất lượng dạy học một cách có căn cứ khoa học",
+      "Giúp giáo viên miễn thực hiện nhiệm vụ giảng dạy định mức theo quy định của nhà trường",
+      "Giúp giáo viên thay thế hoàn toàn sách giáo khoa hiện hành bằng tài liệu tự biên soạn"
+    ],
+    "answer": 1,
+    "explanation": "Nghiên cứu khoa học sư phạm ứng dụng hướng vào chính thực tiễn giảng dạy và giáo dục tại lớp, giúp giáo viên giải quyết các khó khăn sư phạm bằng phương pháp khoa học thay vì chỉ dựa vào cảm tính."
+  },
+  {
+    "id": "gdh-c1-146",
+    "level": "th",
+    "prompt": "Vì sao nhóm năng lực hoạt động xã hội lại yêu cầu giáo viên phải biết 'phối hợp các lực lượng giáo dục'?",
+    "options": [
+      "Vì giáo viên không đủ thời gian quản lý học sinh trong giờ học chính khóa trên lớp",
+      "Vì các tổ chức xã hội bên ngoài nhà trường chịu trách nhiệm chính trong việc chấm điểm học sinh",
+      "Vì đây là cách để chuyển giao toàn bộ trách nhiệm giáo dục đạo đức về cho gia đình",
+      "Vì sự phát triển nhân cách học sinh chịu tác động đồng thời từ nhà trường, gia đình và xã hội nên cần sự thống nhất mục tiêu và phương thức tác động"
+    ],
+    "answer": 3,
+    "explanation": "Học sinh chịu ảnh hưởng đa chiều từ nhiều môi trường; năng lực phối hợp các lực lượng giáo dục giúp giáo viên tạo ra môi trường giáo dục đồng bộ, thống nhất giữa nhà trường, gia đình và xã hội."
+  },
+  {
+    "id": "gdh-c1-147",
+    "level": "th",
+    "prompt": "Điểm khác biệt cơ bản giữa 'năng lực xử lý tình huống giáo dục' (thuộc nhóm năng lực hoạt động xã hội) và 'tổ chức dạy học theo kế hoạch' là gì?",
+    "options": [
+      "Xử lý tình huống giáo dục đòi hỏi sự ứng biến linh hoạt, khéo léo trước các vấn đề nảy sinh bất ngờ trong quan hệ sư phạm và xã hội",
+      "Tổ chức dạy học theo kế hoạch không cần quan tâm đến phản ứng tâm lý của học sinh",
+      "Xử lý tình huống giáo dục không dựa trên các nguyên tắc đạo đức nhà giáo",
+      "Xử lý tình huống giáo dục chỉ thực hiện bằng văn bản hành chính sau khi kết thúc năm học"
+    ],
+    "answer": 0,
+    "explanation": "Trong thực tiễn giáo dục luôn phát sinh các tình huống giao tiếp, ứng xử đa dạng; xử lý tình huống giáo dục đòi hỏi giáo viên vận dụng tri thức tâm lý, sư phạm và sự khéo léo để giải quyết kịp thời, nhân văn."
+  },
+  {
+    "id": "gdh-c1-148",
+    "level": "th",
+    "prompt": "Trong bối cảnh đổi mới chương trình giáo dục phổ thông, vì sao 'năng lực thích ứng, thích nghi với sự thay đổi' được xếp vào nhóm năng lực tự học, tự bồi dưỡng?",
+    "options": [
+      "Vì năng lực này giúp giáo viên chấp nhận thụ động mọi khó khăn mà không cần phản hồi chuyên môn",
+      "Vì giáo viên thường xuyên phải chuyển đổi nơi công tác giữa các địa phương khác nhau",
+      "Vì sự thay đổi liên tục của tri thức, công nghệ và yêu cầu xã hội đòi hỏi giáo viên phải chủ động tự điều chỉnh và học tập suốt đời để không bị tụt hậu",
+      "Vì năng lực thích ứng thay thế cho nhu cầu học tập nâng cao trình độ chuyên môn môn học"
+    ],
+    "answer": 2,
+    "explanation": "Thích ứng với sự thay đổi gắn chặt với tinh thần tự học và tự bồi dưỡng suốt đời, giúp giáo viên chủ động cập nhật cái mới về phương pháp, công nghệ và chương trình để đáp ứng yêu cầu nghề nghiệp."
+  },
+  {
+    "id": "gdh-c1-149",
+    "level": "th",
+    "prompt": "Sự liên kết giữa phẩm chất nghề nghiệp và năng lực nghề nghiệp trong nhân cách người giáo viên được hiểu đúng nhất như thế nào?",
+    "options": [
+      "Hai mặt này phát triển tách rời nhau và không có sự tác động qua lại trong hoạt động sư phạm",
+      "Phẩm chất định hướng giá trị và thái độ hành động, còn năng lực là công cụ hiện thực hóa hiệu quả nhiệm vụ dạy học và giáo dục",
+      "Phẩm chất chỉ cần thiết trong công tác chủ nhiệm, còn năng lực chỉ cần thiết trong giảng dạy bộ môn",
+      "Năng lực chuyên môn cao có thể bù đắp hoàn toàn cho sự thiếu hụt về đạo đức nhà giáo"
+    ],
+    "answer": 1,
+    "explanation": "Nhân cách người giáo viên là sự thống nhất biện chứng giữa phẩm chất (đức) và năng lực (tài); phẩm chất tạo động cơ, định hướng đúng đắn cho việc sử dụng năng lực phục vụ người học."
+  },
+  {
+    "id": "gdh-c1-150",
+    "level": "th",
+    "prompt": "Tiêu chuẩn 'bảo đảm sức khỏe theo yêu cầu nghề nghiệp' tại Điều 67 Luật Giáo dục 2019 có ý nghĩa thực tiễn gì đối với người giáo viên?",
+    "options": [
+      "Hoạt động sư phạm là lao động trí óc và cảm xúc cường độ cao, đòi hỏi thể lực và sức khỏe tâm thần ổn định để duy trì chất lượng giảng dạy lâu dài",
+      "Sức khỏe tốt giúp giáo viên giảm bớt yêu cầu về cập nhật chuyên môn nghiệp vụ",
+      "Giáo viên phải đạt thành tích thể thao cấp tỉnh mới đủ điều kiện đứng lớp giảng dạy",
+      "Tiêu chuẩn này chỉ áp dụng riêng cho giáo viên giảng dạy môn Giáo dục thể chất"
+    ],
+    "answer": 0,
+    "explanation": "Lao động sư phạm đòi hỏi sự tập trung cao độ, giao tiếp liên tục và chịu áp lực tâm lý lớn; sức khỏe thể chất và tinh thần tốt là điều kiện nền tảng để giáo viên hoàn thành nhiệm vụ."
+  },
+  {
+    "id": "gdh-c1-151",
+    "level": "th",
+    "prompt": "Vì sao Điều lệ trường tiểu học và Điều lệ trường trung học (2020) đều nâng trình độ chuẩn đào tạo của giáo viên lên bậc cử nhân?",
+    "options": [
+      "Nhằm nâng cao nền tảng khoa học chuyên môn và nghiệp vụ sư phạm của đội ngũ, đáp ứng yêu cầu đổi mới căn bản, toàn diện giáo dục phổ thông",
+      "Nhằm đồng nhất mức thu nhập giữa giáo viên tiểu học và giảng viên đại học",
+      "Nhằm hạn chế số lượng sinh viên đăng ký vào các trường đại học sư phạm trên cả nước",
+      "Nhằm loại bỏ vai trò của hoạt động bồi dưỡng thường xuyên sau khi giáo viên ra trường"
+    ],
+    "answer": 0,
+    "explanation": "Việc chuẩn hóa trình độ đào tạo lên bậc cử nhân theo Luật Giáo dục 2019 và các Điều lệ năm 2020 nhằm bảo đảm giáo viên có nền tảng tri thức và năng lực sư phạm vững chắc trước yêu cầu đổi mới giáo dục."
+  },
+  {
+    "id": "gdh-c1-152",
+    "level": "th",
+    "prompt": "Quy định cho phép người có bằng cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm trở thành giáo viên phổ thông có ý nghĩa gì?",
+    "options": [
+      "Giảm bớt yêu cầu về đạo đức nhà giáo đối với những người chuyển ngành sang dạy học",
+      "Thay thế hoàn toàn hệ thống đào tạo cử nhân sư phạm chính quy truyền thống",
+      "Mở rộng nguồn tuyển dụng nhân lực có kiến thức chuyên môn sâu ở các lĩnh vực nhưng vẫn bảo đảm họ được trang bị năng lực sư phạm cần thiết",
+      "Cho phép bất kỳ người nào có bằng đại học đều có thể giảng dạy ngay mà không cần học nghiệp vụ sư phạm"
+    ],
+    "answer": 2,
+    "explanation": "Cơ chế này vừa thu hút được người giỏi chuyên môn ở các ngành khoa học cơ bản, nghệ thuật, công nghệ..., vừa bảo đảm chuẩn sư phạm thông qua chứng chỉ bồi dưỡng nghiệp vụ sư phạm."
+  },
+  {
+    "id": "gdh-c1-153",
+    "level": "th",
+    "prompt": "Trong Tiêu chuẩn 1 của Thông tư 20/2018/TT-BGDĐT, yêu cầu 'chia sẻ kinh nghiệm, hỗ trợ đồng nghiệp trong rèn luyện đạo đức và tạo dựng phong cách nhà giáo' thể hiện điều gì?",
+    "options": [
+      "Mỗi giáo viên có quyền can thiệp vào đời sống riêng tư ngoài công việc của đồng nghiệp",
+      "Phẩm chất nhà giáo không chỉ là việc tu dưỡng cá nhân khép kín mà còn có tính lan tỏa tích cực trong tập thể sư phạm",
+      "Phong cách nhà giáo chỉ được đánh giá thông qua số lượng bài phát biểu trong các cuộc họp",
+      "Giáo viên mới không cần tự rèn luyện đạo đức mà chỉ cần chờ đồng nghiệp hỗ trợ"
+    ],
+    "answer": 1,
+    "explanation": "Ở mức cao của Tiêu chuẩn 1, giáo viên không chỉ gương mẫu thực hiện mà còn biết chia sẻ, hỗ trợ đồng nghiệp cùng giữ gìn đạo đức và xây dựng phong cách nhà giáo chuẩn mực."
+  },
+  {
+    "id": "gdh-c1-154",
+    "level": "th",
+    "prompt": "Điểm chung xuyên suốt của các tiêu chí 4, 5, 6 thuộc Tiêu chuẩn 2 (Thông tư 20/2018/TT-BGDĐT) là gì?",
+    "options": [
+      "Tăng cường kiểm tra trí nhớ máy móc của học sinh thông qua các bài thi trắc nghiệm cuối kỳ",
+      "Giao toàn bộ quyền thiết kế kế hoạch dạy học và ra đề kiểm tra cho ban giám hiệu",
+      "Chuyển trọng tâm từ truyền thụ kiến thức một chiều sang phát triển phẩm chất và năng lực của học sinh trong cả lập kế hoạch, phương pháp và đánh giá",
+      "Tách rời hoạt động dạy học kiến thức văn hóa khỏi hoạt động giáo dục đạo đức"
+    ],
+    "answer": 2,
+    "explanation": "Các tiêu chí 4 (lập kế hoạch), 5 (sử dụng phương pháp) và 6 (kiểm tra, đánh giá) đều thống nhất định hướng phát triển phẩm chất và năng lực học sinh, phù hợp với Chương trình GDPT 2018."
+  },
+  {
+    "id": "gdh-c1-155",
+    "level": "th",
+    "prompt": "Vì sao tiêu chí 'Tư vấn và hỗ trợ học sinh' được đặt trong Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) của Thông tư 20/2018/TT-BGDĐT?",
+    "options": [
+      "Vì tư vấn và hỗ trợ học sinh trong học tập, tâm lý và hướng nghiệp là một nghiệp vụ sư phạm thiết yếu của giáo viên hiện đại",
+      "Vì hoạt động tư vấn chỉ diễn ra khi học sinh vi phạm kỷ luật nghiêm trọng",
+      "Vì giáo viên phổ thông phải thay thế hoàn toàn vai trò của bác sĩ tâm lý lâm sàng tại bệnh viện",
+      "Vì đây là nhiệm vụ hành chính giúp giảm tải công việc cho nhân viên văn phòng"
+    ],
+    "answer": 0,
+    "explanation": "Trong dạy học phát triển năng lực, giáo viên không chỉ giảng bài mà còn phải nắm bắt khó khăn học tập, tâm lý lứa tuổi để tư vấn, hỗ trợ kịp thời cho sự phát triển của từng học sinh."
+  },
+  {
+    "id": "gdh-c1-156",
+    "level": "th",
+    "prompt": "Mối liên hệ giữa Tiêu chí 8 (Xây dựng văn hóa nhà trường), Tiêu chí 9 (Thực hiện quyền dân chủ) và Tiêu chí 10 (Trường học an toàn, phòng chống bạo lực học đường) là gì?",
+    "options": [
+      "Cùng quy định về trình độ ngoại ngữ và kỹ năng sử dụng phần mềm dạy học của giáo viên",
+      "Cùng hướng tới kiến tạo môi trường giáo dục an toàn, lành mạnh và dân chủ để học sinh phát triển toàn diện",
+      "Cùng đánh giá kết quả học tập các môn văn hóa của học sinh cuối năm học",
+      "Cùng tập trung vào việc huy động kinh phí xã hội hóa để xây dựng cơ sở vật chất trường học"
+    ],
+    "answer": 1,
+    "explanation": "Ba tiêu chí của Tiêu chuẩn 3 bổ trợ cho nhau nhằm xây dựng môi trường giáo dục an toàn về thể chất, lành mạnh về tinh thần, dân chủ trong quan hệ ứng xử và không có bạo lực học đường."
+  },
+  {
+    "id": "gdh-c1-157",
+    "level": "th",
+    "prompt": "Trong Tiêu chuẩn 4 (Thông tư 20/2018/TT-BGDĐT), vì sao việc phối hợp giữa nhà trường, gia đình và xã hội được tách thành hai tiêu chí riêng về dạy học (Tiêu chí 12) và giáo dục đạo đức, lối sống (Tiêu chí 13)?",
+    "options": [
+      "Vì phụ huynh chỉ có trách nhiệm tham gia vào việc dạy kiến thức chứ không liên quan đến đạo đức",
+      "Nhằm nhấn mạnh sự phối hợp toàn diện trên cả hai mặt hoạt động cốt lõi của nhà trường là tổ chức dạy học và giáo dục nhân cách, lối sống",
+      "Vì nhà trường chỉ dạy chữ còn việc giáo dục đạo đức giao hoàn toàn cho các tổ chức xã hội",
+      "Nhằm giảm bớt số lượng tiêu chí của Tiêu chuẩn 2 chuyển sang Tiêu chuẩn 4"
+    ],
+    "answer": 1,
+    "explanation": "Sau khi tạo dựng quan hệ hợp tác (Tiêu chí 11), sự phối hợp được cụ thể hóa vào hai nhiệm vụ trọng tâm là hỗ trợ hoạt động dạy học (Tiêu chí 12) và giáo dục đạo đức, lối sống cho học sinh (Tiêu chí 13)."
+  },
+  {
+    "id": "gdh-c1-158",
+    "level": "th",
+    "prompt": "Vì sao Tiêu chí 14 trong Thông tư 20/2018/TT-BGDĐT quy định 'Sử dụng ngoại ngữ hoặc tiếng dân tộc' thay vì chỉ bắt buộc ngoại ngữ?",
+    "options": [
+      "Vì tiếng dân tộc là ngôn ngữ duy nhất được sử dụng trong mọi văn bản hành chính của ngành",
+      "Phù hợp với đặc thù vùng miền, giúp giáo viên ở vùng đồng bào dân tộc thiểu số giao tiếp, giảng dạy và gắn kết hiệu quả với học sinh, phụ huynh địa phương",
+      "Vì ngoại ngữ không còn cần thiết đối với giáo viên giảng dạy tại các trường phổ thông ở thành phố",
+      "Nhằm miễn yêu cầu học tập suốt đời cho giáo viên công tác tại vùng sâu, vùng xa"
+    ],
+    "answer": 1,
+    "explanation": "Quy định linh hoạt 'ngoại ngữ hoặc tiếng dân tộc' thể hiện tính thực tiễn cao, vừa khuyến khích hội nhập quốc tế qua ngoại ngữ, vừa đề cao năng lực tiếng dân tộc để giáo dục hiệu quả học sinh vùng dân tộc thiểu số."
+  },
+  {
+    "id": "gdh-c1-159",
+    "level": "th",
+    "prompt": "Theo Khoản 6 Điều 3 Thông tư 20/2018/TT-BGDĐT, sự khác biệt bản chất giữa 'Mức đạt' và 'Mức khá' ở mỗi tiêu chí là gì?",
+    "options": [
+      "Mức đạt áp dụng cho giáo viên hợp đồng, còn mức khá áp dụng cho giáo viên biên chế",
+      "Mức khá không cần đáp ứng các yêu cầu của mức đạt mà chỉ xét thành tích nghiên cứu",
+      "Mức đạt chỉ yêu cầu có bằng cấp, còn mức khá yêu cầu phải có thâm niên công tác trên mười năm",
+      "Mức đạt thể hiện khả năng tổ chức thực hiện nhiệm vụ theo quy định, còn mức khá đòi hỏi thêm năng lực tự học, tự rèn luyện và chủ động đổi mới"
+    ],
+    "answer": 3,
+    "explanation": "Khoản 6 Điều 3 Thông tư 20/2018/TT-BGDĐT quy định: Mức đạt là thực hiện được nhiệm vụ theo quy định; Mức khá là có phẩm chất, năng lực tự học, tự rèn luyện và chủ động đổi mới trong thực hiện nhiệm vụ."
+  },
+  {
+    "id": "gdh-c1-160",
+    "level": "th",
+    "prompt": "Đặc trưng nổi bật nhất của 'Mức tốt' ở từng tiêu chí theo Khoản 6 Điều 3 Thông tư 20/2018/TT-BGDĐT là gì?",
+    "options": [
+      "Giáo viên tự nghiên cứu tài liệu tại nhà mà không cần chia sẻ với đồng nghiệp",
+      "Giáo viên tạo được ảnh hưởng tích cực đến học sinh, đồng nghiệp, cha mẹ học sinh trong thực hiện mục tiêu giáo dục của trường và địa phương",
+      "Giáo viên không mắc lỗi vi phạm kỷ luật lao động trong suốt một học kỳ",
+      "Giáo viên hoàn thành đúng thời hạn các hồ sơ sổ sách cá nhân do hiệu trưởng giao"
+    ],
+    "answer": 1,
+    "explanation": "Mức tốt đòi hỏi vượt lên phạm vi cá nhân để tạo ảnh hưởng tích cực, lan tỏa đến học sinh, đồng nghiệp, phụ huynh trong thực hiện mục tiêu giáo dục nhà trường và phát triển giáo dục địa phương."
+  },
+  {
+    "id": "gdh-c1-161",
+    "level": "th",
+    "prompt": "Nguyên tắc 'mức cao hơn đã bao gồm các yêu cầu ở mức thấp hơn liền kề' trong đánh giá chuẩn nghề nghiệp giáo viên có ý nghĩa gì?",
+    "options": [
+      "Giáo viên muốn được đánh giá ở mức khá hoặc tốt của một tiêu chí thì trước hết phải đáp ứng đầy đủ các yêu cầu của mức đạt (và mức khá)",
+      "Nếu đạt mức tốt ở một tiêu chí thì mặc nhiên được công nhận đạt mức tốt ở mọi tiêu chí khác",
+      "Giáo viên chỉ cần chọn một mức bất kỳ để tự đánh giá mà không cần minh chứng",
+      "Giáo viên đạt mức tốt không cần quan tâm đến các quy định cơ bản ở mức đạt"
+    ],
+    "answer": 0,
+    "explanation": "Các mức đánh giá có tính kế thừa và nâng cao dần; do đó không thể xếp mức khá hay mức tốt nếu giáo viên chưa hoàn thành các yêu cầu nền tảng của mức đạt."
+  },
+  {
+    "id": "gdh-c1-162",
+    "level": "th",
+    "prompt": "Vì sao Thông tư 20/2018/TT-BGDĐT đặt yêu cầu riêng rất cao đối với các tiêu chí thuộc Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) khi xét xếp loại Khá và Tốt?",
+    "options": [
+      "Vì năng lực chuyên môn và nghiệp vụ sư phạm là hạt nhân quyết định trực tiếp chất lượng dạy học và giáo dục học sinh",
+      "Vì giáo viên chỉ cần tập trung vào Tiêu chuẩn 2 và bỏ qua các tiêu chí thuộc Tiêu chuẩn 1",
+      "Vì Tiêu chuẩn 2 có số lượng tiêu chí ít nhất trong năm tiêu chuẩn",
+      "Vì các tiêu chuẩn khác chỉ mang tính hình thức và không ảnh hưởng đến môi trường giáo dục"
+    ],
+    "answer": 0,
+    "explanation": "Tiêu chuẩn 2 phản ánh năng lực cốt lõi của nghề dạy học (chuyên môn, lập kế hoạch, phương pháp, kiểm tra đánh giá, tư vấn học sinh), nên đòi hỏi phải đạt từ mức khá (với loại Khá) hoặc mức tốt (với loại Tốt)."
+  },
+  {
+    "id": "gdh-c1-163",
+    "level": "th",
+    "prompt": "Mục đích chính của việc ban hành và đánh giá theo Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+    "options": [
+      "Xếp hạng thi đua giữa các trường học dựa trên số lượng chứng chỉ tin học",
+      "Làm căn cứ để giáo viên tự đánh giá, xây dựng kế hoạch rèn luyện phát triển nghề nghiệp và giúp cơ quan quản lý xây dựng kế hoạch bồi dưỡng đội ngũ",
+      "Thay thế hoàn toàn việc kiểm tra chuyên môn và dự giờ của tổ chuyên môn",
+      "Dùng làm công cụ duy nhất để sa thải giáo viên có thâm niên thấp trong nhà trường"
+    ],
+    "answer": 1,
+    "explanation": "Chuẩn nghề nghiệp vừa là thước đo định hướng để giáo viên tự soi rọi, lập kế hoạch tự bồi dưỡng, vừa là cơ sở để nhà trường và ngành giáo dục quy hoạch, đào tạo, bồi dưỡng nâng cao chất lượng đội ngũ."
+  },
+  {
+    "id": "gdh-c1-164",
+    "level": "th",
+    "prompt": "Theo quy định đánh giá chuẩn nghề nghiệp giáo viên phổ thông, việc đánh giá phải dựa trên các minh chứng xác thực nhằm mục đích gì?",
+    "options": [
+      "Thay thế hoàn toàn quá trình tự đánh giá của bản thân người giáo viên",
+      "Bảo đảm tính khách quan, công bằng, phản ánh đúng thực chất phẩm chất và năng lực nghề nghiệp của giáo viên",
+      "Tăng thêm thủ tục giấy tờ hành chính cho giáo viên vào dịp cuối năm học",
+      "Giúp hiệu trưởng dễ dàng áp đặt nhận xét chủ quan mà không cần thảo luận"
+    ],
+    "answer": 1,
+    "explanation": "Minh chứng xác thực (hồ sơ bài dạy, sản phẩm học sinh, biên bản sinh hoạt chuyên môn, phản hồi...) giúp việc tự đánh giá và đánh giá đồng cấp, cấp trên đạt độ tin cậy, khách quan và minh bạch."
+  },
+  {
+    "id": "gdh-c1-165",
+    "level": "th",
+    "prompt": "Trong bối cảnh bùng nổ thông tin và công nghệ hiện nay, vì sao giáo viên vẫn phải không ngừng phát triển nghề nghiệp để giữ được vai trò chủ đạo?",
+    "options": [
+      "Vì học sinh có thể tiếp cận tri thức qua nhiều nguồn hiện đại nên giáo viên cần vượt trội về năng lực tổ chức, định hướng và phương pháp giáo dục",
+      "Vì vai trò chủ đạo của giáo viên chỉ tồn tại khi học sinh không có sách tham khảo",
+      "Vì công nghệ thông tin chỉ phục vụ cho học sinh chứ không hỗ trợ giáo viên giảng dạy",
+      "Vì giáo viên phải ghi nhớ nhiều dữ kiện hơn các công cụ tìm kiếm trực tuyến"
+    ],
+    "answer": 0,
+    "explanation": "Khi người học dễ dàng tiếp thu kiến thức qua phương tiện hiện đại, giáo viên chỉ giữ vững vai trò chủ đạo khi không ngừng học tập, cập nhật thông tin và đổi mới phương pháp dẫn dắt, tổ chức việc học."
+  },
+  {
+    "id": "gdh-c1-166",
+    "level": "th",
+    "prompt": "Sự khác biệt giữa đào tạo giáo viên ở trường sư phạm và phát triển nghề nghiệp giáo viên tại trường phổ thông là gì?",
+    "options": [
+      "Sau khi tốt nghiệp đại học sư phạm, giáo viên không cần tham gia phát triển nghề nghiệp nữa",
+      "Đào tạo tạo nền tảng ban đầu, còn phát triển nghề nghiệp diễn ra suốt quá trình hành nghề để thích ứng với thực tiễn luôn biến đổi",
+      "Đào tạo ở trường sư phạm chỉ dạy lý thuyết, còn phát triển nghề nghiệp không liên quan đến lý luận giáo dục",
+      "Phát triển nghề nghiệp chỉ dành cho những giáo viên chưa tốt nghiệp đại học sư phạm"
+    ],
+    "answer": 1,
+    "explanation": "Phát triển nghề nghiệp là quá trình lâu dài, liên tục suốt đời nghề nghiệp nhằm bổ sung, cập nhật và hoàn thiện những năng lực mà giai đoạn đào tạo ban đầu chưa đáp ứng hết trước biến đổi thực tiễn."
+  },
+  {
+    "id": "gdh-c1-167",
+    "level": "th",
+    "prompt": "Hai yêu cầu cơ bản đối với phát triển nghề nghiệp giáo viên phổ thông trong giai đoạn hiện nay hướng tới điều gì?",
+    "options": [
+      "Chỉ tập trung nâng cao tỷ lệ học sinh đỗ đại học và đạt giải trong các kỳ thi học sinh giỏi",
+      "Tăng cường số lượng bằng cấp học vị và giảm số tiết giảng dạy thực tế trên lớp",
+      "Phát triển đầy đủ phẩm chất, năng lực nhân cách giáo viên và đáp ứng đầy đủ các tiêu chuẩn, tiêu chí của Chuẩn nghề nghiệp giáo viên",
+      "Đồng nhất hóa phương pháp giảng dạy của mọi giáo viên theo một giáo án mẫu duy nhất"
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình nêu rõ hai yêu cầu: bảo đảm sự phát triển đầy đủ phẩm chất, năng lực tương ứng trong nhân cách giáo viên và đáp ứng đầy đủ các tiêu chuẩn, tiêu chí theo Chuẩn nghề nghiệp giáo viên phổ thông."
+  },
+  {
+    "id": "gdh-c1-168",
+    "level": "th",
+    "prompt": "Ý nghĩa quan trọng nhất của việc xây dựng kế hoạch tự bồi dưỡng cá nhân dựa trên kết quả tự đánh giá là gì?",
+    "options": [
+      "Giúp giáo viên hoàn thành thủ tục đối phó với đợt kiểm tra của phòng giáo dục",
+      "Giúp giáo viên không cần tham gia sinh hoạt tổ chuyên môn định kỳ",
+      "Giúp ban giám hiệu giảm bớt trách nhiệm hỗ trợ chuyên môn cho giáo viên",
+      "Giúp việc tự học đi đúng trọng tâm vào những nội dung bản thân còn hạn chế hoặc chưa biết, tránh học tập dàn trải, hình thức"
+    ],
+    "answer": 3,
+    "explanation": "Tự đánh giá đúng điểm mạnh và hạn chế giúp giáo viên xác định mục tiêu cụ thể, lựa chọn nội dung tự bồi dưỡng sát nhu cầu thực tế của bản thân để nâng cao hiệu quả nghề nghiệp."
+  },
+  {
+    "id": "gdh-c1-169",
+    "level": "th",
+    "prompt": "Vì sao 'cộng đồng học tập chuyên môn' trong nhà trường được xem là phương tiện hiệu quả để thúc đẩy thành tích của học sinh?",
+    "options": [
+      "Vì cộng đồng học tập chuyên môn trực tiếp chấm điểm thay cho giáo viên bộ môn",
+      "Vì đây là nơi tổng hợp ý kiến để phê bình các học sinh có học lực yếu",
+      "Vì giúp giáo viên chia đều bài giảng để giảm một nửa thời gian chuẩn bị bài ở nhà",
+      "Vì tạo cơ hội cho giáo viên hợp tác, chia sẻ kinh nghiệm thực hành lớp học và cùng giải quyết các vấn đề chuyên môn khó khăn hiệu quả hơn làm việc đơn lẻ"
+    ],
+    "answer": 3,
+    "explanation": "Thông qua tương tác, hợp tác thường xuyên trong cộng đồng học tập chuyên môn, giáo viên ra quyết định mang tính hợp tác, nâng cao năng lực thực hành lớp học và từ đó thúc đẩy thành tích học sinh."
+  },
+  {
+    "id": "gdh-c1-170",
+    "level": "th",
+    "prompt": "Trong tổ, nhóm chuyên môn, sinh hoạt chuyên môn theo hướng nghiên cứu bài học khác với dự giờ đánh giá truyền thống ở điểm cốt lõi nào?",
+    "options": [
+      "Chỉ mời ban giám hiệu dự giờ để xếp loại thi đua cuối năm cho giáo viên đứng lớp",
+      "Tập trung phân tích hoạt động học của học sinh để cải tiến bài học và nâng cao năng lực chuyên môn chung thay vì chấm điểm, phán xét giáo viên dạy",
+      "Giáo viên dạy minh họa tự thiết kế bài giảng một mình và giữ bí mật đến lúc lên lớp",
+      "Không cần thảo luận rút kinh nghiệm sau khi kết thúc tiết dạy minh họa"
+    ],
+    "answer": 1,
+    "explanation": "Sinh hoạt chuyên môn theo hướng nghiên cứu bài học nhấn mạnh sự cộng tác thiết kế, quan sát việc học của học sinh và cùng rút kinh nghiệm để phát triển năng lực cho tất cả thành viên tổ chuyên môn."
+  },
+  {
+    "id": "gdh-c1-171",
+    "level": "th",
+    "prompt": "Lợi thế đặc thù của việc tham gia các chương trình bồi dưỡng, tập huấn thường xuyên do ngành tổ chức là gì?",
+    "options": [
+      "Giáo viên tự động được nâng bậc lương trước thời hạn ngay sau khi kết thúc tập huấn",
+      "Giáo viên được miễn toàn bộ nhiệm vụ giảng dạy trong suốt năm học có đợt tập huấn",
+      "Giáo viên được tiếp xúc trực tiếp với chuyên gia và giao lưu, học hỏi kinh nghiệm nghề nghiệp từ đồng nghiệp ở nhiều đơn vị, địa phương khác nhau",
+      "Giáo viên chỉ cần nghe giảng lý thuyết mà không cần vận dụng vào thực tiễn trường mình"
+    ],
+    "answer": 2,
+    "explanation": "Các đợt tập huấn, hội thảo mang lại cơ hội trao đổi trực tiếp với chuyên gia lĩnh vực chuyên sâu và mở rộng mạng lưới học hỏi liên trường, liên địa phương."
+  },
+  {
+    "id": "gdh-c1-172",
+    "level": "th",
+    "prompt": "Trong hoạt động kết nối, chia sẻ và hỗ trợ đồng nghiệp, mô hình nhóm cố vấn - huấn luyện (mentoring) phát huy hiệu quả rõ nhất trong mối quan hệ nào?",
+    "options": [
+      "Giữa giáo viên bộ môn và lực lượng bảo vệ an ninh nhà trường",
+      "Giữa giáo viên nhiều kinh nghiệm (đóng vai trò quan sát, huấn luyện) và giáo viên mới vào nghề",
+      "Giữa nhân viên thư viện và phụ huynh học sinh đầu cấp",
+      "Giữa hiệu trưởng nhà trường và các đơn vị cung ứng thiết bị dạy học"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên giàu kinh nghiệm đóng vai trò người quan sát, cố vấn và huấn luyện giúp giáo viên mới nhanh chóng hòa nhập, xử lý tình huống sư phạm và phát triển kỹ năng nghề nghiệp vững vàng."
+  },
+  {
+    "id": "gdh-c1-173",
+    "level": "th",
+    "prompt": "Vì sao hiệu quả của hoạt động kết nối, chia sẻ chuyên môn thường cao hơn khi tổ chức theo nhóm giáo viên cùng trường, cùng cấp học hoặc cùng khối lớp?",
+    "options": [
+      "Vì tổ chức trong phạm vi hẹp giúp tránh phải sử dụng các công cụ công nghệ thông tin",
+      "Vì quy định pháp luật cấm giáo viên trao đổi chuyên môn với người khác trường",
+      "Vì các giáo viên cùng khối lớp thường có trình độ ngoại ngữ giống hệt nhau",
+      "Vì các giáo viên có chung đối tượng học sinh, chung chương trình và bối cảnh thực tiễn nên dễ trao đổi sâu và áp dụng ngay giải pháp"
+    ],
+    "answer": 3,
+    "explanation": "Sự tương đồng về cấp học, khối lớp và điều kiện nhà trường giúp các giáo viên có tiếng nói chung về mục tiêu, nội dung và đặc điểm tâm lý học sinh, làm cho việc hỗ trợ trở nên thiết thực."
+  },
+  {
+    "id": "gdh-c1-174",
+    "level": "th",
+    "prompt": "Vai trò của các nền tảng như Zalo, Microsoft Teams, Google Meet kết hợp với Google Drive trong phát triển nghề nghiệp giáo viên là gì?",
+    "options": [
+      "Tạo không gian lưu trữ học liệu chung và trao đổi, thảo luận chuyên môn linh hoạt, vượt qua rào cản về không gian và thời gian",
+      "Thay thế hoàn toàn các buổi dạy học trực tiếp trên lớp của giáo viên với học sinh",
+      "Loại bỏ nhu cầu tham gia các hội thảo khoa học giáo dục trực tiếp",
+      "Dùng để kiểm soát thời gian làm việc cá nhân của giáo viên ngoài giờ hành chính"
+    ],
+    "answer": 0,
+    "explanation": "Các công cụ chia sẻ dữ liệu và hội họp trực tuyến giúp các nhóm chuyên môn dễ dàng chia sẻ giáo án, học liệu số và tổ chức sinh hoạt, hỗ trợ đồng nghiệp mọi lúc, mọi nơi."
+  },
+  {
+    "id": "gdh-c1-175",
+    "level": "th",
+    "prompt": "Bồi dưỡng, tập huấn qua mạng góp phần đổi mới công tác phát triển nghề nghiệp giáo viên ở phương diện nào?",
+    "options": [
+      "Chỉ phù hợp với giáo viên giảng dạy môn Tin học ở bậc trung học phổ thông",
+      "Giảm yêu cầu về chất lượng đầu ra của các chương trình bồi dưỡng thường xuyên",
+      "Đổi mới nội dung, phương pháp và hình thức tổ chức tập huấn nhờ kết hợp thiết bị CNTT, phần mềm, học liệu điện tử và mạng Internet",
+      "Thay thế hoàn toàn vai trò hướng dẫn của giảng viên và chuyên gia sư phạm"
+    ],
+    "answer": 2,
+    "explanation": "Ứng dụng CNTT trong tập huấn qua mạng tận dụng học liệu điện tử và mạng viễn thông để đa dạng hóa hình thức học tập, tăng tính chủ động và nâng cao hiệu quả bồi dưỡng."
+  },
+  {
+    "id": "gdh-c1-176",
+    "level": "vd",
+    "prompt": "Đầu năm học mới nhận lớp chủ nhiệm, cô Lan lập kế hoạch tìm hiểu hoàn cảnh gia đình, sở thích, năng lực học tập và các mối quan hệ bạn bè của từng học sinh thông qua phiếu khảo sát, quan sát và trao đổi với giáo viên cũ. Việc làm này thể hiện trực tiếp nhóm năng lực nào?",
+    "options": [
+      "Nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân",
+      "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh",
+      "Nhóm năng lực sử dụng ngoại ngữ và thiết bị công nghệ",
+      "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng"
+    ],
+    "answer": 1,
+    "explanation": "Cô Lan đã xác định nội dung, lựa chọn cách thức, lập kế hoạch và thu thập, xử lý thông tin về học sinh; đây là biểu hiện điển hình của nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh."
+  },
+  {
+    "id": "gdh-c1-177",
+    "level": "vd",
+    "prompt": "Nhận thấy học sinh lớp 8A thường lúng túng khi đọc hiểu văn bản thông tin, thầy Minh đặt câu hỏi nghiên cứu về hiệu quả của kỹ thuật sơ đồ tư duy, lập đề cương thực nghiệm trên hai lớp đối chứng - thực nghiệm và viết báo cáo tổng kết chia sẻ tại hội thảo trường. Thầy Minh đã vận dụng nhóm năng lực nào?",
+    "options": [
+      "Nhóm năng lực tìm hiểu đặc điểm gia đình học sinh",
+      "Nhóm năng lực hoạt động xã hội",
+      "Nhóm năng lực quản lý hành chính nhà trường",
+      "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng"
+    ],
+    "answer": 3,
+    "explanation": "Quy trình thầy Minh thực hiện gồm phát hiện vấn đề thực tiễn, lập đề cương, tổ chức nghiên cứu thực nghiệm và trình bày, công bố kết quả chính là nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng."
+  },
+  {
+    "id": "gdh-c1-178",
+    "level": "vd",
+    "prompt": "Khi phát hiện một học sinh có dấu hiệu bị cô lập và sa sút học tập do biến cố gia đình, cô Hoa chủ động lắng nghe, tư vấn tâm lý cho em, đồng thời phối hợp với gia đình và Đoàn Thanh niên để hỗ trợ kịp thời. Hành động của cô Hoa thể hiện rõ nhất nhóm năng lực nào?",
+    "options": [
+      "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "Nhóm năng lực thiết kế bài kiểm tra định kỳ",
+      "Nhóm năng lực hoạt động xã hội",
+      "Nhóm năng lực ứng dụng công nghệ thông tin"
+    ],
+    "answer": 2,
+    "explanation": "Cô Hoa đã giao tiếp, tham vấn, hỗ trợ học sinh, xử lý tình huống giáo dục và phối hợp các lực lượng giáo dục (gia đình, Đoàn Thanh niên); đây là các thành tố của nhóm năng lực hoạt động xã hội."
+  },
+  {
+    "id": "gdh-c1-179",
+    "level": "vd",
+    "prompt": "Trong giờ học, một học sinh thẳng thắn chỉ ra phép tính thầy giáo viết trên bảng bị nhầm dấu. Nếu là người giáo viên có phẩm chất mẫu mực, khoa học và tôn trọng học sinh, cách ứng xử phù hợp nhất là gì?",
+    "options": [
+      "Lờ đi và nhanh chóng xóa bảng để giữ thể diện uy tín cá nhân trước tập thể lớp",
+      "Phê bình học sinh vì đã ngắt lời khi giáo viên đang giảng bài trên lớp",
+      "Khẳng định phép tính của mình đúng và yêu cầu học sinh tự xem lại sau giờ học",
+      "Vui vẻ cảm ơn học sinh, kiểm tra lại phép tính, nhận lỗi và sửa ngay trên bảng để làm gương về tinh thần cầu thị, trung thực"
+    ],
+    "answer": 3,
+    "explanation": "Thái độ cầu thị, trung thực và tôn trọng ý kiến đúng của học sinh thể hiện phẩm chất gương mẫu, tác phong khoa học và góp phần xây dựng môi trường học tập dân chủ."
+  },
+  {
+    "id": "gdh-c1-180",
+    "level": "vd",
+    "prompt": "Trước khi dạy chủ đề mới có nhiều kiến thức liên môn, thầy Hùng dành thời gian tự đọc tài liệu chuyên sâu, học cách sử dụng phần mềm mô phỏng thí nghiệm trực quan và tham khảo bài giảng của đồng nghiệp nước ngoài. Việc làm này thể hiện trực tiếp nhóm năng lực nào?",
+    "options": [
+      "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh",
+      "Nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân",
+      "Nhóm năng lực phối hợp các lực lượng giáo dục ngoài nhà trường",
+      "Nhóm năng lực kiểm tra, đánh giá kết quả rèn luyện học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Thầy Hùng chủ động tự học nâng cao chuyên môn, ứng dụng CNTT và sử dụng ngoại ngữ để thích ứng với yêu cầu dạy học mới; đây là biểu hiện của nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân."
+  },
+  {
+    "id": "gdh-c1-181",
+    "level": "vd",
+    "prompt": "Một giáo viên trẻ cảm thấy nản lòng vì lớp chủ nhiệm có nhiều học sinh cá biệt, thường xuyên vi phạm nội quy. Dựa trên yêu cầu về phẩm chất nghề nghiệp giáo viên phổ thông, giáo viên này cần rèn luyện thái độ nào trước tiên?",
+    "options": [
+      "Giữ khoảng cách lạnh nhạt, chỉ dạy hết giờ quy định rồi ra về mà không quan tâm thêm",
+      "Xin ban giám hiệu chuyển sang dạy các lớp chọn có học sinh ngoan và học giỏi",
+      "Áp dụng các hình phạt nghiêm khắc nhất để học sinh sợ hãi và phục tùng ngay lập tức",
+      "Giữ vững tình yêu thương học sinh, lòng yêu nghề, sự kiên nhẫn và tinh thần trách nhiệm để tìm hiểu nguyên nhân, cảm hóa học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Tình yêu thương học sinh, sự tận tâm và tinh thần trách nhiệm là phẩm chất cốt lõi giúp nhà giáo không bỏ rơi học sinh cá biệt mà kiên trì tìm giải pháp giáo dục phù hợp."
+  },
+  {
+    "id": "gdh-c1-182",
+    "level": "vd",
+    "prompt": "Khi thiết kế bài dạy môn Lịch sử cho lớp có nhiều học sinh tiếp thu chậm, cô Trang không dùng giáo án có sẵn từ năm trước mà điều chỉnh mục tiêu, chia nhỏ nhiệm vụ học tập và thiết kế phiếu học tập phân hóa. Cô Trang đang vận dụng trực tiếp nhóm năng lực nào?",
+    "options": [
+      "Nhóm năng lực hoạt động xã hội",
+      "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng",
+      "Nhóm năng lực sử dụng ngoại ngữ và tiếng dân tộc",
+      "Nhóm năng lực tổ chức dạy học và giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Việc thiết kế lại kế hoạch dạy học và điều chỉnh nhiệm vụ phù hợp đối tượng học sinh là thành tố trọng tâm của nhóm năng lực tổ chức dạy học và giáo dục."
+  },
+  {
+    "id": "gdh-c1-183",
+    "level": "vd",
+    "prompt": "Trong cuộc họp phụ huynh đầu năm, một số phụ huynh có quan điểm trái chiều về phương pháp dạy học tích cực mới. Vận dụng năng lực hoạt động xã hội và phẩm chất nhà giáo, giáo viên nên ứng xử như thế nào?",
+    "options": [
+      "Chấp nhận quay lại phương pháp đọc chép truyền thống ngay lập tức để làm vừa lòng phụ huynh",
+      "Bình tĩnh lắng nghe, giải thích rõ mục tiêu phát triển năng lực cho học sinh bằng minh chứng cụ thể và lắng nghe đề xuất hợp tác từ phụ huynh",
+      "Kết thúc cuộc họp sớm và gửi thông báo yêu cầu phụ huynh tự liên hệ ban giám hiệu",
+      "Tranh luận gay gắt để chứng minh phụ huynh không có chuyên môn sư phạm nên không được góp ý"
+    ],
+    "answer": 1,
+    "explanation": "Giao tiếp sư phạm chuẩn mực, lắng nghe tôn trọng và thuyết phục bằng cơ sở khoa học giúp tạo dựng sự đồng thuận, phối hợp hiệu quả giữa nhà trường và gia đình."
+  },
+  {
+    "id": "gdh-c1-184",
+    "level": "vd",
+    "prompt": "Cuối năm học, thầy Nam có 12 tiêu chí đạt mức tốt, 3 tiêu chí đạt mức khá. Trong đó, 5 tiêu chí thuộc Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ) có 4 tiêu chí đạt mức tốt và 1 tiêu chí (Tiêu chí 7: Tư vấn và hỗ trợ học sinh) đạt mức khá. Theo Thông tư 20/2018/TT-BGDĐT, thầy Nam được xếp loại chung ở mức nào?",
+    "options": [
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Đạt",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Tốt",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Khá",
+      "Chưa đạt chuẩn nghề nghiệp giáo viên"
+    ],
+    "answer": 2,
+    "explanation": "Để xếp loại chung mức Tốt, toàn bộ các tiêu chí thuộc Điều 5 (Tiêu chuẩn 2) bắt buộc phải đạt mức tốt. Vì thầy Nam có Tiêu chí 7 ở mức khá nên không đủ điều kiện mức Tốt, mà đạt đủ điều kiện xếp loại mức Khá."
+  },
+  {
+    "id": "gdh-c1-185",
+    "level": "vd",
+    "prompt": "Cô Hương tự đánh giá cuối năm có 14 tiêu chí đạt mức tốt, nhưng riêng Tiêu chí 14 (Sử dụng ngoại ngữ hoặc tiếng dân tộc) chưa đáp ứng được yêu cầu tối thiểu ở mức đạt. Theo Khoản 2 Điều 10 Thông tư 20/2018/TT-BGDĐT, kết quả xếp loại chung của cô Hương là gì?",
+    "options": [
+      "Chưa đạt chuẩn nghề nghiệp giáo viên",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Khá",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Tốt",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Đạt"
+    ],
+    "answer": 0,
+    "explanation": "Theo Thông tư 20/2018/TT-BGDĐT, muốn đạt chuẩn từ mức Đạt trở lên thì cả 15 tiêu chí đều phải đạt từ mức đạt trở lên; chỉ cần có 1 tiêu chí chưa đạt thì xếp loại chung là Chưa đạt chuẩn nghề nghiệp."
+  },
+  {
+    "id": "gdh-c1-186",
+    "level": "vd",
+    "prompt": "Thầy Tuấn có cả 15 tiêu chí đều đạt từ mức đạt trở lên, trong đó có 11 tiêu chí đạt mức khá (bao gồm toàn bộ 5 tiêu chí của Tiêu chuẩn 2 đạt mức khá) và 4 tiêu chí đạt mức đạt. Theo Thông tư 20/2018/TT-BGDĐT, thầy Tuấn được xếp loại chung nào?",
+    "options": [
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Tốt",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Khá",
+      "Đạt chuẩn nghề nghiệp giáo viên ở mức Đạt",
+      "Chưa đạt chuẩn nghề nghiệp giáo viên"
+    ],
+    "answer": 1,
+    "explanation": "Thầy Tuấn có 15/15 tiêu chí đạt từ mức đạt trở lên, có 11 tiêu chí (tối thiểu 2/3 tức từ 10 tiêu chí trở lên) đạt mức khá trở lên và các tiêu chí thuộc Điều 5 (Tiêu chuẩn 2) đạt mức khá, nên đủ điều kiện xếp loại mức Khá."
+  },
+  {
+    "id": "gdh-c1-187",
+    "level": "vd",
+    "prompt": "Tại một trường THCS, giáo viên chủ nhiệm thường xuyên tổ chức lấy ý kiến học sinh về nội quy lớp học, công khai các khoản thu chi theo quy định và khuyến khích học sinh phản biện lịch sự trong giờ sinh hoạt. Hoạt động này đáp ứng trực tiếp tiêu chí nào trong Thông tư 20/2018/TT-BGDĐT?",
+    "options": [
+      "Tiêu chí 6: Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh",
+      "Tiêu chí 14: Sử dụng ngoại ngữ hoặc tiếng dân tộc",
+      "Tiêu chí 12: Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học",
+      "Tiêu chí 9: Thực hiện quyền dân chủ trong nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Việc tôn trọng tiếng nói của học sinh, công khai minh bạch và tạo không gian phản biện lành mạnh là biểu hiện trực tiếp của Tiêu chí 9 (Thực hiện quyền dân chủ trong nhà trường) thuộc Tiêu chuẩn 3."
+  },
+  {
+    "id": "gdh-c1-188",
+    "level": "vd",
+    "prompt": "Cô Mai không chỉ chấm điểm bài kiểm tra trên giấy mà còn sử dụng bảng kiểm, rubrics để đánh giá sản phẩm dự án, đồng thời nhận xét cụ thể sự tiến bộ của từng học sinh nhằm giúp các em tự điều chỉnh cách học. Cô Mai đang thực hiện tốt tiêu chí nào của Thông tư 20/2018/TT-BGDĐT?",
+    "options": [
+      "Tiêu chí 10: Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường",
+      "Tiêu chí 2: Phong cách nhà giáo",
+      "Tiêu chí 11: Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ",
+      "Tiêu chí 6: Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Đa dạng hóa công cụ đánh giá (bảng kiểm, rubrics, sản phẩm dự án) và đánh giá vì sự tiến bộ của người học là nội dung cốt lõi của Tiêu chí 6 thuộc Tiêu chuẩn 2."
+  },
+  {
+    "id": "gdh-c1-189",
+    "level": "vd",
+    "prompt": "Một giáo viên công tác tại trường phổ thông vùng cao chủ động học tiếng dân tộc bản địa để giao tiếp thân thiện với học sinh lớp 1 và trao đổi thường xuyên với phụ huynh về tình hình học tập của con em họ. Việc làm này góp phần nâng cao mức đạt của giáo viên ở tiêu chí nào?",
+    "options": [
+      "Tiêu chí 8 (Xây dựng văn hóa nhà trường) và Tiêu chí 15 (Ứng dụng công nghệ thông tin)",
+      "Tiêu chí 14 (Sử dụng ngoại ngữ hoặc tiếng dân tộc) và Tiêu chí 11 (Hợp tác với cha mẹ học sinh)",
+      "Tiêu chí 3 (Phát triển chuyên môn bản thân) và Tiêu chí 10 (Phòng chống bạo lực học đường)",
+      "Tiêu chí 4 (Xây dựng kế hoạch dạy học) và Tiêu chí 6 (Kiểm tra, đánh giá)"
+    ],
+    "answer": 1,
+    "explanation": "Việc học và sử dụng tiếng dân tộc đáp ứng trực tiếp Tiêu chí 14, đồng thời giúp xóa bỏ rào cản ngôn ngữ để hợp tác hiệu quả với cha mẹ học sinh theo Tiêu chí 11."
+  },
+  {
+    "id": "gdh-c1-190",
+    "level": "vd",
+    "prompt": "Một sinh viên tốt nghiệp cử nhân ngành Vật lý (hệ ngoài sư phạm) có nguyện vọng trở thành giáo viên Vật lý tại trường trung học phổ thông. Theo Điều lệ trường trung học năm 2020, người này cần bổ sung điều kiện gì để đạt trình độ chuẩn đào tạo?",
+    "options": [
+      "Hoàn thành và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
+      "Học lại từ đầu bốn năm đại học ngành Sư phạm tiểu học",
+      "Chỉ cần thi đạt chứng chỉ ngoại ngữ bậc ba theo khung năng lực",
+      "Xin giấy xác nhận đã từng làm gia sư tự do từ hai năm trở lên"
+    ],
+    "answer": 0,
+    "explanation": "Điều lệ trường THCS, THPT và trường phổ thông có nhiều cấp học (2020) quy định người có bằng cử nhân chuyên ngành phù hợp cần có thêm chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học."
+  },
+  {
+    "id": "gdh-c1-191",
+    "level": "vd",
+    "prompt": "Khi phát hiện hai học sinh lớp mình có mâu thuẫn trên mạng xã hội và hẹn nhau giải quyết ngoài cổng trường, thầy Quang kịp thời ngăn chặn, mời hai em đối thoại hòa giải trong phòng tư vấn, kết hợp với gia đình để giáo dục kỹ năng giải quyết xung đột. Hành động này thể hiện trách nhiệm của thầy Quang ở tiêu chí nào?",
+    "options": [
+      "Tiêu chí 5: Sử dụng phương pháp dạy học theo hướng phát triển năng lực",
+      "Tiêu chí 10: Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường",
+      "Tiêu chí 3: Phát triển chuyên môn bản thân",
+      "Tiêu chí 14: Sử dụng ngoại ngữ hoặc tiếng dân tộc"
+    ],
+    "answer": 1,
+    "explanation": "Chủ động phòng ngừa, ngăn chặn xung đột và giáo dục kỹ năng hòa giải cho học sinh là hành động thiết thực thực hiện Tiêu chí 10 về xây dựng trường học an toàn, phòng chống bạo lực học đường."
+  },
+  {
+    "id": "gdh-c1-192",
+    "level": "vd",
+    "prompt": "Trong buổi sinh hoạt tổ chuyên môn, thay vì chỉ góp ý phê bình giáo viên dạy minh họa mắc lỗi nói nhanh, các giáo viên trong tổ cùng phân tích đoạn video ghi lại biểu hiện lúng túng của học sinh khi làm việc nhóm để tìm cách thiết kế lại phiếu học tập. Hoạt động này vận dụng hình thức nào?",
+    "options": [
+      "Bồi dưỡng kỹ năng sử dụng ngoại ngữ qua mạng Internet",
+      "Tự đánh giá cá nhân theo chuẩn nghề nghiệp giáo viên",
+      "Tập huấn chuyên sâu ngoài trường do chuyên gia giảng dạy",
+      "Sinh hoạt tổ chuyên môn theo hướng nghiên cứu bài học"
+    ],
+    "answer": 3,
+    "explanation": "Tập trung quan sát, phân tích việc học của học sinh để cùng điều chỉnh thiết kế bài dạy là đặc trưng của sinh hoạt chuyên môn theo hướng nghiên cứu bài học."
+  },
+  {
+    "id": "gdh-c1-193",
+    "level": "vd",
+    "prompt": "Cô An vừa nhận công tác tại trường THCS và gặp khó khăn trong việc quản lý lớp học đông học sinh. Hiệu trưởng phân công thầy Bình (giáo viên cốt cán có 15 năm kinh nghiệm) thường xuyên dự giờ hỗ trợ, quan sát và trao đổi rút kinh nghiệm cùng cô An. Nhà trường đang áp dụng mô hình nào?",
+    "options": [
+      "Bồi dưỡng thường xuyên qua mạng với học liệu số tự động",
+      "Nhóm cố vấn, huấn luyện hỗ trợ đồng nghiệp mới trong cộng đồng học tập",
+      "Kiểm tra thanh tra chuyên môn đột xuất để xử lý kỷ luật giáo viên mới",
+      "Nghiên cứu khoa học sư phạm ứng dụng cấp bộ"
+    ],
+    "answer": 1,
+    "explanation": "Mô hình giáo viên nhiều kinh nghiệm đóng vai trò quan sát, cố vấn và huấn luyện cho giáo viên mới thuộc định hướng kết nối, hợp tác, chia sẻ và hỗ trợ đồng nghiệp."
+  },
+  {
+    "id": "gdh-c1-194",
+    "level": "vd",
+    "prompt": "Để chuẩn bị phát triển nghề nghiệp cho năm học tới, thầy Đức đối chiếu 15 tiêu chí của Thông tư 20/2018/TT-BGDĐT, nhận thấy mình còn yếu ở khâu thiết kế bài kiểm tra đánh giá năng lực và ứng dụng CNTT, từ đó lập lịch tự học từng tháng. Thầy Đức đang thực hiện định hướng nào?",
+    "options": [
+      "Giáo viên tự định hướng, tự bồi dưỡng để phát triển nghề nghiệp bản thân",
+      "Tham gia các chương trình hội thảo, hội nghị tập huấn liên tỉnh",
+      "Tham gia sinh hoạt chuyên đề tại tổ chuyên môn",
+      "Phối hợp với cha mẹ học sinh để giáo dục đạo đức"
+    ],
+    "answer": 0,
+    "explanation": "Thầy Đức thực hiện đúng quy trình tự định hướng, tự bồi dưỡng: tự đánh giá năng lực bản thân, xác định lỗ hổng, đặt mục tiêu và lập kế hoạch tự học cá nhân."
+  },
+  {
+    "id": "gdh-c1-195",
+    "level": "vd",
+    "prompt": "Tổ chuyên môn Khoa học tự nhiên tạo một thư mục chung trên Google Drive để các thành viên chia sẻ bài giảng điện tử, phần mềm thí nghiệm mô phỏng và ngân hàng câu hỏi kiểm tra trực tuyến, đồng thời lập nhóm Microsoft Teams trao đổi chuyên môn hàng tuần. Đây là biểu hiện của định hướng nào?",
+    "options": [
+      "Ứng dụng công nghệ thông tin kết hợp chia sẻ, hỗ trợ đồng nghiệp trong phát triển nghề nghiệp",
+      "Xây dựng quy chế chi tiêu nội bộ của tổ chuyên môn",
+      "Tổ chức dạy học hoàn toàn trực tuyến thay thế trường học truyền thống",
+      "Tham gia các kỳ thi nâng hạng chức danh nghề nghiệp giáo viên"
+    ],
+    "answer": 0,
+    "explanation": "Việc sử dụng Google Drive, Microsoft Teams để chia sẻ học liệu số và thảo luận chuyên môn thể hiện rõ định hướng ứng dụng công nghệ thông tin kết hợp kết nối, hỗ trợ đồng nghiệp."
+  },
+  {
+    "id": "gdh-c1-196",
+    "level": "vd",
+    "prompt": "Trong một buổi tập huấn cấp sở về đổi mới phương pháp dạy học, thầy Khải tích cực đặt câu hỏi cho báo cáo viên chuyên gia về những vướng mắc tại trường mình và trao đổi số điện thoại với giáo viên trường bạn để tiếp tục chia sẻ học liệu. Thầy Khải đang tận dụng tốt cơ hội từ hình thức nào?",
+    "options": [
+      "Thực hiện quyền dân chủ trong kiểm tra tài chính nhà trường",
+      "Sinh hoạt câu lạc bộ học sinh ngoài giờ lên lớp",
+      "Tự nghiên cứu sách giáo khoa cá nhân tại nhà",
+      "Tham gia các chương trình bồi dưỡng, tập huấn thường xuyên"
+    ],
+    "answer": 3,
+    "explanation": "Thầy Khải đã khai thác đúng hai giá trị cốt lõi của các đợt bồi dưỡng, tập huấn thường xuyên: trao đổi trực tiếp với chuyên gia và giao lưu, học hỏi đồng nghiệp nhiều đơn vị."
+  },
+  {
+    "id": "gdh-c1-197",
+    "level": "vd",
+    "prompt": "Cô Hà muốn thiết kế tiết dạy Hóa học sinh động hơn khi trường chưa đủ hóa chất thực hành nguy hiểm. Dựa vào các loại học liệu số được nêu trong giáo trình, cô Hà nên lựa chọn loại học liệu nào phù hợp nhất?",
+    "options": [
+      "Tệp văn bản nội quy phòng cháy chữa cháy chung",
+      "Bảng dữ liệu tài chính và biên bản họp tổ chuyên môn",
+      "Thí nghiệm mô phỏng và video thí nghiệm trực quan",
+      "Phần mềm điểm danh học sinh đầu giờ học"
+    ],
+    "answer": 2,
+    "explanation": "Thí nghiệm mô phỏng và video là các học liệu số chuyên dụng giúp học sinh quan sát hiện tượng khoa học an toàn, trực quan khi điều kiện phòng thí nghiệm thực tế còn hạn chế."
+  },
+  {
+    "id": "gdh-c1-198",
+    "level": "vd",
+    "prompt": "Một giáo viên có thâm niên 20 năm cho rằng mình đã dạy vững kiến thức sách giáo khoa nên không cần tham gia các khóa tập huấn đổi mới hay học cách dùng học liệu số. Quan điểm này đi ngược lại nhận thức đúng nào về phát triển nghề nghiệp giáo viên?",
+    "options": [
+      "Giáo viên có thâm niên trên mười lăm năm được miễn toàn bộ nghĩa vụ bồi dưỡng thường xuyên",
+      "Phát triển nghề nghiệp là yêu cầu và nhiệm vụ bắt buộc suốt đời nghề nghiệp để thích ứng với sự thay đổi của giáo dục và công nghệ",
+      "Kinh nghiệm giảng dạy cũ luôn bảo đảm hiệu quả cao hơn mọi phương pháp dạy học hiện đại",
+      "Học liệu số chỉ phục vụ cho hoạt động ngoại khóa chứ không liên quan đến dạy học chính khóa"
+    ],
+    "answer": 1,
+    "explanation": "Tri thức khoa học, công nghệ và yêu cầu xã hội luôn biến đổi; mọi giáo viên đều phải coi phát triển nghề nghiệp là nhiệm vụ bắt buộc liên tục để không bị lạc hậu."
+  },
+  {
+    "id": "gdh-c1-199",
+    "level": "vd",
+    "prompt": "Tổ chuyên môn trường X nhận thấy kỹ năng tự học của nhiều giáo viên trẻ còn hạn chế, thường lúng túng khi chuyển sang dạy học trực tuyến. Giải pháp tổ chức nào của tổ trưởng chuyên môn phù hợp nhất với vai trò của tổ chuyên môn trong phát triển nghề nghiệp?",
+    "options": [
+      "Báo cáo phê bình trước toàn trường mà không tổ chức hoạt động hướng dẫn, bồi dưỡng",
+      "Yêu cầu các giáo viên trẻ tự nghỉ việc nếu không tự khắc phục được trong một tuần",
+      "Bỏ qua việc ứng dụng công nghệ thông tin và chỉ sử dụng bảng đen phấn trắng trong mọi tình huống",
+      "Tổ chức sinh hoạt chuyên đề thực hành thiết kế bài giảng điện tử, kết hợp phân công giáo viên thạo công nghệ kèm cặp trực tiếp giáo viên còn yếu"
+    ],
+    "answer": 3,
+    "explanation": "Tổ chuyên môn có vai trò phát hiện điểm yếu của từng giáo viên để trực tiếp bồi dưỡng, đồng thời tạo môi trường cộng tác, chia sẻ giúp các thành viên cùng tiến bộ."
+  },
+  {
+    "id": "gdh-c1-200",
+    "level": "vd",
+    "prompt": "Sau khi hoàn thành khóa tập huấn trực tuyến về kiểm tra đánh giá theo định hướng phát triển năng lực, cô Linh tải tài liệu về lưu trữ mà không áp dụng vào thực tế giảng dạy hay chia sẻ lại với đồng nghiệp. Để việc phát triển nghề nghiệp đạt hiệu quả thực chất, cô Linh cần làm gì tiếp theo?",
+    "options": [
+      "Đăng ký học thêm ba khóa tập huấn trực tuyến khác để sưu tầm đủ chứng chỉ cuối năm",
+      "Vận dụng kiến thức đã tập huấn để cải tiến đề kiểm tra tại lớp mình phụ trách, đánh giá kết quả và chia sẻ kinh nghiệm trong tổ chuyên môn",
+      "Chờ đến cuối năm học mới đọc lại tài liệu để viết báo cáo tổng kết cá nhân",
+      "Yêu cầu học sinh tự đọc tài liệu tập huấn của giáo viên để làm bài tập về nhà"
+    ],
+    "answer": 1,
+    "explanation": "Phát triển nghề nghiệp chỉ thực sự có ý nghĩa khi tạo ra sự thay đổi tích cực trong lao động nghề nghiệp thực tế của giáo viên và lan tỏa giá trị đó trong cộng đồng chuyên môn."
+  }
+]

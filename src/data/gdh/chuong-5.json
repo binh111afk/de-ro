@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "gdh-c5-001",
+    "level": "nb",
+    "prompt": "Trong Chương trình giáo dục phổ thông 2018, tên gọi của hoạt động trải nghiệm ở các cấp học được quy định như thế nào?",
+    "options": [
+      "Ở tiểu học và THCS là Hoạt động trải nghiệm; ở THPT là Hoạt động trải nghiệm, hướng nghiệp",
+      "Ở tiểu học là Hoạt động trải nghiệm; ở THCS và THPT là Hoạt động trải nghiệm, hướng nghiệp",
+      "Ở cả ba cấp tiểu học, THCS và THPT đều có tên gọi chung là Hoạt động trải nghiệm, hướng nghiệp",
+      "Ở tiểu học là Hoạt động ngoài giờ lên lớp; ở THCS và THPT là Hoạt động trải nghiệm"
+    ],
+    "answer": 1,
+    "explanation": "Theo Chương trình giáo dục phổ thông 2018, hoạt động giáo dục bắt buộc này có tên là Hoạt động trải nghiệm ở cấp tiểu học và Hoạt động trải nghiệm, hướng nghiệp ở cấp THCS và THPT."
+  },
+  {
+    "id": "gdh-c5-002",
+    "level": "nb",
+    "prompt": "Trong Chương trình giáo dục phổ thông 2018, Hoạt động trải nghiệm và Hoạt động trải nghiệm, hướng nghiệp có vị trí pháp lý như thế nào?",
+    "options": [
+      "Là hoạt động giáo dục tự chọn dành cho học sinh có nhu cầu và năng khiếu",
+      "Là hoạt động giáo dục bắt buộc được thực hiện xuyên suốt từ lớp 1 đến lớp 12",
+      "Là môn học độc lập có tính chất phân hóa theo định hướng nghề nghiệp ở mọi cấp",
+      "Là hoạt động ngoại khóa khuyến khích các nhà trường tổ chức tùy điều kiện thực tế"
+    ],
+    "answer": 1,
+    "explanation": "Chương trình giáo dục phổ thông 2018 quy định Hoạt động trải nghiệm (lớp 1-5) và Hoạt động trải nghiệm, hướng nghiệp (lớp 6-12) là hoạt động giáo dục bắt buộc."
+  },
+  {
+    "id": "gdh-c5-003",
+    "level": "nb",
+    "prompt": "Theo quy định của Chương trình giáo dục phổ thông 2018, thời lượng dành cho Hoạt động trải nghiệm, hướng nghiệp trong một năm học là bao nhiêu tiết?",
+    "options": [
+      "70 tiết/năm học, tương đương 2 tiết mỗi tuần",
+      "140 tiết/năm học, tương đương 4 tiết mỗi tuần",
+      "35 tiết/năm học, tương đương 1 tiết mỗi tuần",
+      "105 tiết/năm học, tương đương 3 tiết mỗi tuần"
+    ],
+    "answer": 3,
+    "explanation": "Thời lượng quy định cho Hoạt động trải nghiệm và Hoạt động trải nghiệm, hướng nghiệp là 105 tiết mỗi năm học (tính trên 35 tuần thực học, bình quân 3 tiết/tuần)."
+  },
+  {
+    "id": "gdh-c5-004",
+    "level": "nb",
+    "prompt": "Hoạt động trải nghiệm trong Chương trình giáo dục phổ thông 2018 là sự đổi mới về tên gọi, nhiệm vụ, chức năng và phương thức từ hoạt động nào của chương trình trước đây?",
+    "options": [
+      "Hoạt động giáo dục ngoài giờ lên lớp",
+      "Hoạt động lao động sản xuất ngoài nhà trường",
+      "Hoạt động sinh hoạt Đội Thiếu niên và Đoàn Thanh niên",
+      "Hoạt động hướng nghiệp và dạy nghề phổ thông"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động trải nghiệm là sự thay đổi tên, nhiệm vụ, chức năng và phương thức mới của hoạt động giáo dục ngoài giờ lên lớp nhằm phát triển phẩm chất và năng lực học sinh."
+  },
+  {
+    "id": "gdh-c5-005",
+    "level": "nb",
+    "prompt": "Trong tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông, nhà giáo dục giữ vai trò gì?",
+    "options": [
+      "Chỉ quan sát từ bên ngoài và đánh giá kết quả cuối cùng của học sinh",
+      "Làm thay học sinh các khâu chuẩn bị phức tạp để đảm bảo tiến độ",
+      "Định hướng, thiết kế, tổ chức và hướng dẫn học sinh thực hiện hoạt động",
+      "Truyền đạt một chiều các chuẩn mực đạo đức để học sinh ghi nhớ"
+    ],
+    "answer": 2,
+    "explanation": "Bản chất của Hoạt động trải nghiệm là hoạt động của học sinh, do học sinh, vì học sinh dưới vai trò chủ đạo là định hướng, thiết kế, tổ chức và hướng dẫn của nhà giáo dục."
+  },
+  {
+    "id": "gdh-c5-006",
+    "level": "nb",
+    "prompt": "Quá trình cá nhân thu thập, tích lũy kiến thức, kỹ năng thông qua quan sát, làm, cảm nhận, chiêm nghiệm và hình thành xúc cảm, kinh nghiệm mới được gọi là gì?",
+    "options": [
+      "Luyện tập kỹ năng",
+      "Tự học có hướng dẫn",
+      "Trải nghiệm",
+      "Giao lưu văn hóa"
+    ],
+    "answer": 2,
+    "explanation": "Trải nghiệm là quá trình cá nhân trải qua, làm qua, quan sát, cảm nhận, chiêm nghiệm để hình thành xúc cảm, kinh nghiệm mới, qua đó phát triển phẩm chất và năng lực."
+  },
+  {
+    "id": "gdh-c5-007",
+    "level": "nb",
+    "prompt": "Trong chu trình học tập trải nghiệm của David Kolb (1984), bốn giai đoạn nối tiếp nhau theo đúng trình tự nào?",
+    "options": [
+      "Trải nghiệm cụ thể, Quan sát phản ánh, Khái quát hóa trừu tượng, Thử nghiệm tích cực",
+      "Khái quát hóa trừu tượng, Trải nghiệm cụ thể, Quan sát phản ánh, Thử nghiệm tích cực",
+      "Quan sát phản ánh, Trải nghiệm cụ thể, Thử nghiệm tích cực, Khái quát hóa trừu tượng",
+      "Trải nghiệm cụ thể, Khái quát hóa trừu tượng, Quan sát phản ánh, Thử nghiệm tích cực"
+    ],
+    "answer": 0,
+    "explanation": "Chu trình học tập trải nghiệm của David Kolb (1984) gồm 4 giai đoạn theo vòng tròn: Trải nghiệm cụ thể -> Quan sát phản ánh -> Khái quát hóa trừu tượng -> Thử nghiệm tích cực."
+  },
+  {
+    "id": "gdh-c5-008",
+    "level": "nb",
+    "prompt": "Trong chu trình học tập trải nghiệm của David Kolb, giai đoạn người học hồi tưởng, phân tích và suy ngẫm về những gì mình vừa trải qua được gọi là gì?",
+    "options": [
+      "Trải nghiệm cụ thể",
+      "Thử nghiệm tích cực",
+      "Quan sát phản ánh",
+      "Khái quát hóa trừu tượng"
+    ],
+    "answer": 2,
+    "explanation": "Quan sát phản ánh (Reflective Observation) là giai đoạn người học nhìn lại, suy ngẫm, chia sẻ cảm nhận và phân tích lại các sự kiện, hành động vừa trải qua."
+  },
+  {
+    "id": "gdh-c5-009",
+    "level": "nb",
+    "prompt": "Theo mô hình học tập trải nghiệm của David Kolb, giai đoạn người học rút ra bài học, khái niệm hoặc quy luật chung từ quá trình suy ngẫm là giai đoạn nào?",
+    "options": [
+      "Khái quát hóa trừu tượng",
+      "Trải nghiệm cụ thể",
+      "Quan sát phản ánh",
+      "Thử nghiệm tích cực"
+    ],
+    "answer": 0,
+    "explanation": "Khái quát hóa trừu tượng (Abstract Conceptualization) là bước người học đúc kết các phân tích thành tri thức mới, nguyên tắc, khái niệm hoặc kinh nghiệm mang tính hệ thống."
+  },
+  {
+    "id": "gdh-c5-010",
+    "level": "th",
+    "prompt": "Ý nghĩa sâu xa của việc đưa Hoạt động trải nghiệm thành hoạt động giáo dục bắt buộc trong Chương trình giáo dục phổ thông 2018 là gì?",
+    "options": [
+      "Giảm tải hoàn toàn khối lượng kiến thức của các môn học văn hóa",
+      "Tăng thời gian vui chơi giải trí cho học sinh sau giờ học chính khóa",
+      "Thay thế vai trò giáo dục đạo đức của gia đình và cộng đồng",
+      "Tạo sự hài hòa, cân đối giữa dạy chữ và dạy người trong nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Sự ra đời của Hoạt động trải nghiệm thể hiện đổi mới căn bản mục tiêu giáo dục phổ thông theo hướng phát triển phẩm chất, năng lực, cân đối hài hòa giữa dạy chữ và dạy người."
+  },
+  {
+    "id": "gdh-c5-011",
+    "level": "th",
+    "prompt": "Vì sao nói bản chất của Hoạt động trải nghiệm là quá trình chuyển hóa chuẩn mực giá trị một cách tích cực ở học sinh?",
+    "options": [
+      "Vì giáo viên kiểm tra thường xuyên buộc học sinh phải thuộc lòng các chuẩn mực xã hội",
+      "Vì học sinh được tiếp xúc với sách giáo khoa chuẩn hóa về đạo đức công dân",
+      "Vì thông qua trực tiếp tham gia hoạt động và giao lưu, chuẩn mực biến thành niềm tin, thái độ và hành vi đúng",
+      "Vì nhà trường áp dụng hệ thống nội quy nghiêm ngặt để điều chỉnh thói quen của học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Khi học sinh trực tiếp tham gia hoạt động và các mối quan hệ đa dạng, các chuẩn mực giá trị bên ngoài được chuyển hóa từ bên trong thành niềm tin, thái độ và hành vi ứng xử đúng đắn."
+  },
+  {
+    "id": "gdh-c5-012",
+    "level": "th",
+    "prompt": "Phương thức trải nghiệm trong tổ chức Hoạt động trải nghiệm đòi hỏi học sinh phải huy động yếu tố nào làm điểm tựa ban đầu?",
+    "options": [
+      "Kinh nghiệm sẵn có và sự tiếp xúc trực tiếp bằng các giác quan",
+      "Các lý thuyết hàn lâm chưa từng gắn với đời sống",
+      "Kết quả đánh giá xếp loại của năm học trước",
+      "Kịch bản mẫu do ban giám hiệu phê duyệt sẵn"
+    ],
+    "answer": 0,
+    "explanation": "Phương thức trải nghiệm tổ chức cho học sinh huy động kinh nghiệm sẵn có, tạo cơ hội tiếp xúc trực tiếp qua các giác quan và thao tác thực hành với đối tượng học tập."
+  },
+  {
+    "id": "gdh-c5-013",
+    "level": "th",
+    "prompt": "Khẳng định Hoạt động trải nghiệm là hoạt động của học sinh, do học sinh và vì học sinh có ý nghĩa sư phạm như thế nào?",
+    "options": [
+      "Học sinh tự quyết định toàn bộ chương trình mà không cần định hướng của giáo viên",
+      "Giáo viên hoàn toàn đứng ngoài quá trình lập kế hoạch và tổ chức hoạt động",
+      "Học sinh là chủ thể trực tiếp tham gia, tự giác trải nghiệm dưới sự dẫn dắt của nhà giáo dục",
+      "Mọi hoạt động chỉ phục vụ nhu cầu giải trí tức thời của từng cá nhân học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Học sinh là chủ thể trung tâm của quá trình trải nghiệm, trực tiếp tham gia và kiến tạo kinh nghiệm cho bản thân, nhưng vẫn đặt dưới vai trò định hướng, hướng dẫn của nhà giáo dục."
+  },
+  {
+    "id": "gdh-c5-014",
+    "level": "th",
+    "prompt": "Trong chu trình học tập trải nghiệm của David Kolb, vai trò của giai đoạn Thử nghiệm tích cực đối với chu trình tiếp theo là gì?",
+    "options": [
+      "Kết thúc vĩnh viễn quá trình học tập của người học về một chủ đề",
+      "Thay thế cho bước quan sát phản ánh nhằm rút ngắn thời gian tổ chức",
+      "Đưa tri thức mới vào thực tiễn để tạo ra trải nghiệm cụ thể mới theo vòng xoắn ốc",
+      "Kiểm chứng mức độ ghi nhớ máy móc của học sinh trước khi thi cử"
+    ],
+    "answer": 2,
+    "explanation": "Ở giai đoạn Thử nghiệm tích cực, người học vận dụng kinh nghiệm mới vào tình huống thực tế, hành động thử nghiệm đó lại tạo thành trải nghiệm cụ thể mới cho chu trình học tập tiếp theo."
+  },
+  {
+    "id": "gdh-c5-015",
+    "level": "th",
+    "prompt": "Điểm tương đồng cốt lõi giữa phương thức tổ chức Hoạt động trải nghiệm trong giáo trình Giáo dục học và chu trình Kolb là gì?",
+    "options": [
+      "Đều coi trọng việc truyền thụ kiến thức lý thuyết trước khi thực hành",
+      "Đều chỉ áp dụng hiệu quả cho học sinh bậc trung học phổ thông",
+      "Đều xem việc tiếp xúc thực tế, suy ngẫm đúc kết và vận dụng thực hành là chuỗi liên hoàn",
+      "Đều tách rời cảm xúc cá nhân khỏi quá trình hình thành tri thức mới"
+    ],
+    "answer": 2,
+    "explanation": "Cả phương thức trải nghiệm và chu trình Kolb đều nhấn mạnh quy luật nhận thức đi từ tiếp xúc, thao tác thực tế đến suy ngẫm, hình thành xúc cảm, đúc kết kinh nghiệm và vận dụng."
+  },
+  {
+    "id": "gdh-c5-016",
+    "level": "th",
+    "prompt": "Nếu trong một Hoạt động trải nghiệm, giáo viên chỉ cho học sinh tham gia trò chơi sôi nổi mà bỏ qua bước suy ngẫm, đúc kết thì sẽ dẫn đến hạn chế nào?",
+    "options": [
+      "Học sinh sẽ không cảm thấy hứng thú khi tham gia trò chơi",
+      "Hoạt động chỉ dừng lại ở mức vui chơi giải trí, khó chuyển hóa thành tri thức, thái độ và giá trị mới",
+      "Thời gian tổ chức hoạt động bị kéo dài vượt quá quy định một tiết học",
+      "Giáo viên không thể phân chia nhóm học sinh tham gia hoạt động"
+    ],
+    "answer": 1,
+    "explanation": "Theo bản chất phương thức trải nghiệm và chu trình Kolb, suy ngẫm và khái quát hóa là khâu then chốt để chuyển hóa trải nghiệm cảm tính thành nhận thức, thái độ và giá trị bền vững."
+  },
+  {
+    "id": "gdh-c5-017",
+    "level": "th",
+    "prompt": "Mối quan hệ giữa kiến thức các môn học với Hoạt động trải nghiệm được thể hiện đúng nhất qua nhận định nào?",
+    "options": [
+      "Hoạt động trải nghiệm hoàn toàn độc lập, không liên quan đến kiến thức các môn học",
+      "Hoạt động trải nghiệm tạo cơ hội huy động tổng hợp kiến thức, kỹ năng của nhiều môn học vào thực tiễn",
+      "Hoạt động trải nghiệm là tiết phụ đạo để học sinh làm bài tập của các môn học chính",
+      "Hoạt động trải nghiệm chỉ sử dụng kiến thức của môn Giáo dục công dân và Địa lý"
+    ],
+    "answer": 1,
+    "explanation": "Chương trình 2018 xác định Hoạt động trải nghiệm giúp học sinh huy động tổng hợp kiến thức, kỹ năng của các môn học để giải quyết các nhiệm vụ thực tiễn phù hợp lứa tuổi."
+  },
+  {
+    "id": "gdh-c5-018",
+    "level": "vd",
+    "prompt": "Sau chuyến tham quan làng nghề gốm truyền thống, giáo viên yêu cầu học sinh viết nhật ký cảm nhận và thảo luận nhóm về những khó khăn của nghệ nhân. Hoạt động này tương ứng với giai đoạn nào trong chu trình Kolb?",
+    "options": [
+      "Trải nghiệm cụ thể",
+      "Thử nghiệm tích cực",
+      "Khái quát hóa trừu tượng",
+      "Quan sát phản ánh"
+    ],
+    "answer": 3,
+    "explanation": "Việc hồi tưởng, chia sẻ cảm nhận và phân tích những điều vừa chứng kiến tại làng nghề là biểu hiện đặc trưng của giai đoạn Quan sát phản ánh (suy ngẫm, chiêm nghiệm)."
+  },
+  {
+    "id": "gdh-c5-019",
+    "level": "vd",
+    "prompt": "Trong tiết Hoạt động trải nghiệm chủ đề tiết kiệm nước, sau khi phân tích hóa đơn tiền nước của gia đình, học sinh tự rút ra 5 nguyên tắc sử dụng nước hợp lý tại nhà. Bước rút ra 5 nguyên tắc thuộc giai đoạn nào của chu trình Kolb?",
+    "options": [
+      "Trải nghiệm cụ thể",
+      "Quan sát phản ánh",
+      "Thử nghiệm tích cực",
+      "Khái quát hóa trừu tượng"
+    ],
+    "answer": 3,
+    "explanation": "Từ dữ liệu thực tế và quá trình phân tích, việc học sinh đúc kết thành hệ thống các nguyên tắc sử dụng nước hợp lý là giai đoạn Khái quát hóa trừu tượng."
+  },
+  {
+    "id": "gdh-c5-020",
+    "level": "vd",
+    "prompt": "Sau khi học xong chủ đề về phòng chống bạo lực học đường và thống nhất bộ quy tắc ứng xử văn minh, lớp 8A triển khai thực hiện chiến dịch nói lời hay trong một tháng. Việc triển khai chiến dịch này ứng với giai đoạn nào của chu trình Kolb?",
+    "options": [
+      "Trải nghiệm cụ thể",
+      "Thử nghiệm tích cực",
+      "Quan sát phản ánh",
+      "Khái quát hóa trừu tượng"
+    ],
+    "answer": 1,
+    "explanation": "Học sinh mang bộ quy tắc ứng xử (tri thức/kinh nghiệm mới) áp dụng vào đời sống tập thể trong một tháng chính là giai đoạn Thử nghiệm tích cực (vận dụng vào thực tiễn)."
+  },
+  {
+    "id": "gdh-c5-021",
+    "level": "vd",
+    "prompt": "Khi thiết kế hoạt động trải nghiệm tìm hiểu thực phẩm an toàn cho học sinh lớp 5, giáo viên cho các em trực tiếp quan sát nhãn mác, ngửi và phân biệt rau củ tươi với rau củ héo úa. Cách làm này đáp ứng yêu cầu nào của phương thức trải nghiệm?",
+    "options": [
+      "Giúp học sinh ghi nhớ lý thuyết hóa học về chất bảo quản thực phẩm",
+      "Tạo cơ hội cho học sinh tiếp xúc trực tiếp đối tượng thông qua nhiều giác quan",
+      "Thay thế hoàn toàn bước thảo luận nhóm và đúc kết bài học ở cuối tiết",
+      "Rèn luyện kỹ năng thuyết trình trước đám đông cho học sinh tiểu học"
+    ],
+    "answer": 1,
+    "explanation": "Phương thức trải nghiệm yêu cầu tạo cơ hội cho học sinh tiếp xúc trực tiếp với đối tượng bằng các giác quan như quan sát, lắng nghe, cầm nắm, ngửi để hình thành kinh nghiệm sống."
+  },
+  {
+    "id": "gdh-c5-022",
+    "level": "vd",
+    "prompt": "Một giáo viên tổ chức chủ đề Giữ gìn vệ sinh trường lớp bằng cách chỉ đứng trên bục giảng đọc nội quy và yêu cầu học sinh chép lại. Cách làm này chưa đảm bảo bản chất của Hoạt động trải nghiệm vì nguyên nhân nào?",
+    "options": [
+      "Học sinh chưa được trực tiếp tham gia hoạt động, thao tác thực hành và tự chuyển hóa giá trị",
+      "Nội dung giữ gìn vệ sinh không thuộc bốn mạch nội dung của chương trình",
+      "Giáo viên chưa sử dụng bảng kiểm để đánh giá kết quả cuối học kỳ",
+      "Hoạt động không được tổ chức vào tiết Sinh hoạt dưới cờ đầu tuần"
+    ],
+    "answer": 0,
+    "explanation": "Đọc chép nội quy là cách truyền thụ thụ động, không cho học sinh trực tiếp trải nghiệm, thao tác thực tiễn và suy ngẫm để tự chuyển hóa chuẩn mực thành thái độ, hành vi."
+  },
+  {
+    "id": "gdh-c5-023",
+    "level": "nb",
+    "prompt": "Chương trình Hoạt động trải nghiệm 2018 góp phần hình thành và phát triển ở học sinh năm phẩm chất chủ yếu nào?",
+    "options": [
+      "Yêu nước, đoàn kết, sáng tạo, trung thực, kỷ luật",
+      "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
+      "Nhân ái, tự tin, chăm chỉ, khiêm tốn, trách nhiệm",
+      "Yêu nước, nhân ái, cần cù, dũng cảm, liêm khiết"
+    ],
+    "answer": 1,
+    "explanation": "Năm phẩm chất chủ yếu được quy định trong Chương trình giáo dục phổ thông 2018 và Chương trình HĐTN là: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm."
+  },
+  {
+    "id": "gdh-c5-024",
+    "level": "nb",
+    "prompt": "Ba năng lực đặc thù mà Chương trình Hoạt động trải nghiệm và Hoạt động trải nghiệm, hướng nghiệp (2018) hướng tới hình thành cho học sinh là gì?",
+    "options": [
+      "Tự chủ và tự học; Giao tiếp và hợp tác; Giải quyết vấn đề và sáng tạo",
+      "Quản lý bản thân; Nghiên cứu khoa học; Giao tiếp ứng xử cộng đồng",
+      "Tìm hiểu tự nhiên; Tìm hiểu xã hội; Vận dụng kiến thức vào thực tiễn",
+      "Thích ứng với cuộc sống; Thiết kế và tổ chức hoạt động; Định hướng nghề nghiệp"
+    ],
+    "answer": 3,
+    "explanation": "Ba năng lực đặc thù của Hoạt động trải nghiệm là: năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c5-025",
+    "level": "nb",
+    "prompt": "Ba năng lực chung được hình thành và phát triển thông qua Hoạt động trải nghiệm theo Chương trình giáo dục phổ thông 2018 gồm những năng lực nào?",
+    "options": [
+      "Thích ứng với cuộc sống; Tự học; Định hướng nghề nghiệp",
+      "Ngôn ngữ; Tính toán; Tin học và công nghệ",
+      "Thẩm mỹ; Thể chất; Thiết kế và tổ chức hoạt động",
+      "Tự chủ và tự học; Giao tiếp và hợp tác; Giải quyết vấn đề và sáng tạo"
+    ],
+    "answer": 3,
+    "explanation": "Ba năng lực chung trong Chương trình GDPT 2018 là: năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+  },
+  {
+    "id": "gdh-c5-026",
+    "level": "nb",
+    "prompt": "Nội dung Hoạt động trải nghiệm trong Chương trình giáo dục phổ thông 2018 được triển khai qua bốn mạch nội dung chính nào?",
+    "options": [
+      "Giáo dục đạo đức; Giáo dục kỹ năng sống; Giáo dục môi trường; Giáo dục nghề nghiệp",
+      "Hoạt động hướng vào bản thân; Hướng đến xã hội; Hướng đến tự nhiên; Hướng nghiệp",
+      "Sinh hoạt dưới cờ; Sinh hoạt lớp; Hoạt động theo chủ đề; Hoạt động câu lạc bộ",
+      "Hoạt động học tập; Hoạt động văn nghệ; Hoạt động thể thao; Hoạt động tình nguyện"
+    ],
+    "answer": 1,
+    "explanation": "Chương trình HĐTN 2018 triển khai nội dung qua 4 mạch chính: Hoạt động hướng vào bản thân, Hoạt động hướng đến xã hội, Hoạt động hướng đến tự nhiên và Hoạt động hướng nghiệp."
+  },
+  {
+    "id": "gdh-c5-027",
+    "level": "nb",
+    "prompt": "Mạch nội dung Hoạt động hướng vào bản thân bao gồm hai nhóm hoạt động thành phần nào?",
+    "options": [
+      "Hoạt động tự đánh giá và Hoạt động xây dựng tập thể lớp",
+      "Hoạt động chăm sóc gia đình và Hoạt động rèn luyện bản thân",
+      "Hoạt động nhận thức bản thân và Hoạt động định hướng nghề nghiệp",
+      "Hoạt động khám phá bản thân và Hoạt động rèn luyện bản thân"
+    ],
+    "answer": 3,
+    "explanation": "Mạch nội dung Hoạt động hướng vào bản thân gồm hai nhóm hoạt động: Hoạt động khám phá bản thân và Hoạt động rèn luyện bản thân."
+  },
+  {
+    "id": "gdh-c5-028",
+    "level": "nb",
+    "prompt": "Mạch nội dung Hoạt động hướng đến xã hội gồm những nhóm hoạt động thành phần nào?",
+    "options": [
+      "Hoạt động khám phá bản thân; Hoạt động xây dựng nhà trường; Hoạt động bảo vệ môi trường",
+      "Hoạt động chăm sóc gia đình; Hoạt động xây dựng nhà trường; Hoạt động xây dựng cộng đồng",
+      "Hoạt động đền ơn đáp nghĩa; Hoạt động từ thiện nhân đạo; Hoạt động tuyên truyền pháp luật",
+      "Hoạt động giao lưu tập thể; Hoạt động giữ gìn di sản văn hóa; Hoạt động tìm hiểu nghề nghiệp"
+    ],
+    "answer": 1,
+    "explanation": "Mạch nội dung Hoạt động hướng đến xã hội gồm 3 nhóm hoạt động: chăm sóc gia đình, xây dựng nhà trường và xây dựng cộng đồng."
+  },
+  {
+    "id": "gdh-c5-029",
+    "level": "nb",
+    "prompt": "Mạch nội dung Hoạt động hướng đến tự nhiên bao gồm những nhóm hoạt động nào?",
+    "options": [
+      "Hoạt động trồng cây gây rừng và Hoạt động tham quan du lịch sinh thái",
+      "Hoạt động nghiên cứu sinh học và Hoạt động tái chế rác thải",
+      "Hoạt động khám phá thế giới động vật và Hoạt động phòng chống thiên tai",
+      "Hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên; Hoạt động tìm hiểu và bảo vệ môi trường"
+    ],
+    "answer": 3,
+    "explanation": "Mạch nội dung Hoạt động hướng đến tự nhiên gồm 2 nhóm hoạt động: tìm hiểu và bảo tồn cảnh quan thiên nhiên; tìm hiểu và bảo vệ môi trường."
+  },
+  {
+    "id": "gdh-c5-030",
+    "level": "nb",
+    "prompt": "Nhóm hoạt động nào sau đây KHÔNG thuộc mạch nội dung Hoạt động hướng nghiệp trong Chương trình 2018?",
+    "options": [
+      "Hoạt động tìm hiểu về nghề nghiệp",
+      "Hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên",
+      "Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp",
+      "Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên thuộc mạch Hoạt động hướng đến tự nhiên, không thuộc mạch Hoạt động hướng nghiệp."
+  },
+  {
+    "id": "gdh-c5-031",
+    "level": "nb",
+    "prompt": "Ở cấp tiểu học, nội dung Hoạt động trải nghiệm tập trung chủ yếu vào những mạch nội dung nào?",
+    "options": [
+      "Hoạt động hướng vào bản thân và Hoạt động hướng đến xã hội",
+      "Hoạt động hướng nghiệp và Hoạt động hướng đến tự nhiên",
+      "Hoạt động hướng đến tự nhiên và Hoạt động hướng nghiệp chuyên sâu",
+      "Hoạt động nghiên cứu khoa học và Hoạt động hướng nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "Ở cấp tiểu học, nội dung Hoạt động trải nghiệm tập trung chủ yếu vào các mạch hướng vào bản thân và hướng đến xã hội để hình thành thói quen tích cực, hành vi văn hóa."
+  },
+  {
+    "id": "gdh-c5-032",
+    "level": "nb",
+    "prompt": "Cấp học nào có tỷ trọng mạch nội dung Hoạt động hướng nghiệp cao nhất trong Chương trình Hoạt động trải nghiệm 2018?",
+    "options": [
+      "Cấp tiểu học",
+      "Cấp trung học phổ thông",
+      "Cấp trung học cơ sở",
+      "Bằng nhau ở cả ba cấp học"
+    ],
+    "answer": 1,
+    "explanation": "Ở cấp THPT (giai đoạn giáo dục định hướng nghề nghiệp), nội dung HĐTN tập trung cao nhất vào mạch hoạt động giáo dục hướng nghiệp để học sinh chọn nghề phù hợp."
+  },
+  {
+    "id": "gdh-c5-033",
+    "level": "nb",
+    "prompt": "Mục tiêu chung của Hoạt động trải nghiệm nhấn mạnh việc giúp học sinh khám phá bản thân và thế giới xung quanh, phát triển đời sống tâm hồn phong phú và bồi dưỡng tình cảm gì?",
+    "options": [
+      "Khát vọng làm giàu và cạnh tranh trong kinh tế thị trường",
+      "Ý thức tuân thủ tuyệt đối mọi quy định không cần phản biện",
+      "Tình yêu quê hương đất nước, ý thức về cội nguồn và bản sắc dân tộc",
+      "Niềm đam mê nghiên cứu khoa học cơ bản ở trình độ cao"
+    ],
+    "answer": 2,
+    "explanation": "Mục tiêu chung của HĐTN là bồi dưỡng tình yêu quê hương đất nước, ý thức cội nguồn và bản sắc dân tộc để giữ gìn, phát triển giá trị tốt đẹp của con người Việt Nam."
+  },
+  {
+    "id": "gdh-c5-034",
+    "level": "th",
+    "prompt": "Điểm khác biệt nổi bật trong mục tiêu Hoạt động trải nghiệm, hướng nghiệp cấp THCS so với cấp tiểu học là gì?",
+    "options": [
+      "Cấp THCS không còn rèn luyện hành vi giao tiếp, ứng xử có văn hóa",
+      "Cấp THCS yêu cầu học sinh phải ra quyết định chọn chính xác một ngành đại học",
+      "Cấp THCS tập trung hơn vào trách nhiệm cá nhân, tổ chức công việc khoa học và hiểu biết ban đầu về nghề nghiệp",
+      "Cấp THCS chỉ tổ chức hoạt động hướng đến tự nhiên, bỏ qua hoạt động hướng vào bản thân"
+    ],
+    "answer": 2,
+    "explanation": "Lên cấp THCS, mục tiêu chuyển trọng tâm sang phát triển trách nhiệm cá nhân, giá trị cá nhân theo chuẩn mực xã hội, tổ chức công việc khoa học và định hướng nghề nghiệp ban đầu."
+  },
+  {
+    "id": "gdh-c5-035",
+    "level": "th",
+    "prompt": "Mục tiêu đặc trưng của Hoạt động trải nghiệm, hướng nghiệp ở cấp THPT thể hiện qua năng lực nào sau đây?",
+    "options": [
+      "Hình thành thói quen sinh hoạt hằng ngày và chăm chỉ lao động vừa sức ở gia đình",
+      "Bước đầu làm quen với khái niệm hợp tác nhóm trong lớp học",
+      "Thích ứng với thay đổi xã hội hiện đại, quản lý bản thân và ra quyết định lựa chọn nghề nghiệp tương lai",
+      "Biết tự vệ sinh cá nhân và giữ gìn đồ dùng học tập gọn gàng"
+    ],
+    "answer": 2,
+    "explanation": "Mục tiêu cấp THPT yêu cầu học sinh thích ứng với các điều kiện sống, làm việc và thay đổi xã hội hiện đại, quản lí bản thân và ra quyết định lựa chọn nghề nghiệp."
+  },
+  {
+    "id": "gdh-c5-036",
+    "level": "th",
+    "prompt": "Tại sao mục tiêu hướng nghiệp ở cấp THCS dừng ở mức lập kế hoạch học tập, rèn luyện phù hợp định hướng nghề nghiệp khi kết thúc giai đoạn giáo dục cơ bản?",
+    "options": [
+      "Vì học sinh THCS chưa được học môn Công nghệ trong nhà trường",
+      "Vì sau lớp 9 học sinh đứng trước ngã rẽ phân luồng học lên THPT, học nghề hoặc tham gia lao động",
+      "Vì pháp luật quy định học sinh THCS không được tìm hiểu thông tin thị trường lao động",
+      "Vì ở cấp THPT nhà trường không tổ chức hoạt động hướng nghiệp nữa"
+    ],
+    "answer": 1,
+    "explanation": "Kết thúc THCS là kết thúc giai đoạn giáo dục cơ bản; mục tiêu hướng nghiệp giúp học sinh hiểu mình, hiểu một số lĩnh vực nghề để có kế hoạch học tập, phân luồng phù hợp."
+  },
+  {
+    "id": "gdh-c5-037",
+    "level": "th",
+    "prompt": "Tính chất mở và phân hóa của các chủ đề Hoạt động trải nghiệm được hiểu như thế nào?",
+    "options": [
+      "Mỗi trường tự ý bỏ qua các nội dung bắt buộc để dạy các môn văn hóa thay thế",
+      "Nội dung chủ đề không cần bám sát yêu cầu cần đạt của từng khối lớp",
+      "Học sinh được tự do lựa chọn có tham gia Hoạt động trải nghiệm hay không",
+      "Kết hợp nội dung bắt buộc chung cả nước với phần phân hóa theo nhu cầu, năng lực học sinh và điều kiện địa phương"
+    ],
+    "answer": 3,
+    "explanation": "Các chủ đề HĐTN mang tính mở: vừa đảm bảo nội dung bắt buộc cho học sinh cả nước, vừa phân hóa tùy nhu cầu, sở trường học sinh, vấn đề địa phương và điều kiện cơ sở giáo dục."
+  },
+  {
+    "id": "gdh-c5-038",
+    "level": "th",
+    "prompt": "Nhận định nào phản ánh đúng nhất tính chất tích hợp của nội dung các chủ đề Hoạt động trải nghiệm?",
+    "options": [
+      "Chỉ lấy kiến thức từ một môn học duy nhất làm nòng cốt cho cả năm học",
+      "Gộp chung tiết Hoạt động trải nghiệm vào thời lượng của môn Giáo dục công dân",
+      "Tổng hợp kiến thức, kỹ năng của nhiều lĩnh vực như giá trị sống, kỹ năng sống, thẩm mỹ, môi trường, an toàn giao thông",
+      "Tách biệt hoàn toàn nội dung giáo dục địa phương khỏi chương trình trải nghiệm"
+    ],
+    "answer": 2,
+    "explanation": "Chủ đề HĐTN có tính tích hợp cao, tổng hợp kiến thức và kỹ năng của nhiều lĩnh vực giáo dục (giá trị sống, kỹ năng sống, giới tính, môi trường, an toàn giao thông, phòng chống tệ nạn...)."
+  },
+  {
+    "id": "gdh-c5-039",
+    "level": "th",
+    "prompt": "Trong mạch nội dung Hoạt động hướng nghiệp ở cấp THPT, vai trò của việc tự đánh giá năng lực, sở trường và hứng thú của học sinh là gì?",
+    "options": [
+      "Làm căn cứ để giáo viên xếp loại học lực cuối năm của môn Toán và Ngữ văn",
+      "Thay thế hoàn toàn vai trò tư vấn của cha mẹ học sinh và chuyên gia hướng nghiệp",
+      "Giúp nhà trường phân loại học sinh vào các lớp chọn theo kết quả thi thử",
+      "Làm cơ sở khoa học để học sinh tự chọn ngành nghề phù hợp và lập kế hoạch rèn luyện thích ứng"
+    ],
+    "answer": 3,
+    "explanation": "Thông qua hoạt động hướng nghiệp, học sinh đánh giá và tự đánh giá năng lực, sở trường, hứng thú liên quan đến nghề nghiệp làm cơ sở tự chọn ngành nghề phù hợp."
+  },
+  {
+    "id": "gdh-c5-040",
+    "level": "th",
+    "prompt": "Sự phát triển tiếp nối của mạch Hoạt động hướng vào bản thân từ tiểu học lên THCS được thể hiện như thế nào?",
+    "options": [
+      "Ở THCS tiếp tục triển khai hoạt động hướng vào bản thân để phát triển phẩm chất, năng lực cùng với mở rộng sang xã hội, tự nhiên, hướng nghiệp",
+      "Ở THCS không còn triển khai mạch hướng vào bản thân mà chuyển hết sang hướng nghiệp",
+      "Ở tiểu học chỉ học về rèn luyện bản thân, lên THCS mới bắt đầu khám phá bản thân",
+      "Ở cả hai cấp đều chỉ tập trung vào rèn luyện thể lực và vệ sinh cá nhân"
+    ],
+    "answer": 0,
+    "explanation": "Ở THCS, nội dung tập trung hơn vào hoạt động xã hội, tự nhiên và hướng nghiệp, đồng thời hoạt động hướng vào bản thân vẫn tiếp tục được triển khai."
+  },
+  {
+    "id": "gdh-c5-041",
+    "level": "th",
+    "prompt": "Việc đưa các vấn đề thời sự về văn hóa, lịch sử, kinh tế, môi trường của địa phương vào chủ đề Hoạt động trải nghiệm mang lại lợi ích gì?",
+    "options": [
+      "Giúp học sinh giảm bớt thời gian tham gia các hoạt động thực hành ngoài trời",
+      "Giúp nội dung trải nghiệm gắn bó thực tiễn đời sống gần gũi, tăng tính thiết thực và trách nhiệm công dân địa phương",
+      "Làm cho chương trình của các trường trên cả nước giống hệt nhau về từng tiết dạy",
+      "Giúp giáo viên không cần xây dựng kế hoạch cụ thể theo yêu cầu cần đạt"
+    ],
+    "answer": 1,
+    "explanation": "Gắn nội dung HĐTN với các vấn đề văn hóa, lịch sử, kinh tế, môi trường của địa phương giúp học sinh tiếp cận thực tiễn gần gũi và phát huy năng lực giải quyết vấn đề thực tế."
+  },
+  {
+    "id": "gdh-c5-042",
+    "level": "th",
+    "prompt": "Mục tiêu giúp học sinh biết rung cảm trước cái đẹp của thiên nhiên và tình người thuộc bình diện nào trong mục tiêu chung của Hoạt động trải nghiệm?",
+    "options": [
+      "Phát triển đời sống tâm hồn phong phú và giáo dục thẩm mỹ, nhân văn",
+      "Rèn luyện kỹ năng thiết kế dự án nghiên cứu khoa học kỹ thuật",
+      "Phát triển năng lực định hướng nghề nghiệp trong lĩnh vực nghệ thuật",
+      "Hình thành thói quen tuân thủ kỷ luật hành chính của nhà trường"
+    ],
+    "answer": 0,
+    "explanation": "Biết rung cảm trước cái đẹp của thiên nhiên và tình người là biểu hiện của đời sống tâm hồn phong phú, lòng nhân ái và quan niệm sống tích cực trong mục tiêu chung của HĐTN."
+  },
+  {
+    "id": "gdh-c5-043",
+    "level": "th",
+    "prompt": "Khi thiết kế một chủ đề Hoạt động trải nghiệm cụ thể, nhà giáo dục cần làm gì đối với mục tiêu chung và mục tiêu cấp học?",
+    "options": [
+      "Giữ nguyên văn mục tiêu chung cho mọi tiết học mà không cần điều chỉnh",
+      "Cụ thể hóa mục tiêu thành các yêu cầu cần đạt về phẩm chất và năng lực phù hợp với lớp học",
+      "Chỉ chọn một năng lực chung duy nhất để đánh giá trong suốt cả năm học",
+      "Loại bỏ các mục tiêu về thái độ vì khó đo lường bằng điểm số"
+    ],
+    "answer": 1,
+    "explanation": "Từ mục tiêu chung và mục tiêu cấp học, khi thiết kế chủ đề cụ thể, nhà giáo dục phải cụ thể hóa thành các yêu cầu cần đạt về phẩm chất và năng lực tương ứng."
+  },
+  {
+    "id": "gdh-c5-044",
+    "level": "vd",
+    "prompt": "Trường THCS X tổ chức cho học sinh tham gia ngày hội thu gom pin cũ, phân loại rác thải nhựa và trồng cây xanh quanh khu dân cư. Hoạt động này thuộc nhóm nào trong 4 mạch nội dung?",
+    "options": [
+      "Hoạt động hướng vào bản thân",
+      "Hoạt động hướng đến tự nhiên",
+      "Hoạt động hướng đến xã hội",
+      "Hoạt động hướng nghiệp"
+    ],
+    "answer": 1,
+    "explanation": "Thu gom pin cũ, phân loại rác thải nhựa và trồng cây xanh là các việc làm trực tiếp bảo vệ môi trường và cảnh quan, thuộc mạch Hoạt động hướng đến tự nhiên."
+  },
+  {
+    "id": "gdh-c5-045",
+    "level": "vd",
+    "prompt": "Học sinh lớp 7B thực hiện dự án lập sổ tay quản lý chi tiêu cá nhân và rèn luyện thói quen kiểm soát cảm xúc khi tranh luận. Nội dung này thuộc mạch nội dung nào?",
+    "options": [
+      "Hoạt động hướng vào bản thân",
+      "Hoạt động hướng đến xã hội",
+      "Hoạt động hướng đến tự nhiên",
+      "Hoạt động hướng nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "Quản lý chi tiêu cá nhân và kiểm soát cảm xúc là hoạt động khám phá và rèn luyện bản thân, thuộc mạch Hoạt động hướng vào bản thân."
+  },
+  {
+    "id": "gdh-c5-046",
+    "level": "vd",
+    "prompt": "Giáo viên chủ nhiệm lớp 4A giao nhiệm vụ cuối tuần cho học sinh tự tay nấu một món ăn đơn giản và chăm sóc ông bà khi mệt. Nhiệm vụ này trực tiếp hiện thực hóa nhóm hoạt động nào?",
+    "options": [
+      "Hoạt động khám phá bản thân",
+      "Hoạt động xây dựng cộng đồng trong mạch hướng đến xã hội",
+      "Hoạt động chăm sóc gia đình trong mạch hướng đến xã hội",
+      "Hoạt động tìm hiểu về nghề nghiệp trong mạch hướng nghiệp"
+    ],
+    "answer": 2,
+    "explanation": "Chăm sóc người thân và tham gia công việc nhà phù hợp lứa tuổi thuộc nhóm Hoạt động chăm sóc gia đình trong mạch Hoạt động hướng đến xã hội."
+  },
+  {
+    "id": "gdh-c5-047",
+    "level": "vd",
+    "prompt": "Trường THPT Y mời các kỹ sư công nghệ thông tin, bác sĩ và chuyên gia truyền thông đến chia sẻ về yêu cầu phẩm chất, năng lực của từng ngành nghề cho học sinh khối 11. Hoạt động này chủ yếu phát triển năng lực đặc thù nào?",
+    "options": [
+      "Năng lực thiết kế và tổ chức hoạt động",
+      "Năng lực giao tiếp và hợp tác",
+      "Năng lực định hướng nghề nghiệp",
+      "Năng lực giải quyết vấn đề và sáng tạo"
+    ],
+    "answer": 2,
+    "explanation": "Tìm hiểu yêu cầu phẩm chất, năng lực của các ngành nghề giúp học sinh đối chiếu với bản thân và phát triển năng lực đặc thù là năng lực định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c5-048",
+    "level": "vd",
+    "prompt": "Mục tiêu nào sau đây KHÔNG phù hợp với yêu cầu cần đạt của cấp THCS trong Chương trình Hoạt động trải nghiệm, hướng nghiệp 2018?",
+    "options": [
+      "Hình thành các giá trị của cá nhân theo chuẩn mực chung của xã hội",
+      "Biết tổ chức công việc học tập và sinh hoạt một cách khoa học",
+      "Ra quyết định lựa chọn chính xác nghề nghiệp chuyên sâu và lập kế hoạch rèn luyện đáp ứng thị trường lao động bậc đại học",
+      "Hình thành hành vi giao tiếp, ứng xử có văn hóa với thầy cô, bạn bè"
+    ],
+    "answer": 2,
+    "explanation": "Việc ra quyết định lựa chọn nghề nghiệp tương lai và lập kế hoạch rèn luyện đáp ứng yêu cầu nghề nghiệp là mục tiêu của cấp THPT, còn cấp THCS tập trung hiểu biết ban đầu và lập kế hoạch học tập định hướng."
+  },
+  {
+    "id": "gdh-c5-049",
+    "level": "vd",
+    "prompt": "Một giáo viên lớp 10 thiết kế chủ đề Xây dựng trường học xanh - sạch - an toàn, kết hợp kiến thức Sinh học về hệ sinh thái, kỹ năng thuyết phục bạn bè không xả rác và quy định an toàn giao thông cổng trường. Thiết kế này thể hiện đặc điểm nào của nội dung Hoạt động trải nghiệm?",
+    "options": [
+      "Tính tích hợp đa lĩnh vực và gắn kết các mạch nội dung hướng đến tự nhiên, xã hội",
+      "Tính chuyên sâu đơn môn nhằm ôn tập kiến thức thi học kỳ môn Sinh học",
+      "Tính tự chọn không bắt buộc giống như mô hình hoạt động câu lạc bộ",
+      "Tính hàn lâm tách rời vấn đề thực tiễn của nhà trường"
+    ],
+    "answer": 0,
+    "explanation": "Chủ đề tích hợp kiến thức khoa học, kỹ năng sống và giáo dục an toàn giao thông đồng thời kết nối mạch hướng đến tự nhiên và xây dựng nhà trường (hướng đến xã hội)."
+  },
+  {
+    "id": "gdh-c5-050",
+    "level": "vd",
+    "prompt": "Tại một trường vùng cao có thế mạnh về du lịch cộng đồng, tổ chuyên môn bổ sung chuyên đề Trải nghiệm làm hướng dẫn viên giới thiệu văn hóa bản địa vào mạch Hoạt động hướng nghiệp cho học sinh lớp 9. Việc làm này minh họa nguyên tắc nào?",
+    "options": [
+      "Thay thế hoàn toàn chương trình khung của Bộ Giáo dục bằng chương trình tự biên",
+      "Vận dụng tính mở của chủ đề để gắn kết hướng nghiệp với giáo dục và kinh tế địa phương",
+      "Chuyển toàn bộ hoạt động trải nghiệm thành hoạt động kinh doanh tạo nguồn thu",
+      "Chỉ áp dụng cho học sinh đã có chứng chỉ ngoại ngữ chuyên ngành"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung HĐTN có tính mở và phân hóa, cho phép nhà trường lồng ghép các vấn đề văn hóa, kinh tế, hướng nghiệp đặc thù của địa phương vào chủ đề trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-051",
+    "level": "nb",
+    "prompt": "Trong tổ chức Hoạt động trải nghiệm ở nhà trường phổ thông, bốn nhóm hình thức tổ chức cơ bản gồm những nhóm nào?",
+    "options": [
+      "Thuyết trình, đàm thoại, luyện tập và kiểm tra đánh giá",
+      "Sinh hoạt tập thể, ngoại khóa, thi đấu thể thao và văn nghệ",
+      "Học tập trên lớp, lao động sản xuất, vui chơi và tự học",
+      "Thể nghiệm - tương tác, khám phá, cống hiến và nghiên cứu"
+    ],
+    "answer": 3,
+    "explanation": "Giáo trình Giáo dục học phân chia các hình thức tổ chức Hoạt động trải nghiệm thành 4 nhóm phương thức lớn: thể nghiệm - tương tác, khám phá, cống hiến và nghiên cứu."
+  },
+  {
+    "id": "gdh-c5-052",
+    "level": "nb",
+    "prompt": "Nhóm phương pháp nào sau đây thuộc hình thức thể nghiệm, tương tác trong tổ chức Hoạt động trải nghiệm?",
+    "options": [
+      "Tham quan, cắm trại, thực địa và dã ngoại",
+      "Tọa đàm, hội thảo chuyên đề, diễn đàn, trò chơi và sân khấu tương tác",
+      "Hoạt động tình nguyện và lao động công ích",
+      "Nghiên cứu khoa học của học sinh và tổ chức dự án"
+    ],
+    "answer": 1,
+    "explanation": "Hình thức thể nghiệm, tương tác tạo cơ hội cho học sinh giao lưu, tác nghiệp và thể nghiệm ý tưởng thông qua tọa đàm, hội thảo, diễn đàn, trò chơi, sân khấu tương tác, hội thi."
+  },
+  {
+    "id": "gdh-c5-053",
+    "level": "nb",
+    "prompt": "Trong phương pháp tổ chức diễn đàn, giao lưu, mục tiêu của diễn đàn cần được xác định cụ thể trên ba khía cạnh nào?",
+    "options": [
+      "Nhận thức, kỹ năng và thái độ",
+      "Thể lực, trí tuệ và năng khiếu nghệ thuật",
+      "Học lực, hạnh kiểm và thành tích thi đua",
+      "Kiến thức môn học, điểm số và kỹ năng thuyết trình"
+    ],
+    "answer": 0,
+    "explanation": "Theo quy trình tổ chức diễn đàn trong Hoạt động trải nghiệm, mục tiêu diễn đàn cần được xác định rõ ở 3 khía cạnh: nhận thức, kỹ năng và thái độ."
+  },
+  {
+    "id": "gdh-c5-054",
+    "level": "nb",
+    "prompt": "Đặc trưng nào sau đây KHÔNG đúng khi nói về phương pháp tổ chức trò chơi trong Hoạt động trải nghiệm?",
+    "options": [
+      "Là hoạt động tự do, tự nguyện, không gò ép học sinh",
+      "Có quy tắc (luật chơi) nhất định tạo không khí bình đẳng giữa người chơi",
+      "Là hoạt động không cần giới hạn bởi không gian, thời gian và số lượng người chơi",
+      "Là hoạt động giả định, mang tính sáng tạo và lôi cuốn mạnh mẽ"
+    ],
+    "answer": 2,
+    "explanation": "Một trong những đặc trưng cơ bản của trò chơi là luôn bị giới hạn bởi không gian, thời gian, quy mô, điều kiện vật chất và số lượng người chơi phù hợp."
+  },
+  {
+    "id": "gdh-c5-055",
+    "level": "nb",
+    "prompt": "Quy trình tổ chức trò chơi trong Hoạt động trải nghiệm gồm ba bước theo trình tự nào?",
+    "options": [
+      "Chuẩn bị trò chơi; Tiến hành trò chơi; Kết thúc trò chơi",
+      "Ổn định đội hình; Chơi thử một lần; Công bố kết quả",
+      "Chọn quản trò; Phổ biến luật chơi; Khen thưởng người thắng",
+      "Lập kế hoạch; Tập luyện diễn xuất; Tổng kết rút kinh nghiệm"
+    ],
+    "answer": 0,
+    "explanation": "Quy trình tổ chức trò chơi gồm 3 bước: Bước 1 Chuẩn bị trò chơi; Bước 2 Tiến hành trò chơi (ổn định, giới thiệu luật, chơi nháp, chơi thật); Bước 3 Kết thúc trò chơi."
+  },
+  {
+    "id": "gdh-c5-056",
+    "level": "nb",
+    "prompt": "Trong bước Tiến hành trò chơi, trước khi cho học sinh chơi thật, người quản trò nên tổ chức hoạt động nào để đảm bảo học sinh hiểu đúng luật?",
+    "options": [
+      "Yêu cầu học sinh chép lại toàn bộ luật chơi vào vở",
+      "Tổ chức cho học sinh chơi nháp hoặc chơi thử từ 1 đến 2 lần",
+      "Phát phần thưởng khích lệ trước cho tất cả các đội",
+      "Mời phụ huynh học sinh lên làm trọng tài giám sát"
+    ],
+    "answer": 1,
+    "explanation": "Sau khi giới thiệu ngắn gọn tên, mục đích và luật chơi, quản trò tổ chức cho học sinh chơi nháp/chơi thử 1-2 lần để nắm vững cách chơi trước khi chơi thật."
+  },
+  {
+    "id": "gdh-c5-057",
+    "level": "nb",
+    "prompt": "Quy trình tổ chức phương pháp sân khấu tương tác gồm bao nhiêu bước cơ bản?",
+    "options": [
+      "3 bước",
+      "4 bước",
+      "5 bước",
+      "6 bước"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp sân khấu tương tác tiến hành theo 5 bước: (1) Xây dựng kế hoạch, chuẩn bị kịch bản; (2) Tập luyện diễn xuất; (3) Thực hiện vở diễn phần mở đầu; (4) Tương tác với khán giả; (5) Tổng kết, đánh giá."
+  },
+  {
+    "id": "gdh-c5-058",
+    "level": "nb",
+    "prompt": "Phương pháp đặc trưng và phổ biến nhất của hình thức khám phá trong Hoạt động trải nghiệm là phương pháp nào?",
+    "options": [
+      "Phương pháp tổ chức tọa đàm chuyên đề",
+      "Phương pháp tổ chức lao động công ích",
+      "Phương pháp tổ chức tham quan",
+      "Phương pháp tổ chức sân khấu tương tác"
+    ],
+    "answer": 2,
+    "explanation": "Hình thức khám phá gồm tham quan, cắm trại, thực địa, dã ngoại, trong đó phương pháp đặc trưng và phổ biến nhất là phương pháp tổ chức tham quan."
+  },
+  {
+    "id": "gdh-c5-059",
+    "level": "nb",
+    "prompt": "Trong bước Chuẩn bị hoạt động tham quan, việc nhà giáo dục đến trước địa điểm để nghiên cứu đối tượng và liên hệ phối hợp với đơn vị tiếp đón được gọi là gì?",
+    "options": [
+      "Tiền trạm",
+      "Điều chỉnh phát sinh",
+      "Tổng kết thu hoạch",
+      "Phân công trọng tài"
+    ],
+    "answer": 0,
+    "explanation": "Tiền trạm là khâu quan trọng trong bước chuẩn bị tham quan, giúp giáo viên khảo sát thực tế địa điểm, đối tượng tham quan và thống nhất phương án phối hợp."
+  },
+  {
+    "id": "gdh-c5-060",
+    "level": "nb",
+    "prompt": "Yếu tố trung tâm của bất kỳ hoạt động tham quan trải nghiệm nào là gì?",
+    "options": [
+      "Việc tổ chức ăn uống và nghỉ ngơi tập thể cho học sinh",
+      "Việc chụp ảnh lưu niệm tại các danh lam thắng cảnh nổi tiếng",
+      "Việc học sinh tiến hành quan sát các đối tượng liên quan đến đề tài tham quan",
+      "Việc giao lưu văn nghệ với cán bộ quản lý cơ sở tham quan"
+    ],
+    "answer": 2,
+    "explanation": "Yếu tố trung tâm của mọi hoạt động tham quan là tiến hành quan sát có định hướng các đối tượng gắn với đề tài, ghi chép và thu thập tư liệu cần thiết."
+  },
+  {
+    "id": "gdh-c5-061",
+    "level": "nb",
+    "prompt": "Hai phương pháp thể hiện rõ nét nhất bản chất của hình thức cống hiến trong Hoạt động trải nghiệm là gì?",
+    "options": [
+      "Hoạt động tình nguyện và hoạt động lao động công ích",
+      "Hoạt động tham quan và hoạt động cắm trại dã ngoại",
+      "Hoạt động diễn đàn giao lưu và hoạt động trò chơi",
+      "Hoạt động nghiên cứu khoa học và hoạt động dự án"
+    ],
+    "answer": 0,
+    "explanation": "Hình thức cống hiến giúp học sinh trải nghiệm giá trị xã hội qua đóng góp thực tế; trong đó hoạt động tình nguyện và lao động công ích thể hiện rõ nét nhất bản chất này."
+  },
+  {
+    "id": "gdh-c5-062",
+    "level": "nb",
+    "prompt": "Quy trình tổ chức hoạt động lao động công ích cho học sinh gồm bốn bước theo thứ tự nào?",
+    "options": [
+      "Xác định địa điểm, nội dung; Chuẩn bị; Tổ chức, hướng dẫn thực hiện; Tổng kết",
+      "Chuẩn bị; Xác định địa điểm; Tổ chức thực hiện; Tổng kết",
+      "Khảo sát địa bàn; Huy động nguồn lực; Viết báo cáo; Nghiệm thu",
+      "Lập kế hoạch; Chơi thử; Triển khai thực tế; Khen thưởng"
+    ],
+    "answer": 0,
+    "explanation": "Quy trình tổ chức lao động công ích gồm 4 bước: (1) Xác định địa điểm, nội dung; (2) Chuẩn bị; (3) Tổ chức, hướng dẫn thực hiện; (4) Tổng kết."
+  },
+  {
+    "id": "gdh-c5-063",
+    "level": "nb",
+    "prompt": "Trong phương pháp tổ chức hoạt động nghiên cứu khoa học của học sinh, sản phẩm nghiên cứu chủ yếu hướng đến mức độ nào?",
+    "options": [
+      "Hướng đến cái mới cho chính bản thân học sinh trong giới hạn học tập",
+      "Phải tạo ra phát minh khoa học mang tầm vóc mới cho toàn nhân loại",
+      "Phải được cấp bằng sáng chế quốc gia trước khi nghiệm thu",
+      "Chỉ dừng lại ở việc chép lại tài liệu lý thuyết có sẵn trong sách"
+    ],
+    "answer": 0,
+    "explanation": "Nghiên cứu khoa học của học sinh mang bản chất tìm tòi cái mới nhưng chủ yếu là cái mới đối với bản thân học sinh, thời gian ngắn và quy mô trong giới hạn học tập."
+  },
+  {
+    "id": "gdh-c5-064",
+    "level": "nb",
+    "prompt": "Quy trình tổ chức hoạt động nghiên cứu khoa học của học sinh được triển khai qua mấy giai đoạn và bao nhiêu bước?",
+    "options": [
+      "2 giai đoạn gồm 5 bước",
+      "4 giai đoạn gồm 6 bước",
+      "3 giai đoạn gồm 8 bước",
+      "3 giai đoạn gồm 4 bước"
+    ],
+    "answer": 2,
+    "explanation": "Quy trình nghiên cứu khoa học của học sinh gồm 3 giai đoạn (Chuẩn bị nghiên cứu, Tiến hành nghiên cứu, Hoàn thành) với tổng cộng 8 bước cụ thể."
+  },
+  {
+    "id": "gdh-c5-065",
+    "level": "nb",
+    "prompt": "Trong phương pháp tổ chức dự án, bước cuối cùng (Bước 5) của quy trình thực hiện là gì?",
+    "options": [
+      "Xây dựng kế hoạch dự án",
+      "Tổng hợp kết quả và công bố sản phẩm",
+      "Chọn chủ đề và xác định mục đích",
+      "Đánh giá dự án"
+    ],
+    "answer": 3,
+    "explanation": "Quy trình 5 bước của phương pháp dự án là: (1) Chọn chủ đề, mục đích; (2) Xây dựng kế hoạch; (3) Thực hiện dự án; (4) Tổng hợp kết quả, công bố sản phẩm; (5) Đánh giá dự án."
+  },
+  {
+    "id": "gdh-c5-066",
+    "level": "nb",
+    "prompt": "Bốn loại hình tổ chức Hoạt động trải nghiệm được kế thừa và đổi mới trong Chương trình giáo dục phổ thông 2018 gồm những loại hình nào?",
+    "options": [
+      "Sinh hoạt dưới cờ; Sinh hoạt lớp; Hoạt động giáo dục theo chủ đề; Hoạt động câu lạc bộ",
+      "Chào cờ đầu tuần; Tham quan thực địa; Lao động công ích; Nghiên cứu khoa học",
+      "Học chính khóa; Học phụ đạo; Sinh hoạt Đội; Hoạt động ngoại khóa",
+      "Diễn đàn trường; Hội thảo lớp; Trò chơi tập thể; Dự án cộng đồng"
+    ],
+    "answer": 0,
+    "explanation": "Chương trình HĐTN 2018 tiếp tục sử dụng nhưng đổi mới nội dung, phương thức đối với 4 loại hình: Sinh hoạt dưới cờ, Sinh hoạt lớp, Hoạt động giáo dục theo chủ đề và Hoạt động câu lạc bộ."
+  },
+  {
+    "id": "gdh-c5-067",
+    "level": "nb",
+    "prompt": "Loại hình tổ chức nào sau đây mang tính chất tự chọn, không bắt buộc trong Chương trình Hoạt động trải nghiệm 2018?",
+    "options": [
+      "Sinh hoạt dưới cờ",
+      "Sinh hoạt lớp",
+      "Hoạt động giáo dục theo chủ đề",
+      "Hoạt động câu lạc bộ"
+    ],
+    "answer": 3,
+    "explanation": "Sinh hoạt dưới cờ, Sinh hoạt lớp và Hoạt động giáo dục theo chủ đề là bắt buộc; riêng Hoạt động câu lạc bộ thực hiện ngoài giờ chính khóa theo hình thức tự chọn không bắt buộc."
+  },
+  {
+    "id": "gdh-c5-068",
+    "level": "nb",
+    "prompt": "Loại hình nào giữ vai trò bắt buộc, chủ đạo và chịu trách nhiệm chính trong đánh giá kết quả học sinh theo yêu cầu cần đạt của Chương trình Hoạt động trải nghiệm?",
+    "options": [
+      "Hoạt động câu lạc bộ",
+      "Hoạt động giáo dục theo chủ đề",
+      "Sinh hoạt dưới cờ",
+      "Sinh hoạt lớp"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động giáo dục theo chủ đề là hoạt động bắt buộc, giữ vai trò chủ đạo trong các loại hình tổ chức HĐTN và chịu trách nhiệm chính trong đánh giá kết quả học sinh."
+  },
+  {
+    "id": "gdh-c5-069",
+    "level": "nb",
+    "prompt": "Hoạt động giáo dục theo chủ đề được tổ chức dưới hai dạng nào?",
+    "options": [
+      "Chính khóa và ngoại khóa",
+      "Cá nhân và tập thể",
+      "Trong lớp và ngoài trường",
+      "Thường xuyên và định kì"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động giáo dục theo chủ đề gồm 2 dạng: hoạt động thường xuyên (hàng tuần theo quy mô lớp) và hoạt động định kì (1-2 hoạt động/học kì theo quy mô khối/trường)."
+  },
+  {
+    "id": "gdh-c5-070",
+    "level": "nb",
+    "prompt": "Tiết Sinh hoạt lớp trong tổ chức Hoạt động trải nghiệm thường được triển khai theo hai phần nội dung chính nào?",
+    "options": [
+      "Phần nội dung hành chính lớp học và phần nội dung Hoạt động trải nghiệm theo chủ đề giáo dục",
+      "Phần nghi lễ chào cờ và phần trò chơi giải trí",
+      "Phần kiểm tra bài cũ các môn học và phần nhận xét hạnh kiểm",
+      "Phần báo cáo tài chính lớp và phần sinh hoạt văn nghệ cuối tuần"
+    ],
+    "answer": 0,
+    "explanation": "Tiết Sinh hoạt lớp gồm 2 phần chính: Phần 1 là nội dung hành chính lớp học (sơ kết tuần, khen ngợi, kế hoạch tuần tới); Phần 2 là nội dung HĐTN theo chủ đề giáo dục."
+  },
+  {
+    "id": "gdh-c5-071",
+    "level": "th",
+    "prompt": "Điểm khác biệt quan trọng khi đặt tên chủ đề cho phương pháp diễn đàn, giao lưu so với tên một hội thảo thông thường là gì?",
+    "options": [
+      "Tên diễn đàn cần có tính mở, chứa nhận định nhiều mâu thuẫn hoặc dạng câu hỏi nên hay không nên",
+      "Tên diễn đàn phải sử dụng thuật ngữ khoa học chuyên sâu",
+      "Tên diễn đàn bắt buộc phải trùng với tên một môn học văn hóa",
+      "Tên diễn đàn chỉ được nêu tên của chuyên gia khách mời"
+    ],
+    "answer": 0,
+    "explanation": "Tên chủ đề diễn đàn cần tạo ấn tượng và có tính mở, nêu nhận định chứa mâu thuẫn hoặc dạng câu hỏi 'nên hay không nên', 'đồng ý hay không đồng ý' để kích thích tranh luận."
+  },
+  {
+    "id": "gdh-c5-072",
+    "level": "th",
+    "prompt": "Vì sao khi lựa chọn chủ đề cho phương pháp sân khấu tương tác, nhà giáo dục thường ưu tiên những vấn đề quen thuộc về lý thuyết nhưng khó giải quyết trong thực tế?",
+    "options": [
+      "Vì những vấn đề đó dễ tìm kịch bản có sẵn trên mạng để học sinh học thuộc",
+      "Vì học sinh không thích xem các tình huống có bối cảnh đời thường",
+      "Vì các chủ đề đơn giản không đủ thời lượng để biểu diễn trên sân khấu",
+      "Vì sự phức tạp thực tế tạo nhiều cơ hội để khán giả suy ngẫm, hóa thân và đề xuất phương án xử lý đa dạng"
+    ],
+    "answer": 3,
+    "explanation": "Chủ đề càng phức tạp trong thực tế xử lý (như bạo lực học đường, quan hệ bạn bè...) càng tạo nhiều cơ hội để học sinh tương tác, thử nghiệm giải pháp và rút ra bài học sâu sắc."
+  },
+  {
+    "id": "gdh-c5-073",
+    "level": "th",
+    "prompt": "Trong bước Tương tác với khán giả của phương pháp sân khấu tương tác, vì sao diễn viên phải dừng lại ở thời điểm xuất hiện tình huống có vấn đề?",
+    "options": [
+      "Để chuyển sang tiết mục văn nghệ giải lao giữa giờ",
+      "Để giáo viên chủ nhiệm đọc biên bản tổng kết và kết thúc buổi diễn",
+      "Để mời khán giả đề xuất hướng giải quyết hoặc trực tiếp lên sân khấu hóa thân xử lý tình huống",
+      "Để các diễn viên kiểm tra lại đạo cụ và trang phục cho cảnh tiếp theo"
+    ],
+    "answer": 2,
+    "explanation": "Dừng lại ở điểm nút có vấn đề giúp kích hoạt sự tham gia của khán giả: nghe đề xuất để diễn tiếp, mời khán giả lên sân khấu trực tiếp xử lý hoặc nhóm diễn viên hoàn thành đoạn tiếp."
+  },
+  {
+    "id": "gdh-c5-074",
+    "level": "th",
+    "prompt": "Vai trò của quy tắc (luật chơi) trong phương pháp tổ chức trò chơi giáo dục là gì?",
+    "options": [
+      "Hạn chế sự sáng tạo của học sinh để tiết kiệm thời gian",
+      "Thay thế hoàn toàn mục tiêu giáo dục của chủ đề trải nghiệm",
+      "Giúp quản trò dễ dàng loại bỏ những học sinh nhút nhát ra khỏi cuộc chơi",
+      "Tạo nên không khí bình đẳng giữa mọi người tham gia và rèn luyện tính kỷ luật"
+    ],
+    "answer": 3,
+    "explanation": "Trò chơi là hoạt động có quy tắc nhất định; chính luật chơi công bằng tạo nên không khí bình đẳng giữa mọi người tham gia và giúp hình thành ý thức tuân thủ quy tắc."
+  },
+  {
+    "id": "gdh-c5-075",
+    "level": "th",
+    "prompt": "Vì sao trong bước Chuẩn bị hoạt động lao động công ích, giáo viên không chỉ chuẩn bị dụng cụ lao động mà còn cung cấp kiến thức về phân loại rác và sơ cấp cứu?",
+    "options": [
+      "Để kéo dài thời gian chuẩn bị nhằm giảm thời gian lao động ngoài trời",
+      "Để thay thế nội dung kiểm tra cuối kỳ của môn Sinh học và Hóa học",
+      "Để hoạt động không chỉ là lao động chân tay đơn thuần mà còn trang bị tri thức khoa học và kỹ năng bảo vệ an toàn",
+      "Để học sinh tự xử lý mọi tai nạn mà không cần sự có mặt của giáo viên"
+    ],
+    "answer": 2,
+    "explanation": "Trang bị kiến thức thực tế (phân loại rác, bảo vệ bản thân, sơ cấp cứu) giúp lao động công ích mang tính giáo dục khoa học, an toàn và phát triển năng lực thực tiễn."
+  },
+  {
+    "id": "gdh-c5-076",
+    "level": "th",
+    "prompt": "Điểm cốt lõi cần lưu ý khi lựa chọn địa điểm và nội dung cho hoạt động lao động công ích của học sinh là gì?",
+    "options": [
+      "Chọn nơi càng xa trường càng tốt để học sinh có trải nghiệm du lịch mới lạ",
+      "Chọn công việc mang lại nguồn thu kinh tế cao nhất cho quỹ lớp",
+      "Chọn những công việc nặng nhọc nhất để thử thách sức chịu đựng của học sinh",
+      "Chọn nơi quen thuộc, công việc cần thiết, có ý nghĩa xã hội, vừa sức và đảm bảo an toàn"
+    ],
+    "answer": 3,
+    "explanation": "Lao động công ích cần ưu tiên địa điểm quen thuộc gắn bó đời sống học sinh, nội dung cấp bách, có ý nghĩa xã hội, vừa sức và đặc biệt đảm bảo yếu tố an toàn."
+  },
+  {
+    "id": "gdh-c5-077",
+    "level": "th",
+    "prompt": "Sự khác biệt cơ bản giữa phương pháp tổ chức dự án và phương pháp nghiên cứu khoa học của học sinh thể hiện rõ nhất ở điểm nào?",
+    "options": [
+      "Nghiên cứu khoa học không cần xây dựng kế hoạch còn dự án thì bắt buộc",
+      "Dự án nhấn mạnh tự lực giải quyết nhiệm vụ phức hợp gắn thực tiễn để tạo ra sản phẩm cụ thể, còn nghiên cứu khoa học nhấn mạnh quy trình tìm tòi cái mới theo đề tài khoa học",
+      "Dự án chỉ thực hiện cá nhân còn nghiên cứu khoa học luôn thực hiện theo nhóm đông người",
+      "Dự án không cần giáo viên hướng dẫn còn nghiên cứu khoa học do giáo viên làm chính"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp dự án hướng tới giải quyết nhiệm vụ phức hợp gắn thực tiễn và công bố sản phẩm đa dạng (áp phích, web, bản tin...), trong khi nghiên cứu khoa học theo chu trình thu thập xử lý thông tin lí luận - thực tiễn và tác động khoa học."
+  },
+  {
+    "id": "gdh-c5-078",
+    "level": "th",
+    "prompt": "Trong bước Kết thúc hoạt động tham quan, vì sao giáo viên cần hướng dẫn học sinh viết báo cáo thu hoạch hoặc xây dựng bộ sưu tập thay vì dừng lại khi xe về tới trường?",
+    "options": [
+      "Để có minh chứng nộp cho phụ huynh nhằm thu thêm kinh phí chuyến đi",
+      "Để phạt những học sinh không chú ý nghe thuyết minh trong lúc tham quan",
+      "Để học sinh chỉnh lí tư liệu, trao đổi rút ra kết luận, đào sâu và củng cố kiến thức thu được",
+      "Để thay thế hoàn toàn bài kiểm tra giữa kỳ của các môn khoa học xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động sau tham quan giúp học sinh kiểm tra, chỉnh lí tài liệu thu thập, thảo luận rút kết luận và đào sâu tri thức, hoàn thiện chu trình trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-079",
+    "level": "th",
+    "prompt": "Trong giai đoạn Hoàn thành của nghiên cứu khoa học học sinh, tại sao bước triển khai ứng dụng sản phẩm nghiên cứu vào thực tiễn thường được thực hiện ở mức độ hạn chế?",
+    "options": [
+      "Vì giáo viên không khuyến khích học sinh ứng dụng kết quả vào đời sống",
+      "Vì báo cáo nghiên cứu khoa học của học sinh không có phần đề xuất giải pháp",
+      "Vì pháp luật cấm học sinh phổ thông công bố kết quả nghiên cứu",
+      "Vì quy mô, thời gian và điều kiện nghiên cứu của học sinh nằm trong giới hạn học tập"
+    ],
+    "answer": 3,
+    "explanation": "Ở bậc phổ thông, nghiên cứu khoa học của học sinh giới hạn về thời gian, nguồn lực và trình độ học tập nên khâu triển khai ứng dụng thực tiễn sau nghiệm thu thường thực hiện ở mức hạn chế."
+  },
+  {
+    "id": "gdh-c5-080",
+    "level": "th",
+    "prompt": "Vì sao Sinh hoạt dưới cờ được xem là hoạt động có tính định hướng, mở đầu cho chuỗi hoạt động trải nghiệm xuyên suốt tuần hoặc tháng?",
+    "options": [
+      "Vì Sinh hoạt dưới cờ là tiết học duy nhất trong tuần được tính điểm tổng kết",
+      "Vì Sinh hoạt dưới cờ kéo dài suốt cả buổi sáng thứ Hai hằng tuần",
+      "Vì học sinh toàn trường phải tự thiết kế toàn bộ nghi lễ chào cờ mỗi tuần",
+      "Vì nội dung Sinh hoạt dưới cờ gắn với chủ điểm giáo dục chung, khơi gợi và định hướng các hoạt động tiếp theo ở lớp"
+    ],
+    "answer": 3,
+    "explanation": "Sinh hoạt dưới cờ tổ chức vào thứ Hai đầu tuần ở quy mô toàn trường, lồng ghép chủ điểm giáo dục chung và chủ đề HĐTN, tạo định hướng cho các hoạt động trong tuần/tháng."
+  },
+  {
+    "id": "gdh-c5-081",
+    "level": "th",
+    "prompt": "Tính tổng hợp của loại hình Sinh hoạt dưới cờ được thể hiện qua sự kết hợp của những yếu tố nào?",
+    "options": [
+      "Hoạt động câu lạc bộ tự chọn, lao động công ích và nghiên cứu khoa học",
+      "Kiểm tra bài cũ, giảng bài mới và giao bài tập về nhà các môn học",
+      "Nghi lễ trang nghiêm, hoạt động hành chính nhà trường và hoạt động giáo dục theo chủ đề trải nghiệm",
+      "Họp phụ huynh toàn trường, thi đấu thể thao và phát thưởng cuối năm"
+    ],
+    "answer": 2,
+    "explanation": "Đặc điểm của Sinh hoạt dưới cờ là tính tổng hợp: kết hợp nghi lễ (chào cờ, hát quốc ca), hành chính (đánh giá, phát động thi đua) và giáo dục theo chủ đề trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-082",
+    "level": "th",
+    "prompt": "Để đảm bảo sự mạch lạc và nhất quán về nội dung giáo dục, giáo viên chủ nhiệm cần thiết kế tiết Sinh hoạt lớp dựa trên mối liên hệ nào?",
+    "options": [
+      "Chỉ dựa vào kết quả điểm số kiểm tra miệng trong tuần của học sinh",
+      "Căn cứ vào nội dung chủ đề Hoạt động trải nghiệm và nội dung Sinh hoạt dưới cờ của tuần, tháng đó",
+      "Dựa hoàn toàn vào đề xuất ngẫu hứng của ban cán sự lớp trước giờ vào lớp",
+      "Tách rời hoàn toàn khỏi chủ điểm chung của nhà trường để tránh trùng lặp"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung Sinh hoạt lớp có mối quan hệ chặt chẽ với Sinh hoạt dưới cờ và Hoạt động giáo dục theo chủ đề, giúp củng cố và nối tiếp mạch nội dung giáo dục nhất quán."
+  },
+  {
+    "id": "gdh-c5-083",
+    "level": "th",
+    "prompt": "Mối quan hệ bổ trợ giữa Hoạt động giáo dục theo chủ đề thường xuyên và Hoạt động giáo dục theo chủ đề định kì là gì?",
+    "options": [
+      "Hoạt động định kì thay thế hoàn toàn cho hoạt động thường xuyên ở học kỳ hai",
+      "Hoạt động thường xuyên chuẩn bị kiến thức, kỹ năng nền tảng để học sinh trình diễn, củng cố trong môi trường sống động của hoạt động định kì",
+      "Hoạt động thường xuyên dành cho học sinh yếu, còn hoạt động định kì dành cho học sinh giỏi",
+      "Hai dạng hoạt động này có nội dung đối lập nhau nhằm kiểm tra tính thích ứng của học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Trên cơ sở kiến thức, kỹ năng đã chuẩn bị từ hoạt động thường xuyên hàng tuần, hoạt động định kì (quy mô khối/trường) giúp học sinh trình diễn, thể hiện và củng cố trong thực tiễn rộng lớn hơn."
+  },
+  {
+    "id": "gdh-c5-084",
+    "level": "th",
+    "prompt": "Giá trị giáo dục đặc trưng nhất của loại hình Hoạt động câu lạc bộ đối với sự phát triển cá nhân của học sinh là gì?",
+    "options": [
+      "Ép buộc mọi học sinh phải đạt chuẩn kiến thức đồng đều như các môn học bắt buộc",
+      "Thay thế nhiệm vụ tự quản của tập thể lớp trong giờ Sinh hoạt lớp",
+      "Giúp nhà trường hoàn thành chỉ tiêu thi đua về sĩ số tham gia chào cờ",
+      "Đáp ứng nhu cầu, sở thích, phát triển năng khiếu đặc biệt và chia sẻ hiểu biết với bạn cùng đam mê"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động câu lạc bộ là hình thức tự chọn theo nhu cầu, sở thích, năng khiếu và định hướng nghề nghiệp, giúp học sinh phát triển năng khiếu đặc biệt và các kỹ năng hợp tác, tổ chức."
+  },
+  {
+    "id": "gdh-c5-085",
+    "level": "th",
+    "prompt": "Trong quá trình tổ chức hoạt động tình nguyện cho học sinh, việc thực hiện bước Huy động các nguồn lực có ý nghĩa gì?",
+    "options": [
+      "Chuyển giao toàn bộ trách nhiệm quản lý học sinh cho các tổ chức bên ngoài",
+      "Đảm bảo mọi hoạt động tình nguyện đều phải quyên góp được số tiền lớn",
+      "Miễn nhiệm vai trò hướng dẫn của giáo viên chủ nhiệm trong khi triển khai thực tế",
+      "Tập hợp sự hỗ trợ về nhân lực, vật lực, tài lực từ cha mẹ, cán bộ quản lý, giáo viên và tổ chức xã hội để đảm bảo an toàn, hiệu quả"
+    ],
+    "answer": 3,
+    "explanation": "Huy động nguồn lực (cha mẹ học sinh, cán bộ quản lý, giáo viên, tổ chức xã hội) tạo điều kiện thuận lợi, an toàn và lan tỏa giá trị giáo dục cộng đồng khi triển khai tình nguyện."
+  },
+  {
+    "id": "gdh-c5-086",
+    "level": "th",
+    "prompt": "Tại sao trong phần mở đầu của phương pháp sân khấu tương tác, kịch bản thường bố trí cảnh giới thiệu nhân vật và mối quan hệ trước khi đẩy tới tình huống có vấn đề?",
+    "options": [
+      "Để khán giả nắm bắt bối cảnh, khơi gợi sự tò mò, đồng cảm và chuẩn bị tâm thế tham gia giải quyết vấn đề",
+      "Để kéo dài thời gian biểu diễn cho đủ một tiết học 45 phút",
+      "Để các diễn viên có thời gian nghỉ ngơi trước khi đối thoại với khán giả",
+      "Để ban giám khảo chấm điểm trang phục của từng nhân vật"
+    ],
+    "answer": 0,
+    "explanation": "Phần mở đầu giới thiệu nhân vật, mối quan hệ và bối cảnh giúp khán giả hiểu rõ tình huống, khơi gợi tò mò và trí tưởng tượng trước khi dừng lại ở điểm nút tương tác."
+  },
+  {
+    "id": "gdh-c5-087",
+    "level": "th",
+    "prompt": "Định hướng chung nào sau đây là yêu cầu bắt buộc khi lựa chọn và phối hợp các phương pháp giáo dục trong tổ chức Hoạt động trải nghiệm?",
+    "options": [
+      "Chỉ sử dụng một phương pháp duy nhất xuyên suốt cả chủ đề để học sinh dễ quen",
+      "Ưu tiên tuyệt đối phương pháp thuyết trình của giáo viên để đảm bảo tính chính xác",
+      "Lựa chọn linh hoạt, sáng tạo các phương pháp như nêu gương, tập thể, thuyết phục, tranh luận, luyện tập, tạo sản phẩm",
+      "Hạn chế phương pháp tranh luận vì dễ gây bất đồng ý kiến giữa các nhóm học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Định hướng chung phương thức tổ chức HĐTN nhấn mạnh việc lựa chọn linh hoạt, sáng tạo nhiều phương pháp giáo dục (nêu gương, tập thể, thuyết phục, tranh luận, luyện tập, khích lệ, tạo sản phẩm...)."
+  },
+  {
+    "id": "gdh-c5-088",
+    "level": "vd",
+    "prompt": "Một giáo viên chủ nhiệm lớp 9 muốn tổ chức hoạt động giúp học sinh công khai bày tỏ quan điểm trái chiều về chủ đề 'Có nên sử dụng mạng xã hội để tìm bạn thân hay không?' cùng với chuyên gia tâm lý. Phương pháp nào phù hợp nhất?",
+    "options": [
+      "Phương pháp tổ chức lao động công ích",
+      "Phương pháp tổ chức trò chơi vận động",
+      "Phương pháp tổ chức tham quan thực địa",
+      "Phương pháp tổ chức diễn đàn, giao lưu"
+    ],
+    "answer": 3,
+    "explanation": "Chủ đề dạng câu hỏi mở 'có nên hay không nên', cho phép học sinh công khai bày tỏ quan điểm và tương tác với chuyên gia là đặc trưng của phương pháp diễn đàn, giao lưu."
+  },
+  {
+    "id": "gdh-c5-089",
+    "level": "vd",
+    "prompt": "Khi tổ chức tiết sân khấu tương tác về chủ đề 'Ứng xử khi bạn thân bị bắt nạt trên mạng', đến đoạn nhân vật chính hoang mang muốn bỏ học, nhóm diễn viên dừng diễn. Giáo viên có thể áp dụng cách tương tác nào sau đây?",
+    "options": [
+      "Mời một vài học sinh khán giả tự nguyện lên sân khấu hóa thân vào nhân vật để xử lý tiếp tình huống",
+      "Yêu cầu cả lớp im lặng chép lại lời thoại của nhân vật chính rồi kết thúc tiết học",
+      "Phê bình nhóm diễn viên vì chưa diễn trọn vẹn hết kịch bản đã chuẩn bị",
+      "Chuyển ngay sang phần tổng kết biên bản mà không cần trao đổi thêm"
+    ],
+    "answer": 0,
+    "explanation": "Ở bước tương tác với khán giả, có 3 cách thực hiện: nghe gợi ý để diễn viên diễn tiếp, mời khán giả lên sân khấu trực tiếp tham gia giải quyết tình huống, hoặc nhóm diễn viên diễn tiếp phần chuẩn bị."
+  },
+  {
+    "id": "gdh-c5-090",
+    "level": "vd",
+    "prompt": "Trong chuyến tham quan bảo tàng lịch sử địa phương, trời bất ngờ đổ mưa lớn khiến hoạt động tham quan khu trưng bày ngoài trời không thể thực hiện theo kế hoạch. Giáo viên tổ chức cần xử lý như thế nào?",
+    "options": [
+      "Hủy bỏ ngay toàn bộ chuyến tham quan và cho học sinh ra về",
+      "Yêu cầu học sinh mặc áo mưa đứng ngoài trời ghi chép đúng theo kế hoạch ban đầu",
+      "Linh hoạt điều chỉnh kế hoạch tham quan sang khu trưng bày trong nhà và tổ chức thảo luận tại hội trường bảo tàng",
+      "Cho học sinh tự do đi lại trong bảo tàng mà không cần hướng dẫn quan sát"
+    ],
+    "answer": 2,
+    "explanation": "Trong bước Tổ chức hoạt động tham quan, khi có tình huống phát sinh so với kế hoạch, người tổ chức cần linh hoạt điều chỉnh phương án phù hợp điều kiện thực tế và đảm bảo an toàn."
+  },
+  {
+    "id": "gdh-c5-091",
+    "level": "vd",
+    "prompt": "Nhóm học sinh lớp 11 thực hiện đề tài 'Thực trạng sử dụng túi ni-lông tại căng tin trường học và giải pháp thay thế'. Sau khi phát phiếu khảo sát 200 bạn học sinh và tổng hợp số liệu, nhóm đang thực hiện bước nào trong quy trình nghiên cứu khoa học?",
+    "options": [
+      "Bước 2: Xây dựng đề cương nghiên cứu",
+      "Bước 4: Thu thập, xử lý thông tin lí luận",
+      "Bước 7: Viết báo cáo nghiên cứu",
+      "Bước 5: Thu thập, xử lý thông tin thực tiễn"
+    ],
+    "answer": 3,
+    "explanation": "Sử dụng phiếu khảo sát, quan sát, phỏng vấn và sàng lọc số liệu khách quan từ thực tế thuộc Bước 5: Thu thập, xử lý thông tin thực tiễn trong giai đoạn tiến hành nghiên cứu."
+  },
+  {
+    "id": "gdh-c5-092",
+    "level": "vd",
+    "prompt": "Đoàn trường tổ chức ngày chủ nhật xanh với nội dung dọn dẹp vệ sinh và phân loại rác tại công viên gần trường cho học sinh khối 8. Để đảm bảo hiệu quả giáo dục và an toàn, ở bước Chuẩn bị giáo viên KHÔNG nên bỏ qua việc nào?",
+    "options": [
+      "Liên hệ ban quản lý công viên, xin ý kiến lãnh đạo trường, chuẩn bị găng tay và hướng dẫn kỹ năng an toàn lao động",
+      "Yêu cầu mỗi học sinh tự mang theo dụng cụ sắc nhọn chưa qua kiểm tra",
+      "Bỏ qua khâu đăng ký danh sách để học sinh tự do đến công viên vào bất kỳ giờ nào",
+      "Giao toàn bộ việc giám sát hiện trường cho một học sinh lớp trưởng"
+    ],
+    "answer": 0,
+    "explanation": "Bước Chuẩn bị lao động công ích đòi hỏi hoàn thiện thủ tục hành chính - pháp lý (xin ý kiến lãnh đạo, liên hệ đơn vị quản lý nơi tổ chức), chuẩn bị dụng cụ và trang bị kiến thức an toàn cho học sinh."
+  },
+  {
+    "id": "gdh-c5-093",
+    "level": "vd",
+    "prompt": "Trong một trò chơi tập thể, quản trò nhận thấy có một nhóm học sinh liên tục phạm luật do hiểu nhầm hiệu lệnh còi. Cách xử lý sư phạm đúng của quản trò trong bước Tiến hành trò chơi là gì?",
+    "options": [
+      "Tạm dừng nhắc nhở, uốn nắn kịp thời để học sinh hiểu đúng luật rồi tiếp tục điều khiển cuộc chơi công bằng",
+      "Loại ngay cả nhóm đó ra khỏi cuộc chơi và trừ điểm thi đua của lớp",
+      "Bỏ qua lỗi phạm luật của nhóm đó để không làm mất lòng học sinh",
+      "Kết thúc trò chơi ngay lập tức và không công bố kết quả thắng thua"
+    ],
+    "answer": 0,
+    "explanation": "Trong bước Tiến hành trò chơi, quản trò cần quan sát kỹ, động viên cổ vũ đồng thời kịp thời uốn nắn, rút kinh nghiệm những trường hợp phạm luật để đảm bảo công bằng."
+  },
+  {
+    "id": "gdh-c5-094",
+    "level": "vd",
+    "prompt": "Trường THPT Z tổ chức hoạt động giáo dục theo chủ đề 'Khám phá làng nghề truyền thống địa phương' với quy mô toàn khối 10, diễn ra trong một ngày tại cơ sở sản xuất gốm. Đây là biểu hiện của loại hình tổ chức nào?",
+    "options": [
+      "Sinh hoạt dưới cờ đầu tuần",
+      "Hoạt động giáo dục theo chủ đề định kì",
+      "Hoạt động giáo dục theo chủ đề thường xuyên",
+      "Hoạt động câu lạc bộ tự chọn"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động tổ chức theo quy mô khối lớp/trường với không gian rộng bên ngoài nhà trường (tham quan, trải nghiệm làng nghề) là dạng Hoạt động giáo dục theo chủ đề định kì."
+  },
+  {
+    "id": "gdh-c5-095",
+    "level": "vd",
+    "prompt": "Giáo viên chủ nhiệm lớp 6C thiết kế tiết Sinh hoạt lớp cuối tuần gồm 15 phút đầu sơ kết thi đua, nhắc nhở nề nếp và 30 phút sau tổ chức tiểu phẩm về chủ đề 'Phòng tránh tai nạn thương tích'. Thiết kế này thể hiện sự tuân thủ yêu cầu nào?",
+    "options": [
+      "Biến tiết Sinh hoạt lớp thành tiết dạy học môn Giáo dục công dân",
+      "Kết hợp hợp lý hai phần nội dung chính: hành chính lớp học và Hoạt động trải nghiệm theo chủ đề",
+      "Tổ chức hoạt động câu lạc bộ thay thế cho tiết Sinh hoạt lớp bắt buộc",
+      "Ưu tiên tuyệt đối phần hành chính lớp học hơn nội dung trải nghiệm"
+    ],
+    "answer": 1,
+    "explanation": "Tiết Sinh hoạt lớp theo Chương trình 2018 gồm 2 phần: Phần 1 hành chính lớp học (sơ kết, kế hoạch) và Phần 2 nội dung Hoạt động trải nghiệm theo chủ đề giáo dục."
+  },
+  {
+    "id": "gdh-c5-096",
+    "level": "vd",
+    "prompt": "Một trường THCS mở các câu lạc bộ Tin học, Robot, Bóng rổ và Văn học dân gian vào chiều thứ Sáu, học sinh đăng ký tham gia theo sở thích cá nhân. Nhà trường có được phép bắt buộc 100% học sinh phải tham gia câu lạc bộ Robot không?",
+    "options": [
+      "Được phép, vì đây là hoạt động giáo dục bắt buộc như Sinh hoạt dưới cờ",
+      "Không được phép, vì hoạt động câu lạc bộ là hình thức tự chọn theo nhu cầu, sở thích và năng khiếu của học sinh",
+      "Được phép, nếu nhà trường muốn nâng cao thành tích thi khoa học kỹ thuật",
+      "Không được phép, vì học sinh THCS chưa được tham gia các câu lạc bộ kỹ thuật"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động câu lạc bộ được thực hiện ngoài giờ chính khóa theo hình thức tự chọn không bắt buộc, dựa trên nhu cầu, sở thích và năng khiếu riêng của học sinh."
+  },
+  {
+    "id": "gdh-c5-097",
+    "level": "vd",
+    "prompt": "Nhóm học sinh lớp 10 thực hiện dự án 'Thiết kế bản tin điện tử tuyên truyền an toàn giao thông cổng trường'. Sau khi hoàn thành sản phẩm web và trình bày trước các lớp khác, bước tiếp theo nhóm và giáo viên cần thực hiện là gì?",
+    "options": [
+      "Chọn lại chủ đề mới ngay lập tức mà không cần xem lại sản phẩm cũ",
+      "Tổ chức đi tiền trạm địa điểm tham quan cho học kỳ sau",
+      "Bắt đầu xây dựng đề cương nghiên cứu và thu thập thông tin lí luận",
+      "Đánh giá quá trình thực hiện và kết quả dự án để rút kinh nghiệm cho các dự án tiếp theo"
+    ],
+    "answer": 3,
+    "explanation": "Sau Bước 4 (Tổng hợp kết quả và công bố sản phẩm), Bước 5 của phương pháp dự án là giáo viên và nhóm học sinh cùng đánh giá quá trình thực hiện và kết quả để rút kinh nghiệm."
+  },
+  {
+    "id": "gdh-c5-098",
+    "level": "vd",
+    "prompt": "Để chuẩn bị cho buổi tọa đàm chuyên đề 'Phương pháp học ngoại ngữ hiệu quả' ở lớp 8B, giáo viên đã giao ban cán sự lớp lập kế hoạch, mời bạn học tốt chia sẻ, cử người điều phối và báo cáo lại trước ngày tổ chức. Cách làm này phản ánh đúng bước nào của phương pháp hội thảo chuyên đề?",
+    "options": [
+      "Bước 2: Chuẩn bị hội thảo chuyên đề",
+      "Bước 1: Xây dựng kế hoạch tổ chức hội thảo",
+      "Bước 3: Tiến hành thảo luận nhóm",
+      "Bước 4: Kết thúc hội thảo chuyên đề"
+    ],
+    "answer": 0,
+    "explanation": "Việc giao trách nhiệm cán bộ lớp triển khai, phân công nhiệm vụ, cử người điều khiển và họp báo cáo kết quả chuẩn bị trước ngày diễn ra thuộc Bước 2: Chuẩn bị hội thảo chuyên đề."
+  },
+  {
+    "id": "gdh-c5-099",
+    "level": "vd",
+    "prompt": "Trong giờ Sinh hoạt dưới cờ đầu tuần tháng 11 có chủ điểm 'Tri ân thầy cô', Tổng phụ trách Đội chỉ tổ chức nghi lễ chào cờ và đọc lỗi vi phạm nội quy suốt 45 phút. Cách tổ chức này chưa phát huy được đặc điểm nào của Sinh hoạt dưới cờ theo tinh thần đổi mới?",
+    "options": [
+      "Tính linh hoạt, tổng hợp gắn với hoạt động giáo dục trải nghiệm theo chủ đề của tháng",
+      "Tính hành chính trong việc đánh giá thi đua các lớp trong tuần",
+      "Tính nghi lễ trang nghiêm của hoạt động chào cờ và hát quốc ca",
+      "Quy mô tổ chức tập trung toàn trường vào sáng thứ Hai"
+    ],
+    "answer": 0,
+    "explanation": "Sinh hoạt dưới cờ đổi mới phải mang tính tổng hợp và linh hoạt, không chỉ dừng ở nghi lễ và hành chính mà cần lồng ghép hoạt động giáo dục trải nghiệm gắn với chủ đề tháng."
+  },
+  {
+    "id": "gdh-c5-100",
+    "level": "vd",
+    "prompt": "Trong một buổi hoạt động tình nguyện quyên góp và trao sách giáo khoa cũ cho học sinh vùng khó khăn, sau khi hoàn thành việc trao tặng tại điểm trường, nhóm tổ chức nên thực hiện hoạt động nào ở bước Kết thúc?",
+    "options": [
+      "Giải tán ngay lập tức để tiết kiệm thời gian di chuyển về trường",
+      "Chuyển sang bước khảo sát địa bàn tiền trạm cho chính điểm trường vừa trao tặng",
+      "Yêu cầu học sinh làm bài kiểm tra viết tự luận về nội dung sách giáo khoa đã tặng",
+      "Tổ chức tổng kết, chia sẻ cảm nhận, đánh giá kết quả đạt được và rút kinh nghiệm cho đợt tình nguyện sau"
+    ],
+    "answer": 3,
+    "explanation": "Bước Kết thúc trong hoạt động tình nguyện và các phương pháp cống hiến giúp học sinh nhìn nhận ý nghĩa việc làm, chia sẻ xúc cảm, đánh giá hiệu quả và rút kinh nghiệm."
+  },
+  {
+    "id": "gdh-c5-101",
+    "level": "nb",
+    "prompt": "Theo Chương trình Hoạt động trải nghiệm 2018, mục đích cốt lõi của việc đánh giá kết quả hoạt động trải nghiệm là thu thập thông tin về vấn đề nào sau đây?",
+    "options": [
+      "Mức độ ghi nhớ chính xác các khái niệm lý thuyết trong sách giáo khoa môn học",
+      "Mức độ đáp ứng yêu cầu cần đạt về phẩm chất, năng lực và sự tiến bộ của học sinh",
+      "Tỉ lệ học sinh tham gia đầy đủ các buổi lao động công ích ngoài nhà trường",
+      "Số lượng giải thưởng học sinh đạt được trong các hội thi văn nghệ cấp trường"
+    ],
+    "answer": 1,
+    "explanation": "Theo Chương trình HĐTN 2018, đánh giá nhằm thu thập thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt về phẩm chất, năng lực chung, năng lực đặc thù và sự tiến bộ của học sinh."
+  },
+  {
+    "id": "gdh-c5-102",
+    "level": "nb",
+    "prompt": "Kết quả đánh giá hoạt động trải nghiệm là căn cứ quan trọng để cơ sở giáo dục, nhà quản lý và giáo viên thực hiện công việc nào sau đây?",
+    "options": [
+      "Thay thế hoàn toàn các bài kiểm tra định kì của các môn học văn hóa",
+      "Điều chỉnh chương trình và các hoạt động giáo dục trong nhà trường",
+      "Cắt giảm thời lượng các hoạt động ngoài giờ lên lớp của khối lớp cuối cấp",
+      "Xếp loại hạnh kiểm cố định cho học sinh ngay từ đầu năm học mới"
+    ],
+    "answer": 1,
+    "explanation": "Kết quả đánh giá không chỉ định hướng học sinh rèn luyện hoàn thiện bản thân mà còn là căn cứ quan trọng để cơ sở giáo dục, nhà quản lý và giáo viên điều chỉnh chương trình và hoạt động giáo dục."
+  },
+  {
+    "id": "gdh-c5-103",
+    "level": "nb",
+    "prompt": "Nội dung đánh giá kết quả hoạt động trải nghiệm tập trung vào các biểu hiện nào của học sinh?",
+    "options": [
+      "Khả năng diễn xuất sân khấu và năng khiếu hội họa bẩm sinh của từng cá nhân",
+      "Mức độ đóng góp kinh phí và cơ sở vật chất của gia đình cho các hoạt động lớp",
+      "Tốc độ hoàn thành bài tập trắc nghiệm lý thuyết tại lớp trong thời gian ngắn",
+      "Phẩm chất, năng lực chung và năng lực đặc thù theo yêu cầu cần đạt của chương trình"
+    ],
+    "answer": 3,
+    "explanation": "Nội dung đánh giá kết quả HĐTN là các biểu hiện của phẩm chất, năng lực chung và năng lực đặc thù được xác định trong chương trình thông qua chủ đề, hoạt động nhóm và sản phẩm của học sinh."
+  },
+  {
+    "id": "gdh-c5-104",
+    "level": "nb",
+    "prompt": "Trong chương trình Hoạt động trải nghiệm, nhóm năng lực đặc thù được đưa vào nội dung đánh giá bao gồm những năng lực nào?",
+    "options": [
+      "Năng lực thích ứng với cuộc sống, thiết kế và tổ chức hoạt động, định hướng nghề nghiệp",
+      "Năng lực nghiên cứu khoa học cơ bản, năng lực thể chất và năng lực tin học",
+      "Năng lực tự học, năng lực giao tiếp và năng lực giải quyết vấn đề sáng tạo",
+      "Năng lực ngôn ngữ, năng lực tính toán và năng lực thẩm mỹ chuyên sâu"
+    ],
+    "answer": 0,
+    "explanation": "Ba năng lực đặc thù của HĐTN là: năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c5-105",
+    "level": "nb",
+    "prompt": "Việc đánh giá kết quả hoạt động trải nghiệm của học sinh được thực hiện thông qua hai hình thức cơ bản nào?",
+    "options": [
+      "Đánh giá định lượng và đánh giá bằng điểm số tuyệt đối",
+      "Đánh giá trực tuyến và đánh giá qua bài thi viết tự luận",
+      "Đánh giá thường xuyên và đánh giá định kì",
+      "Đánh giá cá nhân và đánh giá theo tổ chuyên môn"
+    ],
+    "answer": 2,
+    "explanation": "Hình thức đánh giá kết quả HĐTN gồm 02 hình thức: đánh giá thường xuyên (đánh giá quá trình) và đánh giá định kì (sau một giai đoạn học tập, tham gia HĐTN)."
+  },
+  {
+    "id": "gdh-c5-106",
+    "level": "nb",
+    "prompt": "Đánh giá thường xuyên trong hoạt động trải nghiệm còn được gọi là gì?",
+    "options": [
+      "Đánh giá tổng kết",
+      "Đánh giá chuẩn hóa",
+      "Đánh giá quá trình",
+      "Đánh giá đầu vào"
+    ],
+    "answer": 2,
+    "explanation": "Đánh giá thường xuyên còn gọi là đánh giá quá trình vì hoạt động đánh giá này diễn ra liên tục trong tiến trình thực hiện các chủ đề HĐTN."
+  },
+  {
+    "id": "gdh-c5-107",
+    "level": "nb",
+    "prompt": "Đánh giá định kì kết quả hoạt động trải nghiệm thường được tiến hành vào thời điểm nào?",
+    "options": [
+      "Sau khi kết thúc một giai đoạn hoạt động như giữa kì hoặc cuối kì",
+      "Ngay sau khi kết thúc phần khởi động của một tiết sinh hoạt lớp",
+      "Trước khi giáo viên xây dựng kế hoạch chủ đề trải nghiệm đầu năm",
+      "Mỗi khi học sinh hoàn thành xong một sản phẩm thủ công tại nhà"
+    ],
+    "answer": 0,
+    "explanation": "Đánh giá định kì được tiến hành sau khi kết thúc một giai đoạn hoạt động trải nghiệm, hướng nghiệp (giữa kì, cuối kì) để xác định mức độ hoàn thành nhiệm vụ của học sinh."
+  },
+  {
+    "id": "gdh-c5-108",
+    "level": "nb",
+    "prompt": "Trong đánh giá kết quả hoạt động trải nghiệm, phương pháp trắc nghiệm chủ yếu dùng để đánh giá khía cạnh nào của học sinh?",
+    "options": [
+      "Kĩ năng vận động thể chất khi tham gia các trò chơi tập thể ngoài trời",
+      "Thái độ hợp tác và tinh thần trách nhiệm khi lao động công ích nhóm",
+      "Nhận thức của học sinh về nội dung chủ đề, cách thức và con đường thực hiện",
+      "Khả năng trình diễn nghệ thuật và sáng tạo các sản phẩm thủ công mỹ nghệ"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp trắc nghiệm dùng để đánh giá nhận thức của học sinh về nội dung chủ đề, về cách thức và con đường thực hiện các chủ đề HĐTN như hiểu biết về bản thân, môi trường sống, nghề nghiệp."
+  },
+  {
+    "id": "gdh-c5-109",
+    "level": "nb",
+    "prompt": "Công cụ nào sau đây thường được sử dụng trong phương pháp trắc nghiệm để đánh giá kết quả hoạt động trải nghiệm?",
+    "options": [
+      "Bảng hỏi tự luận ngắn, bảng KWLH, bảng câu hỏi trắc nghiệm khách quan",
+      "Bản vẽ kĩ thuật, mô hình lắp ráp, video phóng sự và album ảnh cá nhân",
+      "Phiếu ghi chép các sự kiện thường nhật, thang đo thái độ, nhật kí lớp học",
+      "Biên bản họp phụ huynh, sổ đầu bài và học bạ điện tử cuối năm học"
+    ],
+    "answer": 0,
+    "explanation": "Các công cụ thường sử dụng trong phương pháp trắc nghiệm gồm: bảng hỏi tự luận ngắn, bảng KWLH và bảng câu hỏi trắc nghiệm khách quan."
+  },
+  {
+    "id": "gdh-c5-110",
+    "level": "nb",
+    "prompt": "Trong phương pháp quan sát để đánh giá kết quả hoạt động trải nghiệm, chủ thể thực hiện quan sát có thể là những ai?",
+    "options": [
+      "Chỉ có nhóm trưởng của các tổ học sinh trong phạm vi một lớp học",
+      "Chỉ có cán bộ quản lý nhà trường và đại diện chính quyền địa phương",
+      "Chỉ duy nhất giáo viên chủ nhiệm lớp trực tiếp giảng dạy môn học",
+      "Giáo viên, học sinh, cha mẹ học sinh và các lực lượng giáo dục khác"
+    ],
+    "answer": 3,
+    "explanation": "Trong HĐTN, chủ thể của hoạt động quan sát rất đa dạng, có thể là giáo viên, học sinh, cha mẹ học sinh và các lực lượng giáo dục khác."
+  },
+  {
+    "id": "gdh-c5-111",
+    "level": "nb",
+    "prompt": "Ba loại công cụ cơ bản mà giáo viên thường sử dụng để thu thập thông tin trong phương pháp quan sát là gì?",
+    "options": [
+      "Hồ sơ học tập, biên bản hội thảo và phiếu điều tra dư luận xã hội",
+      "Đề thi trắc nghiệm khách quan, bài thu hoạch và nhật kí thực địa",
+      "Phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm",
+      "Bảng KWLH, bài kiểm tra tự luận và phiếu phỏng vấn sâu cá nhân"
+    ],
+    "answer": 2,
+    "explanation": "Trong phương pháp quan sát, giáo viên có thể sử dụng 3 loại công cụ để thu thập thông tin là: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)."
+  },
+  {
+    "id": "gdh-c5-112",
+    "level": "nb",
+    "prompt": "Hạn chế lớn nhất của phương pháp quan sát trong đánh giá kết quả hoạt động trải nghiệm là gì?",
+    "options": [
+      "Phụ thuộc nhiều vào yếu tố chủ quan và chỉ thu được biểu hiện bên ngoài",
+      "Tốn quá nhiều kinh phí để in ấn tài liệu và mua sắm thiết bị đo",
+      "Không thu thập được thông tin về hành vi và thái độ của học sinh",
+      "Không thể áp dụng được trong các hoạt động tập thể ngoài trời"
+    ],
+    "answer": 0,
+    "explanation": "Phương pháp quan sát giúp thu thập thông tin kịp thời nhưng kết quả phụ thuộc nhiều vào yếu tố chủ quan của người quan sát, khối lượng quan sát không lớn và chỉ thu được biểu hiện trực tiếp, bên ngoài."
+  },
+  {
+    "id": "gdh-c5-113",
+    "level": "nb",
+    "prompt": "Công cụ thường sử dụng trong phương pháp khảo sát phản hồi của học sinh là gì?",
+    "options": [
+      "Hồ sơ lưu trữ sản phẩm, tranh vẽ, mô hình",
+      "Phiếu ghi chép sự kiện thường nhật, bảng KWLH",
+      "Bảng hỏi, bảng khảo sát, phiếu điều tra",
+      "Biên bản chấm thi văn nghệ và bảng kiểm thực hành"
+    ],
+    "answer": 2,
+    "explanation": "Công cụ sử dụng cho phương pháp khảo sát phản hồi của học sinh thường là các bảng hỏi, bảng khảo sát, phiếu điều tra để tìm hiểu thái độ tham gia, mức độ quan tâm, động cơ, hứng thú."
+  },
+  {
+    "id": "gdh-c5-114",
+    "level": "nb",
+    "prompt": "Phương pháp đánh giá hồ sơ hoạt động trải nghiệm của học sinh có bản chất là đánh giá thông qua yếu tố nào?",
+    "options": [
+      "Điểm trung bình các bài kiểm tra trắc nghiệm kiến thức cuối mỗi học kì",
+      "Nhận xét miệng của ban giám hiệu trong các buổi sinh hoạt dưới cờ đầu tuần",
+      "Các tài liệu minh chứng quá trình tham gia và sự tiến bộ do học sinh lưu giữ",
+      "Số lần học sinh phát biểu xây dựng bài trong các tiết học chính khóa trên lớp"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp đánh giá hồ sơ HĐTN là phương pháp đánh giá thông qua tài liệu minh chứng (hồ sơ) cho sự tiến bộ của học sinh, trong đó học sinh tự lưu giữ sản phẩm minh chứng kèm nhận xét của giáo viên và bạn học."
+  },
+  {
+    "id": "gdh-c5-115",
+    "level": "nb",
+    "prompt": "Công cụ nào sau đây thường được sử dụng trong phương pháp đánh giá sản phẩm học tập của học sinh?",
+    "options": [
+      "Phiếu phỏng vấn phụ huynh, biên bản họp tổ chuyên môn và sổ điểm",
+      "Bảng KWLH, phiếu điều tra nhu cầu nghề nghiệp và bài thi viết",
+      "Bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí",
+      "Phiếu ghi chép sự kiện thường nhật, đề kiểm tra trắc nghiệm khách quan"
+    ],
+    "answer": 2,
+    "explanation": "Công cụ thường sử dụng trong phương pháp đánh giá sản phẩm học tập là bảng kiểm, thang đánh giá và phiếu đánh giá theo tiêu chí (rubric)."
+  },
+  {
+    "id": "gdh-c5-116",
+    "level": "nb",
+    "prompt": "Trong phương pháp trao đổi ý kiến của các bên liên quan, công cụ nào sau đây KHÔNG thuộc nhóm công cụ thường dùng của phương pháp này?",
+    "options": [
+      "Phiếu phỏng vấn",
+      "Hồ sơ hoạt động trải nghiệm cá nhân",
+      "Phiếu đánh giá theo tiêu chí",
+      "Thang đo và bảng khảo sát"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp trao đổi ý kiến của các bên liên quan sử dụng phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí; còn hồ sơ hoạt động trải nghiệm là công cụ của phương pháp đánh giá hồ sơ."
+  },
+  {
+    "id": "gdh-c5-117",
+    "level": "th",
+    "prompt": "Điểm khác biệt cơ bản giữa đánh giá thường xuyên và đánh giá định kì trong hoạt động trải nghiệm là gì?",
+    "options": [
+      "Đánh giá thường xuyên chỉ do phụ huynh thực hiện, còn đánh giá định kì chỉ do hiệu trưởng thực hiện",
+      "Đánh giá thường xuyên diễn ra trong tiến trình để kịp thời điều chỉnh, còn đánh giá định kì xác định mức độ hoàn thành sau một giai đoạn",
+      "Đánh giá thường xuyên chỉ dùng phương pháp trắc nghiệm, còn đánh giá định kì chỉ dùng phương pháp quan sát",
+      "Đánh giá thường xuyên không cần căn cứ vào yêu cầu cần đạt, còn đánh giá định kì phải tuân theo sách giáo khoa"
+    ],
+    "answer": 1,
+    "explanation": "Đánh giá thường xuyên diễn ra trong suốt tiến trình thực hiện chủ đề nhằm cung cấp thông tin phản hồi để kịp thời điều chỉnh, hỗ trợ; đánh giá định kì thực hiện sau một giai đoạn (giữa kì, cuối kì) nhằm xác định mức độ hoàn thành so với yêu cầu cần đạt."
+  },
+  {
+    "id": "gdh-c5-118",
+    "level": "th",
+    "prompt": "Trong phương pháp quan sát, đối tượng nào phản ánh đúng khái niệm 'quan sát quá trình' và 'quan sát sản phẩm'?",
+    "options": [
+      "Quan sát quá trình chỉ thực hiện ở đầu năm học; quan sát sản phẩm chỉ thực hiện vào buổi tổng kết cuối năm",
+      "Quan sát quá trình do học sinh tự làm; quan sát sản phẩm do giáo viên bộ môn và ban giám hiệu thực hiện",
+      "Quan sát quá trình chỉ dùng bảng kiểm; quan sát sản phẩm chỉ dùng bài kiểm tra trắc nghiệm khách quan",
+      "Quan sát quá trình thu thập thông tin về hành vi, thái độ; quan sát sản phẩm thu thập thông tin về thành phẩm học sinh làm ra"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp quan sát là cách giáo viên thu thập thông tin thông qua quan sát hành vi, thái độ của học sinh (quan sát quá trình) hoặc quan sát sản phẩm do học sinh làm ra (quan sát sản phẩm)."
+  },
+  {
+    "id": "gdh-c5-119",
+    "level": "th",
+    "prompt": "Để khắc phục tính chủ quan và phiến diện của phương pháp quan sát trong đánh giá hoạt động trải nghiệm, giáo viên cần thực hiện biện pháp nào?",
+    "options": [
+      "Loại bỏ hoàn toàn phương pháp quan sát và thay thế bằng bài kiểm tra trắc nghiệm trên giấy",
+      "Chỉ quan sát những học sinh tích cực phát biểu và bỏ qua các học sinh ít nói trong nhóm",
+      "Chỉ tiến hành quan sát một lần duy nhất vào cuối học kì để tiết kiệm thời gian lên lớp",
+      "Xác định rõ mục đích, nội dung, trình tự, phương tiện quan sát và phối hợp với các phương pháp khác"
+    ],
+    "answer": 3,
+    "explanation": "Do quan sát dễ mang tính chủ quan và chỉ thu được biểu hiện bên ngoài, khi sử dụng cần xác định rõ mục đích, nội dung, trình tự, phương tiện quan sát và phối hợp với các phương pháp đánh giá khác."
+  },
+  {
+    "id": "gdh-c5-120",
+    "level": "th",
+    "prompt": "Các câu hỏi trong bảng hỏi của phương pháp khảo sát phản hồi học sinh thường được thiết kế theo kĩ thuật nào?",
+    "options": [
+      "Kĩ thuật phỏng vấn tự do không cần cấu trúc câu hỏi trước",
+      "Kĩ thuật thiết kế câu hỏi trắc nghiệm khách quan",
+      "Kĩ thuật viết tiểu luận phân tích học thuật chuyên sâu",
+      "Kĩ thuật ghi chép nhật kí sự kiện ngẫu nhiên hàng ngày"
+    ],
+    "answer": 1,
+    "explanation": "Các câu hỏi trong bảng hỏi, phiếu điều tra của phương pháp khảo sát phản hồi thường được thiết kế theo kĩ thuật thiết kế câu hỏi trắc nghiệm khách quan để đo mức độ nhận thức, thái độ, hứng thú của học sinh."
+  },
+  {
+    "id": "gdh-c5-121",
+    "level": "th",
+    "prompt": "Khi áp dụng phương pháp đánh giá sản phẩm của học sinh, yêu cầu quan trọng nào cần được đảm bảo để việc đánh giá phản ánh đúng năng lực người học?",
+    "options": [
+      "Chỉ chấm điểm hình thức trang trí bên ngoài của sản phẩm hoàn chỉnh cuối cùng",
+      "Đánh giá cả quá trình xây dựng, tạo sản phẩm và dựa trên ngữ cảnh thực tiễn cụ thể",
+      "Chỉ đánh giá các sản phẩm có giá trị vật chất cao hoặc được làm bằng thiết bị đắt tiền",
+      "Giao toàn bộ quyền chấm điểm sản phẩm cho phụ huynh học sinh tự quyết định tại nhà"
+    ],
+    "answer": 1,
+    "explanation": "Đánh giá sản phẩm phải dựa trên ngữ cảnh cụ thể của hiện thực và cần đánh giá cả quá trình xây dựng, tạo sản phẩm học tập chứ không chỉ nhìn vào thành phẩm cuối cùng."
+  },
+  {
+    "id": "gdh-c5-122",
+    "level": "th",
+    "prompt": "Một sản phẩm học tập của học sinh trong hoạt động trải nghiệm thường được đánh giá dựa trên những tiêu chuẩn cơ bản nào?",
+    "options": [
+      "Nội dung, hình thức sản phẩm, bài thuyết trình hoặc mô tả và tính hiệu quả của sản phẩm",
+      "Thời gian hoàn thành nhanh nhất, chi phí thực hiện thấp nhất và số lượng người tham gia",
+      "Mức độ giống với bài mẫu của giáo viên và số lượng tài liệu tham khảo trích dẫn",
+      "Số trang báo cáo in ấn, kích thước sản phẩm và màu sắc trang trí nổi bật nhất lớp"
+    ],
+    "answer": 0,
+    "explanation": "Một sản phẩm học tập thường được đánh giá dựa trên các tiêu chuẩn, tiêu chí về nội dung, hình thức của sản phẩm, bài thuyết trình hoặc mô tả về sản phẩm và tính hiệu quả của sản phẩm."
+  },
+  {
+    "id": "gdh-c5-123",
+    "level": "th",
+    "prompt": "Tại sao phương pháp đánh giá sản phẩm học tập lại góp phần làm cho hoạt động trải nghiệm trở nên ý nghĩa và năng động hơn?",
+    "options": [
+      "Vì sản phẩm học tập có thể bán lấy kinh phí bù đắp cho toàn bộ hoạt động của nhà trường",
+      "Vì gắn liền với thực tiễn, kích thích hứng thú và giúp học sinh tự đánh giá khả năng thực hiện",
+      "Vì giáo viên không cần phải xây dựng tiêu chí đánh giá trước khi tổ chức hoạt động",
+      "Vì giúp học sinh không phải làm bài kiểm tra viết và không cần tham gia thảo luận nhóm"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp đánh giá sản phẩm giúp gắn HĐTN với thực tiễn, kích thích hứng thú, giúp học sinh tham gia năng động hơn và tự đánh giá được khả năng thực hiện của bản thân."
+  },
+  {
+    "id": "gdh-c5-124",
+    "level": "th",
+    "prompt": "Nhược điểm nào thường gặp khi giáo viên triển khai phương pháp đánh giá sản phẩm của học sinh?",
+    "options": [
+      "Chỉ áp dụng được cho cấp tiểu học mà không phù hợp với học sinh trung học",
+      "Không thể sử dụng bảng kiểm hay thang đánh giá để lượng hóa kết quả",
+      "Học sinh không có cơ hội thể hiện sự sáng tạo cá nhân trong quá trình làm việc",
+      "Chịu tác động chủ quan của người đánh giá và mất nhiều thời gian xây dựng tiêu chí, phản hồi"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp đánh giá sản phẩm vẫn chịu tác động chủ quan từ phía người đánh giá và đôi khi mất nhiều thời gian để xây dựng tiêu chí, quan sát, phân tích và phản hồi cho từng học sinh."
+  },
+  {
+    "id": "gdh-c5-125",
+    "level": "th",
+    "prompt": "Trong phương pháp đánh giá hồ sơ hoạt động trải nghiệm, học sinh tham gia vào quá trình đánh giá như thế nào?",
+    "options": [
+      "Học sinh chỉ lưu giữ những sản phẩm đạt điểm tối đa và loại bỏ toàn bộ bài làm chưa tốt",
+      "Học sinh chỉ nộp bài cho giáo viên và chờ nhận điểm số tổng kết vào cuối năm học",
+      "Học sinh tự chấm điểm cho nhau mà không cần bất kì tiêu chí hay hướng dẫn nào từ giáo viên",
+      "Học sinh lựa chọn sản phẩm đưa vào hồ sơ, tự đánh giá và viết cảm nghĩ về sự thay đổi của bản thân"
+    ],
+    "answer": 3,
+    "explanation": "Học sinh phải được tham gia vào quá trình đánh giá hồ sơ bằng cách lựa chọn sản phẩm đưa vào hồ sơ, suy ngẫm, viết cảm nghĩ ngắn về sự thay đổi so với giai đoạn trước và tự đánh giá từng sản phẩm."
+  },
+  {
+    "id": "gdh-c5-126",
+    "level": "th",
+    "prompt": "Sự khác biệt giữa việc xây dựng tiêu chí đánh giá từng sản phẩm và đánh giá toàn bộ hồ sơ hoạt động trải nghiệm là gì?",
+    "options": [
+      "Đánh giá từng sản phẩm do giáo viên làm; đánh giá toàn bộ hồ sơ do hội đồng trường thực hiện",
+      "Đánh giá từng sản phẩm dùng rubric hoặc bảng kiểm; đánh giá toàn bộ hồ sơ đòi hỏi tiêu chí tổng quát so sánh bài làm trước và sau",
+      "Đánh giá từng sản phẩm chú trọng hình thức; đánh giá toàn bộ hồ sơ chỉ kiểm tra lỗi chính tả",
+      "Đánh giá từng sản phẩm tiến hành cuối kì; đánh giá toàn bộ hồ sơ tiến hành hàng tuần"
+    ],
+    "answer": 1,
+    "explanation": "Tiêu chí đánh giá từng sản phẩm giống bảng kiểm hay rubric; còn đánh giá toàn bộ hồ sơ phức tạp hơn, đòi hỏi giáo viên xây dựng tiêu chí tổng quát để so sánh các bài làm trước và sau nhằm đánh giá tổng thể sự tiến bộ."
+  },
+  {
+    "id": "gdh-c5-127",
+    "level": "th",
+    "prompt": "Điểm đặc trưng của phương pháp trao đổi ý kiến của các bên liên quan trong đánh giá kết quả hoạt động trải nghiệm là gì?",
+    "options": [
+      "Học sinh viết bản tự kiểm điểm cá nhân nộp lên ban giám hiệu để xem xét xếp loại",
+      "Giáo viên tự tổng hợp điểm số từ sổ đầu bài rồi gửi thông báo qua tin nhắn cho phụ huynh",
+      "Chỉ sử dụng bài thi trắc nghiệm chuẩn hóa để so sánh kết quả giữa các lớp trong khối",
+      "Các bên liên quan trực tiếp làm việc với học sinh, cùng thảo luận và thống nhất đưa ra nhận xét"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp này đòi hỏi các bên có liên quan đến chủ đề HĐTN trực tiếp làm việc với học sinh, cùng thảo luận và thống nhất đưa ra đánh giá, nhận xét về học sinh."
+  },
+  {
+    "id": "gdh-c5-128",
+    "level": "th",
+    "prompt": "Ý nghĩa của việc đánh giá kết quả hoạt động trải nghiệm đối với bản thân người học sinh là gì?",
+    "options": [
+      "Giúp học sinh được miễn giảm các môn học bắt buộc khác trong chương trình phổ thông",
+      "Làm căn cứ để định hướng học sinh tiếp tục rèn luyện, phát huy điểm mạnh và hoàn thiện bản thân",
+      "Giúp học sinh biết được điểm số xếp hạng thứ bậc của mình so với bạn bè cùng lớp",
+      "Tạo áp lực cạnh tranh điểm số giữa các tổ nhóm trong suốt quá trình sinh hoạt lớp"
+    ],
+    "answer": 1,
+    "explanation": "Kết quả đánh giá là căn cứ quan trọng giúp học sinh nhận ra mức độ đáp ứng yêu cầu cần đạt, sự tiến bộ của bản thân để tiếp tục định hướng rèn luyện và hoàn thiện mình."
+  },
+  {
+    "id": "gdh-c5-129",
+    "level": "th",
+    "prompt": "Trong một chủ đề hoạt động trải nghiệm, nếu giáo viên muốn tìm hiểu mức độ hứng thú, động cơ và thái độ tham gia của học sinh sau hoạt động thì nên ưu tiên sử dụng phương pháp nào?",
+    "options": [
+      "Phương pháp đánh giá hồ sơ học tập dài hạn",
+      "Phương pháp kiểm tra viết tự luận kiến thức lý thuyết",
+      "Phương pháp chấm điểm sản phẩm mô hình lắp ráp",
+      "Phương pháp khảo sát phản hồi của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Phương pháp khảo sát phản hồi của học sinh sử dụng bảng hỏi, phiếu điều tra để tìm hiểu thái độ tham gia, mức độ quan tâm, động cơ và hứng thú của học sinh khi tham gia HĐTN."
+  },
+  {
+    "id": "gdh-c5-130",
+    "level": "th",
+    "prompt": "Khi đánh giá năng lực học sinh qua hoạt động nhóm trong giờ trải nghiệm, giáo viên cần chú ý điều gì để đảm bảo tính khách quan?",
+    "options": [
+      "Cho phép các nhóm tự cho điểm chéo nhau mà không cần đối chiếu với bảng tiêu chí của giáo viên",
+      "Kết hợp đánh giá sản phẩm chung của nhóm với quan sát quá trình đóng góp của từng cá nhân",
+      "Chỉ đánh giá đại diện nhóm lên thuyết trình rồi lấy kết quả đó làm điểm chung cho cả nhóm",
+      "Chỉ dựa vào lời nhận xét của lớp trưởng sau khi buổi sinh hoạt chủ đề đã kết thúc"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung đánh giá HĐTN hướng tới phẩm chất, năng lực của mỗi học sinh thông qua quá trình tham gia hoạt động nhóm/tập thể và sản phẩm, nên cần kết hợp đánh giá quá trình cá nhân với sản phẩm chung."
+  },
+  {
+    "id": "gdh-c5-131",
+    "level": "vd",
+    "prompt": "Sau khi tổ chức cho học sinh lớp 10 thực hiện dự án 'Tìm hiểu nghề nghiệp truyền thống tại địa phương', giáo viên yêu cầu mỗi em thiết kế một poster giới thiệu nghề và thuyết trình trước lớp. Để đánh giá chính xác hoạt động này, giáo viên nên sử dụng phối hợp phương pháp và công cụ nào?",
+    "options": [
+      "Phương pháp đánh giá sản phẩm kết hợp quan sát quá trình, dùng phiếu đánh giá theo tiêu chí về nội dung, hình thức, thuyết trình và hiệu quả",
+      "Phương pháp đánh giá định kì bằng bài thi viết tự luận kéo dài 45 phút vào tuần học cuối cùng của học kì",
+      "Phương pháp khảo sát phản hồi qua phiếu điều tra mức độ hài lòng của học sinh về địa điểm tham quan thực tế",
+      "Phương pháp trắc nghiệm khách quan với bảng câu hỏi KWLH để kiểm tra trí nhớ của học sinh về lịch sử địa phương"
+    ],
+    "answer": 0,
+    "explanation": "Poster và bài thuyết trình là sản phẩm học tập hoàn chỉnh, vì vậy giáo viên cần dùng phương pháp đánh giá sản phẩm kết hợp quan sát quá trình, sử dụng rubric/phiếu đánh giá theo 4 tiêu chuẩn: nội dung, hình thức, thuyết trình và tính hiệu quả."
+  },
+  {
+    "id": "gdh-c5-132",
+    "level": "vd",
+    "prompt": "Cô Lan nhận thấy trong giờ hoạt động trải nghiệm theo nhóm, em Minh rất ít phát biểu nhưng lại âm thầm hoàn thành tốt phần vẽ sơ đồ tư duy cho nhóm. Nếu chỉ dựa vào quan sát bề ngoài trong lúc thảo luận, cô có thể đánh giá sai về em Minh. Để khắc phục tình huống này, cô Lan nên làm gì?",
+    "options": [
+      "Trừ điểm thái độ tham gia của Minh ngay tại lớp vì em không tích cực tranh luận bằng lời nói với các bạn",
+      "Kết hợp quan sát quá trình làm việc với đánh giá sản phẩm cụ thể và trao đổi trực tiếp với nhóm để ghi nhận đúng đóng góp của Minh",
+      "Chuyển Minh sang làm việc độc lập hoàn toàn để giáo viên dễ dàng quan sát và chấm điểm riêng biệt",
+      "Yêu cầu Minh phải đứng lên thuyết trình thay cho cả nhóm trong mọi tiết học tiếp theo để rèn luyện sự tự tin"
+    ],
+    "answer": 1,
+    "explanation": "Nhược điểm của quan sát là chỉ thu được biểu hiện bên ngoài và dễ chủ quan; do đó giáo viên cần phối hợp quan sát với đánh giá sản phẩm và trao đổi với các bên liên quan (nhóm bạn) để đánh giá công bằng, chính xác."
+  },
+  {
+    "id": "gdh-c5-133",
+    "level": "vd",
+    "prompt": "Trong một chủ đề hướng nghiệp kéo dài 4 tuần ở lớp 11, giáo viên muốn theo dõi sự thay đổi nhận thức và tiến bộ về kĩ năng lập kế hoạch học tập của học sinh từ tuần đầu đến tuần cuối. Phương pháp đánh giá nào phù hợp nhất để thực hiện mục tiêu này?",
+    "options": [
+      "Phương pháp trắc nghiệm khách quan thực hiện một lần duy nhất vào cuối tuần thứ tư của chủ đề",
+      "Phương pháp khảo sát phản hồi nhanh bằng biểu tượng cảm xúc sau khi kết thúc tiết khởi động",
+      "Phương pháp đánh giá hồ sơ hoạt động trải nghiệm kết hợp tiêu chí so sánh sản phẩm giữa các giai đoạn",
+      "Phương pháp quan sát ngẫu nhiên hành vi của học sinh trong giờ sinh hoạt dưới cờ đầu tuần"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp đánh giá hồ sơ HĐTN sử dụng tiêu chí tổng quát để so sánh các sản phẩm trước và sau của học sinh, đồng thời giúp học sinh tự suy ngẫm về sự tiến bộ của bản thân qua các giai đoạn."
+  },
+  {
+    "id": "gdh-c5-134",
+    "level": "vd",
+    "prompt": "Khi triển khai đánh giá bằng hồ sơ hoạt động trải nghiệm, một số học sinh có xu hướng chỉ nộp một tập giấy lộn xộn gồm tất cả bài tập mà không biết mình đã tiến bộ ở điểm nào. Giáo viên cần hướng dẫn học sinh điều chỉnh cách làm như thế nào?",
+    "options": [
+      "Chuyển sang sử dụng bài kiểm tra trắc nghiệm trên máy tính để thay thế hoàn toàn việc lưu giữ hồ sơ",
+      "Yêu cầu học sinh chỉ nộp duy nhất một sản phẩm đẹp nhất và loại bỏ toàn bộ nhận xét của bạn học",
+      "Hướng dẫn học sinh tự chọn lọc sản phẩm tiêu biểu, đối chiếu với mục tiêu đặt ra và viết cảm nghĩ ngắn về sự thay đổi của bản thân",
+      "Thu lại toàn bộ tập giấy của học sinh để giáo viên tự sắp xếp và viết nhận xét thay cho các em"
+    ],
+    "answer": 2,
+    "explanation": "Trong đánh giá hồ sơ, học sinh phải được tham gia lựa chọn sản phẩm tiêu biểu, đối chiếu mục tiêu và viết suy ngẫm, cảm nghĩ ngắn về những thay đổi trong sản phẩm mới so với giai đoạn trước."
+  },
+  {
+    "id": "gdh-c5-135",
+    "level": "vd",
+    "prompt": "Sau chuyến tham quan trải nghiệm tại một nhà máy sản xuất sạch, nhà trường muốn thu thập đánh giá khách quan về ý thức kỉ luật, thái độ hợp tác và kĩ năng giao tiếp của học sinh trong suốt chuyến đi. Cách làm nào sau đây thể hiện đúng phương pháp trao đổi ý kiến của các bên liên quan?",
+    "options": [
+      "Phát phiếu khảo sát ẩn danh cho học sinh tự đánh giá mức độ hấp dẫn của chương trình tham quan",
+      "Yêu cầu ban giám đốc nhà máy tự chấm điểm bằng bảng trắc nghiệm kiến thức chuyên ngành cho học sinh",
+      "Tổ chức cho giáo viên, cán bộ hướng dẫn của nhà máy, phụ huynh đồng hành cùng làm việc với học sinh để thảo luận và thống nhất nhận xét",
+      "Giáo viên chủ nhiệm tự tổng hợp danh sách học sinh vắng mặt rồi gửi báo cáo lên hiệu trưởng phê duyệt"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp trao đổi ý kiến của các bên liên quan đòi hỏi các bên tham gia chủ đề (giáo viên, đơn vị phối hợp, cha mẹ học sinh) trực tiếp làm việc với học sinh để cùng thảo luận và thống nhất đánh giá, nhận xét."
+  },
+  {
+    "id": "gdh-c5-136",
+    "level": "vd",
+    "prompt": "Trước khi bắt đầu chủ đề 'Ứng xử văn minh trên mạng xã hội', thầy Hùng muốn kiểm tra nhanh xem học sinh đã biết gì và mong muốn tìm hiểu thêm điều gì về chủ đề này. Công cụ đánh giá nào trong phương pháp trắc nghiệm phù hợp nhất với mục đích của thầy?",
+    "options": [
+      "Phiếu phỏng vấn phụ huynh học sinh",
+      "Bảng KWLH",
+      "Bảng kiểm sản phẩm video",
+      "Phiếu ghi chép sự kiện thường nhật"
+    ],
+    "answer": 1,
+    "explanation": "Bảng KWLH (Đã biết - Muốn biết - Đã học - Cách học tiếp) là công cụ của phương pháp trắc nghiệm giúp giáo viên đánh giá nhanh nhận thức ban đầu và nhu cầu tìm hiểu của học sinh về chủ đề."
+  },
+  {
+    "id": "gdh-c5-137",
+    "level": "vd",
+    "prompt": "Trong một hoạt động thực hành kĩ năng sơ cấp cứu, giáo viên cần kiểm tra nhanh xem từng học sinh có thực hiện đúng trình tự 5 thao tác băng bó vết thương hay không. Công cụ quan sát nào sau đây giúp giáo viên ghi nhận chính xác và nhanh gọn nhất?",
+    "options": [
+      "Phiếu điều tra mức độ hứng thú của học sinh đối với nghề y tế",
+      "Hồ sơ lưu giữ toàn bộ hình ảnh hoạt động ngoại khóa từ đầu năm học",
+      "Bảng hỏi tự luận ngắn yêu cầu học sinh viết lại quy trình sơ cấp cứu",
+      "Bảng kiểm liệt kê 5 thao tác chuẩn với hai mức 'Đạt' hoặc 'Chưa đạt'"
+    ],
+    "answer": 3,
+    "explanation": "Bảng kiểm là công cụ quan sát hiệu quả nhất khi giáo viên cần kiểm tra nhanh việc thực hiện đúng hay chưa đúng các bước/thao tác hành vi cụ thể của học sinh."
+  },
+  {
+    "id": "gdh-c5-138",
+    "level": "vd",
+    "prompt": "Kết thúc học kì I, kết quả đánh giá hoạt động trải nghiệm cho thấy phần lớn học sinh lớp 7A còn yếu về năng lực thiết kế và tổ chức hoạt động nhóm. Dựa trên mục đích của đánh giá kết quả hoạt động trải nghiệm, giáo viên chủ nhiệm nên sử dụng thông tin này như thế nào?",
+    "options": [
+      "Thay đổi toàn bộ các hoạt động trải nghiệm nhóm thành hình thức làm bài tập cá nhân tại lớp để dễ đạt kết quả cao",
+      "Xếp loại chưa hoàn thành cho cả lớp để răn đe và yêu cầu các em tự rút kinh nghiệm trong học kì tiếp theo",
+      "Điều chỉnh kế hoạch các chủ đề học kì II theo hướng tăng cường giao quyền tự quản và hướng dẫn học sinh lập kế hoạch nhóm",
+      "Giữ nguyên kế hoạch ban đầu vì chương trình năm học đã được phê duyệt cố định từ đầu năm"
+    ],
+    "answer": 2,
+    "explanation": "Kết quả đánh giá là căn cứ quan trọng để giáo viên điều chỉnh chương trình và hoạt động giáo dục phù hợp, giúp khắc phục điểm yếu và thúc đẩy sự tiến bộ của học sinh ở giai đoạn tiếp theo."
+  },
+  {
+    "id": "gdh-c5-139",
+    "level": "nb",
+    "prompt": "Điều kiện nào được xác định là điều kiện hàng đầu để tổ chức hoạt động trải nghiệm hiệu quả ở trường phổ thông?",
+    "options": [
+      "Số lượng giải thưởng học sinh giỏi cấp quốc gia",
+      "Nguồn kinh phí tài trợ từ các doanh nghiệp nước ngoài",
+      "Số lượng câu lạc bộ tự chọn ngoài giờ chính khóa",
+      "Năng lực của đội ngũ cán bộ quản lý và giáo viên"
+    ],
+    "answer": 3,
+    "explanation": "Năng lực quản lý và tổ chức HĐTN của cán bộ quản lý và giáo viên là điều kiện hàng đầu để tổ chức hoạt động trải nghiệm hiệu quả ở trường phổ thông."
+  },
+  {
+    "id": "gdh-c5-140",
+    "level": "nb",
+    "prompt": "Để đáp ứng yêu cầu tổ chức hoạt động trải nghiệm, hoạt động bồi dưỡng và tập huấn cho cán bộ quản lý, giáo viên cần được thực hiện như thế nào?",
+    "options": [
+      "Tiến hành thường xuyên trong tiến trình thực hiện chương trình hoạt động trải nghiệm",
+      "Chỉ áp dụng cho giáo viên chủ nhiệm lớp đầu cấp mà không cần cho các lớp khác",
+      "Tự nguyện tham gia nếu giáo viên có nhu cầu chuyển đổi vị trí công tác",
+      "Chỉ thực hiện một lần duy nhất khi mới tuyển dụng giáo viên vào trường"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động bồi dưỡng, tập huấn cán bộ quản lý và giáo viên về tổ chức HĐTN cần được tiến hành thường xuyên trong suốt tiến trình thực hiện chương trình."
+  },
+  {
+    "id": "gdh-c5-141",
+    "level": "nb",
+    "prompt": "Trong việc bảo đảm điều kiện đội ngũ để tổ chức hoạt động trải nghiệm, Hiệu trưởng nhà trường có vai trò trực tiếp nào sau đây?",
+    "options": [
+      "Tự mình tổ chức tất cả các chuyến tham quan dã ngoại mà không cần phối hợp lực lượng khác",
+      "Xây dựng kế hoạch hoạt động trải nghiệm cấp trường và kế hoạch phát triển năng lực giáo viên",
+      "Thay mặt giáo viên chủ nhiệm chấm điểm toàn bộ hồ sơ trải nghiệm của từng học sinh",
+      "Trực tiếp thiết kế toàn bộ kịch bản chi tiết cho từng tiết sinh hoạt lớp của tất cả các khối"
+    ],
+    "answer": 1,
+    "explanation": "Hiệu trưởng là người lãnh đạo và quản lý HĐTN trong nhà trường, thực hiện xây dựng kế hoạch HĐTN cấp trường và kế hoạch phát triển năng lực của giáo viên một cách hợp lý."
+  },
+  {
+    "id": "gdh-c5-142",
+    "level": "nb",
+    "prompt": "Yếu tố nào từ phía giáo viên quyết định sự thành bại của kết quả thực hiện kế hoạch giáo dục hoạt động trải nghiệm?",
+    "options": [
+      "Năng lực và tâm lý sẵn sàng của giáo viên",
+      "Số lượng bằng khen thi đua cấp tỉnh của giáo viên",
+      "Thâm niên công tác và tuổi đời của giáo viên trong tổ chuyên môn",
+      "Mức độ nghiêm khắc khi xử phạt học sinh vi phạm nội quy"
+    ],
+    "answer": 0,
+    "explanation": "Năng lực và cả tâm lý sẵn sàng của giáo viên quyết định sự thành bại của kết quả thực hiện kế hoạch giáo dục hoạt động trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-143",
+    "level": "nb",
+    "prompt": "Ngoài việc tham gia xây dựng kế hoạch và trực tiếp tổ chức thực hiện, đội ngũ giáo viên còn là lực lượng quan trọng thực hiện công tác nào cho chương trình hoạt động trải nghiệm?",
+    "options": [
+      "Công tác kiểm toán tài chính độc lập đối với các nguồn tài trợ của địa phương",
+      "Công tác truyền thông cho việc thực hiện chương trình, kế hoạch giáo dục hoạt động trải nghiệm",
+      "Công tác cấp giấy phép hoạt động cho các doanh nghiệp liên kết hướng nghiệp",
+      "Công tác ban hành văn bản quy phạm pháp luật thay cho Bộ Giáo dục và Đào tạo"
+    ],
+    "answer": 1,
+    "explanation": "Đội ngũ giáo viên vừa tham gia xây dựng kế hoạch, trực tiếp tổ chức thực hiện, đồng thời là lực lượng quan trọng làm công tác truyền thông cho việc thực hiện chương trình, kế hoạch giáo dục HĐTN."
+  },
+  {
+    "id": "gdh-c5-144",
+    "level": "nb",
+    "prompt": "Để bảo đảm điều kiện cơ sở vật chất cho tổ chức hoạt động trải nghiệm, các trường phổ thông cần bảo đảm tỉ lệ phòng học tối thiểu như thế nào?",
+    "options": [
+      "Chỉ cần phòng học cho các môn văn hóa, còn hoạt động trải nghiệm luôn tổ chức ngoài sân",
+      "Tỉ lệ 1 phòng học cho mỗi lớp học và bảo đảm sĩ số theo đúng quy định",
+      "Mỗi khối lớp chỉ cần có một phòng đa năng dùng chung cho toàn bộ năm học",
+      "Tỉ lệ 1 phòng học dùng chung luân phiên cho 3 lớp trong cùng một buổi"
+    ],
+    "answer": 1,
+    "explanation": "Các trường phổ thông phải có đủ phòng học bảo đảm sĩ số theo quy định của Bộ GD&ĐT, bảo đảm tỉ lệ 1 phòng học/lớp, có đủ phòng chức năng, thư viện, sân bãi tập và thiết bị tối thiểu."
+  },
+  {
+    "id": "gdh-c5-145",
+    "level": "nb",
+    "prompt": "Điều kiện thiết yếu nào sau đây giúp giáo viên và học sinh đổi mới việc tổ chức hoạt động trải nghiệm theo hướng hiện đại?",
+    "options": [
+      "Trang bị các phương tiện hiện đại như máy tính và kết nối Internet",
+      "Xây dựng thêm nhiều bảng tin bằng gỗ đặt tại hành lang các lớp học",
+      "In ấn toàn bộ tài liệu tham khảo thành sách giấy phát cho từng gia đình",
+      "Mở rộng diện tích phòng hội đồng sư phạm và phòng lưu trữ hồ sơ giấy"
+    ],
+    "answer": 0,
+    "explanation": "Các trường phổ thông cần được trang bị các phương tiện hiện đại như máy tính, Internet để giáo viên và học sinh đổi mới tổ chức hoạt động trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-146",
+    "level": "nb",
+    "prompt": "Trong ba nhóm điều kiện tổ chức hoạt động trải nghiệm ở trường phổ thông, nhóm điều kiện nào thể hiện trách nhiệm của gia đình, tổ chức và cá nhân bên ngoài nhà trường?",
+    "options": [
+      "Năng lực chuyên môn của tổ trưởng bộ môn",
+      "Quy định về định mức tiết dạy hàng tuần của giáo viên",
+      "Sự đồng thuận từ các lực lượng xã hội",
+      "Cơ cấu tổ chức các phòng chức năng trong trường"
+    ],
+    "answer": 2,
+    "explanation": "Sự đồng thuận từ các lực lượng xã hội thể hiện trách nhiệm của gia đình, cấp uỷ Đảng, chính quyền địa phương và mỗi tổ chức, cá nhân trong xã hội đóng góp vào tổ chức HĐTN."
+  },
+  {
+    "id": "gdh-c5-147",
+    "level": "nb",
+    "prompt": "Trong việc bảo đảm sự đồng thuận xã hội để tổ chức hoạt động trải nghiệm, cấp uỷ Đảng và chính quyền địa phương có trách nhiệm gì?",
+    "options": [
+      "Trực tiếp đứng lớp giảng dạy các chủ đề hướng nghiệp thay cho giáo viên nhà trường",
+      "Biên soạn nội dung chi tiết cho từng tiết sinh hoạt dưới cờ hàng tuần",
+      "Lãnh đạo, chỉ đạo và bảo đảm điều kiện thực hiện chương trình hoạt động trải nghiệm",
+      "Chấm điểm và xếp loại kết quả rèn luyện cuối năm cho từng học sinh ở địa phương"
+    ],
+    "answer": 2,
+    "explanation": "Cấp uỷ Đảng, chính quyền địa phương có trách nhiệm lãnh đạo, chỉ đạo, bảo đảm điều kiện thực hiện chương trình HĐTN và phối hợp với nhà trường huy động nguồn lực."
+  },
+  {
+    "id": "gdh-c5-148",
+    "level": "nb",
+    "prompt": "Trong phối hợp giáo dục nhà trường và giáo dục xã hội, nhà trường chủ động tổ chức, hướng dẫn học sinh tham gia hoạt động nào tại địa phương?",
+    "options": [
+      "Các hoạt động tranh cử hành chính tại các cơ quan công quyền địa phương",
+      "Các hoạt động lao động sản xuất toàn thời gian thay thế cho việc học tập văn hóa",
+      "Các hoạt động Đoàn, Đội, Hội, hoạt động xã hội góp phần phát triển kinh tế - xã hội địa phương",
+      "Các hoạt động kinh doanh thương mại nhằm tăng nguồn thu ngân sách cho nhà trường"
+    ],
+    "answer": 2,
+    "explanation": "Nhà trường chủ động tổ chức, hướng dẫn học sinh tham gia các hoạt động Đoàn, Đội, Hội, hoạt động xã hội, tích cực góp phần thực hiện các nhiệm vụ phát triển kinh tế - xã hội của địa phương."
+  },
+  {
+    "id": "gdh-c5-149",
+    "level": "th",
+    "prompt": "Để tạo động lực và phát huy tính chủ động, sáng tạo của đội ngũ giáo viên trong tổ chức hoạt động trải nghiệm, Hiệu trưởng cần thực hiện giải pháp quản lý nào?",
+    "options": [
+      "Tổ chức bộ máy phù hợp yêu cầu đổi mới, tăng cường tự chủ nhà trường và trách nhiệm giải trình",
+      "Cắt giảm toàn bộ các buổi sinh hoạt tổ chuyên môn để giáo viên có thêm thời gian nghỉ ngơi",
+      "Khoán trắng việc tổ chức hoạt động trải nghiệm cho ban đại diện cha mẹ học sinh đảm nhiệm",
+      "Áp đặt một kịch bản mẫu duy nhất cho tất cả giáo viên thực hiện giống hệt nhau ở mọi lớp"
+    ],
+    "answer": 0,
+    "explanation": "Để tạo động lực cho giáo viên, Hiệu trưởng cần tổ chức bộ máy nhà trường phù hợp với yêu cầu đổi mới chương trình HĐTN, tăng cường tự chủ nhà trường, tăng trách nhiệm giải trình và đảm bảo quyền lợi cho giáo viên."
+  },
+  {
+    "id": "gdh-c5-150",
+    "level": "th",
+    "prompt": "Vì sao khi thiết kế kế hoạch hoạt động trải nghiệm, nhà trường cần phân tích kĩ tình hình nguồn lực tài chính và cơ sở vật chất của trường và địa phương?",
+    "options": [
+      "Để chuyển toàn bộ gánh nặng kinh phí tổ chức sang cho gia đình học sinh tự chi trả",
+      "Để thiết kế hoạt động phù hợp với thực tế, có tính khả thi và chủ động tham mưu tìm kiếm hỗ trợ",
+      "Để chứng minh với phụ huynh rằng nhà trường không thể tổ chức bất kì hoạt động trải nghiệm nào",
+      "Để cắt bỏ hoàn toàn các chủ đề hướng nghiệp đòi hỏi phương tiện thực hành tốn kém"
+    ],
+    "answer": 1,
+    "explanation": "Phân tích tình hình nguồn lực của nhà trường và địa phương giúp thiết kế HĐTN phù hợp thực tế, bảo đảm tính khả thi, đồng thời là cơ sở để tham mưu lãnh đạo, chính quyền đầu tư, hỗ trợ."
+  },
+  {
+    "id": "gdh-c5-151",
+    "level": "th",
+    "prompt": "Mục đích chính của việc nhà trường chủ động phối hợp với các cá nhân, tổ chức ở địa phương trong tổ chức hoạt động trải nghiệm là gì?",
+    "options": [
+      "Giảm tải số giờ làm việc bắt buộc của giáo viên chủ nhiệm và cán bộ quản lý nhà trường",
+      "Chuyển giao hoàn toàn trách nhiệm giáo dục đạo đức và kĩ năng sống cho các tổ chức xã hội bên ngoài",
+      "Thay thế chương trình giáo dục phổ thông quốc gia bằng chương trình đào tạo nghề của doanh nghiệp",
+      "Huy động đa dạng nguồn lực cho hoạt động ngoài nhà trường, hỗ trợ kinh phí, cơ sở vật chất và xây dựng môi trường an toàn"
+    ],
+    "answer": 3,
+    "explanation": "Nhà trường chủ động tham mưu và phối hợp với cá nhân, tổ chức ở địa phương để huy động đa dạng nguồn lực tổ chức HĐTN ngoài nhà trường, hỗ trợ kinh phí, CSVC và xây dựng môi trường giáo dục lành mạnh, an toàn."
+  },
+  {
+    "id": "gdh-c5-152",
+    "level": "th",
+    "prompt": "Vai trò của gia đình và cha mẹ học sinh trong việc bảo đảm điều kiện tổ chức hoạt động trải nghiệm là gì?",
+    "options": [
+      "Thay thế giáo viên chủ nhiệm trực tiếp điều hành các tiết sinh hoạt lớp hàng tuần tại trường",
+      "Được hướng dẫn phối hợp tham gia thực hiện và hỗ trợ hoạt động trải nghiệm theo yêu cầu của lớp học, cấp học",
+      "Quyết định nội dung mạch kiến thức bắt buộc trong chương trình hoạt động trải nghiệm của Bộ GD&ĐT",
+      "Chịu trách nhiệm pháp lý hoàn toàn đối với mọi hoạt động giáo dục diễn ra trong khuôn viên nhà trường"
+    ],
+    "answer": 1,
+    "explanation": "Gia đình, cha mẹ học sinh được nhà trường hướng dẫn phối hợp và tham gia thực hiện, hỗ trợ thực hiện HĐTN theo yêu cầu của lớp học, cấp học."
+  },
+  {
+    "id": "gdh-c5-153",
+    "level": "th",
+    "prompt": "Vì sao tâm lý sẵn sàng của giáo viên lại có ý nghĩa quan trọng ngang hàng với năng lực chuyên môn trong việc tổ chức hoạt động trải nghiệm?",
+    "options": [
+      "Vì hoạt động trải nghiệm đòi hỏi sự đổi mới, linh hoạt và nhiệt huyết tham gia trực tiếp cùng học sinh",
+      "Vì tâm lý sẵn sàng giúp giáo viên tự động được tăng lương và giảm bớt sĩ số học sinh trong lớp",
+      "Vì hoạt động trải nghiệm không có nội dung cố định nên chỉ cần sự nhiệt tình là đủ thành công",
+      "Vì nếu có tâm lý sẵn sàng thì giáo viên không cần phải tham gia các lớp tập huấn chuyên môn"
+    ],
+    "answer": 0,
+    "explanation": "Tâm lý sẵn sàng giúp giáo viên chủ động đón nhận đổi mới, tích cực sáng tạo, truyền cảm hứng và phối hợp hiệu quả trong quá trình xây dựng và tổ chức kế hoạch HĐTN."
+  },
+  {
+    "id": "gdh-c5-154",
+    "level": "th",
+    "prompt": "Khi một trường phổ thông ở vùng nông thôn chưa có đủ phòng chức năng hiện đại, biện pháp nào phù hợp nhất với tinh thần bảo đảm điều kiện tổ chức hoạt động trải nghiệm?",
+    "options": [
+      "Yêu cầu học sinh tự đóng tiền thuê địa điểm tổ chức sự kiện chuyên nghiệp ở trung tâm thành phố",
+      "Tạm dừng toàn bộ chương trình hoạt động trải nghiệm cho đến khi xây dựng xong đầy đủ phòng chức năng",
+      "Khai thác hợp lý không gian, điều kiện sẵn có kết hợp tham mưu chính quyền và phối hợp cộng đồng địa phương hỗ trợ",
+      "Chuyển toàn bộ các tiết hoạt động trải nghiệm thành giờ đọc chép lý thuyết trong lớp học"
+    ],
+    "answer": 2,
+    "explanation": "Cần căn cứ thực tế nguồn lực để thiết kế HĐTN khả thi, khai thác tối đa điều kiện sẵn có và chủ động tham mưu chính quyền, phối hợp lực lượng xã hội hỗ trợ đầu tư, tổ chức."
+  },
+  {
+    "id": "gdh-c5-155",
+    "level": "th",
+    "prompt": "Việc gắn hoạt động trải nghiệm của học sinh với các nhiệm vụ phát triển kinh tế - xã hội của địa phương mang lại giá trị sư phạm gì?",
+    "options": [
+      "Giúp học sinh được giáo dục trong thực tiễn đời sống và hình thành ý thức trách nhiệm công dân",
+      "Giúp học sinh sớm bỏ học phổ thông để tham gia thị trường lao động kiếm thu nhập cho gia đình",
+      "Giúp giáo viên không phải soạn kế hoạch bài dạy theo khung chương trình quy định của Bộ GD&ĐT",
+      "Giúp nhà trường có thêm lực lượng lao động thay thế nhân công tại các cơ sở sản xuất địa phương"
+    ],
+    "answer": 0,
+    "explanation": "Thông qua việc tham gia các hoạt động xã hội và nhiệm vụ phát triển KT-XH của địa phương, học sinh được giáo dục gắn với thực tiễn đời sống, phát triển phẩm chất trách nhiệm và năng lực thích ứng."
+  },
+  {
+    "id": "gdh-c5-156",
+    "level": "vd",
+    "prompt": "Tại một trường THCS mới thành lập, nhiều giáo viên bộ môn còn e ngại khi được phân công tổ chức Hoạt động trải nghiệm, hướng nghiệp vì cho rằng mình không có chuyên môn về lĩnh vực này. Nếu là Hiệu trưởng, bạn nên ưu tiên giải pháp nào trước tiên?",
+    "options": [
+      "Miễn nhiệm vụ tổ chức hoạt động trải nghiệm cho giáo viên bộ môn và thay bằng giờ tự học có giám sát",
+      "Tổ chức tập huấn, bồi dưỡng chuyên môn thường xuyên kết hợp sinh hoạt tổ nhóm để tháo gỡ tâm lý và nâng cao năng lực cho giáo viên",
+      "Giao toàn bộ tiết hoạt động trải nghiệm cho một mình giáo viên Tổng phụ trách Đội đảm nhận tất cả các lớp",
+      "Phê bình công khai những giáo viên e ngại trong cuộc họp hội đồng và cắt thi đua cuối năm học"
+    ],
+    "answer": 1,
+    "explanation": "Năng lực và tâm lý sẵn sàng của giáo viên quyết định sự thành bại của HĐTN; Hiệu trưởng cần tổ chức bồi dưỡng, tập huấn thường xuyên và tạo cơ chế hỗ trợ để giáo viên tự tin, chủ động thực hiện."
+  },
+  {
+    "id": "gdh-c5-157",
+    "level": "vd",
+    "prompt": "Lớp 11B dự kiến tổ chức chủ đề 'Tìm hiểu nghề nông nghiệp công nghệ cao' nhưng nhà trường không có vườn thực nghiệm và kinh phí hạn hẹp. Phương án nào sau đây vận dụng tốt nhất điều kiện tổ chức hoạt động trải nghiệm?",
+    "options": [
+      "Yêu cầu mỗi học sinh đóng góp một khoản tiền lớn để thuê xe đi tham quan tại các tỉnh thành khác cách xa trường",
+      "Tự mua sắm toàn bộ hệ thống máy móc nông nghiệp công nghệ cao lắp đặt ngay trong phòng học của lớp 11B",
+      "Nhà trường liên hệ, phối hợp với một hợp tác xã hoặc trang trại ứng dụng công nghệ cao tại địa phương để hỗ trợ địa điểm tham quan và chuyên gia chia sẻ",
+      "Hủy bỏ chủ đề trong chương trình và thay thế bằng việc cho học sinh chép lại bài viết mẫu về nông nghiệp trên mạng"
+    ],
+    "answer": 2,
+    "explanation": "Khi CSVC và tài chính nhà trường hạn chế, nhà trường cần chủ động phối hợp với các tổ chức, cá nhân ở địa phương để huy động nguồn lực hỗ trợ tổ chức HĐTN ngoài nhà trường vừa thiết thực vừa tiết kiệm."
+  },
+  {
+    "id": "gdh-c5-158",
+    "level": "vd",
+    "prompt": "Một số phụ huynh lớp 8C phản đối việc cho con tham gia hoạt động lao động công ích làm sạch công viên gần trường vì lo ngại mất thời gian học các môn thi chuyển cấp. Giáo viên chủ nhiệm cần giải quyết tình huống này như thế nào để tạo sự đồng thuận?",
+    "options": [
+      "Bỏ qua ý kiến phụ huynh và bắt buộc học sinh phải tham gia nếu không sẽ bị hạ bậc hạnh kiểm cuối kì",
+      "Chỉ cho phép những học sinh có học lực trung bình đi lao động công ích, còn học sinh giỏi ở nhà ôn thi",
+      "Truyền thông rõ mục tiêu giáo dục phẩm chất trách nhiệm, năng lực thực tiễn của HĐTN, cam kết an toàn và mời phụ huynh cùng tham gia giám sát, hỗ trợ",
+      "Đồng ý cho học sinh cả lớp ở lại lớp học thêm môn Toán và Văn thay cho buổi lao động công ích đã lên kế hoạch"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên là lực lượng quan trọng làm công tác truyền thông và phối hợp với cha mẹ học sinh; việc giải thích rõ ý nghĩa giáo dục, đảm bảo an toàn và mời phụ huynh đồng hành sẽ tạo nên sự đồng thuận xã hội."
+  },
+  {
+    "id": "gdh-c5-159",
+    "level": "vd",
+    "prompt": "Trường THPT X có máy tính và mạng Internet ở các phòng học nhưng giáo viên chủ yếu vẫn tổ chức hoạt động trải nghiệm bằng cách đọc văn bản mẫu. Ban giám hiệu cần chỉ đạo như thế nào để phát huy hiệu quả điều kiện cơ sở vật chất hiện có?",
+    "options": [
+      "Tổ chức bồi dưỡng giáo viên kĩ năng ứng dụng công nghệ thông tin vào thiết kế các hoạt động tương tác, khảo sát trực tuyến và sản phẩm số cho học sinh",
+      "Yêu cầu giáo viên phải tự bỏ tiền mua thêm các phần mềm trả phí đắt tiền nếu muốn tổ chức sinh hoạt lớp",
+      "Thu hồi máy tính ở các phòng học phổ thông và chỉ giữ lại một máy tại phòng hiệu trưởng",
+      "Cắt kết nối Internet tại các phòng học để giáo viên tập trung vào việc sử dụng bảng đen và phấn trắng truyền thống"
+    ],
+    "answer": 0,
+    "explanation": "Trang bị máy tính, Internet chỉ phát huy tác dụng đổi mới HĐTN khi đi kèm với năng lực sử dụng của đội ngũ giáo viên; do đó cần kết hợp bồi dưỡng năng lực ứng dụng CNTT cho giáo viên."
+  },
+  {
+    "id": "gdh-c5-160",
+    "level": "vd",
+    "prompt": "Khi lên kế hoạch tổ chức ngày hội hướng nghiệp quy mô toàn trường, nhà trường cần huy động sự phối hợp của các lực lượng xã hội. Cách tiếp cận nào sau đây bảo đảm tốt nhất nguyên tắc phối hợp các lực lượng giáo dục?",
+    "options": [
+      "Chỉ mời duy nhất một doanh nghiệp tài trợ kinh phí và để doanh nghiệp đó tự quyết định toàn bộ nội dung quảng cáo sản phẩm trong ngày hội",
+      "Giao cho lớp trưởng các lớp tự đi liên hệ với các công ty bên ngoài mà không cần thông qua ban giám hiệu nhà trường",
+      "Tham mưu chính quyền địa phương, kết nối trường nghề, doanh nghiệp, ban đại diện cha mẹ học sinh và tổ chức Đoàn thanh niên cùng tham gia xây dựng và triển khai",
+      "Tổ chức khép kín trong nội bộ giáo viên nhà trường để tránh phát sinh các thủ tục hành chính phức tạp với địa phương"
+    ],
+    "answer": 2,
+    "explanation": "Nhà trường cần chủ động tham mưu cấp uỷ Đảng, chính quyền và phối hợp đa dạng với gia đình, Đoàn, Đội, Hội, cơ sở đào tạo nghề và tổ chức địa phương để tạo môi trường giáo dục lành mạnh, an toàn và hiệu quả."
+  },
+  {
+    "id": "gdh-c5-161",
+    "level": "nb",
+    "prompt": "Quy trình thiết kế kế hoạch chủ đề hoạt động trải nghiệm ở nhà trường phổ thông bao gồm mấy bước cơ bản?",
+    "options": [
+      "5 bước",
+      "6 bước",
+      "4 bước",
+      "3 bước"
+    ],
+    "answer": 0,
+    "explanation": "Quy trình thiết kế kế hoạch chủ đề HĐTN gồm 5 bước: (1) Xác định chủ đề, mục tiêu, YCCĐ; (2) Thiết kế nội dung hoạt động; (3) Lựa chọn hình thức, phương pháp, phương tiện; (4) Chuẩn bị tổ chức; (5) Thiết kế tiến trình tổ chức."
+  },
+  {
+    "id": "gdh-c5-162",
+    "level": "nb",
+    "prompt": "Bước đầu tiên trong quy trình 5 bước thiết kế kế hoạch chủ đề hoạt động trải nghiệm là gì?",
+    "options": [
+      "Xác định chủ đề, mục tiêu và yêu cầu cần đạt của chủ đề",
+      "Thiết kế tiến trình tổ chức chuỗi các hoạt động trải nghiệm cụ thể",
+      "Chuẩn bị cơ sở vật chất, đạo cụ và phân công nhiệm vụ cho học sinh",
+      "Lựa chọn hình thức, phương pháp và phương tiện tổ chức chủ đề"
+    ],
+    "answer": 0,
+    "explanation": "Bước 1 trong quy trình thiết kế kế hoạch chủ đề HĐTN là xác định chủ đề, mục tiêu và yêu cầu cần đạt của chủ đề."
+  },
+  {
+    "id": "gdh-c5-163",
+    "level": "nb",
+    "prompt": "Việc đặt tên cho chủ đề hoạt động trải nghiệm cần bảo đảm những yêu cầu cơ bản nào sau đây?",
+    "options": [
+      "Rõ ràng, chính xác, ngắn gọn, phản ánh mục tiêu chung, mạch nội dung và tạo ấn tượng hấp dẫn",
+      "Sử dụng nhiều thuật ngữ chuyên ngành học thuật khó hiểu để tăng tính trang trọng cho bản kế hoạch",
+      "Đặt tên hoàn toàn ngẫu hứng theo sở thích cá nhân mà không cần gắn với mạch nội dung chương trình",
+      "Càng dài càng tốt để liệt kê hết toàn bộ các công việc học sinh phải làm trong suốt chủ đề"
+    ],
+    "answer": 0,
+    "explanation": "Tên chủ đề HĐTN cần đảm bảo rõ ràng, chính xác, ngắn gọn; phản ánh được mục tiêu chung và mạch nội dung của HĐTN; đồng thời hấp dẫn, lôi cuốn, tạo ấn tượng ban đầu cho học sinh."
+  },
+  {
+    "id": "gdh-c5-164",
+    "level": "nb",
+    "prompt": "Khi diễn đạt mục tiêu, yêu cầu cần đạt của một chủ đề hoạt động trải nghiệm, giáo viên cần bảo đảm yêu cầu nào?",
+    "options": [
+      "Yêu cầu cần đạt phải viết dưới góc độ những việc mà giáo viên sẽ giảng giải trên bục giảng",
+      "Yêu cầu cần đạt phải mang tính trừu tượng, khái quát cao để không bị giới hạn khi đánh giá",
+      "Yêu cầu cần đạt là của học sinh, cụ thể về phẩm chất, năng lực, ngắn gọn, khả thi và đo lường được",
+      "Yêu cầu cần đạt chỉ cần sao chép nguyên văn mục tiêu chung của toàn bộ cấp học"
+    ],
+    "answer": 2,
+    "explanation": "Khi diễn đạt yêu cầu cần đạt của chủ đề, cần đảm bảo: là yêu cầu của học sinh; cụ thể về phẩm chất, năng lực được hình thành; ngắn gọn, rõ ràng, khả thi, quan sát, đo lường và đánh giá được."
+  },
+  {
+    "id": "gdh-c5-165",
+    "level": "nb",
+    "prompt": "Bước thứ hai trong quy trình thiết kế kế hoạch chủ đề hoạt động trải nghiệm là công việc nào?",
+    "options": [
+      "Xác định mục tiêu và yêu cầu cần đạt của chủ đề",
+      "Rà soát và hoàn thiện văn bản kế hoạch chủ đề",
+      "Chuẩn bị tổ chức chủ đề hoạt động trải nghiệm",
+      "Thiết kế nội dung hoạt động của chủ đề"
+    ],
+    "answer": 3,
+    "explanation": "Sau bước 1 (xác định chủ đề, mục tiêu, YCCĐ), bước 2 trong quy trình thiết kế kế hoạch chủ đề HĐTN là thiết kế nội dung hoạt động của chủ đề."
+  },
+  {
+    "id": "gdh-c5-166",
+    "level": "nb",
+    "prompt": "Ở bước 3 của quy trình thiết kế kế hoạch chủ đề hoạt động trải nghiệm, việc dự kiến phương tiện và điều kiện tổ chức cần bảo đảm hai nguyên tắc quan trọng nào?",
+    "options": [
+      "Tính khả thi và tính tiết kiệm",
+      "Tính hiện đại tuyệt đối và tính đồng bộ hóa toàn quốc",
+      "Tính khép kín trong lớp học và tính cố định thời gian",
+      "Tính quy mô lớn và tính cạnh tranh thương mại"
+    ],
+    "answer": 0,
+    "explanation": "Khi dự kiến phương tiện, điều kiện ở bước 3, giáo viên cần khai thác cái sẵn có của trường, huy động góp sức của HS, gia đình, phối hợp địa phương và cần đảm bảo tính khả thi và tính tiết kiệm."
+  },
+  {
+    "id": "gdh-c5-167",
+    "level": "nb",
+    "prompt": "Trong bước 4 (Chuẩn bị tổ chức chủ đề hoạt động trải nghiệm), lực lượng nào tham gia vào công tác chuẩn bị?",
+    "options": [
+      "Chỉ có ban cán sự lớp tự chuẩn bị mà không cần sự theo dõi của giáo viên",
+      "Chỉ một mình giáo viên chủ nhiệm lớp thực hiện toàn bộ mọi khâu chuẩn bị",
+      "Chỉ có nhân viên văn phòng nhà trường chuẩn bị theo chỉ đạo của hiệu trưởng",
+      "Cả giáo viên và học sinh cùng tham gia công tác chuẩn bị"
+    ],
+    "answer": 3,
+    "explanation": "Trong bước 4 (Chuẩn bị tổ chức chủ đề HĐTN), cả giáo viên và học sinh cùng tham gia công tác chuẩn bị với sự phân công rõ ràng và theo dõi sát sao của giáo viên."
+  },
+  {
+    "id": "gdh-c5-168",
+    "level": "nb",
+    "prompt": "Trong tiến trình tổ chức chủ đề hoạt động trải nghiệm (bước 5), chuỗi hoạt động trải nghiệm của học sinh được thiết kế gồm mấy hoạt động cơ bản?",
+    "options": [
+      "4 hoạt động",
+      "5 hoạt động",
+      "3 hoạt động",
+      "7 hoạt động"
+    ],
+    "answer": 1,
+    "explanation": "Tiến trình tổ chức HĐTN được thiết kế theo chuỗi 5 hoạt động: (1) Khởi động, kết nối kinh nghiệm; (2) Khám phá, chiêm nghiệm; (3) Thực hành/luyện tập; (4) Vận dụng/mở rộng; (5) Đánh giá và kết thúc chủ đề."
+  },
+  {
+    "id": "gdh-c5-169",
+    "level": "nb",
+    "prompt": "Hoạt động đầu tiên trong chuỗi 5 hoạt động của tiến trình tổ chức chủ đề hoạt động trải nghiệm là gì?",
+    "options": [
+      "Hoạt động vận dụng, mở rộng thực tiễn",
+      "Hoạt động thực hành, luyện tập kĩ năng",
+      "Hoạt động khám phá, chiêm nghiệm",
+      "Hoạt động khởi động, kết nối kinh nghiệm"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động 1 trong chuỗi tiến trình tổ chức HĐTN là Hoạt động khởi động, kết nối kinh nghiệm nhằm xác định nhận thức, kinh nghiệm sẵn có và tạo hứng thú cho học sinh."
+  },
+  {
+    "id": "gdh-c5-170",
+    "level": "nb",
+    "prompt": "Trong chuỗi 5 hoạt động của tiến trình tổ chức chủ đề, hoạt động nào giúp học sinh quan sát mẫu và trực tiếp rèn luyện kĩ năng để điều chỉnh nhận thức, thái độ?",
+    "options": [
+      "Hoạt động thực hành, luyện tập",
+      "Hoạt động khởi động, kết nối kinh nghiệm",
+      "Hoạt động khám phá, chiêm nghiệm",
+      "Hoạt động đánh giá và kết thúc chủ đề"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động thực hành/luyện tập là nơi học sinh quan sát mẫu và thực hành luyện tập kĩ năng thông qua trải nghiệm trực tiếp hoặc trên vật mẫu, điều chỉnh nhận thức, kĩ năng, thái độ."
+  },
+  {
+    "id": "gdh-c5-171",
+    "level": "nb",
+    "prompt": "Hoạt động nào trong chuỗi tiến trình tổ chức chủ đề giúp học sinh đưa kiến thức, kĩ năng mới vào những bối cảnh, điều kiện mới của thực tiễn cuộc sống?",
+    "options": [
+      "Hoạt động vận dụng, mở rộng",
+      "Hoạt động khám phá, chiêm nghiệm",
+      "Hoạt động ổn định tổ chức lớp học",
+      "Hoạt động khởi động, kết nối kinh nghiệm"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động vận dụng/mở rộng giúp học sinh thực hành, vận dụng kiến thức, kĩ năng mới vào tình huống, bối cảnh, hoàn cảnh, điều kiện mới và phát huy sự sáng tạo trong thực tiễn."
+  },
+  {
+    "id": "gdh-c5-172",
+    "level": "nb",
+    "prompt": "Thiết kế tiến trình tổ chức mỗi hoạt động học tập cụ thể trong chủ đề hoạt động trải nghiệm bao gồm 4 bước theo trình tự nào?",
+    "options": [
+      "Báo cáo, thảo luận → Chuyển giao nhiệm vụ → Thực hiện nhiệm vụ → Nhận xét, kết luận",
+      "Nhận xét, đánh giá → Chuyển giao nhiệm vụ → Báo cáo, thảo luận → Thực hiện nhiệm vụ",
+      "Thực hiện nhiệm vụ → Chuyển giao nhiệm vụ → Nhận xét, kết luận → Báo cáo, thảo luận",
+      "Chuyển giao nhiệm vụ → Thực hiện nhiệm vụ → Báo cáo, thảo luận → Nhận xét, kết luận, đánh giá"
+    ],
+    "answer": 3,
+    "explanation": "Thiết kế tiến trình tổ chức mỗi hoạt động học tập cụ thể gồm 4 bước: (1) Chuyển giao nhiệm vụ; (2) Thực hiện nhiệm vụ; (3) Báo cáo, thảo luận; (4) Nhận xét, kết luận, đánh giá."
+  },
+  {
+    "id": "gdh-c5-173",
+    "level": "nb",
+    "prompt": "Trong bước 'Nhận xét, đánh giá, kết luận' của một hoạt động trải nghiệm cụ thể, giáo viên cần sử dụng kĩ thuật nào để khuyến khích và tạo động lực cho học sinh?",
+    "options": [
+      "Kĩ thuật kiểm tra đột xuất",
+      "Kĩ thuật phê bình công khai",
+      "Kĩ thuật phản hồi tích cực",
+      "Kĩ thuật xếp hạng tuyệt đối"
+    ],
+    "answer": 2,
+    "explanation": "Trong quá trình tổ chức các HĐTN cụ thể, giáo viên cần sử dụng kĩ thuật phản hồi tích cực nhằm khuyến khích, tạo động lực cho học sinh trong quá trình học tập."
+  },
+  {
+    "id": "gdh-c5-174",
+    "level": "nb",
+    "prompt": "Sau khi hoàn thành việc thiết kế tiến trình các hoạt động của chủ đề, công việc cuối cùng giáo viên cần thực hiện trước khi ban hành kế hoạch là gì?",
+    "options": [
+      "Bỏ qua bước kiểm tra vì mọi sai sót có thể tự điều chỉnh ngẫu nhiên ngay trong giờ học",
+      "Gửi thẳng bản kế hoạch lên Bộ Giáo dục và Đào tạo để xin cấp phép triển khai tại lớp",
+      "In ngay kế hoạch ra giấy phát cho phụ huynh đóng góp kinh phí tổ chức thực hiện",
+      "Rà soát, kiểm tra lại nội dung, trình tự, thời gian, tính hợp lí để điều chỉnh và hoàn thiện bằng văn bản"
+    ],
+    "answer": 3,
+    "explanation": "Sau khi thực hiện các bước thiết kế, giáo viên phải rà soát, kiểm tra lại nội dung, trình tự, thời gian, tính hợp lí, khả năng thực hiện; kịp thời điều chỉnh sai sót và cụ thể hóa bằng văn bản."
+  },
+  {
+    "id": "gdh-c5-175",
+    "level": "th",
+    "prompt": "Tại sao khi đặt tên chủ đề hoạt động trải nghiệm, giáo viên cần chú trọng yếu tố hấp dẫn, lôi cuốn bên cạnh tính chính xác và ngắn gọn?",
+    "options": [
+      "Vì học sinh chỉ tham gia hoạt động trải nghiệm dựa vào sở thích cá nhân với tên gọi",
+      "Vì tên chủ đề hấp dẫn có thể thay thế hoàn toàn việc xác định yêu cầu cần đạt",
+      "Vì tên chủ đề tạo ấn tượng ban đầu và trạng thái tâm lí hứng khởi để học sinh tích cực tham gia",
+      "Vì tên chủ đề càng giật gân thì càng dễ được ban giám hiệu đánh giá xuất sắc"
+    ],
+    "answer": 2,
+    "explanation": "Tên chủ đề phải hấp dẫn, lôi cuốn để tạo ấn tượng ban đầu và trạng thái tâm lí đầy hứng khởi, kích thích sự tích cực tham gia học tập trải nghiệm của học sinh."
+  },
+  {
+    "id": "gdh-c5-176",
+    "level": "th",
+    "prompt": "Khi lựa chọn chủ đề từ gợi ý của chương trình hoặc sách giáo khoa hoạt động trải nghiệm, giáo viên cần tránh sai lầm nào sau đây?",
+    "options": [
+      "Tham khảo nhiều bộ sách giáo khoa khác nhau để đa dạng hóa ý tưởng tổ chức",
+      "Thiết kế tên chủ đề quá mới mẻ so với truyền thống của nhà trường",
+      "Điều chỉnh chủ đề cho phù hợp với đặc điểm kinh tế - xã hội của địa phương",
+      "Xa rời mục tiêu giáo dục và yêu cầu cần đạt đã quy định trong chương trình"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên có thể lựa chọn chủ đề từ gợi ý chương trình, tham khảo sách giáo khoa và điều chỉnh theo điều kiện địa phương, nhưng phải bám sát mục tiêu giáo dục, tránh xa rời mục tiêu."
+  },
+  {
+    "id": "gdh-c5-177",
+    "level": "th",
+    "prompt": "Vai trò của bước 2 (Thiết kế nội dung hoạt động của chủ đề) đối với các bước tiếp theo trong quy trình thiết kế kế hoạch chủ đề là gì?",
+    "options": [
+      "Xác định danh sách các học sinh cá biệt cần theo dõi riêng trong buổi sinh hoạt dưới cờ",
+      "Liệt kê đầy đủ các nội dung hoạt động chính để định hướng lựa chọn phương thức, tiến trình và học liệu",
+      "Thay thế cho bước chuẩn bị cơ sở vật chất và phân công nhiệm vụ cho cán bộ lớp",
+      "Quyết định số điểm định kì mà học sinh sẽ nhận được vào cuối học kì của năm học"
+    ],
+    "answer": 1,
+    "explanation": "Việc liệt kê đầy đủ các nội dung hoạt động chính ở bước 2 giúp định hướng trực tiếp cho việc lựa chọn phương thức tổ chức, thiết kế tiến trình hoạt động và chuẩn bị điều kiện, học liệu."
+  },
+  {
+    "id": "gdh-c5-178",
+    "level": "th",
+    "prompt": "Trong bước 3 của quy trình thiết kế chủ đề, giáo viên có thể phối hợp các hình thức và phương pháp tổ chức hoạt động trải nghiệm theo cách nào?",
+    "options": [
+      "Bắt buộc phải sử dụng đầy đủ cả bốn nhóm hình thức lớn trong cùng một tiết học 45 phút",
+      "Chỉ được phép sử dụng duy nhất một hình thức và một phương pháp cố định trong suốt toàn bộ chủ đề",
+      "Kết hợp nhiều hình thức, phương pháp đan xen hoặc chọn một hình thức chủ đạo cùng các phương pháp hỗ trợ",
+      "Chỉ sử dụng hình thức thuyết trình giảng giải để tiết kiệm thời gian chuẩn bị phương tiện"
+    ],
+    "answer": 2,
+    "explanation": "Trong một hoạt động hoặc chủ đề, giáo viên có thể lựa chọn nhiều hình thức, phương pháp khác nhau thực hiện đan xen, hoặc chọn một hình thức, phương pháp chủ đạo và các hình thức, phương pháp khác hỗ trợ."
+  },
+  {
+    "id": "gdh-c5-179",
+    "level": "th",
+    "prompt": "Trong bước 4 (Chuẩn bị tổ chức chủ đề), nếu giáo viên chỉ giao nhiệm vụ cho lớp trưởng rồi bỏ mặc học sinh tự làm thì điều gì có thể xảy ra và trái với yêu cầu nào?",
+    "options": [
+      "Là cách làm đúng đắn nhất vì hoạt động trải nghiệm là hoạt động do học sinh tự tổ chức hoàn toàn",
+      "Giúp giáo viên tiết kiệm công sức để tập trung vào việc soạn thảo giáo án các môn học khác",
+      "Giúp học sinh phát huy tính tự chủ tuyệt đối mà không cần bất kì sự định hướng nào từ nhà giáo dục",
+      "Trái với yêu cầu theo dõi sát sao, kiểm tra và giúp đỡ kịp thời, dễ dẫn đến tình trạng chuẩn bị qua loa, đại khái"
+    ],
+    "answer": 3,
+    "explanation": "Khi giao nhiệm vụ cho học sinh tự bàn bạc dân chủ và phân công, giáo viên vẫn phải theo dõi sát sao, kiểm tra, giúp đỡ kịp thời để giải quyết vướng mắc, tránh phó mặc hoặc qua loa, đại khái."
+  },
+  {
+    "id": "gdh-c5-180",
+    "level": "th",
+    "prompt": "Điểm khác biệt về bản chất giữa 'Hoạt động khám phá, chiêm nghiệm' và 'Hoạt động thực hành, luyện tập' trong tiến trình chủ đề trải nghiệm là gì?",
+    "options": [
+      "Khám phá, chiêm nghiệm do giáo viên trình bày; thực hành, luyện tập do phụ huynh hướng dẫn tại nhà",
+      "Khám phá, chiêm nghiệm là bước cuối cùng để chấm điểm; thực hành, luyện tập là bước khởi động đầu giờ",
+      "Khám phá, chiêm nghiệm chỉ diễn ra ngoài trời; thực hành, luyện tập chỉ diễn ra trong phòng học",
+      "Khám phá, chiêm nghiệm giúp phân tích, khái quát kinh nghiệm thành giá trị và nhận thức mới; thực hành, luyện tập giúp rèn kĩ năng trực tiếp qua mẫu"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động khám phá, chiêm nghiệm giúp học sinh nhìn nhận lại trải nghiệm để khái quát thành giá trị, thay đổi nhận thức; còn thực hành/luyện tập giúp rèn luyện kĩ năng trực tiếp qua quan sát mẫu và thao tác."
+  },
+  {
+    "id": "gdh-c5-181",
+    "level": "th",
+    "prompt": "Trong tiến trình tổ chức chủ đề gồm 5 hoạt động, vị trí của 'Hoạt động đánh giá' có thể được bố trí linh hoạt như thế nào?",
+    "options": [
+      "Chỉ thực hiện vào cuối học kì mà không cần thiết kế trong từng chủ đề hoạt động cụ thể",
+      "Phải đặt ngay trước hoạt động khởi động để phân loại trình độ học sinh trước khi trải nghiệm",
+      "Ngoài việc đặt ở cuối chủ đề, có thể thiết kế hoạt động đánh giá lồng ghép sau mỗi hoạt động khám phá, thực hành, vận dụng",
+      "Chỉ được phép thực hiện duy nhất một lần sau khi đã kết thúc toàn bộ 5 hoạt động của chủ đề"
+    ],
+    "answer": 2,
+    "explanation": "Bên cạnh hoạt động đánh giá và kết thúc ở cuối chủ đề, giáo viên có thể thiết kế các hoạt động đánh giá ngay sau mỗi hoạt động (khám phá, thực hành, vận dụng) để kịp thời điều chỉnh."
+  },
+  {
+    "id": "gdh-c5-182",
+    "level": "th",
+    "prompt": "Khi thiết kế bước 'Chuyển giao nhiệm vụ học tập' cho một hoạt động trải nghiệm cụ thể, giáo viên cần làm rõ những yếu tố nào để tất cả học sinh sẵn sàng thực hiện?",
+    "options": [
+      "Chỉ đọc to tên đề bài và yêu cầu học sinh tự suy nghĩ cách làm theo ý thích cá nhân của từng em",
+      "Nêu rõ vấn đề, hướng dẫn cách thực hiện, yêu cầu về sản phẩm cần hoàn thành với hình thức giao nhiệm vụ sinh động",
+      "Giao toàn bộ nhiệm vụ khó cho nhóm trưởng thực hiện còn các thành viên khác chỉ quan sát",
+      "Thông báo trước mức phạt nghiêm khắc nếu các nhóm không nộp bài đúng thời gian quy định"
+    ],
+    "answer": 1,
+    "explanation": "Chuyển giao nhiệm vụ phải rõ ràng, phù hợp khả năng học sinh, thể hiện ở việc nêu vấn đề, hướng dẫn cách làm, yêu cầu về sản phẩm và hình thức sinh động, hấp dẫn để mọi học sinh tiếp nhận và sẵn sàng thực hiện."
+  },
+  {
+    "id": "gdh-c5-183",
+    "level": "th",
+    "prompt": "Trong bước 'Thực hiện nhiệm vụ học tập' của một hoạt động trải nghiệm, khi phát hiện có nhóm học sinh gặp khó khăn hoặc nảy sinh mâu thuẫn, giáo viên nên xử lý như thế nào?",
+    "options": [
+      "Không can thiệp dưới mọi hình thức để học sinh tự giải quyết dù nhiệm vụ bị đình trệ hoàn toàn",
+      "Định hướng, gợi ý cách thức thực hiện, hỗ trợ kịp thời và hướng dẫn giải quyết mâu thuẫn nảy sinh",
+      "Dừng ngay hoạt động của cả lớp và yêu cầu nhóm có mâu thuẫn viết bản kiểm điểm tại chỗ",
+      "Làm thay toàn bộ nhiệm vụ cho nhóm đó để kịp tiến độ thời gian của tiết học trên lớp"
+    ],
+    "answer": 1,
+    "explanation": "Ở bước thực hiện nhiệm vụ, giáo viên giữ vai trò định hướng, hỗ trợ, gợi ý cách làm, giải quyết các mâu thuẫn nảy sinh và phát hiện kịp thời khó khăn để có biện pháp hỗ trợ hiệu quả."
+  },
+  {
+    "id": "gdh-c5-184",
+    "level": "th",
+    "prompt": "Nếu hoạt động 'Vận dụng/mở rộng' được thiết kế theo hướng giao cho học sinh về nhà thực hiện, giáo viên cần thiết kế bước 'Báo cáo, thảo luận' như thế nào?",
+    "options": [
+      "Chỉ hỏi chung cả lớp xem đã làm bài ở nhà chưa rồi chuyển sang chủ đề mới ngay lập tức",
+      "Yêu cầu phụ huynh kí xác nhận vào vở mà không cần học sinh báo cáo sản phẩm hay kết quả",
+      "Không cần kiểm tra lại vì hoạt động về nhà mang tính chất tự nguyện mở rộng thêm cho học sinh",
+      "Thiết kế tiến trình theo dõi và đánh giá như nộp bài qua email, nhóm lớp, giờ học kế tiếp hoặc chọn ngẫu nhiên học sinh trình bày"
+    ],
+    "answer": 3,
+    "explanation": "Ngay cả khi giao hoạt động vận dụng về nhà, giáo viên vẫn phải thiết kế tiến trình theo dõi, đánh giá kết quả như nộp qua email/Zalo lớp, nộp vào giờ học kế tiếp hoặc chọn ngẫu nhiên học sinh trình bày."
+  },
+  {
+    "id": "gdh-c5-185",
+    "level": "th",
+    "prompt": "Ý nghĩa của yêu cầu 'Hoạt động khởi động, kết nối kinh nghiệm' trong chuỗi tiến trình thiết kế chủ đề là gì?",
+    "options": [
+      "Trình bày toàn bộ kết luận và bài học kinh nghiệm của chủ đề ngay từ những phút đầu tiên",
+      "Giúp học sinh giải trí hoàn toàn bằng các trò chơi không cần liên quan đến nội dung của chủ đề",
+      "Kiểm tra bài cũ bằng điểm số để nhắc nhở những học sinh chưa học thuộc nội dung tuần trước",
+      "Xác định mức độ nhận thức, kinh nghiệm sẵn có, tạo tình huống có vấn đề và dẫn dắt nhu cầu trải nghiệm của học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động khởi động, kết nối kinh nghiệm nhằm xác định nhận thức và kinh nghiệm đã có của học sinh liên quan đến chủ đề, tạo tình huống có vấn đề, bầu không khí cởi mở và dẫn dắt hứng thú trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-186",
+    "level": "th",
+    "prompt": "Trong bước 'Nhận xét, đánh giá, kết luận' của một hoạt động học tập cụ thể, giáo viên cần thực hiện nhiệm vụ kép nào?",
+    "options": [
+      "Vừa đánh giá năng lực đặc thù qua sản phẩm vừa đánh giá năng lực chung, phẩm chất và chính xác hóa kiến thức",
+      "Vừa chấm điểm chuyên cần vừa thu dọn bàn ghế chuẩn bị cho tiết học môn tiếp theo",
+      "Vừa phê bình nhóm làm chậm vừa tuyên dương nhóm nộp bài sớm nhất lớp",
+      "Vừa đọc đáp án mẫu vừa yêu cầu học sinh chép nguyên văn vào vở ghi bài cá nhân"
+    ],
+    "answer": 0,
+    "explanation": "Ở bước này, giáo viên cần phân tích, nhận xét kết quả, chính xác hóa kiến thức học sinh học được, đồng thời thiết kế công cụ đánh giá mức độ đạt năng lực đặc thù qua sản phẩm và năng lực chung, phẩm chất."
+  },
+  {
+    "id": "gdh-c5-187",
+    "level": "th",
+    "prompt": "Yêu cầu nào sau đây thể hiện đúng tính chất của một 'yêu cầu cần đạt' tốt khi thiết kế kế hoạch chủ đề hoạt động trải nghiệm?",
+    "options": [
+      "Giáo viên giảng giải cho học sinh hiểu tầm quan trọng của việc tiết kiệm tiền trong gia đình",
+      "Nâng cao nhận thức chung của toàn thể lớp học về văn hóa tiêu dùng của giới trẻ hiện nay",
+      "Học sinh lập được kế hoạch chi tiêu cá nhân hợp lí trong một tháng và thực hiện ghi chép đầy đủ",
+      "Học sinh yêu thích và có thái độ tích cực đối với mọi vấn đề tài chính trong cuộc sống"
+    ],
+    "answer": 2,
+    "explanation": "Yêu cầu cần đạt phải hướng tới hành vi, năng lực cụ thể của học sinh, ngắn gọn, khả thi, quan sát, đo lường và đánh giá được (như 'lập được kế hoạch... và thực hiện ghi chép...')."
+  },
+  {
+    "id": "gdh-c5-188",
+    "level": "th",
+    "prompt": "Vì sao khi thiết kế kế hoạch chủ đề hoạt động trải nghiệm, giáo viên cần rà soát lại thời gian thực hiện của từng hoạt động ở khâu cuối cùng?",
+    "options": [
+      "Để kéo dài thời lượng tiết học vượt quá quy định thời khóa biểu nếu nội dung còn nhiều",
+      "Để đồng bộ thời gian giống hệt nhau giữa mọi lớp bất kể đặc điểm đối tượng học sinh khác nhau",
+      "Để cắt bỏ phần báo cáo thảo luận của học sinh nhằm dành toàn bộ thời gian cho giáo viên kết luận",
+      "Để bảo đảm tính hợp lí, khả năng thực hiện thực tế và kịp thời điều chỉnh những bất hợp lí trước khi tổ chức"
+    ],
+    "answer": 3,
+    "explanation": "Rà soát lại nội dung, trình tự và thời gian thực hiện giúp giáo viên xem xét tính hợp lí, khả năng thực hiện và kết quả cần đạt, từ đó kịp thời điều chỉnh những bất hợp lí trong bản thiết kế."
+  },
+  {
+    "id": "gdh-c5-189",
+    "level": "vd",
+    "prompt": "Khi thiết kế chủ đề hoạt động trải nghiệm cho học sinh lớp 6 về phòng chống rác thải nhựa, giáo viên đặt tên chủ đề là 'Tìm hiểu tác hại của chất dẻo tổng hợp trong hệ sinh thái'. Tên chủ đề này chưa thực sự tối ưu theo yêu cầu bước 1 vì lý do nào?",
+    "options": [
+      "Tên gọi mang nặng tính hàn lâm, thiếu tính hấp dẫn, lôi cuốn và chưa tạo ấn tượng hứng khởi cho học sinh lớp 6",
+      "Tên gọi vi phạm quy định vì không đưa tên lớp và tên trường học vào trong tiêu đề chủ đề",
+      "Tên gọi chỉ phù hợp với hình thức câu lạc bộ tự chọn chứ không dùng được cho hoạt động theo chủ đề",
+      "Tên gọi quá ngắn gọn nên không thể hiện được mạch nội dung hướng đến tự nhiên của chương trình"
+    ],
+    "answer": 0,
+    "explanation": "Ở bước 1, tên chủ đề phải vừa rõ ràng, chính xác, phản ánh mục tiêu, mạch nội dung, vừa phải thực sự hấp dẫn, lôi cuốn, phù hợp lứa tuổi để tạo trạng thái tâm lí hứng khởi cho học sinh."
+  },
+  {
+    "id": "gdh-c5-190",
+    "level": "vd",
+    "prompt": "Trong bước 'Thiết kế tiến trình tổ chức chủ đề' về kĩ năng giao tiếp ứng xử văn minh, cô Mai cho học sinh xem một đoạn video tình huống xung đột bạn bè (Khởi động), sau đó thảo luận phân tích nguyên nhân và bài học (Khám phá), rồi cho đóng vai xử lý tình huống mẫu (Thực hành). Hoạt động tiếp theo cô Mai nên thiết kế là gì để hoàn thiện chuỗi trải nghiệm?",
+    "options": [
+      "Yêu cầu học sinh chép lại toàn bộ kịch bản đóng vai của nhóm bạn vào vở bài tập cá nhân",
+      "Kết thúc ngay chủ đề bằng một bài kiểm tra trắc nghiệm 20 câu hỏi lý thuyết về định nghĩa giao tiếp",
+      "Giao nhiệm vụ vận dụng quy tắc giao tiếp văn minh vào giải quyết tình huống thực tế ở lớp hoặc gia đình trong một tuần và đánh giá kết quả",
+      "Quay lại cho học sinh xem thêm nhiều video hài hước để tạo không khí vui vẻ trước khi ra về"
+    ],
+    "answer": 2,
+    "explanation": "Theo chuỗi 5 hoạt động của tiến trình HĐTN, sau Khởi động, Khám phá và Thực hành là Hoạt động vận dụng/mở rộng vào bối cảnh thực tiễn mới và Hoạt động đánh giá, kết thúc chủ đề."
+  },
+  {
+    "id": "gdh-c5-191",
+    "level": "vd",
+    "prompt": "Trong tiết sinh hoạt chủ đề lớp 9, khi giáo viên vừa chuyển giao nhiệm vụ thảo luận nhóm xong thì nhiều học sinh tỏ ra lúng túng, hỏi đi hỏi lại xem phải làm gì và nộp sản phẩm như thế nào. Tình huống này cho thấy giáo viên đã mắc thiếu sót ở khâu nào?",
+    "options": [
+      "Chưa mời phụ huynh học sinh đến lớp tham dự và hỗ trợ điều hành các nhóm thảo luận",
+      "Chưa tổ chức kiểm tra định kì đầu vào để phân loại học sinh theo học lực trước khi chia nhóm",
+      "Chưa chuẩn bị đủ phần thưởng vật chất để kích thích tinh thần thi đua của các nhóm học sinh",
+      "Chưa thực hiện tốt bước chuyển giao nhiệm vụ học tập vì thiếu hướng dẫn cách thực hiện và yêu cầu sản phẩm rõ ràng"
+    ],
+    "answer": 3,
+    "explanation": "Ở bước chuyển giao nhiệm vụ, giáo viên phải giao rõ ràng, phù hợp khả năng, nêu vấn đề, hướng dẫn cách làm và yêu cầu cụ thể về sản phẩm để tất cả học sinh hiểu và sẵn sàng thực hiện."
+  },
+  {
+    "id": "gdh-c5-192",
+    "level": "vd",
+    "prompt": "Khi tổ chức bước 'Báo cáo, thảo luận' cho sản phẩm dự án của các nhóm lớp 10, hai nhóm học sinh có quan điểm trái ngược nhau và bắt đầu tranh luận gay gắt, thậm chí công kích cá nhân. Giáo viên cần xử lý tình huống sư phạm này như thế nào?",
+    "options": [
+      "Bình tĩnh điều phối, nhắc nhở nguyên tắc tôn trọng, hướng học sinh tập trung phân tích lập luận dựa trên bằng chứng và ghi nhận giá trị từ các góc nhìn khác nhau",
+      "Cắt ngang phần trình bày của cả hai nhóm, thu lại sản phẩm và chấm điểm không đạt để răn đe toàn lớp",
+      "Đứng về phía nhóm có nhiều học sinh giỏi hơn và yêu cầu nhóm còn lại phải xin lỗi ngay lập tức",
+      "Để mặc hai nhóm tự tranh cãi đến hết giờ học nhằm rèn luyện khả năng tự giải quyết vấn đề"
+    ],
+    "answer": 0,
+    "explanation": "Trong bước báo cáo, thảo luận, giáo viên phải chủ động xử lý tình huống sư phạm nảy sinh một cách hợp lý, giữ thái độ bình tĩnh, tôn trọng, định hướng tranh luận khoa học và văn minh."
+  },
+  {
+    "id": "gdh-c5-193",
+    "level": "vd",
+    "prompt": "Trong quá trình chuẩn bị cho ngày hội 'Ẩm thực truyền thống' (bước 4), giáo viên phát hiện một tổ học sinh chưa thống nhất được phân công nhiệm vụ và có nguy cơ không kịp hoàn thành chuẩn bị trước ngày tổ chức. Biện pháp xử lý sư phạm phù hợp nhất là gì?",
+    "options": [
+      "Gặp gỡ riêng tổ đó để lắng nghe vướng mắc, gợi ý cách bàn bạc dân chủ phân công lại công việc theo sở trường và ấn định mốc thời gian kiểm tra tiếp theo",
+      "Tự mình đi mua sắm và chuẩn bị toàn bộ món ăn cho tổ đó để bảo đảm chương trình diễn ra suôn sẻ",
+      "Phê bình gay gắt tổ trưởng trước toàn trường trong buổi sinh hoạt dưới cờ đầu tuần",
+      "Thay đổi toàn bộ danh sách thành viên của tổ đó sang các tổ khác và hủy bỏ gian hàng của tổ"
+    ],
+    "answer": 0,
+    "explanation": "Ở bước chuẩn bị, khi học sinh gặp vướng mắc trong tự quản và phân công, giáo viên cần theo dõi sát sao, kiểm tra và giúp đỡ kịp thời bằng cách hướng dẫn các em bàn bạc dân chủ, tháo gỡ khó khăn."
+  },
+  {
+    "id": "gdh-c5-194",
+    "level": "vd",
+    "prompt": "Khi thiết kế một hoạt động trải nghiệm theo nhóm với thời lượng 45 phút, giáo viên nhận thấy phần báo cáo của 6 nhóm mất tới 35 phút khiến không còn thời gian cho bước nhận xét, kết luận và đánh giá. Khi rà soát lại bản thiết kế, giáo viên nên điều chỉnh như thế nào?",
+    "options": [
+      "Cắt bỏ hoàn toàn bước thực hiện nhiệm vụ của học sinh để có đủ thời gian cho 6 nhóm đọc báo cáo chuẩn bị sẵn từ nhà",
+      "Đổi hình thức báo cáo sang kĩ thuật phòng tranh hoặc chọn đại diện 2-3 nhóm tiêu biểu trình bày, các nhóm khác bổ sung để dành thời gian cho nhận xét, kết luận",
+      "Bỏ qua bước nhận xét, đánh giá, kết luận của giáo viên vì học sinh đã tự báo cáo xong sản phẩm của mình",
+      "Giảm số lượng nhóm xuống còn 1 nhóm duy nhất thực hiện còn các học sinh khác chỉ ngồi nghe"
+    ],
+    "answer": 1,
+    "explanation": "Khi rà soát bản thiết kế thấy bất hợp lí về thời gian, giáo viên cần điều chỉnh hình thức tổ chức báo cáo (như kĩ thuật tích cực, phòng tranh, chọn nhóm đại diện) để bảo đảm đủ thời gian cho bước nhận xét, đánh giá, kết luận."
+  },
+  {
+    "id": "gdh-c5-195",
+    "level": "vd",
+    "prompt": "Trong giờ hoạt động trải nghiệm lớp 7, một nhóm học sinh hoàn thành sản phẩm mô hình tái chế nhưng kết quả còn sơ sài và chưa đúng yêu cầu kĩ thuật ban đầu. Áp dụng kĩ thuật phản hồi tích cực ở bước nhận xét, đánh giá, giáo viên nên phản hồi như thế nào?",
+    "options": [
+      "Khen ngợi sản phẩm tuyệt vời để động viên tinh thần nhóm dù sản phẩm không đáp ứng yêu cầu cần đạt",
+      "Ghi nhận sự cố gắng và ý tưởng của nhóm trước, sau đó chỉ rõ điểm chưa đạt theo tiêu chí và gợi ý cách chỉnh sửa cụ thể để nhóm cải thiện",
+      "Chê bai sản phẩm làm quá ẩu ngay trước lớp để các nhóm khác lấy đó làm bài học kinh nghiệm",
+      "Không đưa ra bất kì nhận xét nào và lẳng lặng ghi điểm kém vào sổ theo dõi cá nhân"
+    ],
+    "answer": 1,
+    "explanation": "Kĩ thuật phản hồi tích cực đòi hỏi giáo viên ghi nhận nỗ lực, điểm mạnh trước, chỉ ra thiếu sót một cách xây dựng dựa trên tiêu chí và định hướng cách khắc phục cụ thể để tạo động lực cho học sinh."
+  },
+  {
+    "id": "gdh-c5-196",
+    "level": "vd",
+    "prompt": "Khi dẫn học sinh lớp 8 đi tham quan thực tế tại bảo tàng (hình thức khám phá), trời bất ngờ đổ mưa lớn khiến hoạt động tham quan khu trưng bày ngoài trời không thể thực hiện theo kế hoạch. Giáo viên phụ trách cần xử lý tình huống này như thế nào?",
+    "options": [
+      "Cho xe đưa học sinh quay về trường ngay lập tức và hủy bỏ toàn bộ nội dung bài thu hoạch của chủ đề",
+      "Linh hoạt điều chỉnh kế hoạch bằng cách chuyển sang khai thác sâu các khu trưng bày trong nhà và tổ chức thảo luận nhóm tại sảnh bảo tàng",
+      "Để học sinh tự do đi lại trong bảo tàng mà không cần hướng dẫn quan sát hay duy trì kỉ luật đoàn",
+      "Bắt buộc học sinh mặc áo mưa tiếp tục đứng ngoài trời để bảo đảm thực hiện đúng từng phút của bản kế hoạch đã duyệt"
+    ],
+    "answer": 1,
+    "explanation": "Trong quá trình tổ chức hoạt động thực tế thường có phát sinh ngoài dự kiến, người tổ chức cần linh hoạt điều chỉnh hoạt động tùy theo điều kiện thực tế nhưng vẫn bảo đảm an toàn và mục tiêu chủ đề."
+  },
+  {
+    "id": "gdh-c5-197",
+    "level": "vd",
+    "prompt": "Trong một buổi diễn đàn học sinh về chủ đề 'Tình bạn tuổi học trò', không khí thảo luận ban đầu rất trầm lắng vì các em ngại chia sẻ quan điểm cá nhân trước tập thể. Người điều khiển và giáo viên cần làm gì để khơi gợi tương tác?",
+    "options": [
+      "Kết thúc diễn đàn sớm hơn dự kiến để chuyển sang tiết học ôn tập kiến thức các môn văn hóa",
+      "Để giáo viên độc thoại trình bày toàn bộ quan điểm của người lớn trong suốt thời gian còn lại",
+      "Chỉ định ngẫu nhiên những học sinh nhút nhát nhất đứng dậy trả lời ngay và yêu cầu phải nói đủ 5 phút",
+      "Đặt câu hỏi mở gần gũi, xen kẽ tiểu phẩm hoặc trò chơi ngắn tạo không khí thoải mái và mời đại diện các nhóm đã chuẩn bị phát biểu mở màn"
+    ],
+    "answer": 3,
+    "explanation": "Khi thảo luận trầm lắng, cần khéo léo dẫn dắt, xen kẽ tiểu phẩm/văn nghệ để tạo không khí vui vẻ, kết hợp mời đại biểu nhóm đã chuẩn bị và cố vấn gợi ý đúng hướng."
+  },
+  {
+    "id": "gdh-c5-198",
+    "level": "vd",
+    "prompt": "Khi thiết kế kế hoạch chủ đề 'Xây dựng tình bạn đẹp, nói không với bạo lực học đường' cho học sinh lớp 10, giáo viên dự kiến tổ chức bằng sân khấu tương tác. Trong bước chuẩn bị kịch bản, tình huống nào được lựa chọn là phù hợp nhất?",
+    "options": [
+      "Một tình huống thực tế có mâu thuẫn phức tạp tại điểm nút đòi hỏi khán giả phải cùng tham gia đề xuất hoặc lên sân khấu giải quyết",
+      "Một bài diễn thuyết dài đọc lại các điều khoản xử phạt hành chính về hành vi gây rối trật tự công cộng",
+      "Một câu chuyện cổ tích thần thoại có kết thúc hoàn hảo sẵn mà không cần bất kì sự tương tác nào từ khán giả",
+      "Một vở hài kịch thuần túy gây cười không chứa đựng vấn đề cần giải quyết liên quan đến bạo lực học đường"
+    ],
+    "answer": 0,
+    "explanation": "Chủ đề sân khấu tương tác cần chọn tình huống thực tế hoặc điển hình có vấn đề phức tạp, thiết kế điểm dừng ở thời điểm quan trọng để khán giả đề xuất hoặc trực tiếp hóa thân giải quyết."
+  },
+  {
+    "id": "gdh-c5-199",
+    "level": "vd",
+    "prompt": "Ở lớp 12A, giáo viên thiết kế hoạt động 'Vận dụng/mở rộng' của chủ đề định hướng nghề nghiệp bằng việc yêu cầu học sinh tự tìm hiểu một ngành nghề phù hợp năng lực bản thân và lập kế hoạch ôn thi. Tuy nhiên, có một học sinh chia sẻ rằng em hoàn toàn chưa biết mình thích gì và muốn bỏ trống nhiệm vụ. Giáo viên nên xử lý thế nào?",
+    "options": [
+      "Gặp gỡ tư vấn riêng, hỗ trợ em sử dụng công cụ tự khám phá sở thích, năng lực và gợi ý tìm hiểu thử 2-3 nhóm nghề gần gũi để hoàn thành bước đầu",
+      "Bắt buộc em phải chọn theo nghề nghiệp của cha mẹ em để nhanh chóng có sản phẩm nộp đúng hạn",
+      "Cho phép em đó không cần làm nhiệm vụ và chuyển sang làm bài tập môn khác trong giờ trải nghiệm",
+      "Phê bình em trước lớp vì đã học lớp 12 mà vẫn chưa có định hướng nghề nghiệp rõ ràng"
+    ],
+    "answer": 0,
+    "explanation": "Trong bước thực hiện nhiệm vụ, giáo viên cần phát hiện kịp thời khó khăn cá nhân của học sinh để có biện pháp hỗ trợ, tham vấn phù hợp, giúp em từng bước tự khám phá và thực hiện nhiệm vụ."
+  },
+  {
+    "id": "gdh-c5-200",
+    "level": "vd",
+    "prompt": "Khi đánh giá kết quả chủ đề 'Bảo vệ môi trường xanh' của lớp 8D, giáo viên nhận thấy có một nhóm học sinh làm poster rất đẹp nhưng lại vứt rác bừa bãi ngay tại khu vực thảo luận sau khi kết thúc tiết học. Giáo viên cần xử lý đánh giá trường hợp này như thế nào cho đúng bản chất hoạt động trải nghiệm?",
+    "options": [
+      "Lờ đi hành vi vứt rác vì việc dọn dẹp vệ sinh lớp học thuộc trách nhiệm của tổ trực nhật cuối buổi",
+      "Chỉ chấm điểm tối đa dựa trên tấm poster đẹp vì sản phẩm đó đã hoàn chỉnh về mặt hình thức và nội dung",
+      "Xé bỏ tấm poster của nhóm ngay tại lớp và đánh giá không đạt toàn bộ chủ đề của cả học kì",
+      "Ghi nhận điểm mạnh về sản phẩm poster, đồng thời trao đổi nhắc nhở về hành vi thực tế thông qua quan sát quá trình và điều chỉnh đánh giá biểu hiện phẩm chất trách nhiệm"
+    ],
+    "answer": 3,
+    "explanation": "Đánh giá kết quả HĐTN hướng tới phẩm chất và năng lực thực tiễn thông qua cả sản phẩm lẫn hành vi, thái độ trong quá trình tham gia; do đó cần kết hợp đánh giá sản phẩm với quan sát hành vi để giáo dục và điều chỉnh kịp thời."
+  }
+]

@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "gdh-c4-001",
+    "level": "nb",
+    "prompt": "Giáo viên chủ nhiệm lớp ở trường phổ thông được chủ thể nào sau đây lựa chọn và giao nhiệm vụ quản lí, giáo dục học sinh một lớp?",
+    "options": [
+      "Hội đồng thi đua khen thưởng",
+      "Hiệu trưởng nhà trường",
+      "Ban đại diện cha mẹ học sinh",
+      "Tổ trưởng tổ chuyên môn"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm lớp là giáo viên có năng lực, uy tín và kinh nghiệm giáo dục được hiệu trưởng lựa chọn giao nhiệm vụ quản lí và giáo dục học sinh một lớp."
+  },
+  {
+    "id": "gdh-c4-002",
+    "level": "nb",
+    "prompt": "Đâu là chức năng đặc trưng của người giáo viên chủ nhiệm lớp ở trường phổ thông?",
+    "options": [
+      "Truyền đạt trực tiếp chủ trương của nhà trường đến phụ huynh",
+      "Làm cố vấn cho hoạt động tự quản của tập thể học sinh",
+      "Tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường",
+      "Quản lí toàn diện kết quả học tập của học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Trong bốn chức năng của giáo viên chủ nhiệm, làm cố vấn cho hoạt động tự quản của tập thể học sinh là chức năng đặc trưng, thể hiện vai trò định hướng, hướng dẫn và hỗ trợ học sinh."
+  },
+  {
+    "id": "gdh-c4-003",
+    "level": "nb",
+    "prompt": "Giáo viên chủ nhiệm lớp có bao nhiêu chức năng cơ bản trong hệ thống tổ chức của nhà trường phổ thông?",
+    "options": [
+      "Ba chức năng cơ bản",
+      "Sáu chức năng cơ bản",
+      "Năm chức năng cơ bản",
+      "Bốn chức năng cơ bản"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên chủ nhiệm lớp có bốn chức năng cơ bản: quản lí - giáo dục toàn diện học sinh; cố vấn cho hoạt động tự quản; cầu nối trong nhà trường; tổ chức phối hợp các lực lượng ngoài nhà trường."
+  },
+  {
+    "id": "gdh-c4-004",
+    "level": "nb",
+    "prompt": "Trong chức năng quản lí - giáo dục toàn diện học sinh một lớp học, giáo viên chủ nhiệm đóng vai trò gì đối với sự phát triển nhân cách học sinh?",
+    "options": [
+      "Vai trò chủ đạo",
+      "Vai trò tư vấn tâm lí",
+      "Vai trò giám sát hành chính",
+      "Vai trò hỗ trợ bổ sung"
+    ],
+    "answer": 0,
+    "explanation": "Giáo viên chủ nhiệm trước hết là một nhà giáo dục đóng vai trò chủ đạo trong sự phát triển toàn diện nhân cách học sinh trong lớp học thông qua các tác động sư phạm phù hợp."
+  },
+  {
+    "id": "gdh-c4-005",
+    "level": "nb",
+    "prompt": "Mối quan hệ giữa hai mặt quản lí và giáo dục trong công tác của giáo viên chủ nhiệm lớp mang tính chất nào sau đây?",
+    "options": [
+      "Thay thế lẫn nhau theo từng học kì",
+      "Phụ thuộc một chiều từ quản lí sang giáo dục",
+      "Thống nhất biện chứng",
+      "Tách rời và độc lập tương đối"
+    ],
+    "answer": 2,
+    "explanation": "Quản lí và giáo dục là hai mặt thống nhất biện chứng: để giáo dục tốt phải quản lí tốt, và quản lí tốt giúp giáo dục đạt hiệu quả cao."
+  },
+  {
+    "id": "gdh-c4-006",
+    "level": "nb",
+    "prompt": "Chức năng cầu nối của giáo viên chủ nhiệm giữa tập thể học sinh với các lực lượng giáo dục trong nhà trường thể hiện ở hai tư cách đại diện nào?",
+    "options": [
+      "Đại diện cho gia đình và đại diện cho cộng đồng",
+      "Đại diện cho tổ chuyên môn và đại diện cho công đoàn",
+      "Đại diện cho nhà trường và đại diện cho tập thể học sinh",
+      "Đại diện cho hiệu trưởng và đại diện cho phụ huynh"
+    ],
+    "answer": 2,
+    "explanation": "Với tư cách cầu nối trong nhà trường, giáo viên chủ nhiệm vừa đại diện cho nhà trường truyền đạt chủ trương, vừa đại diện cho học sinh phản ánh tâm tư, nguyện vọng chính đáng."
+  },
+  {
+    "id": "gdh-c4-007",
+    "level": "nb",
+    "prompt": "Việc giáo viên chủ nhiệm tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường là sự thực hiện trực tiếp nội dung nào sau đây?",
+    "options": [
+      "Xã hội hóa giáo dục",
+      "Phổ cập giáo dục trung học",
+      "Phân luồng học sinh cuối cấp",
+      "Đổi mới kiểm tra đánh giá"
+    ],
+    "answer": 0,
+    "explanation": "Phối hợp các lực lượng giáo dục ngoài nhà trường như gia đình, đoàn thể, cộng đồng dân cư là một nguyên tắc giáo dục đồng thời là một nội dung thực hiện xã hội hóa giáo dục."
+  },
+  {
+    "id": "gdh-c4-008",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học (2020), giáo viên chủ nhiệm có nhiệm vụ tổng hợp nhận xét, đánh giá học sinh vào những thời điểm nào trong năm học?",
+    "options": [
+      "Cuối mỗi tháng và cuối năm học",
+      "Giữa học kì I và cuối học kì II",
+      "Cuối học kì I và cuối năm học",
+      "Đầu năm học và cuối học kì I"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định giáo viên chủ nhiệm tổng hợp nhận xét, đánh giá học sinh vào cuối kì I và cuối năm học, hoàn chỉnh việc ghi học bạ cho học sinh."
+  },
+  {
+    "id": "gdh-c4-009",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học (2020), kế hoạch hoạt động giáo dục của lớp do giáo viên chủ nhiệm xây dựng phải được ai phê duyệt trước khi thực hiện?",
+    "options": [
+      "Hiệu trưởng nhà trường",
+      "Tổng phụ trách Đội",
+      "Tổ trưởng tổ chuyên môn",
+      "Trưởng ban đại diện cha mẹ học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định giáo viên chủ nhiệm thực hiện các hoạt động giáo dục theo kế hoạch đã xây dựng và được hiệu trưởng phê duyệt."
+  },
+  {
+    "id": "gdh-c4-010",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường THCS và THPT (2020), giáo viên chủ nhiệm chịu sự kiểm tra, đánh giá trực tiếp của những chủ thể nào?",
+    "options": [
+      "Đoàn Thanh niên và hội đồng kỉ luật",
+      "Tổ chuyên môn và tổ văn phòng",
+      "Hội đồng trường và ban đại diện cha mẹ học sinh",
+      "Hiệu trưởng và các cấp quản lí giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Điều lệ trường THCS và THPT (2020) quy định giáo viên chủ nhiệm chịu sự kiểm tra, đánh giá của hiệu trưởng và các cấp quản lí giáo dục."
+  },
+  {
+    "id": "gdh-c4-011",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường THCS và THPT (2020), giáo viên chủ nhiệm cần tham gia công tác nào tại địa phương ngoài hoạt động dạy học ở trường?",
+    "options": [
+      "Công tác hướng nghiệp cho thanh niên ngoài trường",
+      "Công tác thanh tra hành chính cấp xã",
+      "Công tác phổ cập giáo dục trung học cơ sở",
+      "Công tác xóa mù chữ cho người lớn"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ trường THCS và THPT (2020) quy định giáo viên có nhiệm vụ tham gia công tác phổ cập giáo dục trung học cơ sở ở địa phương."
+  },
+  {
+    "id": "gdh-c4-012",
+    "level": "th",
+    "prompt": "Vì sao khi thực hiện chức năng cố vấn cho hoạt động tự quản của tập thể học sinh, giáo viên chủ nhiệm không được làm thay học sinh nhưng cũng không được buông lỏng?",
+    "options": [
+      "Vì làm thay làm triệt tiêu tính chủ động, còn buông lỏng khiến tập thể mất phương hướng",
+      "Vì giáo viên chủ nhiệm chỉ có trách nhiệm báo cáo kết quả lên hiệu trưởng",
+      "Vì quy định của nhà trường nghiêm cấm giáo viên tham gia sinh hoạt lớp",
+      "Vì làm thay giúp tiết kiệm thời gian nhưng khiến phụ huynh không hài lòng"
+    ],
+    "answer": 0,
+    "explanation": "Bản chất của vai trò cố vấn là định hướng, hướng dẫn và hỗ trợ. Nếu làm thay, học sinh không phát huy được năng lực tự quản; nếu khoán trắng hay thả lỏng, hoạt động lớp sẽ thiếu định hướng và kém hiệu quả."
+  },
+  {
+    "id": "gdh-c4-013",
+    "level": "th",
+    "prompt": "Điều kiện quan trọng nhất để giáo viên chủ nhiệm thực hiện tốt chức năng cố vấn cho hoạt động tự quản của tập thể học sinh là gì?",
+    "options": [
+      "Yêu cầu giáo viên bộ môn chấm điểm thi đua hằng ngày cho lớp",
+      "Tự mình soạn thảo toàn bộ nội dung sinh hoạt lớp hằng tuần",
+      "Xây dựng đội ngũ cán bộ lớp có năng lực và bồi dưỡng các phần tử tích cực",
+      "Tổ chức họp cha mẹ học sinh hằng tháng để lấy ý kiến chỉ đạo"
+    ],
+    "answer": 2,
+    "explanation": "Để phát huy sức mạnh tự quản của tập thể học sinh, điều kiện quan trọng là giáo viên chủ nhiệm phải xây dựng được đội ngũ cán bộ lớp có năng lực và bồi dưỡng các nhân tố tích cực làm nòng cốt."
+  },
+  {
+    "id": "gdh-c4-014",
+    "level": "th",
+    "prompt": "Khi đóng vai trò đại diện nhà trường truyền đạt chủ trương, yêu cầu giáo dục đến học sinh, giáo viên chủ nhiệm cần lưu ý điều gì để tránh gây áp lực và chạy theo thành tích?",
+    "options": [
+      "Áp dụng các hình thức xử phạt nghiêm khắc ngay khi học sinh chưa đạt yêu cầu",
+      "Giảm bớt toàn bộ chỉ tiêu thi đua của nhà trường giao cho lớp",
+      "Gợi ý giải pháp thực hiện vừa đảm bảo yêu cầu chung vừa phù hợp điều kiện lớp",
+      "Giao toàn quyền quyết định thực hiện hay không cho ban cán sự lớp"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm cần gợi ý với lớp về giải pháp, phương hướng thực hiện sao cho vừa đảm bảo yêu cầu chung của nhà trường vừa phù hợp với điều kiện và khả năng thực tế của lớp."
+  },
+  {
+    "id": "gdh-c4-015",
+    "level": "th",
+    "prompt": "Trong chức năng là người tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường, giáo viên chủ nhiệm giữ vai trò gì đối với ban đại diện cha mẹ học sinh lớp?",
+    "options": [
+      "Thay mặt ban đại diện cha mẹ học sinh giải quyết mọi việc gia đình",
+      "Giám sát tài chính và thu chi quỹ hội hằng tháng",
+      "Phát huy vai trò và định hướng cho ban đại diện cha mẹ học sinh hoạt động",
+      "Chỉ liên hệ khi có học sinh vi phạm kỉ luật nghiêm trọng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm đóng vai trò nòng cốt trong việc phối hợp với cha mẹ học sinh, đồng thời phát huy vai trò và định hướng cho ban đại diện cha mẹ học sinh lớp hoạt động đúng mục tiêu giáo dục."
+  },
+  {
+    "id": "gdh-c4-016",
+    "level": "th",
+    "prompt": "Theo Điều lệ trường tiểu học (2020), điểm khác biệt nổi bật trong nhiệm vụ của giáo viên chủ nhiệm tiểu học so với mô tả chung về công tác chủ nhiệm là gì?",
+    "options": [
+      "Tham gia công tác phổ cập giáo dục trung học cơ sở tại địa phương",
+      "Hướng dẫn học sinh bình bầu khen thưởng, lập danh sách đề nghị ở lại lớp và ghi học bạ",
+      "Phối hợp với Đoàn Thanh niên Cộng sản Hồ Chí Minh tổ chức đại hội lớp",
+      "Tổ chức các hoạt động hướng nghiệp cho học sinh cuối cấp"
+    ],
+    "answer": 1,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định cụ thể nhiệm vụ của giáo viên chủ nhiệm là hướng dẫn học sinh bình bầu và đề nghị khen thưởng, lập danh sách học sinh đề nghị ở lại lớp và hoàn chỉnh việc ghi học bạ."
+  },
+  {
+    "id": "gdh-c4-017",
+    "level": "th",
+    "prompt": "Ý nghĩa cốt lõi của việc giáo viên chủ nhiệm thực hiện đồng thời cả mặt quản lí và mặt giáo dục đối với lớp học là gì?",
+    "options": [
+      "Giúp giáo viên giảm tải khối lượng công việc giảng dạy chuyên môn",
+      "Tạo sự hỗ trợ lẫn nhau giúp duy trì kỉ cương lớp học và nâng cao hiệu quả hình thành nhân cách",
+      "Đáp ứng đúng quy định hành chính về hồ sơ sổ sách của thanh tra giáo dục",
+      "Phân tách rõ ràng trách nhiệm giữa hiệu trưởng và giáo viên bộ môn"
+    ],
+    "answer": 1,
+    "explanation": "Quản lí tốt tạo nền nếp, kỉ cương và điều kiện thuận lợi cho giáo dục; ngược lại, giáo dục tốt giúp học sinh tự giác chấp hành quản lí, từ đó nâng cao hiệu quả phát triển nhân cách toàn diện."
+  },
+  {
+    "id": "gdh-c4-018",
+    "level": "th",
+    "prompt": "Trong mối quan hệ giữa tập thể học sinh và ban giám hiệu nhà trường, vai trò bảo vệ quyền lợi chính đáng của học sinh đòi hỏi giáo viên chủ nhiệm phẩm chất nào đặc biệt?",
+    "options": [
+      "Sự khéo léo trong việc né tránh các mâu thuẫn nội bộ",
+      "Khả năng soạn thảo văn bản hành chính nhanh chóng và chính xác",
+      "Sự nghiêm khắc tuyệt đối trong mọi tình huống giao tiếp với học sinh",
+      "Bản lĩnh, ý chí vượt khó và sẵn sàng đấu tranh vì lí tưởng giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Chức năng cầu nối đòi hỏi giáo viên chủ nhiệm có ý chí vượt khó, không ngại thử thách, đặc biệt trong những trường hợp cần đấu tranh bảo vệ quyền lợi chính đáng của học sinh và kiên định lí tưởng giáo dục."
+  },
+  {
+    "id": "gdh-c4-019",
+    "level": "th",
+    "prompt": "Việc giáo viên chủ nhiệm sử dụng phiếu liên lạc, trao đổi qua công nghệ thông tin hoặc tiếp xúc riêng với cha mẹ học sinh nhằm thực hiện trực tiếp chức năng nào?",
+    "options": [
+      "Chức năng đại diện nhà trường ban hành quy chế kiểm tra định kì",
+      "Chức năng cố vấn hoạt động tự quản của tập thể học sinh",
+      "Chức năng quản lí hồ sơ chuyên môn của tổ bộ môn",
+      "Chức năng tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng và trao đổi qua công nghệ là các hình thức giúp giáo viên chủ nhiệm phối hợp hiệu quả với gia đình - lực lượng giáo dục ngoài nhà trường."
+  },
+  {
+    "id": "gdh-c4-020",
+    "level": "th",
+    "prompt": "Theo Điều lệ trường THCS và THPT (2020), yêu cầu đối xử công bằng, tôn trọng nhân cách và bảo vệ quyền lợi chính đáng của học sinh thuộc nhóm nhiệm vụ nào của giáo viên chủ nhiệm?",
+    "options": [
+      "Nhiệm vụ học tập bồi dưỡng nâng cao trình độ chuyên môn",
+      "Nhiệm vụ rèn luyện đạo đức, giữ gìn phẩm chất và ứng xử sư phạm của nhà giáo",
+      "Nhiệm vụ tổ chức hoạt động dạy học và giáo dục",
+      "Nhiệm vụ chấp hành nghĩa vụ công dân và phổ cập giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Trong Điều lệ trường THCS và THPT (2020), việc thương yêu, đối xử công bằng, tôn trọng nhân cách và bảo vệ quyền lợi chính đáng của học sinh gắn liền với nhiệm vụ trau dồi đạo đức, giữ gìn phẩm chất và uy tín nhà giáo."
+  },
+  {
+    "id": "gdh-c4-021",
+    "level": "th",
+    "prompt": "Để thực hiện tốt chức năng quản lí - giáo dục toàn diện học sinh một lớp học, giáo viên chủ nhiệm cần kết hợp nhóm năng lực nào sau đây?",
+    "options": [
+      "Năng lực biên soạn sách giáo khoa, quản trị tài chính và tổ chức sự kiện thương mại",
+      "Năng lực tìm hiểu học sinh, lập kế hoạch, tổ chức chỉ đạo, kiểm tra đánh giá và giao tiếp sư phạm",
+      "Năng lực nghiên cứu khoa học cơ bản và điều hành hội đồng trường",
+      "Năng lực thanh tra chuyên môn và thẩm định chương trình đào tạo đại học"
+    ],
+    "answer": 1,
+    "explanation": "Chức năng quản lí - giáo dục toàn diện đòi hỏi giáo viên chủ nhiệm có năng lực tìm hiểu học sinh, lập kế hoạch giáo dục, tổ chức chỉ đạo thực hiện, kiểm tra đánh giá, sử dụng phương pháp giáo dục và giao tiếp sư phạm."
+  },
+  {
+    "id": "gdh-c4-022",
+    "level": "vd",
+    "prompt": "Cô M được phân công chủ nhiệm lớp 10A. Trước hội thi văn nghệ của trường, thay vì tự chọn bài hát và phân công học sinh tập luyện, cô M hướng dẫn ban cán sự lớp tổ chức họp để cả lớp tự thảo luận, chọn tiết mục và phân công nhiệm vụ. Cách làm của cô M thể hiện đúng chức năng nào?",
+    "options": [
+      "Chức năng cố vấn cho hoạt động tự quản của tập thể học sinh",
+      "Chức năng quản lí hành chính đối với kết quả học tập của học sinh",
+      "Chức năng tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường",
+      "Chức năng truyền đạt một chiều các chỉ thị từ ban giám hiệu"
+    ],
+    "answer": 0,
+    "explanation": "Cô M không làm thay cũng không thả lỏng mà định hướng, hướng dẫn để tập thể học sinh tự chủ động tổ chức hoạt động. Đây chính là biểu hiện chuẩn xác của chức năng cố vấn hoạt động tự quản."
+  },
+  {
+    "id": "gdh-c4-023",
+    "level": "vd",
+    "prompt": "Khi nhà trường phát động phong trào thi đua xanh - sạch - đẹp với tiêu chí khá cao so với điều kiện thực tế của lớp 6B, giáo viên chủ nhiệm nên ứng xử như thế nào để thực hiện đúng chức năng cầu nối?",
+    "options": [
+      "Yêu cầu phụ huynh đóng góp kinh phí thuê người làm thay cho học sinh",
+      "Gợi ý giải pháp thực hiện phù hợp với sức của lớp, đồng thời phản ánh khó khăn thực tế lên ban giám hiệu",
+      "Tự ý tuyên bố với học sinh rằng lớp không cần tham gia phong trào này",
+      "Phê bình học sinh vì không đủ khả năng đáp ứng yêu cầu của nhà trường"
+    ],
+    "answer": 1,
+    "explanation": "Với vai trò cầu nối, giáo viên chủ nhiệm vừa giúp học sinh tìm giải pháp phù hợp điều kiện lớp để hưởng ứng chủ trương chung, vừa phản ánh trung thực nguyện vọng và khó khăn của lớp với nhà trường."
+  },
+  {
+    "id": "gdh-c4-024",
+    "level": "vd",
+    "prompt": "Thầy H là giáo viên chủ nhiệm lớp 8C. Trong một buổi sinh hoạt, nhiều học sinh phản ánh lịch kiểm tra giữa kì của các môn dồn vào cùng một ngày gây quá tải. Thầy H nên làm gì để thực hiện đúng vai trò đại diện cho tập thể học sinh?",
+    "options": [
+      "Cho phép học sinh lớp mình nghỉ học ngày hôm đó để phản đối",
+      "Khuyên học sinh tự thích nghi vì lịch kiểm tra không thể thay đổi",
+      "Yêu cầu lớp trưởng tự viết đơn khiếu nại gửi lên phòng giáo dục",
+      "Lắng nghe, tập hợp ý kiến chính đáng của học sinh để trao đổi với ban giám hiệu và giáo viên bộ môn"
+    ],
+    "answer": 3,
+    "explanation": "Là người đại diện cho học sinh, giáo viên chủ nhiệm có trách nhiệm lắng nghe, tập hợp ý kiến chính đáng và phối hợp với ban giám hiệu, các lực lượng trong trường để bảo vệ quyền lợi học tập hợp lí cho học sinh."
+  },
+  {
+    "id": "gdh-c4-025",
+    "level": "vd",
+    "prompt": "Một giáo viên chủ nhiệm lớp 11 vì muốn giữ danh hiệu lớp tiên tiến đã tự ý sửa điểm rèn luyện cho học sinh vi phạm nội quy mà không báo cáo hay phối hợp giáo dục. Hành vi này vi phạm trực tiếp yêu cầu nào trong công tác chủ nhiệm?",
+    "options": [
+      "Yêu cầu đổi mới phương pháp dạy học bộ môn trên lớp",
+      "Yêu cầu phát huy tính tự quản và tinh thần sáng tạo của ban cán sự lớp",
+      "Yêu cầu tham gia công tác phổ cập giáo dục ở địa phương",
+      "Yêu cầu kết hợp quản lí - giáo dục trung thực, tránh chạy theo thành tích"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên chủ nhiệm phải thực hiện công tác quản lí, đánh giá khách quan, trung thực và tránh bệnh thành tích. Việc sửa điểm làm mất ý nghĩa giáo dục và vi phạm trách nhiệm của người quản lí lớp."
+  },
+  {
+    "id": "gdh-c4-026",
+    "level": "vd",
+    "prompt": "Cô T chủ nhiệm lớp 4A phát hiện một học sinh thường xuyên nghỉ học không phép do hoàn cảnh gia đình khó khăn. Theo Điều lệ trường tiểu học (2020), hành động phù hợp nhất của cô T là gì?",
+    "options": [
+      "Lập tức đưa tên học sinh vào danh sách ở lại lớp vào cuối năm học",
+      "Phối hợp chặt chẽ với cha mẹ học sinh hoặc người giám hộ và các lực lượng liên quan để tìm hiểu, hỗ trợ kịp thời",
+      "Giao cho lớp trưởng đến nhà nhắc nhở học sinh phải đi học đầy đủ",
+      "Chờ đến buổi họp phụ huynh cuối kì I mới thông báo tình hình"
+    ],
+    "answer": 1,
+    "explanation": "Điều lệ trường tiểu học (2020) quy định giáo viên chủ nhiệm cần chủ động nắm bắt thông tin từng học sinh và phối hợp chặt chẽ với cha mẹ, người giám hộ cùng các lực lượng liên quan để hỗ trợ, giám sát việc học tập của học sinh."
+  },
+  {
+    "id": "gdh-c4-027",
+    "level": "vd",
+    "prompt": "Trong một lớp học, giáo viên chủ nhiệm khoán trắng toàn bộ việc giữ trật tự và tổ chức sinh hoạt cuối tuần cho lớp trưởng mà không theo dõi, định hướng hay kiểm tra. Hệ quả sư phạm dễ xảy ra nhất là gì?",
+    "options": [
+      "Mối quan hệ giữa gia đình và nhà trường trở nên gắn kết hơn",
+      "Học sinh phát huy tối đa năng lực tự chủ mà không cần sự hỗ trợ của giáo viên",
+      "Chất lượng học tập của các môn văn hóa tự động tăng lên nhanh chóng",
+      "Cán bộ lớp dễ lạm quyền hoặc lúng túng, tập thể mất định hướng và giảm uy tín của giáo viên"
+    ],
+    "answer": 3,
+    "explanation": "Chức năng cố vấn đòi hỏi giáo viên chủ nhiệm không khoán trắng hay thả lỏng. Nếu thiếu định hướng và kiểm tra của giáo viên, cán bộ lớp dễ gặp khó khăn hoặc lệch hướng, làm suy giảm hiệu quả giáo dục tập thể."
+  },
+  {
+    "id": "gdh-c4-028",
+    "level": "vd",
+    "prompt": "Để thực hiện tốt chức năng phối hợp các lực lượng giáo dục ngoài nhà trường trong bối cảnh phụ huynh bận rộn ít có thời gian đến trường, giáo viên chủ nhiệm nên ưu tiên giải pháp nào sau đây?",
+    "options": [
+      "Ngừng liên lạc với phụ huynh để học sinh tự chịu trách nhiệm hoàn toàn",
+      "Kết hợp linh hoạt hội nghị cha mẹ định kì với trao đổi qua công nghệ thông tin và tiếp xúc riêng khi cần",
+      "Chỉ gửi giấy mời họp bắt buộc vào giờ hành chính mỗi tháng một lần",
+      "Ủy quyền toàn bộ việc liên hệ phụ huynh cho đội ngũ tổ trưởng trong lớp"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm cần vận dụng đa dạng hình thức phối hợp như hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng và trao đổi qua phương tiện công nghệ để duy trì kết nối thường xuyên với gia đình."
+  },
+  {
+    "id": "gdh-c4-029",
+    "level": "nb",
+    "prompt": "Việc tìm hiểu và nắm vững đối tượng giáo dục trong công tác chủ nhiệm lớp giữ vai trò gì?",
+    "options": [
+      "Chỉ là thủ tục hành chính đầu năm học",
+      "Chỉ là cơ sở để xếp loại hạnh kiểm cuối năm",
+      "Chỉ cần thiết đối với những lớp có nhiều học sinh cá biệt",
+      "Vừa là nội dung, vừa là điều kiện để làm tốt công tác giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Tìm hiểu và nắm vững đối tượng giáo dục vừa là một nội dung công tác chủ nhiệm, vừa là điều kiện tiên quyết để giáo viên lựa chọn biện pháp tác động phù hợp và đánh giá chính xác học sinh."
+  },
+  {
+    "id": "gdh-c4-030",
+    "level": "nb",
+    "prompt": "Nội dung tìm hiểu học sinh lớp chủ nhiệm bao gồm hai phương diện cơ bản nào?",
+    "options": [
+      "Tìm hiểu hồ sơ học bạ và tìm hiểu kết quả thi đầu vào",
+      "Tìm hiểu tập thể học sinh và tìm hiểu cá nhân học sinh",
+      "Tìm hiểu năng lực học tập và tìm hiểu điều kiện kinh tế gia đình",
+      "Tìm hiểu cán bộ lớp và tìm hiểu học sinh chậm tiến"
+    ],
+    "answer": 1,
+    "explanation": "Công tác tìm hiểu học sinh lớp chủ nhiệm bao gồm hai nội dung gắn bó mật thiết: tìm hiểu tập thể học sinh và tìm hiểu từng cá nhân học sinh."
+  },
+  {
+    "id": "gdh-c4-031",
+    "level": "nb",
+    "prompt": "Nội dung nào sau đây thuộc phạm vi tìm hiểu tập thể học sinh của giáo viên chủ nhiệm?",
+    "options": [
+      "Trình độ phát triển, truyền thống, bầu không khí và sự phân hóa các nhóm tự phát",
+      "Nghề nghiệp và thu nhập cụ thể của từng phụ huynh",
+      "Tiền sử bệnh lí và chiều cao cân nặng của mỗi học sinh",
+      "Sở thích cá nhân và năng khiếu nghệ thuật của từng em"
+    ],
+    "answer": 0,
+    "explanation": "Tìm hiểu tập thể học sinh gồm tìm hiểu trình độ phát triển, truyền thống tập thể, bầu không khí, các mối quan hệ, sự phân hóa các nhóm tự phát, thủ lĩnh tự phát và mặt mạnh, mặt yếu chung."
+  },
+  {
+    "id": "gdh-c4-032",
+    "level": "nb",
+    "prompt": "Phương pháp nào sau đây giúp giáo viên chủ nhiệm nhận biết thái độ, tình cảm và năng lực của học sinh một cách chân thật nhất qua tình huống tự nhiên hoặc nhân tạo?",
+    "options": [
+      "Thu thập thông tin qua phiếu khảo sát trực tuyến",
+      "Quan sát có chủ định hoặc ngẫu nhiên",
+      "Phỏng vấn riêng cha mẹ học sinh",
+      "Nghiên cứu học bạ và sổ liên lạc"
+    ],
+    "answer": 1,
+    "explanation": "Quan sát có chủ định hoặc ngẫu nhiên học sinh thông qua hoạt động và các tình huống tự nhiên hay nhân tạo giúp giáo viên thấy được thái độ, tình cảm, năng lực của các em một cách chân thật nhất."
+  },
+  {
+    "id": "gdh-c4-033",
+    "level": "nb",
+    "prompt": "Những tài liệu nào sau đây thuộc nhóm sản phẩm hoạt động của học sinh dùng để tìm hiểu các em?",
+    "options": [
+      "Học bạ, sơ yếu lí lịch và giấy khai sinh",
+      "Biên bản họp hội đồng sư phạm và kế hoạch năm học của trường",
+      "Bài làm, báo tường, nhật kí và các sản phẩm lao động, học tập",
+      "Phiếu thu học phí và danh sách đóng bảo hiểm y tế"
+    ],
+    "answer": 2,
+    "explanation": "Nghiên cứu sản phẩm hoạt động của học sinh gồm việc xem xét bài làm, báo tường, nhật kí, các sản phẩm lao động, học tập của các em để hiểu tâm tư, năng lực và thái độ."
+  },
+  {
+    "id": "gdh-c4-034",
+    "level": "nb",
+    "prompt": "Công việc tìm hiểu học sinh lớp chủ nhiệm cần được tiến hành trong khoảng thời gian nào?",
+    "options": [
+      "Chỉ tiến hành khi lớp xảy ra sự cố vi phạm nội quy",
+      "Chỉ tiến hành trong hai tuần đầu tiên khi mới nhận lớp",
+      "Tiến hành thường xuyên, liên tục trong suốt năm học",
+      "Chỉ tiến hành vào cuối học kì I và cuối năm học"
+    ],
+    "answer": 2,
+    "explanation": "Tìm hiểu học sinh không phải việc làm ngắn hạn đầu năm mà phải tiến hành thường xuyên, liên tục trong suốt năm học để hiểu học sinh cập nhật, đầy đủ và sâu sắc nhất."
+  },
+  {
+    "id": "gdh-c4-035",
+    "level": "nb",
+    "prompt": "Việc đọc lí lịch, học bạ, sổ liên lạc của học sinh thuộc cách thức tìm hiểu nào sau đây?",
+    "options": [
+      "Điều tra bằng phiếu hỏi",
+      "Quan sát trong tình huống nhân tạo",
+      "Nghiên cứu hồ sơ học sinh",
+      "Trao đổi trực tiếp với các lực lượng giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Đọc lí lịch, học bạ, sổ liên lạc là phương pháp nghiên cứu hồ sơ học sinh, giúp giáo viên có thông tin nền tảng ban đầu về quá trình học tập, rèn luyện và hoàn cảnh của từng em."
+  },
+  {
+    "id": "gdh-c4-036",
+    "level": "nb",
+    "prompt": "Trong quá trình xử lí thông tin tìm hiểu học sinh, giáo viên chủ nhiệm cần tránh thái độ nào sau đây?",
+    "options": [
+      "Phối hợp nhiều cách thức tìm hiểu khác nhau",
+      "Hời hợt, chủ quan, thiên vị và cảm tính trong đánh giá",
+      "Phân tích, tổng hợp, so sánh và phân loại thông tin",
+      "Ghi chép và lưu giữ thông tin một cách có hệ thống"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm cần phân tích, tổng hợp, so sánh để rút ra kết luận khách quan, khoa học, tuyệt đối tránh hời hợt, chủ quan, thiên vị hoặc cảm tính khi đánh giá học sinh."
+  },
+  {
+    "id": "gdh-c4-037",
+    "level": "nb",
+    "prompt": "Sau khi phân tích và xử lí thông tin tìm hiểu học sinh, giáo viên chủ nhiệm tiến hành bước công việc nào tiếp theo để có kế hoạch tác động phù hợp?",
+    "options": [
+      "Chuyển toàn bộ hồ sơ sang cho giáo viên bộ môn tự xử lí",
+      "Đình chỉ học tập đối với những học sinh có biểu hiện cá biệt",
+      "Công khai toàn bộ thông tin cá nhân của học sinh trên bảng tin lớp",
+      "Phân loại học sinh theo nhiều tiêu chí khác nhau"
+    ],
+    "answer": 3,
+    "explanation": "Sau khi phân tích, xử lí thông tin, giáo viên chủ nhiệm tiến hành phân loại học sinh theo các tiêu chí như học lực, hạnh kiểm, nguyên nhân, quan hệ xã hội, đặc điểm tính cách hay đối tượng đặc biệt để có kế hoạch tác động phù hợp."
+  },
+  {
+    "id": "gdh-c4-038",
+    "level": "th",
+    "prompt": "Vì sao giáo viên chủ nhiệm cần tìm hiểu học sinh nhằm biến quá trình giáo dục của giáo viên thành quá trình tự giáo dục của học sinh?",
+    "options": [
+      "Vì quá trình tự giáo dục không cần đến sự định hướng của nhà trường",
+      "Vì giáo viên không đủ thời gian để theo dõi sát sao từng hành vi của học sinh",
+      "Vì học sinh vừa là đối tượng giáo dục vừa là chủ thể tích cực của hoạt động giáo dục",
+      "Vì quy định của Bộ Giáo dục yêu cầu giảm vai trò hướng dẫn của giáo viên"
+    ],
+    "answer": 2,
+    "explanation": "Học sinh là chủ thể của quá trình phát triển nhân cách. Khi hiểu rõ học sinh, giáo viên mới lựa chọn được tác động phù hợp để khơi dậy tính tự giác, biến yêu cầu giáo dục thành nhu cầu tự giáo dục của các em."
+  },
+  {
+    "id": "gdh-c4-039",
+    "level": "th",
+    "prompt": "Việc phát hiện các nhóm tự phát và thủ lĩnh tự phát khi tìm hiểu tập thể học sinh có ý nghĩa sư phạm gì đối với giáo viên chủ nhiệm?",
+    "options": [
+      "Giúp giáo viên xác định danh sách học sinh cần khen thưởng cuối kì",
+      "Giúp giáo viên dễ dàng phân chia chỗ ngồi theo kết quả học tập",
+      "Giúp giáo viên giải tán ngay lập tức mọi nhóm bạn thân trong lớp",
+      "Giúp giáo viên nắm bắt cấu trúc quan hệ không chính thức để định hướng và cảm hóa tập thể"
+    ],
+    "answer": 3,
+    "explanation": "Trong tập thể lớp luôn tồn tại các nhóm tự phát và thủ lĩnh tự phát có ảnh hưởng lớn đến dư luận và hành vi học sinh. Nắm bắt được điều này giúp giáo viên điều chỉnh quan hệ tập thể và phát huy ảnh hưởng tích cực."
+  },
+  {
+    "id": "gdh-c4-040",
+    "level": "th",
+    "prompt": "Tại sao giáo viên chủ nhiệm không nên chỉ dựa vào một phương pháp duy nhất như nghiên cứu hồ sơ học bạ để đánh giá học sinh?",
+    "options": [
+      "Vì hồ sơ chỉ phản ánh quá khứ và kết quả bề mặt, cần phối hợp nhiều cách để có bức tranh toàn diện",
+      "Vì giáo viên chủ nhiệm không có quyền xem học bạ của học sinh năm trước",
+      "Vì chỉ có phiếu khảo sát mới cung cấp được thông tin chính xác tuyệt đối",
+      "Vì hồ sơ học bạ thường bị thất lạc vào đầu mỗi năm học"
+    ],
+    "answer": 0,
+    "explanation": "Mỗi phương pháp tìm hiểu có ưu và nhược điểm riêng. Giáo viên cần phối hợp nhiều cách thức (hồ sơ, quan sát, trao đổi, sản phẩm hoạt động, phiếu hỏi) để có bức tranh hệ thống, khách quan và cập nhật về học sinh."
+  },
+  {
+    "id": "gdh-c4-041",
+    "level": "th",
+    "prompt": "Mục đích sâu xa của việc phân tích nguyên nhân đằng sau các hiện trạng học tập hoặc hành vi của học sinh là gì?",
+    "options": [
+      "Để làm căn cứ trừ điểm thi đua hằng tuần của tổ",
+      "Để tìm ra biện pháp giáo dục trúng đích, phù hợp với từng đối tượng",
+      "Để hoàn thành báo cáo thống kê số liệu gửi ban giám hiệu",
+      "Để quy trách nhiệm chính xác cho gia đình hay bạn bè của học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Thu thập thông tin chính xác phải đi đôi với việc phân tích nguyên nhân của các hiện trạng. Chỉ khi hiểu rõ nguyên nhân gốc rễ, giáo viên chủ nhiệm mới đề ra được biện pháp giáo dục phù hợp và hiệu quả."
+  },
+  {
+    "id": "gdh-c4-042",
+    "level": "th",
+    "prompt": "Ý nghĩa của việc phát hiện những yếu tố mới, những nhân tố tích cực trong quá trình tìm hiểu cá nhân học sinh là gì?",
+    "options": [
+      "Để bồi dưỡng làm lực lượng nòng cốt cho phong trào chung của tập thể lớp",
+      "Để tách các em ra khỏi tập thể lớp hiện tại",
+      "Để miễn nhiệm toàn bộ nhiệm vụ học tập cho những học sinh đó",
+      "Để thay thế hoàn toàn vai trò của giáo viên chủ nhiệm"
+    ],
+    "answer": 0,
+    "explanation": "Tìm hiểu cá nhân học sinh giúp phát hiện mặt mạnh, mặt yếu và đặc biệt là những nhân tố tích cực để bồi dưỡng làm nòng cốt thúc đẩy phong trào chung của lớp."
+  },
+  {
+    "id": "gdh-c4-043",
+    "level": "th",
+    "prompt": "Vì sao tìm hiểu học sinh phải là công việc diễn ra liên tục suốt năm học thay vì chỉ thực hiện trong giai đoạn đầu nhận lớp?",
+    "options": [
+      "Vì quy định của nhà trường yêu cầu giáo viên nộp báo cáo tìm hiểu học sinh mỗi tuần",
+      "Vì tâm sinh lí, hoàn cảnh và các mối quan hệ của học sinh luôn vận động, biến đổi",
+      "Vì đến cuối năm học giáo viên mới cần sử dụng thông tin để ghi học bạ",
+      "Vì đầu năm học học sinh thường cố tình che giấu toàn bộ thông tin cá nhân"
+    ],
+    "answer": 1,
+    "explanation": "Nhân cách, tâm sinh lí, hoàn cảnh sống và các mối quan hệ của học sinh không đứng yên mà luôn phát triển, biến đổi theo thời gian. Do đó việc tìm hiểu phải thường xuyên, liên tục để nắm bắt kịp thời."
+  },
+  {
+    "id": "gdh-c4-044",
+    "level": "th",
+    "prompt": "Việc trao đổi với giáo viên bộ môn và giáo viên chủ nhiệm năm trước giúp ích gì cho công tác tìm hiểu học sinh?",
+    "options": [
+      "Giúp thống nhất việc miễn kiểm tra miệng cho những học sinh có hoàn cảnh khó khăn",
+      "Giúp thu thập góc nhìn đa chiều về thái độ học tập, tính cách và sự tiến bộ qua thời gian của học sinh",
+      "Giúp chuyển giao trách nhiệm quản lí kỉ luật lớp cho giáo viên bộ môn",
+      "Giúp giáo viên chủ nhiệm mới đỡ phải trực tiếp quan sát học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Trao đổi với giáo viên chủ nhiệm cũ và giáo viên bộ môn cung cấp thông tin đa chiều, liên tục về biểu hiện của học sinh ở nhiều môn học và giai đoạn khác nhau, làm cơ sở đối chiếu khách quan."
+  },
+  {
+    "id": "gdh-c4-045",
+    "level": "th",
+    "prompt": "Khi phân loại học sinh dựa trên thông tin đã thu thập, việc phân loại theo nhiều tiêu chí khác nhau (học lực, hạnh kiểm, quan hệ xã hội, đối tượng đặc biệt) nhằm mục đích gì?",
+    "options": [
+      "Để có kế hoạch theo dõi và lựa chọn tác động sư phạm phù hợp với từng nhóm đối tượng",
+      "Để xếp hạng công khai từ cao xuống thấp nhằm tạo áp lực cạnh tranh",
+      "Để chia lớp thành các nhóm cố định không giao lưu với nhau",
+      "Để giảm bớt số lượng học sinh tham gia hoạt động ngoại khóa"
+    ],
+    "answer": 0,
+    "explanation": "Phân loại học sinh theo nhiều tiêu chí giúp giáo viên chủ nhiệm nhận diện rõ đặc điểm, nhu cầu của từng nhóm đối tượng, từ đó xây dựng kế hoạch theo dõi và biện pháp giáo dục cá biệt hóa phù hợp."
+  },
+  {
+    "id": "gdh-c4-046",
+    "level": "vd",
+    "prompt": "Đầu năm học mới nhận lớp 7A, cô Lan thấy trong học bạ năm lớp 6 em Nam bị nhận xét là thiếu tập trung và hay gây mất trật tự. Để đánh giá khách quan trước khi đề ra biện pháp giáo dục, cô Lan nên làm gì?",
+    "options": [
+      "Sắp xếp ngay em Nam ngồi bàn đầu một mình và hạn chế giao tiếp với các bạn",
+      "Giữ nguyên định kiến từ học bạ cũ và chờ đến cuối học kì I mới xem xét lại",
+      "Kết hợp quan sát em Nam trong các hoạt động tự nhiên, trao đổi với giáo viên cũ, gia đình và chính em Nam để tìm nguyên nhân",
+      "Thông báo nhận xét trong học bạ trước toàn lớp để các bạn cùng giám sát em Nam"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên cần tránh định kiến, cảm tính từ thông tin một chiều. Kết hợp quan sát thực tế và trao đổi đa chiều với giáo viên cũ, gia đình và học sinh giúp cô Lan tìm ra nguyên nhân thật sự và có biện pháp phù hợp."
+  },
+  {
+    "id": "gdh-c4-047",
+    "level": "vd",
+    "prompt": "Trong lớp 9B có một nhóm học sinh khá thân nhau nhưng thường rủ nhau trốn tiết. Khi tìm hiểu, thầy Dũng nhận ra em Tuấn là người luôn khởi xướng và được nhóm bạn nghe theo. Cách vận dụng thông tin này hợp lí nhất là gì?",
+    "options": [
+      "Kỉ luật nặng nhất đối với em Tuấn và tách em khỏi lớp học",
+      "Phớt lờ hành vi của nhóm để tránh gây căng thẳng trong tập thể lớp",
+      "Tìm hiểu hoàn cảnh, tâm lí của em Tuấn để cảm hóa và định hướng em phát huy vai trò tích cực trong nhóm",
+      "Cấm toàn bộ học sinh trong lớp nói chuyện với em Tuấn trong giờ ra chơi"
+    ],
+    "answer": 2,
+    "explanation": "Em Tuấn là thủ lĩnh tự phát có ảnh hưởng lớn đến nhóm bạn. Giáo viên cần tìm hiểu nguyên nhân, tâm lí để cảm hóa thủ lĩnh tự phát, từ đó chuyển hóa ảnh hưởng của em theo hướng tích cực cho cả nhóm."
+  },
+  {
+    "id": "gdh-c4-048",
+    "level": "vd",
+    "prompt": "Để tìm hiểu nguyện vọng thực chất của học sinh lớp 11 về định hướng tổ chức sinh hoạt ngoại khóa mà các em ngại nói trực tiếp trước lớp, phương pháp nào sau đây là phù hợp nhất?",
+    "options": [
+      "Gọi điện thoại hỏi trực tiếp từng phụ huynh về sở thích của con em họ",
+      "Yêu cầu lớp trưởng tự quyết định thay cho toàn thể học sinh trong lớp",
+      "Sử dụng phiếu hỏi hoặc phiếu khảo sát ẩn danh kết hợp trao đổi thân mật theo nhóm nhỏ",
+      "Kiểm tra học bạ và sổ đầu bài của hai tuần gần nhất"
+    ],
+    "answer": 2,
+    "explanation": "Phiếu hỏi, phiếu khảo sát giúp thu thập thông tin nhanh, rộng và kín đáo về tâm tư, nguyện vọng của học sinh, đặc biệt hiệu quả khi các em còn e ngại bộc lộ trực tiếp trước đám đông."
+  },
+  {
+    "id": "gdh-c4-049",
+    "level": "vd",
+    "prompt": "Giữa học kì I, em Hoa vốn học giỏi và năng nổ bỗng trở nên trầm lặng, kết quả học tập giảm sút rõ rệt. Tình huống này đòi hỏi giáo viên chủ nhiệm phải thể hiện nguyên tắc nào trong công tác tìm hiểu học sinh?",
+    "options": [
+      "Tìm hiểu thường xuyên, liên tục để kịp thời phát hiện biến đổi và tìm hiểu nguyên nhân",
+      "Chờ đến khi tổng kết học kì mới trao đổi với phụ huynh về điểm số",
+      "Giao cho lớp phó học tập nhắc nhở em Hoa phải cố gắng hơn",
+      "Chỉ dựa vào kết quả phân loại đầu năm để giữ ổn định kế hoạch"
+    ],
+    "answer": 0,
+    "explanation": "Tình huống minh họa rõ yêu cầu tìm hiểu học sinh phải thường xuyên, liên tục suốt năm học. Khi có sự thay đổi đột ngột ở học sinh, giáo viên cần kịp thời tìm hiểu nguyên nhân để hỗ trợ đúng lúc."
+  },
+  {
+    "id": "gdh-c4-050",
+    "level": "vd",
+    "prompt": "Khi đọc một bài viết trên báo tường và nhật kí lớp do học sinh thực hiện, cô giáo chủ nhiệm nhận thấy nhiều em bày tỏ áp lực về kì vọng điểm số từ gia đình. Cô giáo đang vận dụng cách thức tìm hiểu học sinh nào?",
+    "options": [
+      "Điều tra xã hội học qua phỏng vấn chuyên sâu",
+      "Nghiên cứu sản phẩm hoạt động của học sinh",
+      "Nghiên cứu hồ sơ hành chính của học sinh",
+      "Quan sát có chủ định trong giờ học chính khóa"
+    ],
+    "answer": 1,
+    "explanation": "Bài làm, báo tường, nhật kí là những sản phẩm hoạt động của học sinh. Nghiên cứu các sản phẩm này giúp giáo viên nắm bắt chân thực tâm tư, tình cảm và những vấn đề học sinh đang gặp phải."
+  },
+  {
+    "id": "gdh-c4-051",
+    "level": "nb",
+    "prompt": "Kế hoạch giáo dục của lớp chủ nhiệm được định nghĩa là gì?",
+    "options": [
+      "Văn bản quy định các hình thức xử phạt đối với học sinh vi phạm nội quy trường",
+      "Bản thống kê danh sách học sinh và điểm số các môn học qua từng học kì",
+      "Lịch phân công giảng dạy các môn văn hóa của giáo viên bộ môn",
+      "Bản thiết kế cụ thể toàn bộ nội dung hoạt động giáo dục và là chương trình hành động của lớp trong một giai đoạn"
+    ],
+    "answer": 3,
+    "explanation": "Kế hoạch giáo dục của lớp chủ nhiệm là bản thiết kế cụ thể toàn bộ nội dung hoạt động giáo dục của lớp, là chương trình hành động thực thi của lớp trong một giai đoạn cụ thể nhằm thực hiện mục tiêu giáo dục."
+  },
+  {
+    "id": "gdh-c4-052",
+    "level": "nb",
+    "prompt": "Kế hoạch giáo dục của lớp chủ nhiệm phản ánh trực tiếp những năng lực nào của người giáo viên chủ nhiệm?",
+    "options": [
+      "Năng lực quản trị nhân sự doanh nghiệp và điều hành tài chính",
+      "Năng lực thiết kế, dự đoán, tìm hiểu, nắm bắt và xử lí thông tin",
+      "Năng lực nghiên cứu lí thuyết hàn lâm và biên soạn giáo trình đại học",
+      "Năng lực giảng dạy chuyên sâu một môn học tự nhiên hoặc xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Kế hoạch giáo dục là kết quả sáng tạo của giáo viên chủ nhiệm, phản ánh năng lực thiết kế, năng lực dự đoán, tìm hiểu, nắm bắt và xử lí thông tin của họ."
+  },
+  {
+    "id": "gdh-c4-053",
+    "level": "nb",
+    "prompt": "Một trong những ý nghĩa quan trọng của kế hoạch giáo dục đối với giáo viên chủ nhiệm và học sinh là gì?",
+    "options": [
+      "Giúp giáo viên chủ nhiệm và học sinh chủ động trong hoạt động, tiết kiệm thời gian, công sức",
+      "Loại bỏ sự cần thiết của việc phối hợp với cha mẹ học sinh",
+      "Đảm bảo mọi học sinh đều đạt thành tích học tập xuất sắc như nhau",
+      "Thay thế hoàn toàn việc kiểm tra, đánh giá kết quả rèn luyện cuối năm"
+    ],
+    "answer": 0,
+    "explanation": "Kế hoạch giáo dục giúp vạch ra phương hướng phát triển tập thể, thực hiện hoạt động thống nhất, giúp giáo viên chủ nhiệm và học sinh chủ động, tiết kiệm thời gian, công sức và huy động sức mạnh tổng hợp."
+  },
+  {
+    "id": "gdh-c4-054",
+    "level": "nb",
+    "prompt": "Yêu cầu cơ bản của bản kế hoạch giáo dục lớp chủ nhiệm phải thể hiện đầy đủ ba tính chất nào sau đây?",
+    "options": [
+      "Tính trừu tượng, tính ổn định và tính khép kín",
+      "Tính ngắn gọn, tính đồng loạt và tính bắt buộc",
+      "Tính toàn diện, tính cụ thể và tính trọng tâm",
+      "Tính cá nhân hóa, tính tự phát và tính linh động"
+    ],
+    "answer": 2,
+    "explanation": "Yêu cầu của kế hoạch giáo dục lớp chủ nhiệm phải thể hiện tính toàn diện, tính cụ thể và tính trọng tâm, trọng điểm của từng thời gian và từng mặt nội dung giáo dục."
+  },
+  {
+    "id": "gdh-c4-055",
+    "level": "nb",
+    "prompt": "Tính toàn diện của kế hoạch giáo dục lớp chủ nhiệm được hiểu như thế nào?",
+    "options": [
+      "Đề cập đến tất cả các nội dung giáo dục toàn diện cho học sinh, không xem nhẹ nội dung nào",
+      "Ghi chép chi tiết từng giờ học chính khóa của mọi giáo viên bộ môn",
+      "Mời toàn bộ phụ huynh đến tham dự mọi buổi sinh hoạt lớp",
+      "Chỉ tập trung nâng cao điểm số các môn thi tốt nghiệp cho học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Tính toàn diện của kế hoạch giáo dục là đề cập đến tất cả các nội dung giáo dục toàn diện cho học sinh (đạo đức, trí tuệ, lao động, thẩm mĩ, thể chất...), không xem nhẹ một nội dung giáo dục nào."
+  },
+  {
+    "id": "gdh-c4-056",
+    "level": "nb",
+    "prompt": "Trong quy trình 6 bước xây dựng kế hoạch giáo dục của lớp chủ nhiệm, bước đầu tiên cần thực hiện là gì?",
+    "options": [
+      "Xây dựng các biện pháp và điều kiện thực hiện",
+      "Phân tích, đánh giá tình hình, đặc điểm lớp học",
+      "Phân công lực lượng tham gia và tiến độ thực hiện",
+      "Xác định mục tiêu, chỉ tiêu cần đạt của lớp"
+    ],
+    "answer": 1,
+    "explanation": "Quy trình 6 bước xây dựng kế hoạch giáo dục lớp chủ nhiệm bắt đầu bằng bước phân tích, đánh giá tình hình, đặc điểm lớp học để làm căn cứ thực tiễn cho các bước tiếp theo."
+  },
+  {
+    "id": "gdh-c4-057",
+    "level": "nb",
+    "prompt": "Bước thứ hai trong quy trình 6 bước xây dựng kế hoạch giáo dục của lớp chủ nhiệm là gì?",
+    "options": [
+      "Định hướng kiểm tra, đánh giá và điều chỉnh kế hoạch",
+      "Phân công lực lượng tham gia thực hiện",
+      "Xác định mục tiêu, chỉ tiêu cần đạt",
+      "Xây dựng nội dung hoạt động giáo dục cụ thể"
+    ],
+    "answer": 2,
+    "explanation": "Sau khi phân tích, đánh giá tình hình đặc điểm lớp học ở bước 1, giáo viên chủ nhiệm tiến hành bước 2 là xác định mục tiêu, chỉ tiêu cần đạt của lớp."
+  },
+  {
+    "id": "gdh-c4-058",
+    "level": "nb",
+    "prompt": "Bước cuối cùng (bước 6) trong quy trình xây dựng kế hoạch giáo dục của lớp chủ nhiệm là gì?",
+    "options": [
+      "Phân công lực lượng tham gia và thể hiện tiến độ thực hiện",
+      "Báo cáo và xin chữ kí xác nhận của ban đại diện cha mẹ học sinh",
+      "Định hướng kiểm tra, đánh giá và điều chỉnh việc thực hiện kế hoạch",
+      "Xây dựng các biện pháp, điều kiện thực hiện phù hợp"
+    ],
+    "answer": 2,
+    "explanation": "Bước 6 trong quy trình xây dựng kế hoạch giáo dục lớp chủ nhiệm là định hướng kiểm tra, đánh giá và điều chỉnh việc thực hiện kế hoạch."
+  },
+  {
+    "id": "gdh-c4-059",
+    "level": "nb",
+    "prompt": "Khi biểu đạt mục tiêu trong kế hoạch giáo dục lớp chủ nhiệm, mục tiêu cần đáp ứng những yêu cầu nào sau đây?",
+    "options": [
+      "Cụ thể, dễ hiểu, có tính định hướng, đo lường được, vừa sức và có giới hạn thời gian",
+      "Đạt chuẩn cao nhất của toàn trường bất kể trình độ thực tế của lớp",
+      "Chỉ tập trung vào chỉ tiêu học lực và bỏ qua các hoạt động phong trào",
+      "Khái quát, trừu tượng và không giới hạn thời gian hoàn thành"
+    ],
+    "answer": 0,
+    "explanation": "Yêu cầu biểu đạt mục tiêu trong kế hoạch giáo dục lớp chủ nhiệm phải cụ thể, dễ hiểu, có tính định hướng, có khả năng đo lường được, vừa sức với lớp và có giới hạn về thời gian."
+  },
+  {
+    "id": "gdh-c4-060",
+    "level": "th",
+    "prompt": "Vì sao khi xây dựng kế hoạch giáo dục lớp chủ nhiệm, giáo viên phải căn cứ đồng thời vào mục tiêu của ngành, của nhà trường và đặc điểm riêng của lớp?",
+    "options": [
+      "Để sao chép nguyên văn kế hoạch của nhà trường thành kế hoạch của lớp",
+      "Để giảm bớt các hoạt động tập thể không nằm trong chương trình môn học",
+      "Để đảm bảo kế hoạch vừa đi đúng định hướng chung vừa phù hợp, khả thi với thực tế lớp học",
+      "Để đáp ứng yêu cầu hình thức khi kiểm tra hồ sơ giáo viên đầu năm"
+    ],
+    "answer": 2,
+    "explanation": "Căn cứ vào mục tiêu của ngành và trường giúp đảm bảo tính thống nhất, đúng hướng; căn cứ vào đặc điểm lớp và địa phương giúp kế hoạch sát thực tiễn, hợp lí và khả thi khi triển khai."
+  },
+  {
+    "id": "gdh-c4-061",
+    "level": "th",
+    "prompt": "Tính cụ thể và tính trọng tâm trong yêu cầu xây dựng kế hoạch giáo dục lớp chủ nhiệm bổ sung cho nhau như thế nào?",
+    "options": [
+      "Tính cụ thể xác định rõ việc, thời gian, biện pháp, lực lượng; còn tính trọng tâm giúp dồn sức vào nhiệm vụ then chốt từng giai đoạn",
+      "Tính cụ thể giúp kế hoạch ngắn gọn, còn tính trọng tâm giúp loại bỏ các môn phụ",
+      "Tính cụ thể dành cho học sinh giỏi, còn tính trọng tâm dành cho học sinh yếu",
+      "Tính cụ thể chỉ áp dụng cho học kì I, còn tính trọng tâm áp dụng cho học kì II"
+    ],
+    "answer": 0,
+    "explanation": "Tính cụ thể đòi hỏi làm rõ hoạt động, thời gian, biện pháp, lực lượng và dự kiến kết quả; tính trọng tâm giúp xác định hoạt động ưu tiên theo từng thời điểm và đặc thù lớp học để đạt hiệu quả cao."
+  },
+  {
+    "id": "gdh-c4-062",
+    "level": "th",
+    "prompt": "Việc phân công lực lượng tham gia và thể hiện tiến độ thực hiện trong bản kế hoạch giáo dục lớp chủ nhiệm có tác dụng trực tiếp gì?",
+    "options": [
+      "Gắn công việc với trách nhiệm cá nhân, giúp giáo viên dễ dàng theo dõi quá trình và kết quả thực hiện",
+      "Giúp rút ngắn thời gian thực học trong năm học xuống dưới 35 tuần",
+      "Giúp giáo viên chủ nhiệm không cần trực tiếp tham gia các hoạt động của lớp",
+      "Buộc phụ huynh phải chịu hoàn toàn trách nhiệm về kết quả rèn luyện của lớp"
+    ],
+    "answer": 0,
+    "explanation": "Phân công rõ người phụ trách, người tham gia và mốc thời gian bắt đầu - kết thúc giúp gắn công việc với trách nhiệm cụ thể, tạo thuận lợi cho việc theo dõi tiến độ và đánh giá kết quả."
+  },
+  {
+    "id": "gdh-c4-063",
+    "level": "th",
+    "prompt": "Trong bước 6 (định hướng kiểm tra, đánh giá và điều chỉnh kế hoạch), việc xây dựng hệ thống thông tin phản hồi thường xuyên có ý nghĩa gì?",
+    "options": [
+      "Để phân tích kết quả đạt và chưa đạt, điều chỉnh kịp thời kế hoạch và tích lũy thông tin cho chu kì sau",
+      "Để thay thế hoàn toàn việc tổng kết đánh giá học sinh cuối năm học",
+      "Để chứng minh bản kế hoạch ban đầu của giáo viên luôn hoàn hảo",
+      "Để xử phạt kịp thời những học sinh không tham gia đóng góp ý kiến"
+    ],
+    "answer": 0,
+    "explanation": "Hệ thống thông tin phản hồi giúp giáo viên theo dõi thường xuyên, phân tích những mặt đạt và chưa đạt của từng bước nhằm điều chỉnh kịp thời và làm cơ sở xây dựng kế hoạch cho chu kì tiếp theo."
+  },
+  {
+    "id": "gdh-c4-064",
+    "level": "th",
+    "prompt": "Tại sao một bản kế hoạch giáo dục lớp chủ nhiệm càng khoa học thì khả năng thực hiện càng cao và quyết định hiệu quả công tác chủ nhiệm?",
+    "options": [
+      "Vì kế hoạch khoa học thường dài và chứa nhiều thuật ngữ lí luận phức tạp",
+      "Vì kế hoạch khoa học được ban giám hiệu thực hiện thay cho giáo viên chủ nhiệm",
+      "Vì kế hoạch khoa học được xây dựng trên cơ sở phân tích thực tiễn, dự báo đúng, mục tiêu rõ và biện pháp khả thi",
+      "Vì kế hoạch khoa học không bao giờ cần phải điều chỉnh trong suốt năm học"
+    ],
+    "answer": 2,
+    "explanation": "Kế hoạch khoa học xuất phát từ việc nắm bắt, xử lí thông tin chính xác về lớp, xác định mục tiêu đo lường được và biện pháp khả thi, giúp tổ chức thực hiện chủ động và đạt hiệu quả cao."
+  },
+  {
+    "id": "gdh-c4-065",
+    "level": "th",
+    "prompt": "Khi dự báo về khả năng phát triển từng mặt của lớp để xây dựng kế hoạch giáo dục, giáo viên chủ nhiệm cần dựa trên cơ sở nào?",
+    "options": [
+      "Cảm tính cá nhân và mong muốn chủ quan của riêng giáo viên",
+      "Mức độ đóng góp kinh phí của ban đại diện cha mẹ học sinh",
+      "Thành tích của các lớp anh chị khóa trước trong trường",
+      "Kết quả phân tích đặc điểm lớp học, thuận lợi, khó khăn và xu hướng phát triển của tập thể"
+    ],
+    "answer": 3,
+    "explanation": "Dự báo khả năng phát triển của lớp phải dựa trên căn cứ khách quan từ việc phân tích đặc điểm, mặt mạnh, mặt yếu, thuận lợi và khó khăn của tập thể học sinh và các lực lượng phối hợp."
+  },
+  {
+    "id": "gdh-c4-066",
+    "level": "th",
+    "prompt": "Trong bước xây dựng các biện pháp và điều kiện thực hiện (bước 4), giáo viên chủ nhiệm cần đảm bảo yêu cầu nào đối với mỗi nội dung hoạt động?",
+    "options": [
+      "Mô tả cụ thể, rõ ràng, khả thi các biện pháp, phương tiện hỗ trợ và hình thức tổ chức",
+      "Chỉ nêu tên phương pháp chung chung để học sinh tự nghĩ cách làm",
+      "Chỉ sử dụng các biện pháp đòi hỏi kinh phí lớn từ nhà trường",
+      "Áp dụng duy nhất một biện pháp cố định cho mọi nội dung hoạt động"
+    ],
+    "answer": 0,
+    "explanation": "Bước 4 đòi hỏi lựa chọn cách thức thực hiện cụ thể, rõ ràng, tính khả thi cao, mô tả đầy đủ biện pháp, phương tiện, thiết bị hỗ trợ và hình thức tổ chức phù hợp với từng nội dung công việc."
+  },
+  {
+    "id": "gdh-c4-067",
+    "level": "th",
+    "prompt": "Mục tiêu của bước 1 (phân tích, đánh giá tình hình, đặc điểm lớp học) khác với bước 3 (xây dựng nội dung hoạt động giáo dục cụ thể) ở điểm nào?",
+    "options": [
+      "Bước 1 chỉ xem xét mặt yếu của lớp, còn bước 3 chỉ xem xét mặt mạnh",
+      "Bước 1 do hiệu trưởng thực hiện, còn bước 3 do lớp trưởng thực hiện",
+      "Bước 1 thực hiện vào cuối năm học, còn bước 3 thực hiện vào đầu năm học",
+      "Bước 1 tìm ra thực trạng, thuận lợi và khó khăn làm căn cứ; bước 3 xác lập các công việc cụ thể cần tiến hành để đạt mục tiêu"
+    ],
+    "answer": 3,
+    "explanation": "Bước 1 nhằm khái quát đặc điểm, thuận lợi, khó khăn của trường, lớp và lực lượng phối hợp; từ mục tiêu đặt ra ở bước 2, bước 3 thiết kế các nội dung công việc cụ thể theo từng khoảng thời gian."
+  },
+  {
+    "id": "gdh-c4-068",
+    "level": "vd",
+    "prompt": "Trong bản kế hoạch năm học của lớp 8A, cô giáo ghi mục tiêu: 'Phấn đấu 100% học sinh nâng cao ý thức học tập và rèn luyện tốt'. Theo yêu cầu biểu đạt mục tiêu kế hoạch giáo dục, mục tiêu này còn hạn chế ở điểm nào?",
+    "options": [
+      "Vượt quá phạm vi nhiệm vụ của giáo viên chủ nhiệm lớp",
+      "Chưa cụ thể, khó đo lường được mức độ đạt và thiếu giới hạn thời gian thực hiện",
+      "Quá chú trọng vào hoạt động trải nghiệm mà bỏ qua học tập",
+      "Không phù hợp với định hướng giáo dục toàn diện của nhà trường"
+    ],
+    "answer": 1,
+    "explanation": "Mục tiêu kế hoạch giáo dục cần cụ thể, dễ hiểu, có khả năng đo lường được, vừa sức và có giới hạn thời gian. Cách diễn đạt 'nâng cao ý thức' và 'rèn luyện tốt' còn chung chung, khó kiểm tra đánh giá."
+  },
+  {
+    "id": "gdh-c4-069",
+    "level": "vd",
+    "prompt": "Lớp 10C đầu năm học có tình trạng học sinh còn rụt rè, ít gắn kết và hay đi học muộn. Khi xây dựng kế hoạch tháng 9, thầy Tuấn chọn việc rèn nền nếp đi học đúng giờ và tổ chức sinh hoạt làm quen tập thể làm ưu tiên hàng đầu. Thầy Tuấn đang đảm bảo yêu cầu nào của kế hoạch giáo dục?",
+    "options": [
+      "Tính bất biến của kế hoạch năm học",
+      "Tính đồng loạt giữa các khối lớp",
+      "Tính trừu tượng của kế hoạch giáo dục",
+      "Tính trọng tâm của kế hoạch giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Tính trọng tâm đòi hỏi tùy từng thời gian và tình hình cụ thể của lớp mà nhấn mạnh vào hoạt động then chốt. Đầu năm lớp 10 chưa ổn định nên ưu tiên nền nếp và gắn kết tập thể là rất phù hợp."
+  },
+  {
+    "id": "gdh-c4-070",
+    "level": "vd",
+    "prompt": "Sau khi triển khai kế hoạch giáo dục học kì I được một tháng, cô Hương nhận thấy một số chỉ tiêu về phong trào văn nghệ không phù hợp do lịch học tăng cường của lớp thay đổi. Theo quy trình xây dựng kế hoạch, cô Hương cần làm gì?",
+    "options": [
+      "Phân tích kết quả thực tế và điều chỉnh kịp thời các nội dung, tiến độ cho phù hợp",
+      "Giữ nguyên kế hoạch cũ và bắt buộc học sinh phải hoàn thành bằng mọi giá",
+      "Hủy bỏ toàn bộ kế hoạch giáo dục của lớp trong phần còn lại của năm học",
+      "Chuyển sang thực hiện kế hoạch của lớp khác có cùng khối"
+    ],
+    "answer": 0,
+    "explanation": "Bước 6 trong quy trình xây dựng kế hoạch nhấn mạnh việc theo dõi thường xuyên, phân tích kết quả đạt và chưa đạt để điều chỉnh kịp thời khi điều kiện thực tế thay đổi."
+  },
+  {
+    "id": "gdh-c4-071",
+    "level": "vd",
+    "prompt": "Khi lập kế hoạch giáo dục cho lớp 12D, thầy Minh chỉ đưa vào các hoạt động ôn thi tốt nghiệp mà lược bỏ hoàn toàn nội dung giáo dục đạo đức, thể chất, thẩm mĩ và hoạt động tập thể. Bản kế hoạch này đã vi phạm yêu cầu nào?",
+    "options": [
+      "Tính toàn diện của kế hoạch giáo dục",
+      "Tính trọng tâm của kế hoạch giáo dục",
+      "Tính cá biệt của kế hoạch giáo dục",
+      "Tính cụ thể của kế hoạch giáo dục"
+    ],
+    "answer": 0,
+    "explanation": "Tính toàn diện đòi hỏi kế hoạch giáo dục phải đề cập đến tất cả các mặt giáo dục toàn diện cho học sinh, không được xem nhẹ hay bỏ qua bất kì nội dung giáo dục nào."
+  },
+  {
+    "id": "gdh-c4-072",
+    "level": "vd",
+    "prompt": "Trong kế hoạch tổ chức hoạt động tháng 11, giáo viên chủ nhiệm ghi rõ: 'Nội dung: Tri ân thầy cô; Biện pháp: Thi làm báo tường theo tổ; Người phụ trách: Lớp phó phong trào và 4 tổ trưởng; Thời gian: Từ 01/11 đến 18/11'. Cách trình bày này thể hiện rõ nhất những bước nào trong quy trình xây dựng kế hoạch?",
+    "options": [
+      "Chỉ thể hiện bước định hướng kiểm tra và điều chỉnh kế hoạch",
+      "Chỉ thể hiện bước khảo sát nhu cầu ban đầu của cha mẹ học sinh",
+      "Phân tích tình hình lớp và xác định mục tiêu chung",
+      "Xây dựng nội dung, biện pháp thực hiện và phân công lực lượng, tiến độ thực hiện"
+    ],
+    "answer": 3,
+    "explanation": "Đoạn kế hoạch đã xác định cụ thể nội dung công việc (bước 3), biện pháp tổ chức (bước 4), đồng thời phân công rõ người phụ trách và mốc thời gian bắt đầu - kết thúc (bước 5)."
+  },
+  {
+    "id": "gdh-c4-073",
+    "level": "nb",
+    "prompt": "Tập thể học sinh ở nhà trường phổ thông có mấy đặc trưng chủ yếu?",
+    "options": [
+      "Ba đặc trưng chủ yếu",
+      "Năm đặc trưng chủ yếu",
+      "Bốn đặc trưng chủ yếu",
+      "Sáu đặc trưng chủ yếu"
+    ],
+    "answer": 2,
+    "explanation": "Tập thể học sinh có 4 đặc trưng chủ yếu: có mục đích chung; có hoạt động chung; có hệ thống các quan hệ phức hợp; có đội ngũ cán bộ tự quản do tập thể bầu chọn."
+  },
+  {
+    "id": "gdh-c4-074",
+    "level": "nb",
+    "prompt": "Đâu là một trong bốn đặc trưng chủ yếu của tập thể học sinh ở trường phổ thông?",
+    "options": [
+      "Có sự tách biệt hoàn toàn với các đoàn thể trong trường",
+      "Có quyền tự ban hành chương trình giáo dục riêng",
+      "Có quỹ tài chính độc lập do học sinh tự quản lí",
+      "Có đội ngũ cán bộ tự quản do tập thể bầu chọn"
+    ],
+    "answer": 3,
+    "explanation": "Bốn đặc trưng của tập thể học sinh gồm: mục đích chung, hoạt động chung, hệ thống các quan hệ phức hợp và đội ngũ cán bộ tự quản do tập thể bầu chọn."
+  },
+  {
+    "id": "gdh-c4-075",
+    "level": "nb",
+    "prompt": "Tập thể học sinh ở trường phổ thông hình thành và phát triển qua mấy giai đoạn?",
+    "options": [
+      "Năm giai đoạn",
+      "Bốn giai đoạn",
+      "Ba giai đoạn",
+      "Hai giai đoạn"
+    ],
+    "answer": 2,
+    "explanation": "Tập thể học sinh ở trường phổ thông hình thành và phát triển qua 3 giai đoạn: giai đoạn tập thể hình thành, giai đoạn tập thể phát triển và giai đoạn tập thể phát triển vững mạnh."
+  },
+  {
+    "id": "gdh-c4-076",
+    "level": "nb",
+    "prompt": "Giai đoạn tập thể học sinh hình thành thường có đặc trưng nào sau đây?",
+    "options": [
+      "Yêu cầu của giáo viên đã chuyển hóa thành yêu cầu tự giác của tập thể",
+      "Dư luận tập thể được hình thành và củng cố vững chắc",
+      "Tập thể phân hóa rõ rệt thành ba nhóm tích cực, thụ động và chậm tiến",
+      "Tính tổ chức, kỉ luật rời rạc, học sinh chưa hiểu biết nhau và chưa có hoạt động chung"
+    ],
+    "answer": 3,
+    "explanation": "Ở giai đoạn tập thể hình thành (thường thấy ở lớp đầu cấp mới tập hợp), tính tổ chức và kỉ luật còn rời rạc, học sinh chưa hiểu nhau, chưa có quan hệ và hoạt động chung."
+  },
+  {
+    "id": "gdh-c4-077",
+    "level": "nb",
+    "prompt": "Trong giai đoạn tập thể phát triển, tập thể học sinh thường phân hóa thành ba nhóm nào sau đây?",
+    "options": [
+      "Nhóm năng khiếu nghệ thuật, nhóm thể thao và nhóm khoa học",
+      "Nhóm phần tử tích cực, nhóm thành viên thụ động và nhóm thành viên chậm tiến, cá biệt",
+      "Nhóm cán bộ lớp, nhóm đoàn viên và nhóm học sinh tự do",
+      "Nhóm học giỏi, nhóm học khá và nhóm học trung bình"
+    ],
+    "answer": 1,
+    "explanation": "Giai đoạn tập thể phát triển đặc trưng bởi sự phân hóa thành 3 nhóm: nhóm phần tử tích cực làm hạt nhân nòng cốt, nhóm thành viên thụ động và nhóm thành viên chậm tiến, cá biệt."
+  },
+  {
+    "id": "gdh-c4-078",
+    "level": "nb",
+    "prompt": "Đặc trưng cơ bản nhất của giai đoạn tập thể phát triển vững mạnh là gì?",
+    "options": [
+      "Mọi hoạt động của lớp đều phụ thuộc hoàn toàn vào sự điều khiển của giáo viên",
+      "Học sinh mới bắt đầu làm quen và bầu chọn cán bộ lớp tạm thời",
+      "Dư luận tập thể được hình thành vững chắc, có tổ chức chặt chẽ và kỉ luật tự giác",
+      "Tình trạng tổ chức, kỉ luật chung vẫn còn yếu và dễ bị phân tán"
+    ],
+    "answer": 2,
+    "explanation": "Ở giai đoạn tập thể phát triển vững mạnh, dư luận tập thể lành mạnh được củng cố vững chắc, tổ chức chặt chẽ, kỉ luật tự giác và yêu cầu giáo dục đã trở thành yêu cầu nội bộ của tập thể."
+  },
+  {
+    "id": "gdh-c4-079",
+    "level": "nb",
+    "prompt": "Trong bộ máy cán bộ lớp, chức danh nào chịu trách nhiệm theo dõi tình hình học tập, đề xuất và tổ chức các hoạt động nâng cao chất lượng học tập của lớp?",
+    "options": [
+      "Lớp phó phong trào",
+      "Các tổ trưởng",
+      "Lớp phó kỉ luật",
+      "Lớp phó học tập"
+    ],
+    "answer": 3,
+    "explanation": "Lớp phó học tập có nhiệm vụ theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động xây dựng tinh thần, thái độ học tập tích cực và nâng cao chất lượng học tập."
+  },
+  {
+    "id": "gdh-c4-080",
+    "level": "nb",
+    "prompt": "Trong hệ thống mục tiêu phát triển tập thể, mục tiêu ngắn hạn được hiểu là gì?",
+    "options": [
+      "Mục tiêu kéo dài xuyên suốt từ lớp đầu cấp đến lớp cuối cấp",
+      "Mục tiêu xây dựng truyền thống lớp qua nhiều thế hệ học sinh",
+      "Mục tiêu thi tốt nghiệp cuối cấp hoặc thi đại học",
+      "Mục tiêu đơn giản, thời gian thực hiện ngắn như một tuần hoặc một tháng"
+    ],
+    "answer": 3,
+    "explanation": "Mục tiêu ngắn hạn là các mục tiêu đơn giản, thời gian thực hiện ngắn (như một tuần, một tháng), đóng vai trò như viễn cảnh gần tạo hứng thú và động lực cho học sinh."
+  },
+  {
+    "id": "gdh-c4-081",
+    "level": "nb",
+    "prompt": "Bản chất của kỉ luật tích cực trong giáo dục tập thể học sinh là gì?",
+    "options": [
+      "Sự phục tùng thụ động của học sinh trước mọi mệnh lệnh hành chính",
+      "Việc lập biên bản vi phạm và hạ bậc hạnh kiểm ngay lập tức",
+      "Kết quả của quá trình giáo dục ý thức, là những cố gắng tự giác, tích cực của tập thể",
+      "Sự cưỡng bức bằng các hình phạt nghiêm khắc từ giáo viên chủ nhiệm"
+    ],
+    "answer": 2,
+    "explanation": "Kỉ luật tích cực không phải là sự cưỡng bức mà là kết quả của quá trình giáo dục ý thức ở học sinh, là kết quả của những cố gắng tự giác, tích cực của tập thể."
+  },
+  {
+    "id": "gdh-c4-082",
+    "level": "nb",
+    "prompt": "Dư luận tập thể lành mạnh có tác dụng gì đối với cá nhân học sinh trong lớp?",
+    "options": [
+      "Thay thế hoàn toàn vai trò lãnh đạo sư phạm của giáo viên chủ nhiệm",
+      "Điều khiển và điều chỉnh mạnh mẽ đối với ý thức, thái độ và hành vi của học sinh",
+      "Tạo sự phân biệt đối xử giữa các nhóm học sinh trong lớp",
+      "Loại bỏ các quy định nội quy chung của nhà trường phổ thông"
+    ],
+    "answer": 1,
+    "explanation": "Dư luận tập thể lành mạnh phản ánh nhận định, đánh giá đúng đắn của đa số thành viên, có tác dụng điều khiển và điều chỉnh mạnh mẽ ý thức, thái độ và hành vi của cá nhân học sinh."
+  },
+  {
+    "id": "gdh-c4-083",
+    "level": "nb",
+    "prompt": "Hai đặc điểm tâm lí nổi bật của lứa tuổi học sinh phổ thông chịu sự chi phối mạnh mẽ từ tập thể là gì?",
+    "options": [
+      "Nhu cầu tách biệt và nhu cầu tự do tuyệt đối",
+      "Nhu cầu tự khẳng định và nhu cầu giao lưu",
+      "Nhu cầu sở hữu vật chất và nhu cầu cạnh tranh",
+      "Nhu cầu vui chơi giải trí và nhu cầu nghỉ ngơi"
+    ],
+    "answer": 1,
+    "explanation": "Với lứa tuổi học sinh phổ thông, nhu cầu tự khẳng định và nhu cầu giao lưu là những đặc điểm tâm lí nổi bật, chịu sự chi phối mạnh mẽ từ tập thể mà các em tham gia."
+  },
+  {
+    "id": "gdh-c4-084",
+    "level": "th",
+    "prompt": "Vì sao nói tập thể học sinh là môi trường tâm lí - xã hội trực tiếp ảnh hưởng đến sự hình thành nhân cách của từng học sinh?",
+    "options": [
+      "Vì tập thể học sinh có quyền quyết định toàn bộ điểm số các môn học của cá nhân",
+      "Vì tập thể học sinh luôn có sẵn những chuẩn mực hoàn hảo ngay từ khi mới thành lập",
+      "Vì học sinh dành toàn bộ thời gian trong ngày ở lớp học mà không tiếp xúc với gia đình",
+      "Vì mọi tác động từ xã hội, nhà trường hay giáo viên đều ảnh hưởng đến học sinh thông qua tập thể của các em"
+    ],
+    "answer": 3,
+    "explanation": "Mọi tác động tốt hay xấu từ xã hội, nhà trường, giáo viên đều đi qua lăng kính của tập thể học sinh; đồng thời các phẩm chất như tinh thần tập thể, kỉ luật, hợp tác chỉ hình thành bền vững trong môi trường tập thể."
+  },
+  {
+    "id": "gdh-c4-085",
+    "level": "th",
+    "prompt": "Trong giai đoạn tập thể phát triển vững mạnh, sự chuyển hóa quan trọng nhất về mặt yêu cầu giáo dục diễn ra như thế nào?",
+    "options": [
+      "Yêu cầu của lớp trưởng chỉ áp dụng cho nhóm học sinh thụ động",
+      "Yêu cầu của tập thể giảm dần để tạo sự thoải mái tối đa cho cá nhân",
+      "Yêu cầu của gia đình thay thế hoàn toàn yêu cầu của nhà trường",
+      "Yêu cầu của giáo viên hoặc cốt cán chuyển hóa thành yêu cầu tự thân của tập thể"
+    ],
+    "answer": 3,
+    "explanation": "Đặc trưng sâu sắc của giai đoạn tập thể phát triển vững mạnh là yêu cầu giáo dục của giáo viên hay nhóm cốt cán đã chuyển hóa thành yêu cầu của chính tập thể, tạo nên sự tự giác cao."
+  },
+  {
+    "id": "gdh-c4-086",
+    "level": "th",
+    "prompt": "Khi lựa chọn và phân công đội ngũ cán bộ lớp, vì sao giáo viên chủ nhiệm cần quy định rõ chức năng, nhiệm vụ và quyền hạn của từng vị trí?",
+    "options": [
+      "Để các cán bộ lớp ý thức rõ vai trò, chủ động làm việc, tránh ôm đồm, giẫm chân nhau hoặc né tránh",
+      "Để hạn chế tối đa sự giao tiếp giữa các cán bộ lớp với nhau",
+      "Để phân chia quyền lợi vật chất tương ứng cho từng chức danh cán bộ lớp",
+      "Để giáo viên chủ nhiệm không cần kiểm tra, đánh giá hoạt động của lớp nữa"
+    ],
+    "answer": 0,
+    "explanation": "Quy định rõ chức năng, nhiệm vụ từng vị trí giúp cán bộ lớp nắm vững phạm vi trách nhiệm và quyền hạn của mình, từ đó phối hợp nhịp nhàng, tránh chồng chéo hay đùn đẩy công việc."
+  },
+  {
+    "id": "gdh-c4-087",
+    "level": "th",
+    "prompt": "Việc giáo viên chủ nhiệm khuyến khích học sinh tự nhận nhiệm vụ cán bộ lớp mang lại giá trị giáo dục gì?",
+    "options": [
+      "Giúp giáo viên giảm bớt thời gian phỏng vấn từng học sinh đầu năm",
+      "Tránh được việc phải tổ chức bầu chọn công khai trong giờ sinh hoạt lớp",
+      "Kích thích nhu cầu bộc lộ, khẳng định bản thân, tăng tinh thần trách nhiệm, sự gắn bó và sáng tạo",
+      "Đảm bảo chỉ những học sinh có điểm trung bình cao nhất mới được làm cán bộ lớp"
+    ],
+    "answer": 2,
+    "explanation": "Khi học sinh tự lựa chọn và nhận lãnh nhiệm vụ, nhu cầu tự khẳng định được kích thích, giúp các em gắn bó, có trách nhiệm cao hơn và sáng tạo hơn với công việc mình đã chọn."
+  },
+  {
+    "id": "gdh-c4-088",
+    "level": "th",
+    "prompt": "Khi đưa ra yêu cầu giáo dục cho tập thể học sinh, vì sao giáo viên chủ nhiệm cần tránh kiểu đặt ra yêu cầu 'chiếu lệ' hoặc đứt đoạn giữa chừng?",
+    "options": [
+      "Vì ban giám hiệu sẽ cắt thi đua của giáo viên ngay lập tức",
+      "Vì yêu cầu đứt đoạn sẽ làm tăng gánh nặng tài chính cho phụ huynh",
+      "Vì học sinh sẽ không biết cách ghi chép vào sổ công tác của lớp",
+      "Vì điều đó làm giảm tác dụng của yêu cầu hiện tại và khiến học sinh coi nhẹ các yêu cầu sau đó"
+    ],
+    "answer": 3,
+    "explanation": "Nếu giáo viên đặt ra yêu cầu nhưng không theo dõi, kiểm tra đến nơi đến chốn mà bỏ dở giữa chừng, học sinh sẽ mất niềm tin vào tính nghiêm túc của yêu cầu, làm giảm hiệu lực giáo dục về sau."
+  },
+  {
+    "id": "gdh-c4-089",
+    "level": "th",
+    "prompt": "Trong mối quan hệ giữa kỉ luật tập thể và quyền lợi cá nhân của học sinh, quan điểm giáo dục đúng đắn là gì?",
+    "options": [
+      "Kỉ luật tập thể phải được đặt trên quyền lợi cá nhân, tuân theo kỉ luật là thái độ văn minh",
+      "Kỉ luật tập thể chỉ áp dụng khi không ảnh hưởng đến sở thích riêng của từng em",
+      "Cá nhân có quyền từ chối kỉ luật tập thể nếu không đồng ý với đa số",
+      "Quyền lợi cá nhân phải được đặt lên trên mọi quy định chung của tập thể"
+    ],
+    "answer": 0,
+    "explanation": "Trong tập thể, kỉ luật tập thể phải được đặt trên quyền lợi cá nhân; tuân theo kỉ luật chính là thái độ văn minh, tạo môi trường rèn luyện và phát triển tốt cho mọi cá nhân."
+  },
+  {
+    "id": "gdh-c4-090",
+    "level": "th",
+    "prompt": "Tổ chức các diễn đàn tập thể như hội nghị, họp lớp, báo tường, tập san có vai trò gì trong việc xây dựng dư luận tập thể lành mạnh?",
+    "options": [
+      "Thay thế hoàn toàn các tiết học chính khóa của bộ môn Ngữ văn",
+      "Giúp lớp trang trí phòng học đẹp hơn trong các đợt kiểm tra thi đua",
+      "Tạo cơ hội cho học sinh thể hiện quan điểm, bàn bạc, tranh luận để hình thành luồng tư tưởng tích cực, thống nhất",
+      "Giúp giáo viên chủ nhiệm phát hiện nhanh nhất những học sinh viết chữ xấu"
+    ],
+    "answer": 2,
+    "explanation": "Các diễn đàn tập thể là môi trường để học sinh bày tỏ quan điểm, trao đổi và tranh luận công khai, qua đó định hình nhận thức đúng đắn và tạo nên dư luận tập thể tích cực, thống nhất."
+  },
+  {
+    "id": "gdh-c4-091",
+    "level": "th",
+    "prompt": "Vì sao giáo viên chủ nhiệm cần bảo vệ và củng cố uy tín của đội ngũ cán bộ lớp trước tập thể?",
+    "options": [
+      "Vì việc bảo vệ uy tín giúp cán bộ lớp có quyền xử phạt tùy ý các bạn khác",
+      "Vì chỉ có cán bộ lớp mới đại diện cho quyền lợi của giáo viên chủ nhiệm",
+      "Vì cán bộ lớp không bao giờ mắc sai lầm trong quá trình điều hành",
+      "Vì cán bộ lớp là cầu nối trực tiếp triển khai hoạt động tự quản; nếu mất uy tín sẽ khó điều hành tập thể"
+    ],
+    "answer": 3,
+    "explanation": "Cán bộ lớp chỉ có thể lãnh đạo và lôi cuốn bạn bè khi có uy tín thực sự. Giáo viên chủ nhiệm cần hướng dẫn, hỗ trợ và bảo vệ uy tín cho các em để duy trì hiệu quả mạng lưới tự quản."
+  },
+  {
+    "id": "gdh-c4-092",
+    "level": "th",
+    "prompt": "Sự kết hợp giữa mục tiêu ngắn hạn và mục tiêu dài hạn trong xây dựng tập thể học sinh có ý nghĩa như thế nào?",
+    "options": [
+      "Mục tiêu ngắn hạn tạo hứng thú và thành quả gần, còn mục tiêu dài hạn duy trì sự tập trung và định hướng lâu dài",
+      "Mục tiêu ngắn hạn dành cho học kì I, còn mục tiêu dài hạn chỉ dành cho học kì II",
+      "Mục tiêu ngắn hạn do học sinh đặt ra, còn mục tiêu dài hạn do phụ huynh đặt ra",
+      "Mục tiêu ngắn hạn nhằm giải trí, còn mục tiêu dài hạn nhằm kiểm tra kỉ luật"
+    ],
+    "answer": 0,
+    "explanation": "Mục tiêu ngắn hạn như viễn cảnh gần tạo cảm giác thỏa mãn và động lực tức thời; mục tiêu dài hạn lôi cuốn sự chú ý và chuẩn bị bền bỉ trong thời gian dài, giúp tập thể phát triển liên tục."
+  },
+  {
+    "id": "gdh-c4-093",
+    "level": "vd",
+    "prompt": "Lớp 6A mới nhập học được hai tuần, các em còn bỡ ngỡ, chưa quen biết nhau và hay nói chuyện tự do trong giờ sinh hoạt. Tập thể lớp 6A đang ở giai đoạn phát triển nào và giáo viên chủ nhiệm cần ưu tiên làm gì?",
+    "options": [
+      "Giai đoạn tập thể hình thành; cần tổ chức hoạt động làm quen, xây dựng nội quy ban đầu và chọn cán bộ lớp lâm thời",
+      "Giai đoạn tập thể phát triển vững mạnh; cần giao toàn quyền tự quản cho lớp trưởng",
+      "Giai đoạn phân hóa; cần chia lớp thành các nhóm cố định theo kết quả đầu vào",
+      "Giai đoạn tập thể phát triển; cần tập trung xử lí ngay nhóm học sinh cá biệt"
+    ],
+    "answer": 0,
+    "explanation": "Đặc trưng chưa hiểu nhau, tổ chức kỉ luật rời rạc ở đầu cấp cho thấy lớp đang ở giai đoạn tập thể hình thành. Giáo viên cần đưa ra yêu cầu rõ ràng, tổ chức hoạt động chung và bước đầu xây dựng đội ngũ tự quản."
+  },
+  {
+    "id": "gdh-c4-094",
+    "level": "vd",
+    "prompt": "Trong lớp 8B có một nhóm học sinh tích cực hưởng ứng phong trào, một số em thờ ơ đứng ngoài cuộc và vài em thường xuyên vi phạm nội quy khiến kỉ luật chung còn yếu. Tập thể lớp 8B đang ở giai đoạn nào?",
+    "options": [
+      "Giai đoạn tập thể hình thành",
+      "Giai đoạn tập thể phát triển",
+      "Giai đoạn tập thể phát triển vững mạnh",
+      "Giai đoạn tập thể thoái trào"
+    ],
+    "answer": 1,
+    "explanation": "Sự phân hóa thành 3 nhóm (tích cực, thụ động, chậm tiến/cá biệt) trong khi tổ chức kỉ luật chung còn yếu là dấu hiệu đặc trưng của giai đoạn tập thể phát triển."
+  },
+  {
+    "id": "gdh-c4-095",
+    "level": "vd",
+    "prompt": "Khi một học sinh lớp 11C có hành vi nói dối trong kiểm tra, đa số học sinh trong lớp đều không đồng tình, góp ý thẳng thắn và khuyến khích bạn sửa sai để giữ gìn danh dự lớp. Biểu hiện này cho thấy yếu tố nào của tập thể đã phát huy tác dụng?",
+    "options": [
+      "Sự phân hóa các nhóm tự phát",
+      "Dư luận tập thể lành mạnh",
+      "Truyền thống văn nghệ và thể thao của lớp",
+      "Áp lực cưỡng bức hành chính của giáo viên"
+    ],
+    "answer": 1,
+    "explanation": "Thái độ phản đối cái sai và định hướng hành vi đúng đắn của đa số thành viên trong lớp chính là sức mạnh của dư luận tập thể lành mạnh trong giáo dục cá nhân."
+  },
+  {
+    "id": "gdh-c4-096",
+    "level": "vd",
+    "prompt": "Lớp phó kỉ luật của lớp 9A ghi tên một số bạn vi phạm nhưng bị các bạn đó phản ứng gay gắt ngay trong giờ ra chơi. Với vai trò cố vấn, giáo viên chủ nhiệm nên xử lí như thế nào để vừa giữ kỉ luật vừa bảo vệ uy tín cán bộ lớp?",
+    "options": [
+      "Thu hồi sổ theo dõi và tự mình ghi chép mọi vi phạm của lớp thay cho lớp phó",
+      "Lắng nghe cả hai phía, phân tích để các bạn hiểu trách nhiệm chung của lớp phó và hướng dẫn lớp phó cách ghi nhận, nhắc nhở khéo léo hơn",
+      "Bỏ qua vụ việc để tránh gây mất đoàn kết trong nội bộ lớp",
+      "Phê bình lớp phó kỉ luật trước lớp vì đã làm mất lòng các bạn"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên cần vừa bảo vệ uy tín và thẩm quyền chính đáng của cán bộ lớp trước tập thể, vừa bồi dưỡng kĩ năng giao tiếp, thuyết phục cho cán bộ lớp để hoạt động tự quản đạt hiệu quả."
+  },
+  {
+    "id": "gdh-c4-097",
+    "level": "vd",
+    "prompt": "Để giúp học sinh lớp 7C cảm nhận được niềm vui từ thành quả lao động và nuôi dưỡng nhu cầu rèn luyện thông qua mục tiêu ngắn hạn, giáo viên chủ nhiệm nên tổ chức hoạt động nào sau đây?",
+    "options": [
+      "Yêu cầu học sinh tự học thuộc toàn bộ nội quy nhà trường trong một buổi tối",
+      "Tặng quà ngay lập tức cho học sinh trước khi các em bắt tay vào thực hiện nhiệm vụ",
+      "Đặt mục tiêu cả lớp phải đỗ vào trường trung học phổ thông chuyên sau hai năm nữa",
+      "Tổ chức cuộc thi trang trí góc học tập lớp trong hai tuần để chào mừng ngày lễ sắp tới"
+    ],
+    "answer": 3,
+    "explanation": "Mục tiêu ngắn hạn cần vừa sức, thời gian ngắn và đòi hỏi học sinh phải nỗ lực lao động, tập luyện mới đạt được thành quả, từ đó tạo sự thỏa mãn tích cực và nuôi dưỡng động cơ rèn luyện."
+  },
+  {
+    "id": "gdh-c4-098",
+    "level": "vd",
+    "prompt": "Trong giờ sinh hoạt lớp, cô giáo chủ nhiệm nhận thấy học sinh chỉ miễn cưỡng giữ trật tự khi có mặt cô, còn khi cô rời đi thì lớp lại ồn ào. Điều này chứng tỏ lớp học đang thiếu yếu tố cốt lõi nào?",
+    "options": [
+      "Kỉ luật tích cực mang tính tự giác của tập thể",
+      "Sự giám sát thường xuyên của ban đại diện cha mẹ học sinh",
+      "Hệ thống các biện pháp phạt hành chính nghiêm khắc hơn",
+      "Số lượng cán bộ lớp nhiều hơn hiện tại"
+    ],
+    "answer": 0,
+    "explanation": "Khi học sinh chỉ tuân thủ vì sợ bị phạt hoặc có sự giám sát bên ngoài, đó mới là sự cưỡng bức chứ chưa phải kỉ luật tích cực. Kỉ luật tích cực là kết quả của ý thức tự giác và trách nhiệm của tập thể."
+  },
+  {
+    "id": "gdh-c4-099",
+    "level": "vd",
+    "prompt": "Đầu học kì II, cô Thảo đặt ra yêu cầu cả lớp 10B thực hiện phong trào '5 phút sạch lớp trước khi ra về'. Cô giải thích rõ ý nghĩa, hướng dẫn cách phân công trực nhật và cùng ban cán sự kiểm tra đều đặn trong hai tuần đầu. Cách làm này thể hiện đúng nguyên tắc nào khi đưa ra yêu cầu giáo dục?",
+    "options": [
+      "Giải thích ý nghĩa, hướng dẫn cách thực hiện và thường xuyên theo dõi, kiểm tra, hỗ trợ",
+      "Khoán trắng hoàn toàn cho tổ trưởng tự xử lí mà không cần kiểm tra",
+      "Đưa ra yêu cầu đột ngột để kiểm tra khả năng ứng biến của học sinh",
+      "Áp dụng mức phạt nặng ngay từ ngày đầu tiên để răn đe toàn lớp"
+    ],
+    "answer": 0,
+    "explanation": "Khi đưa ra yêu cầu cho tập thể, giáo viên cần kiên quyết, giải thích đầy đủ ý nghĩa để học sinh tự giác chấp nhận, hướng dẫn cách thực hiện và theo dõi, kiểm tra, hỗ trợ kịp thời."
+  },
+  {
+    "id": "gdh-c4-100",
+    "level": "vd",
+    "prompt": "Trong một lớp học có truyền thống nhiều năm liền đạt danh hiệu tập thể xuất sắc, một số học sinh mới chuyển đến có tâm lí ỷ lại và thiếu ý thức giữ gìn nề nếp. Giáo viên chủ nhiệm nên vận dụng biện pháp nào để giúp các em nhanh chóng hòa nhập và điều chỉnh hành vi?",
+    "options": [
+      "Yêu cầu các học sinh mới tự viết bản cam kết mà không cần sự giúp đỡ của tập thể",
+      "Tách riêng các học sinh mới chuyển đến thành một tổ riêng biệt để dễ quản lí",
+      "Hạ thấp toàn bộ tiêu chí thi đua của lớp để phù hợp với các học sinh mới",
+      "Phát huy sức mạnh truyền thống tốt và dư luận tập thể lành mạnh kết hợp sự hỗ trợ của mạng lưới tự quản"
+    ],
+    "answer": 3,
+    "explanation": "Truyền thống tốt, dư luận tập thể lành mạnh cùng vai trò nòng cốt của mạng lưới tự quản là những phương tiện giáo dục hữu hiệu giúp định hướng, cảm hóa và điều chỉnh hành vi cá nhân hòa nhập vào tập thể."
+  },
+  {
+    "id": "gdh-c4-101",
+    "level": "nb",
+    "prompt": "Trong công tác chủ nhiệm lớp, một trong những nhiệm vụ quan trọng hàng đầu của giáo viên chủ nhiệm đối với hoạt động học tập của học sinh là gì?",
+    "options": [
+      "Tổ chức có kế hoạch hoạt động học tập nhằm nâng cao kết quả học tập",
+      "Trực tiếp biên soạn lại toàn bộ sách giáo khoa cho từng môn học",
+      "Thay thế hoàn toàn vai trò giảng dạy của các giáo viên bộ môn",
+      "Miễn giảm mọi yêu cầu kiểm tra đánh giá định kì cho học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Theo giáo trình Giáo dục học, tổ chức có kế hoạch hoạt động học tập cho học sinh nhằm nâng cao kết quả học tập là một trong những nhiệm vụ quan trọng hàng đầu của giáo viên chủ nhiệm."
+  },
+  {
+    "id": "gdh-c4-102",
+    "level": "nb",
+    "prompt": "Kết quả hoạt động học tập của học sinh lớp chủ nhiệm được thể hiện ở những phương diện nào?",
+    "options": [
+      "Chỉ thể hiện qua điểm số các bài kiểm tra định kì cuối học kì",
+      "Nắm vững tri thức, kĩ năng, kĩ xảo và phát triển phẩm chất, năng lực",
+      "Chỉ đánh giá qua số lượng giải thưởng trong các kì thi học sinh giỏi",
+      "Mức độ tham gia các hoạt động văn nghệ và thể dục thể thao"
+    ],
+    "answer": 1,
+    "explanation": "Kết quả hoạt động học tập không chỉ thể hiện ở việc nắm vững tri thức, kĩ năng, kĩ xảo mà còn thể hiện ở kết quả phát triển phẩm chất và năng lực ở học sinh."
+  },
+  {
+    "id": "gdh-c4-103",
+    "level": "nb",
+    "prompt": "Khi thống nhất nội quy, yêu cầu học tập với học sinh, nhà trường, giáo viên chủ nhiệm và giáo viên bộ môn cần hướng vào những vấn đề nào?",
+    "options": [
+      "Mức đóng góp quỹ lớp, đồng phục và lịch tham quan dã ngoại",
+      "Chế độ dinh dưỡng, giờ giấc sinh hoạt tại gia đình của học sinh",
+      "Chuyên cần, thái độ học tập, tổ chức học tập, đồ dùng và khen thưởng, kỉ luật",
+      "Phân công trực nhật vệ sinh sân trường và chăm sóc cây xanh"
+    ],
+    "answer": 2,
+    "explanation": "Nội quy, yêu cầu học tập cần thống nhất hướng vào các vấn đề: chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ và chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật."
+  },
+  {
+    "id": "gdh-c4-104",
+    "level": "nb",
+    "prompt": "Phong trào thi đua \"Xây dựng trường học thân thiện, học sinh tích cực\" giai đoạn 2008–2013 do Bộ Giáo dục và Đào tạo phát động gắn với nội dung học tập nào?",
+    "options": [
+      "Tăng cường thời lượng học thêm và luyện thi vào các trường chuyên",
+      "Áp dụng đồng loạt một phương pháp giảng dạy truyền thống cho mọi cấp",
+      "Giảm tối đa các hoạt động tập thể để tập trung hoàn toàn vào lí thuyết",
+      "Dạy và học có hiệu quả, phù hợp đặc điểm lứa tuổi giúp học sinh tự tin"
+    ],
+    "answer": 3,
+    "explanation": "Nội dung phong trào thi đua \"Xây dựng trường học thân thiện, học sinh tích cực\" nhấn mạnh việc dạy và học có hiệu quả, phù hợp với đặc điểm lứa tuổi của học sinh ở mỗi địa phương, giúp các em tự tin trong học tập."
+  },
+  {
+    "id": "gdh-c4-105",
+    "level": "nb",
+    "prompt": "Để phát động phong trào thi đua học tập trong lớp chủ nhiệm, giáo viên chủ nhiệm cần phối hợp chặt chẽ với những tổ chức nào trong nhà trường?",
+    "options": [
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh hoặc Đội Thiếu niên Tiền phong Hồ Chí Minh",
+      "Bộ phận bảo vệ, nhân viên y tế và tổ phục vụ vệ sinh trường học",
+      "Hội khuyến học địa phương và các doanh nghiệp tài trợ học bổng",
+      "Thư viện trường học và bộ phận văn thư lưu trữ hồ sơ"
+    ],
+    "answer": 0,
+    "explanation": "Giáo viên chủ nhiệm cần kết hợp với Đoàn Thanh niên Cộng sản Hồ Chí Minh hoặc Đội Thiếu niên Tiền phong Hồ Chí Minh để phát động các đợt thi đua theo chủ điểm nhằm thu hút học sinh vào học tập."
+  },
+  {
+    "id": "gdh-c4-106",
+    "level": "nb",
+    "prompt": "Trong tổ chức hoạt động nhóm theo định hướng sử dụng biện pháp tâm lí – giao tiếp, mục tiêu \"học để cùng chung sống\" được thể hiện qua việc nào?",
+    "options": [
+      "Ghi nhớ chính xác các định nghĩa và công thức trong sách giáo khoa",
+      "Hình thành thái độ hợp tác tích cực với người khác để hòa nhập cộng đồng",
+      "Tự làm độc lập toàn bộ bài tập nâng cao mà không cần trao đổi",
+      "Cạnh tranh gay gắt về điểm số cá nhân giữa các thành viên trong lớp"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động nhóm giúp học sinh rèn luyện thái độ hợp tác tích cực với người khác, chuẩn bị cho sự hòa nhập vào cuộc sống cộng đồng sau này, tương ứng với trụ cột \"học để cùng chung sống\"."
+  },
+  {
+    "id": "gdh-c4-107",
+    "level": "nb",
+    "prompt": "Theo Chương trình giáo dục phổ thông hiện hành, chương trình Hoạt động trải nghiệm (tiểu học) và Hoạt động trải nghiệm, hướng nghiệp (THCS, THPT) có tính chất gì?",
+    "options": [
+      "Là hoạt động tự chọn không bắt buộc tùy theo điều kiện từng trường",
+      "Là một phân môn phụ trợ chỉ tổ chức vào dịp nghỉ hè",
+      "Là chương trình hoạt động giáo dục bắt buộc được xây dựng theo mạch nội dung",
+      "Là nội dung ngoại khóa chỉ dành riêng cho học sinh khối cuối cấp"
+    ],
+    "answer": 2,
+    "explanation": "Chương trình Hoạt động trải nghiệm ở tiểu học và Hoạt động trải nghiệm, hướng nghiệp ở THCS, THPT là chương trình hoạt động giáo dục bắt buộc, xây dựng theo mạch nội dung từ đơn giản đến nâng cao."
+  },
+  {
+    "id": "gdh-c4-108",
+    "level": "nb",
+    "prompt": "Các loại hình hoạt động trải nghiệm cơ bản ở trường phổ thông bao gồm những loại hình nào?",
+    "options": [
+      "Giờ học chính khóa trên lớp, tự học ở nhà và thi học kì",
+      "Học phụ đạo, bồi dưỡng học sinh giỏi và lao động vệ sinh",
+      "Tham quan bảo tàng, cắm trại cuối năm và hội khỏe Phù Đổng",
+      "Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề và sinh hoạt lớp"
+    ],
+    "answer": 3,
+    "explanation": "Các loại hình hoạt động trải nghiệm ở trường phổ thông gồm ba loại hình chính: Sinh hoạt dưới cờ, Hoạt động giáo dục theo chủ đề và Sinh hoạt lớp."
+  },
+  {
+    "id": "gdh-c4-109",
+    "level": "nb",
+    "prompt": "Trong ba loại hình hoạt động của Chương trình Hoạt động trải nghiệm, giáo viên chủ nhiệm là người phụ trách chính tiết nào?",
+    "options": [
+      "Tiết Sinh hoạt lớp",
+      "Tiết Sinh hoạt dưới cờ toàn trường",
+      "Các câu lạc bộ thể thao cấp trường",
+      "Hội thi văn nghệ chào mừng cấp cụm"
+    ],
+    "answer": 0,
+    "explanation": "Trong tổ chức hoạt động trải nghiệm ở trường phổ thông, giáo viên chủ nhiệm là người phụ trách chính tiết Sinh hoạt lớp theo Chương trình Hoạt động trải nghiệm."
+  },
+  {
+    "id": "gdh-c4-110",
+    "level": "nb",
+    "prompt": "Nội dung tổ chức các hoạt động giáo dục, trải nghiệm ngoại khóa cho học sinh lớp chủ nhiệm bao gồm lĩnh vực nào sau đây?",
+    "options": [
+      "Chỉ tập trung vào lĩnh vực văn hóa – nghệ thuật và thể dục thể thao",
+      "Chính trị – xã hội, khoa học – kĩ thuật, văn hóa, thể thao, lao động và hướng nghiệp",
+      "Chỉ giới hạn trong hoạt động ôn luyện thi chuyển cấp và thi tốt nghiệp",
+      "Tổ chức các hoạt động kinh doanh thương mại nhằm gây quỹ cho lớp"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung hoạt động giáo dục ngoại khóa rất phong phú, bao gồm 7 lĩnh vực: chính trị – xã hội; khoa học – kĩ thuật; văn hóa – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c4-111",
+    "level": "th",
+    "prompt": "Vì sao khi xây dựng nội quy học tập của lớp, giáo viên chủ nhiệm nên tham khảo ý kiến đóng góp từ phía học sinh?",
+    "options": [
+      "Để giảm bớt trách nhiệm kiểm tra, theo dõi của giáo viên chủ nhiệm",
+      "Vì học sinh là người có thẩm quyền cao nhất quyết định nội quy trường",
+      "Để tạo sự thống nhất giữa giáo viên và học sinh, giúp các em tự giác tuân thủ",
+      "Để tránh phải báo cáo nội quy lớp học lên ban giám hiệu nhà trường"
+    ],
+    "answer": 2,
+    "explanation": "Nội quy có sự thống nhất giữa giáo viên và học sinh sẽ mang lại hiệu quả kép: khi được đóng góp ý kiến, mỗi học sinh sẽ khắc ghi nội quy ấy và tự giác tuân thủ nghiêm túc hơn."
+  },
+  {
+    "id": "gdh-c4-112",
+    "level": "th",
+    "prompt": "Điều gì có thể xảy ra nếu giáo viên giao nhiệm vụ học tập quá khó, vượt xa tầm hiểu biết của đại bộ phận học sinh?",
+    "options": [
+      "Học sinh sẽ tự động tìm kiếm tài liệu nâng cao để giải quyết nhanh chóng",
+      "Không khí lớp học trở nên sôi nổi và tăng cường tinh thần đoàn kết",
+      "Học sinh khá giỏi sẽ hỗ trợ toàn bộ lớp hoàn thành nhiệm vụ đúng hạn",
+      "Học sinh dễ sao nhãng nhiệm vụ học tập và dẫn tới vi phạm kỉ luật"
+    ],
+    "answer": 3,
+    "explanation": "Việc giao nhiệm vụ học tập không phù hợp sẽ làm mất hiệu quả học tập; cụ thể khi giao nhiệm vụ quá khó và vượt tầm hiểu biết, học sinh sẽ nản chí, sao nhãng nhiệm vụ và dễ dẫn tới vi phạm kỉ luật."
+  },
+  {
+    "id": "gdh-c4-113",
+    "level": "th",
+    "prompt": "Nếu học sinh khá giỏi hoàn thành xong nhiệm vụ học tập sớm mà không được giáo viên giao thêm bài tập phù hợp, hậu quả sư phạm thường gặp là gì?",
+    "options": [
+      "Các em dễ gây mất trật tự và làm ảnh hưởng đến những học sinh khác",
+      "Các em sẽ chủ động ngồi yên lặng ôn lại kiến thức cũ suốt tiết học",
+      "Chất lượng học tập của cả lớp tự động được nâng lên đồng đều",
+      "Học sinh yếu kém sẽ nhanh chóng bắt kịp tiến độ của các bạn giỏi"
+    ],
+    "answer": 0,
+    "explanation": "Khi học sinh khá giỏi hoàn thành sớm nhiệm vụ mà không được giao thêm bài tập phù hợp, các em có thời gian rảnh dễ nảy sinh nói chuyện, gây mất trật tự và ảnh hưởng đến bạn xung quanh."
+  },
+  {
+    "id": "gdh-c4-114",
+    "level": "th",
+    "prompt": "Trong đổi mới phương pháp dạy học nhằm nâng cao kết quả học tập, giáo viên cần tránh cách tiếp cận nào sau đây?",
+    "options": [
+      "Hướng dẫn học sinh phương pháp tự học và cách thức học tập tích cực",
+      "Chỉ bằng lòng với một vài học sinh tích cực trả lời câu hỏi thường xuyên",
+      "Yêu cầu mọi học sinh ở các trình độ tham gia nghĩ, nói, viết trong giờ học",
+      "Phối hợp chặt chẽ giữa giáo viên chủ nhiệm và các giáo viên bộ môn"
+    ],
+    "answer": 1,
+    "explanation": "Đổi mới phương pháp dạy học đòi hỏi giáo viên không chỉ bằng lòng với một vài học sinh thường xuyên phát biểu, mà phải tổ chức cho tất cả học sinh ở các trình độ khác nhau đều thực hiện nhiệm vụ học tập."
+  },
+  {
+    "id": "gdh-c4-115",
+    "level": "th",
+    "prompt": "Vì sao khi tổ chức khen thưởng trong phong trào thi đua học tập, giáo viên cần đặt ra nhiều mức độ và hình thức khen thưởng rộng rãi?",
+    "options": [
+      "Để đảm bảo mọi học sinh trong lớp đều nhận được phần thưởng giống hệt nhau",
+      "Để thay thế hoàn toàn việc đánh giá học lực cuối năm theo quy chế",
+      "Để động viên, khích lệ kịp thời nhiều đối tượng học sinh và xây dựng điển hình",
+      "Để giảm bớt khối lượng công việc ghi chép sổ theo dõi của cán bộ lớp"
+    ],
+    "answer": 2,
+    "explanation": "Động viên, khen thưởng có ý nghĩa giáo dục cao nên cần nhiều mức độ, hình thức rộng rãi, định kì (tuần, tháng, học kì) nhằm khuyến khích nỗ lực của nhiều đối tượng học sinh và nêu gương điển hình."
+  },
+  {
+    "id": "gdh-c4-116",
+    "level": "th",
+    "prompt": "Khi tổ chức phụ đạo học sinh yếu kém, nguyên tắc sư phạm quan trọng nhất trong việc giao bài tập và đánh giá sự tiến bộ là gì?",
+    "options": [
+      "Giao ngay các bài tập nâng cao để rèn luyện tư duy vượt cấp cho các em",
+      "Chỉ khen ngợi khi học sinh đạt được điểm tuyệt đối trong bài kiểm tra",
+      "So sánh trực tiếp điểm số của học sinh yếu kém với học sinh giỏi nhất lớp",
+      "Cho bài tập vừa sức để khuyến khích và khen kịp thời dù tiến bộ còn nhỏ"
+    ],
+    "answer": 3,
+    "explanation": "Với học sinh yếu kém, giáo viên cần khắc phục lỗ hổng kiến thức bằng cách cải tiến phương pháp, giao bài tập vừa sức và khen thưởng kịp thời khi các em có sự tiến bộ dù nhỏ để tạo động lực."
+  },
+  {
+    "id": "gdh-c4-117",
+    "level": "th",
+    "prompt": "Mối quan hệ giữa Hoạt động trải nghiệm với hoạt động dạy học các môn học trong nhà trường phổ thông được xác định như thế nào?",
+    "options": [
+      "Tổ chức song song, độc lập nhưng thống nhất về mục đích giáo dục toàn diện",
+      "Hoạt động trải nghiệm thay thế hoàn toàn các môn học văn hóa cơ bản",
+      "Hoạt động trải nghiệm tách rời hoàn toàn khỏi mục tiêu giáo dục nhà trường",
+      "Dạy học các môn học là bắt buộc còn hoạt động trải nghiệm chỉ là phụ trợ"
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động trải nghiệm và các hoạt động giáo dục khác được tổ chức song song và độc lập với hoạt động dạy học các môn học nhưng tạo nên sự thống nhất trong mục đích hình thành, phát triển toàn diện nhân cách học sinh."
+  },
+  {
+    "id": "gdh-c4-118",
+    "level": "th",
+    "prompt": "Mục đích cốt lõi của việc tổ chức các hoạt động giáo dục, trải nghiệm ngoại khóa bên cạnh chương trình chính khóa là gì?",
+    "options": [
+      "Thay thế nội dung kiểm tra đánh giá của các môn học tự nhiên và xã hội",
+      "Củng cố, mở rộng, vận dụng kiến thức vào thực tiễn và rèn kĩ năng sống",
+      "Tạo điều kiện để học sinh được nghỉ ngơi hoàn toàn khỏi việc học tập",
+      "Tập trung phát triển duy nhất năng khiếu nghệ thuật cho số ít học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Các hoạt động giáo dục, trải nghiệm ngoại khóa nhằm củng cố, bổ sung, mở rộng, nâng cao và vận dụng kiến thức môn học vào thực tiễn, đồng thời giáo dục giá trị sống và rèn luyện kĩ năng sống cho học sinh."
+  },
+  {
+    "id": "gdh-c4-119",
+    "level": "th",
+    "prompt": "Việc tổ chức dạy học hợp tác theo nhóm thể hiện tính đa mục đích của biện pháp tâm lí – giao tiếp như thế nào?",
+    "options": [
+      "Chỉ giúp tiết kiệm thời gian chuẩn bị giáo án của giáo viên chủ nhiệm",
+      "Chỉ tập trung kiểm tra mức độ thuộc bài của từng cá nhân học sinh",
+      "Vừa dạy kiến thức, vừa rèn kĩ năng sống cốt lõi và hình thành thái độ hợp tác",
+      "Giúp học sinh khá giỏi làm thay phần bài tập cho học sinh trung bình"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động nhóm có tính đa mục đích: vừa giúp học sinh tiếp thu kiến thức (học để biết), rèn các kĩ năng sống cốt lõi như lắng nghe, diễn đạt, quản lí nhóm (học để làm), vừa hình thành thái độ hợp tác (học để cùng chung sống)."
+  },
+  {
+    "id": "gdh-c4-120",
+    "level": "vd",
+    "prompt": "Trong giờ sinh hoạt lớp đầu năm học, giáo viên chủ nhiệm lớp 10A muốn xây dựng nội quy học tập. Cách làm nào sau đây thể hiện đúng nhất tinh thần dân chủ và mang lại \"hiệu quả kép\"?",
+    "options": [
+      "In sẵn bản nội quy của năm trước và yêu cầu cả lớp kí cam kết thực hiện",
+      "Giao toàn quyền cho lớp trưởng tự soạn thảo nội quy mà không cần thông qua lớp",
+      "Áp dụng quy định xử phạt thật nặng ngay từ đầu để răn đe toàn thể học sinh",
+      "Đưa ra khung yêu cầu cơ bản và tổ chức cho học sinh thảo luận, đóng góp ý kiến thống nhất"
+    ],
+    "answer": 3,
+    "explanation": "Việc tham khảo ý kiến đóng góp của học sinh để đi đến thống nhất giữa giáo viên và tập thể lớp giúp học sinh ghi nhớ sâu sắc và tự giác tuân thủ nội quy, tạo ra hiệu quả kép trong quản lí và giáo dục."
+  },
+  {
+    "id": "gdh-c4-121",
+    "level": "vd",
+    "prompt": "Lớp 7B có một nhóm học sinh bị hổng kiến thức môn Toán từ lớp dưới nên thường chán nản, hay làm việc riêng trong giờ học. Giáo viên chủ nhiệm nên phối hợp xử lí theo hướng nào là phù hợp nhất?",
+    "options": [
+      "Lập kế hoạch phụ đạo, trao đổi với giáo viên Toán giao bài tập vừa sức và khen khi có tiến bộ",
+      "Phê bình công khai nhóm học sinh này trước toàn trường trong buổi chào cờ đầu tuần",
+      "Yêu cầu các em làm thêm nhiều bài tập nâng cao của học sinh giỏi để rèn ý chí",
+      "Chuyển toàn bộ nhóm học sinh này ngồi ở cuối lớp để không ảnh hưởng các bạn khác"
+    ],
+    "answer": 0,
+    "explanation": "Đối với học sinh yếu kém, giáo viên chủ nhiệm cần xây dựng kế hoạch phụ đạo, phối hợp khắc phục lỗ hổng kiến thức, giao bài tập vừa sức và kịp thời động viên, khen ngợi dù tiến bộ còn nhỏ."
+  },
+  {
+    "id": "gdh-c4-122",
+    "level": "vd",
+    "prompt": "Khi dự giờ một tiết học ở lớp chủ nhiệm, giáo viên chủ nhiệm nhận thấy giáo viên bộ môn chỉ gọi 3–4 học sinh khá giỏi phát biểu, số còn lại thụ động ngồi nghe. Giáo viên chủ nhiệm nên trao đổi, phối hợp với đồng nghiệp theo hướng nào?",
+    "options": [
+      "Đề nghị ban giám hiệu đình chỉ giảng dạy đối với giáo viên bộ môn đó",
+      "Trao đổi thân tình để đa dạng hóa hình thức nghĩ, nói, viết cho mọi trình độ học sinh",
+      "Khuyên học sinh trong lớp tự học ở nhà và không cần chú ý nghe giảng trên lớp",
+      "Yêu cầu 3–4 học sinh khá giỏi tạm ngừng phát biểu trong tất cả các tiết học"
+    ],
+    "answer": 1,
+    "explanation": "Đổi mới phương pháp dạy học đòi hỏi không chỉ bằng lòng với một vài học sinh tích cực mà phải làm cho tất cả học sinh ở các trình độ khác nhau đều tham gia hoạt động học tập qua nghĩ, nói, viết."
+  },
+  {
+    "id": "gdh-c4-123",
+    "level": "vd",
+    "prompt": "Để tổ chức hiệu quả tiết Sinh hoạt lớp theo Chương trình Hoạt động trải nghiệm, hướng nghiệp ở lớp 8, giáo viên chủ nhiệm nên đổi mới theo hướng nào?",
+    "options": [
+      "Dùng toàn bộ 45 phút để đọc lại sổ đầu bài và xử lí kỉ luật học sinh vi phạm",
+      "Giao hẳn tiết sinh hoạt cho lớp trưởng tự quản, giáo viên không cần tham dự",
+      "Kết hợp sơ kết ngắn gọn với tổ chức hoạt động trải nghiệm theo chủ đề của tuần, tháng",
+      "Chuyển tiết sinh hoạt lớp thành giờ dạy bù kiến thức cho các môn thi học kì"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm phụ trách chính tiết Sinh hoạt lớp theo Chương trình Hoạt động trải nghiệm, cần tránh biến tiết học thành giờ chỉ kiểm điểm kỉ luật mà phải lồng ghép tổ chức hoạt động theo chủ đề."
+  },
+  {
+    "id": "gdh-c4-124",
+    "level": "vd",
+    "prompt": "Nhân dịp kỉ niệm ngày thành lập Đoàn 26/3, giáo viên chủ nhiệm lớp 11C dự kiến tổ chức hoạt động trải nghiệm ngoại khóa gắn với giáo dục kĩ năng sống và định hướng nghề nghiệp. Hình thức nào phù hợp nhất?",
+    "options": [
+      "Tổ chức thi giải đề thi thử đại học các môn tự nhiên trong 180 phút",
+      "Yêu cầu học sinh chép tay toàn bộ điều lệ Đoàn nộp vào sáng thứ Hai",
+      "Cho học sinh tự do nghỉ học ở nhà để tìm hiểu thông tin trên mạng",
+      "Tổ chức diễn đàn giao lưu nghề nghiệp kết hợp hoạt động tình nguyện cộng đồng"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động ngoại khóa cần đa dạng hình thức nhằm vận dụng kiến thức, giáo dục giá trị sống, kĩ năng sống và định hướng nghề nghiệp; diễn đàn giao lưu nghề nghiệp kết hợp tình nguyện đáp ứng tốt các mục tiêu này."
+  },
+  {
+    "id": "gdh-c4-125",
+    "level": "vd",
+    "prompt": "Trong lớp 9A, nhiều học sinh rụt rè, ngại nêu quan điểm cá nhân khi học trên lớp. Vận dụng biện pháp tâm lí – giao tiếp, giáo viên chủ nhiệm nên tổ chức hoạt động học tập như thế nào?",
+    "options": [
+      "Tạo không khí dân chủ, cởi mở và tăng cường dạy học hợp tác theo nhóm nhỏ",
+      "Phạt trừ điểm rèn luyện đối với những học sinh không giơ tay phát biểu",
+      "Gọi bất ngờ các học sinh rụt rè lên bảng kiểm tra miệng mỗi đầu giờ",
+      "Tách riêng các học sinh rụt rè thành một nhóm im lặng không cần thảo luận"
+    ],
+    "answer": 0,
+    "explanation": "Sử dụng biện pháp tâm lí – giao tiếp là tạo bầu không khí sư phạm dân chủ, cởi mở, khích lệ đối thoại và tổ chức hoạt động nhóm để học sinh rèn kĩ năng lắng nghe, diễn đạt và tự tin thể hiện ý kiến."
+  },
+  {
+    "id": "gdh-c4-126",
+    "level": "nb",
+    "prompt": "Theo Điều lệ trường tiểu học và trường trung học (2020), đơn vị tổ chức cơ bản của học sinh ở trường phổ thông là gì?",
+    "options": [
+      "Câu lạc bộ sở thích do học sinh tự nguyện thành lập",
+      "Lớp học do một giáo viên chủ nhiệm phụ trách",
+      "Nhóm học tập liên khối theo năng khiếu bộ môn",
+      "Chi đội hoặc chi đoàn độc lập không thuộc quản lí của lớp"
+    ],
+    "answer": 1,
+    "explanation": "Điều lệ trường tiểu học và trung học (2020) quy định ở trường phổ thông, học sinh được tổ chức theo lớp học do một giáo viên chủ nhiệm phụ trách."
+  },
+  {
+    "id": "gdh-c4-127",
+    "level": "nb",
+    "prompt": "Môi trường giáo dục lớp học an toàn bao gồm hai thành tố cơ bản nào?",
+    "options": [
+      "Môi trường tự nhiên bên ngoài trường học và môi trường gia đình",
+      "Môi trường công nghệ thông tin và môi trường tài chính lớp học",
+      "Môi trường vật chất lớp học và môi trường tâm lí – xã hội lớp học",
+      "Môi trường pháp lí nhà trường và môi trường truyền thông đại chúng"
+    ],
+    "answer": 2,
+    "explanation": "Môi trường giáo dục lớp học an toàn được hiểu bao gồm môi trường vật chất lớp học và môi trường tâm lí – xã hội đảm bảo an toàn, lành mạnh, thân thiện."
+  },
+  {
+    "id": "gdh-c4-128",
+    "level": "nb",
+    "prompt": "Yếu tố nào sau đây thuộc về môi trường vật chất lớp học?",
+    "options": [
+      "Bầu không khí giao tiếp cởi mở giữa giáo viên và học sinh",
+      "Phong cách làm việc dân chủ và sự gương mẫu của giáo viên",
+      "Mối quan hệ đoàn kết, tương trợ lẫn nhau giữa các học sinh",
+      "Không gian lớp học, trang trí, trang thiết bị, đồ dùng và học liệu"
+    ],
+    "answer": 3,
+    "explanation": "Môi trường vật chất lớp học bao gồm không gian lớp học, trang trí, trang thiết bị, đồ dùng, đồ chơi, học liệu phục vụ cho các hoạt động học tập và rèn luyện của học sinh."
+  },
+  {
+    "id": "gdh-c4-129",
+    "level": "nb",
+    "prompt": "Yếu tố nào sau đây thuộc về môi trường tâm lí – xã hội của lớp học?",
+    "options": [
+      "Bầu không khí giao tiếp, phong cách của giáo viên và các mối quan hệ tương tác",
+      "Diện tích phòng học, ánh sáng tự nhiên và hệ thống bàn ghế đạt chuẩn",
+      "Góc học tập, tủ sách lớp học và các phương tiện nghe nhìn hiện đại",
+      "Cơ sở vật chất, trang thiết bị phòng chống cháy nổ và y tế học đường"
+    ],
+    "answer": 0,
+    "explanation": "Môi trường tâm lí – xã hội lớp học bao gồm bầu không khí giao tiếp trong lớp, phong cách làm việc, sự gương mẫu của giáo viên và mối quan hệ, tương tác giữa giáo viên với học sinh, học sinh với học sinh."
+  },
+  {
+    "id": "gdh-c4-130",
+    "level": "nb",
+    "prompt": "Khi tổ chức môi trường vật chất lớp học, giáo viên chủ nhiệm cần đảm bảo các yêu cầu nào?",
+    "options": [
+      "Trang trí thật cầu kì, tốn kém để thể hiện sự nổi bật so với các lớp khác",
+      "Đúng quy định, hợp lí, thẩm mỹ, thân thiện, linh hoạt và tránh lãng phí",
+      "Giữ nguyên cách bố trí bàn ghế cố định suốt cả năm học không thay đổi",
+      "Hạn chế tối đa đồ dùng học tập trong lớp để phòng học luôn trống trải"
+    ],
+    "answer": 1,
+    "explanation": "Môi trường vật chất lớp học cần đảm bảo quy định, sắp xếp trang trí không gian hợp lí, thẩm mỹ, thân thiện, thuận tiện, linh hoạt, dễ thay đổi và tránh tình trạng lãng phí công sức, thời gian, kinh phí."
+  },
+  {
+    "id": "gdh-c4-131",
+    "level": "nb",
+    "prompt": "Trong xây dựng môi trường tâm lí – xã hội lớp học an toàn, hành vi nào bị nghiêm cấm đối với giáo viên?",
+    "options": [
+      "Trò chuyện thường xuyên với học sinh ngoài giờ lên lớp",
+      "Ghi nhận và xử lí kịp thời các cảm xúc của học sinh",
+      "Chửi bới, mắng nhiếc hoặc đánh phạt thân thể học sinh",
+      "Hướng dẫn học sinh lắng nghe và tôn trọng bạn bè khi giao tiếp"
+    ],
+    "answer": 2,
+    "explanation": "Trong môi trường tâm lí – xã hội lớp học an toàn, giáo viên phải nhẹ nhàng, gần gũi, ân cần, yêu thương học sinh, tuyệt đối không chửi bới, mắng, đánh phạt học sinh."
+  },
+  {
+    "id": "gdh-c4-132",
+    "level": "nb",
+    "prompt": "Để đánh giá lớp học an toàn về mặt vật chất, giáo viên có thể sử dụng tiêu chí nào sau đây?",
+    "options": [
+      "Mức độ hài lòng của phụ huynh về điểm số thi cuối kì của học sinh",
+      "Số lượng giải thưởng phong trào văn nghệ cấp quận, huyện đạt được",
+      "Tỉ lệ học sinh tham gia học thêm các môn văn hóa ngoài nhà trường",
+      "Cơ sở vật chất, diện tích, trang thiết bị, phân chia góc học tập và học liệu"
+    ],
+    "answer": 3,
+    "explanation": "Các tiêu chí đánh giá môi trường vật chất lớp học an toàn gồm: cơ sở vật chất, diện tích không gian; trang thiết bị, đồ dùng, học liệu; phân chia vị trí khu vực/góc học tập; bố trí phương tiện theo khu vực hoạt động..."
+  },
+  {
+    "id": "gdh-c4-133",
+    "level": "th",
+    "prompt": "Vì sao giáo viên chủ nhiệm cần xây dựng và phát triển lớp học an toàn, lành mạnh, thân thiện và phòng chống bạo lực học đường?",
+    "options": [
+      "Vì lớp học là môi trường giáo dục có ảnh hưởng trực tiếp đến sự phát triển nhân cách học sinh",
+      "Vì đây là tiêu chí duy nhất để xếp loại thi đua cuối năm của giáo viên chủ nhiệm",
+      "Vì giúp giáo viên chủ nhiệm không cần phối hợp với phụ huynh trong việc quản lí lớp",
+      "Vì chỉ có môi trường lớp học mới quyết định hoàn toàn kết quả học tập của học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Trong trường phổ thông, lớp học là tập thể học sinh và là môi trường giáo dục có ảnh hưởng trực tiếp đến sự phát triển nhân cách học sinh, nên cần đảm bảo an toàn, lành mạnh, thân thiện."
+  },
+  {
+    "id": "gdh-c4-134",
+    "level": "th",
+    "prompt": "Môi trường vật chất lớp học đa dạng, phong phú và phù hợp lứa tuổi mang lại tác động tích cực nào cho học sinh?",
+    "options": [
+      "Giúp học sinh ghi nhớ máy móc nội dung bài học mà không cần suy nghĩ",
+      "Tạo hứng thú, thúc đẩy tương tác, giúp học sinh tự tin và bộc lộ hết khả năng",
+      "Giảm bớt sự cần thiết của vai trò định hướng, chủ đạo từ phía giáo viên",
+      "Thay thế hoàn toàn nhu cầu giao tiếp trực tiếp giữa học sinh với nhau"
+    ],
+    "answer": 1,
+    "explanation": "Môi trường vật chất đa dạng, phong phú, phù hợp đặc điểm lứa tuổi tạo cơ hội cho học sinh bộc lộ hết khả năng, tạo hứng thú, tăng cường tương tác và nâng cao mối quan hệ gần gũi, tự tin giữa thầy và trò."
+  },
+  {
+    "id": "gdh-c4-135",
+    "level": "th",
+    "prompt": "Trong việc khai thác môi trường vật chất lớp học, vai trò của giáo viên chủ nhiệm được xác định như thế nào?",
+    "options": [
+      "Giao toàn bộ việc thiết kế và sử dụng đồ dùng lớp học cho phụ huynh",
+      "Chỉ sử dụng môi trường vật chất vào các buổi hội giảng hoặc thi giáo viên giỏi",
+      "Giữ vai trò chủ đạo trong khai thác triệt để tác dụng giáo dục của môi trường vật chất",
+      "Hạn chế cho học sinh chạm vào đồ dùng, học liệu để tránh hư hỏng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên luôn giữ vai trò chủ đạo trong các hoạt động lao động, vui chơi, học tập, thực hiện khai thác triệt để tác dụng giáo dục của môi trường vật chất lớp học phục vụ sự phát triển của học sinh."
+  },
+  {
+    "id": "gdh-c4-136",
+    "level": "th",
+    "prompt": "Xây dựng bầu không khí vui tươi, thân thiện, tạo cho học sinh cảm giác \"ở lớp giống như ở nhà\" hướng tới mục tiêu cốt lõi nào?",
+    "options": [
+      "Cho phép học sinh tự do làm việc riêng và bỏ qua nội quy lớp học",
+      "Giảm bớt yêu cầu về chuẩn mực học tập và rèn luyện của nhà trường",
+      "Biến không gian lớp học thành nơi nghỉ ngơi thuần túy sau giờ học",
+      "Xây dựng môi trường tâm lí – xã hội an toàn, gắn bó và tin cậy cho học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Tạo bầu không khí vui tươi, thân thiện, giao tiếp hòa đồng, gần gũi để học sinh có cảm giác ở lớp như ở nhà là biện pháp cốt lõi nhằm xây dựng môi trường tâm lí – xã hội lớp học an toàn, lành mạnh."
+  },
+  {
+    "id": "gdh-c4-137",
+    "level": "th",
+    "prompt": "Tại sao trong xây dựng môi trường tâm lí – xã hội lớp học, giáo viên cần chú trọng ghi nhận và xử lí thông tin, cảm xúc của học sinh?",
+    "options": [
+      "Giúp thấu hiểu đặc điểm tâm lí, kịp thời hỗ trợ và ngăn ngừa xung đột, bạo lực",
+      "Để thu thập bằng chứng xử phạt học sinh khi các em mắc khuyết điểm",
+      "Để phân chia học sinh thành các nhóm có năng lực học tập tách biệt nhau",
+      "Để thay thế hoàn toàn chức năng tư vấn của gia đình đối với học sinh"
+    ],
+    "answer": 0,
+    "explanation": "Việc ghi nhận và xử lí thông tin, cảm xúc kết hợp với giao lưu, trò chuyện thường xuyên giúp giáo viên nắm vững đặc điểm học sinh, kịp thời tháo gỡ vướng mắc tâm lí và xây dựng quan hệ thầy trò tin cậy."
+  },
+  {
+    "id": "gdh-c4-138",
+    "level": "th",
+    "prompt": "Điểm khác biệt cơ bản giữa môi trường vật chất và môi trường tâm lí – xã hội trong lớp học là gì?",
+    "options": [
+      "Môi trường vật chất chỉ có ở tiểu học, còn tâm lí – xã hội chỉ có ở trung học",
+      "Môi trường vật chất thuộc yếu tố không gian, phương tiện; tâm lí – xã hội thuộc bầu không khí, quan hệ",
+      "Môi trường vật chất do giáo viên quyết định, còn tâm lí – xã hội hoàn toàn tự phát",
+      "Môi trường vật chất ảnh hưởng đến học lực, còn tâm lí – xã hội không liên quan đến học tập"
+    ],
+    "answer": 1,
+    "explanation": "Môi trường vật chất bao gồm không gian, trang trí, thiết bị, học liệu hữu hình; còn môi trường tâm lí – xã hội là bầu không khí giao tiếp, phong cách ứng xử và các mối quan hệ tương tác trong lớp học."
+  },
+  {
+    "id": "gdh-c4-139",
+    "level": "vd",
+    "prompt": "Khi tiếp nhận phòng học lớp 3B có diện tích vừa phải, giáo viên chủ nhiệm muốn sắp xếp góc học tập và góc thư viện sao cho thuận tiện, thẩm mỹ mà không tốn kém. Cách làm nào hợp lí nhất?",
+    "options": [
+      "Đề nghị phụ huynh đóng góp kinh phí lớn để mua sắm tủ kính và nội thất đắt tiền",
+      "Bỏ trống toàn bộ các góc tường và chỉ kê bàn ghế thẳng hàng như phòng thi",
+      "Tận dụng vật liệu tái chế an toàn, bố trí linh hoạt theo khu vực hoạt động của học sinh",
+      "Treo thật nhiều khẩu hiệu chữ nhỏ kín bốn bức tường để trang trí lớp học"
+    ],
+    "answer": 2,
+    "explanation": "Môi trường vật chất lớp học cần được sắp xếp hợp lí, thẩm mỹ, thân thiện, linh hoạt, phù hợp với nội dung hoạt động và đặc điểm học sinh tiểu học, đồng thời tránh lãng phí công sức, thời gian hay kinh phí."
+  },
+  {
+    "id": "gdh-c4-140",
+    "level": "vd",
+    "prompt": "Trong lớp 6C xảy ra tình trạng một nhóm học sinh thường xuyên đặt biệt danh chế giễu ngoại hình của bạn. Để xây dựng môi trường lớp học an toàn, phòng chống bạo lực học đường, giáo viên chủ nhiệm cần ưu tiên làm gì?",
+    "options": [
+      "Xem đây là chuyện đùa bình thường của tuổi mới lớn nên không can thiệp",
+      "Mắng mỏ gay gắt và hạ hạnh kiểm ngay lập tức mà không tìm hiểu nguyên nhân",
+      "Yêu cầu học sinh bị trêu chọc tự chuyển sang lớp khác để tránh va chạm",
+      "Can thiệp kịp thời, giáo dục kĩ năng tôn trọng, lắng nghe và xây dựng quy tắc ứng xử"
+    ],
+    "answer": 3,
+    "explanation": "Trêu chọc, chế giễu ngoại hình là biểu hiện bạo lực tinh thần học đường; giáo viên chủ nhiệm cần kịp thời xử lí cảm xúc của các bên, thiết lập quy tắc ứng xử và giáo dục học sinh biết tôn trọng, khéo léo khi giao tiếp."
+  },
+  {
+    "id": "gdh-c4-141",
+    "level": "vd",
+    "prompt": "Ở một lớp tiểu học, mỗi khi học sinh làm sai bài tập trên bảng, giáo viên thường tỏ thái độ cáu gắt khiến cả lớp sợ hãi, không dám giơ tay. Cách điều chỉnh nào giúp cải thiện môi trường tâm lí – xã hội lớp học?",
+    "options": [
+      "Giáo viên giữ thái độ nhẹ nhàng, ân cần chỉ bảo tỉ mỉ và động viên học sinh thử lại",
+      "Giáo viên ngừng gọi học sinh lên bảng để tránh làm các em căng thẳng",
+      "Giáo viên giao toàn bộ việc sửa bài sai cho lớp trưởng thực hiện thay",
+      "Giáo viên tăng cường kiểm tra giấy đột xuất thay vì gọi học sinh phát biểu"
+    ],
+    "answer": 0,
+    "explanation": "Để tạo môi trường tâm lí – xã hội an toàn, khi hướng dẫn học sinh tham gia hoạt động, giáo viên cần nhẹ nhàng, gần gũi, chỉ bảo ân cần, tỉ mỉ, giảng giải rõ ràng và yêu thương học sinh."
+  },
+  {
+    "id": "gdh-c4-142",
+    "level": "vd",
+    "prompt": "Trong giờ sinh hoạt nhóm môn Khoa học tự nhiên ở lớp 7A, các bàn học đang xếp theo hàng ngang cố định khiến học sinh khó trao đổi mặt đối mặt. Giáo viên nên vận dụng đặc điểm nào của môi trường vật chất lớp học?",
+    "options": [
+      "Giữ nguyên bàn ghế cố định và yêu cầu học sinh tự quay lưng nói chuyện lớn tiếng",
+      "Sắp xếp không gian lớp học linh hoạt, dễ thay đổi để phù hợp hoạt động nhóm",
+      "Hủy bỏ hoạt động thảo luận nhóm và chuyển sang chép bài cá nhân",
+      "Đưa toàn bộ học sinh ra ngồi ngoài hành lang để tiết kiệm thời gian xếp bàn"
+    ],
+    "answer": 1,
+    "explanation": "Môi trường vật chất lớp học cần được bố trí thuận tiện, linh hoạt, dễ thay đổi để đáp ứng đa dạng nhu cầu học tập cá nhân hoặc theo nhóm/lớp, tạo điều kiện cho học sinh tương tác hiệu quả."
+  },
+  {
+    "id": "gdh-c4-143",
+    "level": "vd",
+    "prompt": "Đầu năm học, giáo viên chủ nhiệm lớp 10D nhận thấy lớp có sự phân hóa thành nhóm nhỏ ít giao lưu với nhau. Biện pháp nào giúp xây dựng môi trường tâm lí – xã hội gắn kết nhất?",
+    "options": [
+      "Giữ nguyên vị trí chỗ ngồi suốt cả năm để tránh làm xáo trộn thói quen của học sinh",
+      "Chỉ trò chuyện với ban cán sự lớp và không tiếp xúc với các nhóm học sinh khác",
+      "Tăng cường giao lưu, trò chuyện thường xuyên và tổ chức hoạt động chung luân phiên nhóm",
+      "Ban hành lệnh cấm các nhóm học sinh chơi riêng với nhau trong giờ ra chơi"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên tích cực giao lưu, trò chuyện thường xuyên để nắm vững đặc điểm học sinh, đồng thời tạo môi trường giao tiếp hòa đồng và hướng dẫn các em biết lắng nghe, tôn trọng lẫn nhau qua hoạt động chung."
+  },
+  {
+    "id": "gdh-c4-144",
+    "level": "nb",
+    "prompt": "Việc phối hợp với các lực lượng giáo dục trong và ngoài nhà trường mang lại giá trị cốt lõi nào cho công tác giáo dục học sinh?",
+    "options": [
+      "Giảm bớt trách nhiệm quản lí chuyên môn của ban giám hiệu nhà trường",
+      "Thay thế hoàn toàn vai trò chủ đạo của người giáo viên chủ nhiệm lớp",
+      "Tạo điều kiện để nhà trường thu thêm nhiều khoản đóng góp xã hội hóa",
+      "Tạo nên sức mạnh tổng hợp, sự thống nhất và liên tục, giáo dục mọi nơi mọi lúc"
+    ],
+    "answer": 3,
+    "explanation": "Hoạt động giáo dục học sinh là quá trình lâu dài, phức tạp; việc phối hợp các lực lượng giáo dục tạo nên sức mạnh tổng hợp, đảm bảo sự thống nhất và liên tục, giáo dục học sinh ở mọi nơi, mọi lúc."
+  },
+  {
+    "id": "gdh-c4-145",
+    "level": "nb",
+    "prompt": "Trong nhà trường phổ thông, các lực lượng giáo dục mà giáo viên chủ nhiệm cần phối hợp bao gồm những đối tượng nào?",
+    "options": [
+      "Tổ chức Đoàn, Đội; các giáo viên bộ môn; ban giám hiệu, y tế, thư viện, giám thị, bảo vệ",
+      "Hội phụ huynh học sinh, chính quyền địa phương và các cơ quan báo chí",
+      "Các doanh nghiệp sản xuất, cơ sở y tế phường và các trung tâm ngoại ngữ",
+      "Chỉ bao gồm hiệu trưởng nhà trường và tổ trưởng chuyên môn của giáo viên"
+    ],
+    "answer": 0,
+    "explanation": "Các lực lượng giáo dục trong nhà trường gồm: tổ chức Đoàn, Đội; các giáo viên bộ môn; và các lực lượng khác trong trường như ban giám hiệu, giám thị, thư viện, y tế, bảo vệ."
+  },
+  {
+    "id": "gdh-c4-146",
+    "level": "nb",
+    "prompt": "Khi phối hợp với tổ chức Đoàn, Đội trong nhà trường, điều đặc biệt quan trọng mà giáo viên chủ nhiệm phải tuân thủ là gì?",
+    "options": [
+      "Trực tiếp quyết định thay mọi nội dung sinh hoạt của chi đoàn, chi đội",
+      "Tôn trọng tính độc lập, tự quản của tổ chức Đoàn, Đội, không áp đặt",
+      "Tách rời hoàn toàn hoạt động của lớp học với hoạt động của chi đoàn",
+      "Chỉ phối hợp với tổ chức Đoàn, Đội vào các dịp lễ lớn trong năm học"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm phải tôn trọng tính độc lập, tính tự quản của tổ chức Đoàn, Đội; tuyệt đối không xem nhẹ, áp đặt hay gây mâu thuẫn giữa hoạt động của lớp và hoạt động của chi đoàn."
+  },
+  {
+    "id": "gdh-c4-147",
+    "level": "th",
+    "prompt": "Trong tập thể sư phạm giáo dục học sinh của một lớp, vai trò của giáo viên chủ nhiệm đối với các giáo viên bộ môn được xác định là gì?",
+    "options": [
+      "Là người giám sát và đánh giá trình độ chuyên môn của giáo viên bộ môn",
+      "Là người làm thay công tác chấm bài và vào điểm cho giáo viên bộ môn",
+      "Là hạt nhân tập hợp các giáo viên bộ môn để tạo tác động sư phạm đồng bộ",
+      "Là người truyền đạt lại chỉ thị của giáo viên bộ môn cho ban giám hiệu"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm và giáo viên bộ môn hợp thành tập thể sư phạm có tác động chủ đạo; trong đó giáo viên chủ nhiệm phải là hạt nhân tập hợp tất cả giáo viên bộ môn để thực hiện tác động sư phạm đồng bộ."
+  },
+  {
+    "id": "gdh-c4-148",
+    "level": "th",
+    "prompt": "Vì sao giáo viên chủ nhiệm cần luôn lắng nghe và tiếp thu ý kiến của giáo viên bộ môn về tình hình học sinh của lớp?",
+    "options": [
+      "Vì giáo viên bộ môn có quyền quyết định cuối cùng về xếp loại rèn luyện",
+      "Vì giáo viên chủ nhiệm không trực tiếp giảng dạy nên không hiểu học sinh",
+      "Vì quy chế bắt buộc giáo viên chủ nhiệm phải xin phép giáo viên bộ môn khi họp lớp",
+      "Vì giáo viên bộ môn là kênh thông tin khách quan quan trọng để đánh giá và hỗ trợ học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Tiếp thu ý kiến của giáo viên bộ môn giúp giáo viên chủ nhiệm có được những thông tin khách quan nhất về thái độ, kết quả học tập từng môn, làm cơ sở tham khảo quan trọng khi đánh giá và liên kết với gia đình hỗ trợ học sinh."
+  },
+  {
+    "id": "gdh-c4-149",
+    "level": "th",
+    "prompt": "Vì sao giáo viên chủ nhiệm cần phối hợp chặt chẽ với các bộ phận như giám thị, y tế, thư viện và bảo vệ trong nhà trường?",
+    "options": [
+      "Để nắm bắt kịp thời tình hình sức khỏe, nề nếp, an toàn và hỗ trợ học sinh toàn diện",
+      "Để chuyển giao toàn bộ trách nhiệm quản lí kỉ luật học sinh cho bộ phận giám thị",
+      "Để nhờ các bộ phận này tổ chức các tiết sinh hoạt lớp hàng tuần thay giáo viên",
+      "Để giảm bớt số lần phải trao đổi thông tin với cha mẹ học sinh trong năm học"
+    ],
+    "answer": 0,
+    "explanation": "Mỗi bộ phận trong trường (giám thị, y tế, thư viện, bảo vệ...) đều gắn với một khía cạnh đời sống học đường của học sinh; phối hợp chặt chẽ giúp giáo viên chủ nhiệm quản lí và giáo dục học sinh toàn diện, kịp thời."
+  },
+  {
+    "id": "gdh-c4-150",
+    "level": "vd",
+    "prompt": "Chi đoàn lớp 11A lên kế hoạch tổ chức buổi giao lưu văn nghệ chào mừng ngày 20/11 nhưng lịch tập luyện có phần trùng với giờ ôn tập môn Toán của lớp. Giáo viên chủ nhiệm nên phối hợp giải quyết như thế nào?",
+    "options": [
+      "Yêu cầu chi đoàn hủy bỏ hoàn toàn tiết mục văn nghệ để tập trung ôn thi",
+      "Tôn trọng sáng kiến của chi đoàn, cùng bàn bạc điều chỉnh lịch tập hợp lí, hài hòa",
+      "Tự ý soạn lại toàn bộ kịch bản văn nghệ và chỉ định học sinh tham gia",
+      "Phê bình bí thư chi đoàn trước lớp vì không xin phép giáo viên trước khi lên ý tưởng"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm cần tôn trọng tính độc lập, tự quản của tổ chức Đoàn, đồng thời thực hiện vai trò cố vấn, cùng bàn bạc điều chỉnh để tránh mâu thuẫn giữa hoạt động của lớp và hoạt động chi đoàn."
+  },
+  {
+    "id": "gdh-c4-151",
+    "level": "nb",
+    "prompt": "Trong công tác phối hợp với gia đình học sinh, giáo viên chủ nhiệm có thể tư vấn cho cha mẹ học sinh những kiến thức nào?",
+    "options": [
+      "Kiến thức chuyên sâu về quản trị tài chính và đầu tư kinh doanh hộ gia đình",
+      "Kiến thức về tâm lí học, giáo dục học và phương pháp giáo dục gia đình",
+      "Quy trình biên soạn đề thi chuẩn hóa và chấm thi tốt nghiệp trung học phổ thông",
+      "Phương pháp giảng dạy chuyên sâu từng bộ môn văn hóa ở bậc trung học"
+    ],
+    "answer": 1,
+    "explanation": "Khi phối hợp với gia đình, giáo viên chủ nhiệm cần tư vấn cho cha mẹ kiến thức về tâm lí học, giáo dục học và bồi dưỡng phương pháp giáo dục gia đình phù hợp với đặc điểm lứa tuổi của học sinh."
+  },
+  {
+    "id": "gdh-c4-152",
+    "level": "nb",
+    "prompt": "Hình thức nào sau đây thường được giáo viên chủ nhiệm sử dụng để phối hợp thường xuyên với gia đình học sinh?",
+    "options": [
+      "Yêu cầu phụ huynh trực tiếp ngồi dự giờ tất cả các tiết học trong tuần",
+      "Giao toàn bộ việc trao đổi thông tin cho tổ trưởng tổ dân phố thực hiện",
+      "Họp cha mẹ học sinh, sổ liên lạc, thăm gia đình, mời đến trường hoặc trao đổi trực tuyến",
+      "Chỉ gửi thông báo duy nhất một lần vào ngày bế giảng kết thúc năm học"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm phối hợp với gia đình qua nhiều hình thức linh hoạt như họp cha mẹ học sinh định kì hoặc đột xuất, sổ liên lạc, ban đại diện cha mẹ học sinh, thăm gia đình, mời đến trường, điện thoại, email."
+  },
+  {
+    "id": "gdh-c4-153",
+    "level": "nb",
+    "prompt": "Ban đại diện cha mẹ học sinh là tổ chức như thế nào trong nhà trường phổ thông?",
+    "options": [
+      "Cơ quan quản lí hành chính nhà nước trực thuộc Ủy ban nhân dân cấp xã",
+      "Bộ phận chuyên môn chịu trách nhiệm kiểm định chất lượng giảng dạy của giáo viên",
+      "Tổ chức tự quản của học sinh nhằm điều hành các phong trào thi đua trong trường",
+      "Tổ chức của các bậc cha mẹ có con cùng học một lớp hoặc một trường tập hợp lại"
+    ],
+    "answer": 3,
+    "explanation": "Ban đại diện cha mẹ học sinh là một tổ chức của các bậc làm cha, làm mẹ có con cùng học một lớp, một trường tập hợp nhau lại để bàn bạc phối hợp thực hiện nhiệm vụ giáo dục học sinh."
+  },
+  {
+    "id": "gdh-c4-154",
+    "level": "nb",
+    "prompt": "Khi lựa chọn nhân sự tham gia Ban đại diện cha mẹ học sinh lớp, giáo viên chủ nhiệm cần ưu tiên người có những tiêu chuẩn nào?",
+    "options": [
+      "Hiểu biết, có trình độ văn hóa, khả năng tổ chức, tinh thần trách nhiệm cao và nhiệt tình",
+      "Có điều kiện kinh tế giàu có nhất lớp bất kể mức độ quan tâm đến việc giáo dục",
+      "Có quan hệ họ hàng thân thiết với ban giám hiệu hoặc giáo viên chủ nhiệm lớp",
+      "Là phụ huynh của học sinh đứng đầu bảng xếp hạng điểm số trong lớp học"
+    ],
+    "answer": 0,
+    "explanation": "Để thành lập Ban đại diện cha mẹ học sinh hoạt động tốt, giáo viên chủ nhiệm cần tham khảo thông tin để đề nghị những người hiểu biết, có trình độ văn hóa, khả năng tổ chức, tinh thần trách nhiệm cao và nhiệt tình."
+  },
+  {
+    "id": "gdh-c4-155",
+    "level": "nb",
+    "prompt": "Sự phối hợp giữa nhà trường và các lực lượng xã hội bên ngoài nhà trường thực chất là nhằm thực hiện chủ trương gì?",
+    "options": [
+      "Thương mại hóa toàn bộ các hoạt động giáo dục ngoài giờ lên lớp",
+      "Thống nhất các lực lượng giáo dục và thực hiện xã hội hóa giáo dục",
+      "Chuyển giao quyền cấp bằng tốt nghiệp từ nhà trường sang địa phương",
+      "Tách biệt hoàn toàn môi trường học đường khỏi đời sống cộng đồng dân cư"
+    ],
+    "answer": 1,
+    "explanation": "Phối hợp với các lực lượng xã hội thực chất là sự phối hợp giữa nhà trường với xã hội nhằm thống nhất các lực lượng giáo dục và thực hiện xã hội hóa giáo dục."
+  },
+  {
+    "id": "gdh-c4-156",
+    "level": "nb",
+    "prompt": "Nội dung phối hợp giữa nhà trường và các lực lượng xã hội bao gồm hoạt động nào sau đây?",
+    "options": [
+      "Can thiệp vào việc ra đề kiểm tra học kì các môn học trong nhà trường",
+      "Trực tiếp xếp loại hạnh kiểm và quyết định lên lớp cho từng học sinh",
+      "Quản lí học sinh, tổ chức hoạt động văn hóa, bảo vệ an ninh và hỗ trợ cơ sở vật chất",
+      "Thay thế giáo viên chủ nhiệm trong việc giảng dạy tiết Sinh hoạt lớp"
+    ],
+    "answer": 2,
+    "explanation": "Nội dung phối hợp với các lực lượng xã hội gồm: quản lí học sinh; tổ chức học tập, vui chơi, rèn luyện; tổ chức hoạt động văn hóa, văn nghệ, lễ hội truyền thống, giáo dục lịch sử; bảo vệ an ninh trật tự; hỗ trợ cơ sở vật chất."
+  },
+  {
+    "id": "gdh-c4-157",
+    "level": "th",
+    "prompt": "Mục đích sâu xa của việc giáo viên chủ nhiệm phối hợp với gia đình học sinh là gì?",
+    "options": [
+      "Để cha mẹ học sinh tự đảm nhận toàn bộ việc dạy kiến thức văn hóa ở nhà",
+      "Để quy trách nhiệm hoàn toàn cho gia đình khi học sinh có biểu hiện sa sút",
+      "Để thu thập các khoản đóng góp tự nguyện phục vụ phong trào thi đua của lớp",
+      "Để đạt sự thống nhất mục tiêu, nội dung, biện pháp giáo dục giữa gia đình và nhà trường"
+    ],
+    "answer": 3,
+    "explanation": "Mục đích của phối hợp với gia đình là nhằm đạt đến sự thống nhất hết sức cần thiết giữa gia đình và nhà trường về mục tiêu, yêu cầu, nội dung, biện pháp và hình thức giáo dục học sinh."
+  },
+  {
+    "id": "gdh-c4-158",
+    "level": "th",
+    "prompt": "Hiệu quả hoạt động của Ban đại diện cha mẹ học sinh lớp phụ thuộc chủ yếu vào yếu tố nào từ phía giáo viên chủ nhiệm?",
+    "options": [
+      "Việc xây dựng kế hoạch hoạt động và triển khai kế hoạch hợp lí, sáng tạo của giáo viên",
+      "Mức độ nghiêm khắc của giáo viên khi xử phạt các học sinh vi phạm nội quy",
+      "Số lượng cuộc họp phụ huynh đột xuất được triệu tập trong mỗi học kì",
+      "Việc giáo viên giao toàn bộ công tác tổ chức lớp cho Ban đại diện tự quyết"
+    ],
+    "answer": 0,
+    "explanation": "Theo giáo trình, hiệu quả hoạt động của Ban đại diện cha mẹ học sinh phụ thuộc vào việc xây dựng kế hoạch hoạt động và triển khai kế hoạch hợp lí, sáng tạo của giáo viên chủ nhiệm."
+  },
+  {
+    "id": "gdh-c4-159",
+    "level": "th",
+    "prompt": "Để phát huy tốt vai trò cầu nối của Ban đại diện cha mẹ học sinh, giáo viên chủ nhiệm cần đặc biệt rèn luyện kĩ năng nào?",
+    "options": [
+      "Kĩ năng thiết kế bài giảng điện tử và sử dụng phần mềm thống kê điểm số",
+      "Kĩ năng tổ chức và vận động quần chúng, giao tiếp, thuyết phục",
+      "Kĩ năng biên tập văn bản hành chính và lưu trữ hồ sơ kế toán",
+      "Kĩ năng giải quyết các bài tập nâng cao thuộc nhiều môn học khác nhau"
+    ],
+    "answer": 1,
+    "explanation": "Để phát huy tốt tác dụng của Ban đại diện cha mẹ học sinh, giáo viên chủ nhiệm phải là người có kĩ năng tổ chức và vận động quần chúng, cùng với kĩ năng giao tiếp, thuyết phục."
+  },
+  {
+    "id": "gdh-c4-160",
+    "level": "th",
+    "prompt": "Vì sao khi phối hợp với lực lượng xã hội tại địa phương, giáo viên chủ nhiệm cần chú trọng tổ chức các hoạt động lễ hội truyền thống, giáo dục lịch sử?",
+    "options": [
+      "Để thay thế hoàn toàn môn Lịch sử trong chương trình giáo dục chính khóa",
+      "Để giảm thời gian học tập các môn khoa học tự nhiên của học sinh cuối cấp",
+      "Để góp phần giáo dục toàn diện nhân cách, bồi dưỡng truyền thống và ý thức cộng đồng",
+      "Để hoàn thành chỉ tiêu số lượng buổi dã ngoại bắt buộc trong năm học"
+    ],
+    "answer": 2,
+    "explanation": "Phối hợp với lực lượng xã hội tổ chức các hoạt động văn hóa, văn nghệ, lễ hội truyền thống, giáo dục lịch sử giúp mở rộng không gian giáo dục, góp phần hình thành và phát triển toàn diện nhân cách học sinh."
+  },
+  {
+    "id": "gdh-c4-161",
+    "level": "th",
+    "prompt": "Sự khác biệt cơ bản giữa việc phối hợp với giáo viên bộ môn và phối hợp với gia đình học sinh là gì?",
+    "options": [
+      "Phối hợp với giáo viên bộ môn chỉ diễn ra cuối năm, còn với gia đình diễn ra hàng ngày",
+      "Giáo viên bộ môn chỉ lo dạy chữ, còn gia đình chỉ lo chu cấp kinh phí học tập",
+      "Phối hợp với gia đình nhằm thay thế hoàn toàn tác động của tập thể sư phạm trong trường",
+      "Phối hợp với giáo viên bộ môn là thống nhất tác động trong tập thể sư phạm; với gia đình là thống nhất giáo dục ngoài trường"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên bộ môn thuộc lực lượng giáo dục trong nhà trường (tạo nên tập thể sư phạm thống nhất tác động chủ đạo), còn gia đình là lực lượng giáo dục ngoài nhà trường nhằm tạo sự đồng bộ giữa nhà trường và gia đình."
+  },
+  {
+    "id": "gdh-c4-162",
+    "level": "vd",
+    "prompt": "Một học sinh lớp 8 thường xuyên đi học muộn và ngủ gật trong giờ môn Ngữ văn. Khi liên hệ với giáo viên bộ môn và gia đình, giáo viên chủ nhiệm biết em phải phụ giúp gia đình bán hàng đến khuya. Giáo viên chủ nhiệm nên phối hợp giải quyết theo hướng nào?",
+    "options": [
+      "Gặp gỡ trao đổi với gia đình để sắp xếp thời gian hợp lí cho em, đồng thời phối hợp giáo viên bộ môn hỗ trợ bài vở",
+      "Lập biên bản kỉ luật và yêu cầu em viết bản kiểm điểm đọc trước toàn thể lớp học",
+      "Yêu cầu gia đình cam kết nếu em còn đi học muộn một lần nữa sẽ chuyển trường",
+      "Đề nghị giáo viên bộ môn Ngữ văn cho em miễn học và miễn kiểm tra môn này"
+    ],
+    "answer": 0,
+    "explanation": "Giáo viên chủ nhiệm cần lắng nghe thông tin từ giáo viên bộ môn, tìm hiểu hoàn cảnh gia đình, từ đó tư vấn, trao đổi để gia đình điều chỉnh sinh hoạt giúp em đảm bảo học tập và phối hợp thầy cô bộ môn hỗ trợ kịp thời."
+  },
+  {
+    "id": "gdh-c4-163",
+    "level": "vd",
+    "prompt": "Trước kì nghỉ hè, để đảm bảo an toàn và quản lí tốt học sinh lớp 9 khi sinh hoạt tại địa phương, giáo viên chủ nhiệm nên phối hợp với lực lượng nào hiệu quả nhất?",
+    "options": [
+      "Chỉ giao trách nhiệm cho lớp trưởng tự theo dõi các bạn qua mạng xã hội",
+      "Phối hợp với Đoàn thanh niên, chính quyền địa phương và gia đình bàn giao quản lí sinh hoạt hè",
+      "Yêu cầu toàn bộ học sinh đến trường điểm danh hàng ngày trong suốt dịp nghỉ hè",
+      "Chỉ thông báo cho bảo vệ nhà trường lưu ý nếu có học sinh quay lại trường chơi"
+    ],
+    "answer": 1,
+    "explanation": "Phối hợp giữa nhà trường với gia đình và các tổ chức đoàn thể, chính quyền địa phương trong quản lí học sinh và tổ chức hoạt động vui chơi, rèn luyện dịp hè là nội dung thiết thực của phối hợp lực lượng giáo dục ngoài nhà trường."
+  },
+  {
+    "id": "gdh-c4-164",
+    "level": "vd",
+    "prompt": "Khi chuẩn bị thành lập Ban đại diện cha mẹ học sinh lớp đầu cấp (lớp 6), giáo viên chủ nhiệm chưa biết rõ về các phụ huynh. Cách làm nào đúng quy trình sư phạm nhất?",
+    "options": [
+      "Chỉ định ngẫu nhiên ba phụ huynh ngồi ở hàng ghế đầu tiên trong buổi họp",
+      "Chọn những phụ huynh có chức vụ cao nhất ở địa phương mà không cần hỏi ý kiến lớp",
+      "Nghiên cứu kĩ hồ sơ học sinh, tham khảo ý kiến đồng nghiệp và phụ huynh để giới thiệu bầu chọn",
+      "Để học sinh tự viết tên bố mẹ bạn mình vào giấy rồi bốc thăm ngẫu nhiên"
+    ],
+    "answer": 2,
+    "explanation": "Muốn thành lập Ban đại diện cha mẹ học sinh tốt, giáo viên chủ nhiệm cần tìm hiểu kĩ hồ sơ học sinh, tham khảo ý kiến các giáo viên và cha mẹ học sinh để đề nghị những người có hiểu biết, trách nhiệm và nhiệt tình."
+  },
+  {
+    "id": "gdh-c4-165",
+    "level": "vd",
+    "prompt": "Trong một buổi họp cha mẹ học sinh đầu năm, một số phụ huynh có tâm lí phó mặc hoàn toàn việc dạy dỗ con cho nhà trường vì bận mưu sinh. Giáo viên chủ nhiệm nên ứng xử như thế nào?",
+    "options": [
+      "Đồng tình với phụ huynh và hứa sẽ giải quyết mọi vấn đề của học sinh tại lớp",
+      "Phê bình gay gắt sự thiếu trách nhiệm của phụ huynh ngay trước tập thể lớp",
+      "Ngừng trao đổi về kế hoạch phối hợp và chỉ thu các khoản quỹ theo quy định",
+      "Giải thích rõ vai trò không thể thay thế của gia đình, thống nhất kênh liên lạc ngắn gọn, hiệu quả"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên chủ nhiệm cần đánh giá đúng vai trò của giáo dục gia đình, sử dụng kĩ năng giao tiếp, thuyết phục để giúp phụ huynh nhận thức sự cần thiết của phối hợp thống nhất và lựa chọn hình thức trao đổi phù hợp điều kiện."
+  },
+  {
+    "id": "gdh-c4-166",
+    "level": "nb",
+    "prompt": "Văn bản pháp quy hiện hành nào quy định về đánh giá học sinh tiểu học?",
+    "options": [
+      "Thông tư số 27/2020/TT-BGDĐT",
+      "Thông tư số 22/2021/TT-BGDĐT",
+      "Thông tư số 32/2018/TT-BGDĐT",
+      "Thông tư số 28/2020/TT-BGDĐT"
+    ],
+    "answer": 0,
+    "explanation": "Thông tư số 27/2020/TT-BGDĐT của Bộ Giáo dục và Đào tạo ban hành Quy định đánh giá học sinh tiểu học, trong đó Điều 16 quy định trách nhiệm của giáo viên chủ nhiệm."
+  },
+  {
+    "id": "gdh-c4-167",
+    "level": "nb",
+    "prompt": "Văn bản pháp quy hiện hành nào quy định về đánh giá học sinh trung học cơ sở và học sinh trung học phổ thông?",
+    "options": [
+      "Thông tư số 27/2020/TT-BGDĐT",
+      "Thông tư số 22/2021/TT-BGDĐT",
+      "Thông tư số 32/2020/TT-BGDĐT",
+      "Thông tư số 26/2020/TT-BGDĐT"
+    ],
+    "answer": 1,
+    "explanation": "Thông tư số 22/2021/TT-BGDĐT của Bộ Giáo dục và Đào tạo quy định về đánh giá học sinh trung học cơ sở và học sinh trung học phổ thông, trong đó Điều 20 quy định trách nhiệm của giáo viên chủ nhiệm."
+  },
+  {
+    "id": "gdh-c4-168",
+    "level": "nb",
+    "prompt": "Theo Điều 16, Thông tư 27/2020/TT-BGDĐT, trách nhiệm của giáo viên chủ nhiệm tiểu học đối với hồ sơ và kết quả giáo dục cuối năm học là gì?",
+    "options": [
+      "Lưu giữ toàn bộ hồ sơ đánh giá tại nhà riêng để phục vụ nghiên cứu cá nhân",
+      "Công bố công khai bảng điểm chi tiết của từng học sinh lên mạng xã hội của trường",
+      "Chịu trách nhiệm đánh giá, tổng hợp, hoàn thành hồ sơ và nghiệm thu, bàn giao cho lớp sau",
+      "Chỉ tổng hợp kết quả hai môn Toán và Tiếng Việt, bỏ qua các môn học khác"
+    ],
+    "answer": 2,
+    "explanation": "Khoản 1 (điểm a) Điều 16 Thông tư 27/2020/TT-BGDĐT quy định giáo viên chủ nhiệm chịu trách nhiệm đánh giá, tổng hợp kết quả giáo dục học sinh trong lớp; hoàn thành hồ sơ đánh giá theo quy định; nghiệm thu, bàn giao kết quả cho lớp học sau."
+  },
+  {
+    "id": "gdh-c4-169",
+    "level": "nb",
+    "prompt": "Theo Điều 16, Thông tư 27/2020/TT-BGDĐT, giáo viên chủ nhiệm tiểu học có trách nhiệm hướng dẫn học sinh thực hiện hoạt động đánh giá nào?",
+    "options": [
+      "Chấm điểm bài kiểm tra định kì cuối năm học thay cho giáo viên bộ môn",
+      "Xếp loại thi đua và quyết định hình thức khen thưởng cho các thầy cô giáo",
+      "Tự ghi nhận xét chính thức vào học bạ điện tử của bản thân và bạn cùng bàn",
+      "Tự nhận xét và tham gia nhận xét bạn, nhóm bạn trong quá trình học tập, rèn luyện"
+    ],
+    "answer": 3,
+    "explanation": "Điều 16 Thông tư 27/2020/TT-BGDĐT quy định giáo viên chủ nhiệm có trách nhiệm hướng dẫn học sinh tự nhận xét và tham gia nhận xét bạn, nhóm bạn; đồng thời tuyên truyền, hướng dẫn cha mẹ học sinh tham gia quá trình đánh giá."
+  },
+  {
+    "id": "gdh-c4-170",
+    "level": "nb",
+    "prompt": "Theo Điều 20, Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm lớp ở trường THCS và THPT có trách nhiệm giúp ai quản lí việc đánh giá học sinh của lớp?",
+    "options": [
+      "Hiệu trưởng nhà trường",
+      "Trưởng ban đại diện cha mẹ học sinh",
+      "Bí thư Đoàn Thanh niên cấp trường",
+      "Trưởng phòng Giáo dục và Đào tạo"
+    ],
+    "answer": 0,
+    "explanation": "Điểm a Điều 20 Thông tư 22/2021/TT-BGDĐT quy định trách nhiệm đầu tiên của giáo viên chủ nhiệm là giúp Hiệu trưởng quản lí việc đánh giá học sinh của lớp học theo quy định của Thông tư."
+  },
+  {
+    "id": "gdh-c4-171",
+    "level": "nb",
+    "prompt": "Theo Điều 20, Thông tư 22/2021/TT-BGDĐT, khi giáo viên môn học sửa chữa điểm hoặc sửa chữa mức đánh giá, giáo viên chủ nhiệm có trách nhiệm gì?",
+    "options": [
+      "Tự ý thay đổi lại điểm số theo đề nghị của phụ huynh học sinh",
+      "Xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học",
+      "Không có thẩm quyền liên quan đến việc sửa chữa điểm của giáo viên môn học",
+      "Yêu cầu học sinh làm lại bài kiểm tra mới để thay thế điểm đã sửa"
+    ],
+    "answer": 1,
+    "explanation": "Điểm b Điều 20 Thông tư 22/2021/TT-BGDĐT quy định giáo viên chủ nhiệm có trách nhiệm xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học."
+  },
+  {
+    "id": "gdh-c4-172",
+    "level": "nb",
+    "prompt": "Theo Điều 20, Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm trực tiếp đánh giá mặt nào của học sinh từng học kì và cả năm học?",
+    "options": [
+      "Đánh giá toàn bộ điểm kiểm tra định kì của tất cả các môn học trong lớp",
+      "Đánh giá năng lực chuyên môn của các giáo viên bộ môn giảng dạy tại lớp",
+      "Đánh giá kết quả rèn luyện từng học kì và cả năm học của học sinh",
+      "Đánh giá điều kiện kinh tế gia đình để xét miễn giảm học phí cho học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm c Điều 20 Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm đánh giá kết quả rèn luyện từng học kì và cả năm học của học sinh; lập danh sách học sinh được lên lớp, đánh giá lại, rèn luyện trong kì nghỉ hè, không được lên lớp, được khen thưởng."
+  },
+  {
+    "id": "gdh-c4-173",
+    "level": "nb",
+    "prompt": "Theo cả Thông tư 27/2020/TT-BGDĐT và Thông tư 22/2021/TT-BGDĐT, việc thông báo kết quả đánh giá cho cha mẹ học sinh phải được thực hiện theo hình thức nào?",
+    "options": [
+      "Đọc to toàn bộ kết quả của từng học sinh trước cuộc họp chung của cả lớp",
+      "Dán công khai bảng xếp hạng từ cao đến thấp tại bảng tin của nhà trường",
+      "Chỉ thông báo cho những phụ huynh có con xếp loại chưa đạt hoặc ở lại lớp",
+      "Thông báo riêng cho cha mẹ học sinh về quá trình và kết quả học tập, rèn luyện"
+    ],
+    "answer": 3,
+    "explanation": "Cả Điều 16 Thông tư 27/2020/TT-BGDĐT và Điều 20 Thông tư 22/2021/TT-BGDĐT đều quy định rõ giáo viên chủ nhiệm có trách nhiệm thông báo riêng cho cha mẹ học sinh về quá trình, kết quả học tập và rèn luyện của học sinh."
+  },
+  {
+    "id": "gdh-c4-174",
+    "level": "th",
+    "prompt": "Vì sao quy chế đánh giá học sinh hiện hành yêu cầu giáo viên chủ nhiệm phải thông báo riêng cho cha mẹ học sinh thay vì công khai trước tập thể phụ huynh?",
+    "options": [
+      "Để tôn trọng quyền riêng tư, bảo vệ lòng tự trọng của học sinh và tăng tính phối hợp cá thể hóa",
+      "Để tiết kiệm thời gian tổ chức buổi họp phụ huynh cuối học kì và cuối năm học",
+      "Để giữ bí mật tuyệt đối, không cho phụ huynh biết thực trạng học tập của con em",
+      "Để giảm bớt khối lượng sổ sách, giấy tờ mà giáo viên chủ nhiệm phải chuẩn bị"
+    ],
+    "answer": 0,
+    "explanation": "Thông báo riêng giúp bảo vệ danh dự, lòng tự trọng và tâm lí của học sinh, tránh tạo áp lực so sánh công khai, đồng thời tạo điều kiện trao đổi thẳng thắn, cụ thể biện pháp hỗ trợ từng em với gia đình."
+  },
+  {
+    "id": "gdh-c4-175",
+    "level": "th",
+    "prompt": "Điểm mới nổi bật về vai trò của cha mẹ học sinh trong đánh giá học sinh tiểu học theo Điều 16 Thông tư 27/2020/TT-BGDĐT là gì?",
+    "options": [
+      "Cha mẹ học sinh trực tiếp chấm điểm bài kiểm tra cuối năm cho con mình",
+      "Cha mẹ học sinh được tuyên truyền về cách thức và hướng dẫn tham gia vào quá trình đánh giá",
+      "Cha mẹ học sinh có quyền quyết định cho con lên lớp hoặc ở lại lớp",
+      "Cha mẹ học sinh chịu trách nhiệm hoàn chỉnh việc ghi học bạ cho học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Thông tư 27/2020/TT-BGDĐT đề cao sự phối hợp gia đình – nhà trường, yêu cầu giáo viên chủ nhiệm tuyên truyền cho cha mẹ học sinh về nội dung, cách thức đánh giá và hướng dẫn cha mẹ cùng tham gia quá trình đánh giá."
+  },
+  {
+    "id": "gdh-c4-176",
+    "level": "th",
+    "prompt": "Tại sao Điều 20 Thông tư 22/2021/TT-BGDĐT quy định giáo viên chủ nhiệm phải xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học?",
+    "options": [
+      "Để giáo viên chủ nhiệm có thể tự nâng điểm cho học sinh lớp mình đạt thành tích cao",
+      "Vì giáo viên chủ nhiệm là người trực tiếp chấm lại toàn bộ bài kiểm tra các môn",
+      "Để đảm bảo tính minh bạch, chính xác, kiểm soát chặt chẽ và chống gian lận hồ sơ đánh giá",
+      "Để chuyển toàn bộ trách nhiệm pháp lí về điểm số từ giáo viên bộ môn sang chủ nhiệm"
+    ],
+    "answer": 2,
+    "explanation": "Việc giáo viên chủ nhiệm giúp Hiệu trưởng quản lí đánh giá và xác nhận sửa chữa điểm, mức đánh giá của giáo viên môn học nhằm đảm bảo tính khách quan, minh bạch, đúng quy trình trong quản lí hồ sơ học sinh."
+  },
+  {
+    "id": "gdh-c4-177",
+    "level": "th",
+    "prompt": "Trong đánh giá học sinh theo Thông tư 22/2021/TT-BGDĐT, vì sao giáo viên chủ nhiệm cần phối hợp với giáo viên môn học, Đoàn, Đội và Ban đại diện cha mẹ học sinh?",
+    "options": [
+      "Để chia đều trách nhiệm ghi chép học bạ giấy cho các lực lượng cùng làm",
+      "Vì giáo viên chủ nhiệm không được phép tự nhận xét kết quả rèn luyện của lớp",
+      "Để tổ chức bỏ phiếu kín quyết định danh sách học sinh không được lên lớp",
+      "Để tiếp nhận thông tin phản hồi đa chiều, đảm bảo đánh giá toàn diện và khách quan"
+    ],
+    "answer": 3,
+    "explanation": "Phối hợp với giáo viên môn học, Đội, Đoàn, Ban đại diện cha mẹ học sinh giúp giáo viên chủ nhiệm tiếp nhận thông tin phản hồi đa chiều về quá trình rèn luyện và học tập, từ đó đánh giá chính xác, công bằng."
+  },
+  {
+    "id": "gdh-c4-178",
+    "level": "th",
+    "prompt": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT, những loại danh sách nào thuộc thẩm quyền lập đề xuất của giáo viên chủ nhiệm sau khi tổng hợp kết quả?",
+    "options": [
+      "Danh sách lên lớp, đánh giá lại môn học, rèn luyện trong hè, không lên lớp và khen thưởng",
+      "Danh sách giáo viên bộ môn giảng dạy xuất sắc và giáo viên cần bồi dưỡng lại",
+      "Danh sách phân công cán bộ coi thi tốt nghiệp trung học phổ thông cấp tỉnh",
+      "Danh sách các khoản thu chi quỹ hội phụ huynh học sinh trong suốt năm học"
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm c Điều 20 Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm lập danh sách học sinh được lên lớp, đánh giá lại các môn học, rèn luyện trong kì nghỉ hè, không được lên lớp và được khen thưởng."
+  },
+  {
+    "id": "gdh-c4-179",
+    "level": "th",
+    "prompt": "Điểm giống nhau cốt lõi giữa trách nhiệm của giáo viên chủ nhiệm tiểu học (Thông tư 27/2020) và THCS/THPT (Thông tư 22/2021) trong đánh giá học sinh là gì?",
+    "options": [
+      "Đều trực tiếp giảng dạy và chấm điểm tất cả các môn học của lớp chủ nhiệm",
+      "Đều tổng hợp kết quả, hoàn thành hồ sơ, hướng dẫn học sinh tự nhận xét và thông báo riêng cho cha mẹ",
+      "Đều phải bàn giao trực tiếp hồ sơ học sinh lên cấp học cao hơn vào mỗi cuối tuần",
+      "Đều chỉ sử dụng hình thức đánh giá bằng điểm số tuyệt đối cho mọi hoạt động"
+    ],
+    "answer": 1,
+    "explanation": "Cả hai văn bản đều xác định trách nhiệm của giáo viên chủ nhiệm trong việc tổng hợp kết quả đánh giá, hoàn chỉnh hồ sơ/học bạ, hướng dẫn học sinh tự nhận xét và thông báo riêng kết quả cho cha mẹ học sinh."
+  },
+  {
+    "id": "gdh-c4-180",
+    "level": "th",
+    "prompt": "Ý nghĩa của việc quy định giáo viên chủ nhiệm tiểu học phải \"nghiệm thu, bàn giao kết quả giáo dục học sinh cho lớp học sau\" theo Thông tư 27/2020/TT-BGDĐT là gì?",
+    "options": [
+      "Để miễn trừ hoàn toàn trách nhiệm của giáo viên lớp dưới nếu học sinh học yếu",
+      "Để phân loại học sinh giỏi và yếu nhằm tách lớp lại vào đầu năm học mới",
+      "Để đảm bảo tính liên tục, kế thừa trong theo dõi và tác động giáo dục phù hợp từng học sinh",
+      "Để kiểm tra xem giáo viên lớp sau có năng lực chuyên môn phù hợp hay không"
+    ],
+    "answer": 2,
+    "explanation": "Nghiệm thu, bàn giao kết quả giáo dục giúp giáo viên chủ nhiệm lớp học sau nắm bắt đầy đủ, chính xác quá trình phát triển, mặt mạnh và hạn chế của từng học sinh, đảm bảo tính liên tục trong giáo dục."
+  },
+  {
+    "id": "gdh-c4-181",
+    "level": "vd",
+    "prompt": "Trong cuộc họp phụ huynh cuối học kì I lớp 7D, giáo viên chủ nhiệm muốn thông báo kết quả học tập và rèn luyện của học sinh. Cách thực hiện nào tuân thủ đúng Thông tư 22/2021/TT-BGDĐT?",
+    "options": [
+      "Chiếu bảng điểm xếp hạng từ cao xuống thấp của cả 45 học sinh lên màn hình lớn",
+      "Đọc tên những học sinh có kết quả rèn luyện chưa đạt để nhắc nhở chung cả lớp",
+      "Chỉ phát phiếu báo điểm cho nhóm học sinh khá giỏi, số còn lại giữ kín không báo",
+      "Nhận xét tình hình chung của lớp và gửi phiếu thông báo hoặc trao đổi riêng với từng cha mẹ"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm phải thông báo riêng cho cha mẹ học sinh về quá trình, kết quả rèn luyện và học tập của từng em, không công khai bêu tên trước tập thể."
+  },
+  {
+    "id": "gdh-c4-182",
+    "level": "vd",
+    "prompt": "Giáo viên bộ môn Vật lí lớp 10B phát hiện mình cộng nhầm điểm bài kiểm tra giữa kì cho một học sinh và đề nghị sửa điểm trên Sổ theo dõi và đánh giá học sinh. Giáo viên chủ nhiệm cần thực hiện thủ tục gì theo Thông tư 22/2021/TT-BGDĐT?",
+    "options": [
+      "Kiểm tra đối chiếu minh chứng và kí xác nhận việc sửa chữa điểm của giáo viên môn học",
+      "Từ chối cho sửa điểm vì điểm đã nhập vào sổ thì không được phép điều chỉnh",
+      "Tự mình gạch bỏ điểm cũ và ghi điểm mới mà không cần giáo viên Vật lí kí tên",
+      "Yêu cầu học sinh làm đơn trình lên Sở Giáo dục và Đào tạo xin phê duyệt"
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm b Điều 20 Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm có trách nhiệm xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học theo đúng quy trình quản lí."
+  },
+  {
+    "id": "gdh-c4-183",
+    "level": "vd",
+    "prompt": "Cuối năm học, học sinh lớp 4A chuẩn bị lên lớp 5. Cô giáo chủ nhiệm lớp 4A hoàn thiện học bạ, bảng tổng hợp kết quả đánh giá và tổ chức bàn giao hồ sơ cho giáo viên dự kiến nhận lớp 5A. Hành động này thực hiện đúng quy định nào?",
+    "options": [
+      "Điều 20 Thông tư 22/2021/TT-BGDĐT về công nhận hoàn thành chương trình trung học",
+      "Điều 16 Thông tư 27/2020/TT-BGDĐT về nghiệm thu, bàn giao kết quả giáo dục học sinh",
+      "Quy định về tổ chức hoạt động trải nghiệm ngoại khóa trong kì nghỉ hè",
+      "Quy định về thành lập Ban đại diện cha mẹ học sinh cho năm học kế tiếp"
+    ],
+    "answer": 1,
+    "explanation": "Ở cấp tiểu học, Điều 16 Thông tư 27/2020/TT-BGDĐT quy định rõ giáo viên chủ nhiệm chịu trách nhiệm hoàn thành hồ sơ đánh giá học sinh và nghiệm thu, bàn giao kết quả giáo dục cho lớp học sau."
+  },
+  {
+    "id": "gdh-c4-184",
+    "level": "vd",
+    "prompt": "Trong tiết sinh hoạt lớp cuối tuần ở lớp 5B, cô giáo chủ nhiệm tổ chức cho học sinh tự nhìn nhận những việc làm được và chưa làm được trong tuần, sau đó các bạn trong tổ góp ý nhẹ nhàng cho nhau. Hoạt động này đáp ứng yêu cầu nào của Thông tư 27/2020/TT-BGDĐT?",
+    "options": [
+      "Xác nhận việc sửa chữa mức đánh giá của giáo viên môn học chuyên biệt",
+      "Lập danh sách học sinh phải rèn luyện trong kì nghỉ hè và không được lên lớp",
+      "Hướng dẫn học sinh tự nhận xét và tham gia nhận xét bạn, nhóm bạn",
+      "Thay thế hoàn toàn trách nhiệm tổng hợp kết quả giáo dục của giáo viên chủ nhiệm"
+    ],
+    "answer": 2,
+    "explanation": "Điểm c Điều 16 Thông tư 27/2020/TT-BGDĐT quy định giáo viên chủ nhiệm tiểu học có trách nhiệm hướng dẫn học sinh tự nhận xét và tham gia nhận xét bạn, nhóm bạn để phát triển năng lực tự đánh giá và hợp tác."
+  },
+  {
+    "id": "gdh-c4-185",
+    "level": "vd",
+    "prompt": "Cuối năm học ở lớp 8E, một học sinh có kết quả rèn luyện học kì II còn hạn chế nhưng có nhiều tiến bộ trong hoạt động Đội và học tập bộ môn. Để đánh giá kết quả rèn luyện cả năm học khách quan theo Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm nên làm gì?",
+    "options": [
+      "Chỉ căn cứ vào một vài lần vi phạm đầu học kì I để giữ nguyên mức đánh giá thấp",
+      "Giao cho lớp trưởng quyết định mức đánh giá rèn luyện thay cho giáo viên",
+      "Chỉ dựa vào ý kiến chủ quan của phụ huynh học sinh để nâng mức đánh giá",
+      "Phối hợp lấy thông tin phản hồi từ giáo viên môn học, tổ chức Đội và theo dõi quá trình tiến bộ của em"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm đánh giá kết quả rèn luyện trên cơ sở phối hợp với giáo viên môn học, Đội, Đoàn, gia đình để tiếp nhận thông tin phản hồi toàn diện, khách quan."
+  },
+  {
+    "id": "gdh-c4-186",
+    "level": "nb",
+    "prompt": "Phẩm chất hàng đầu của người nhà giáo nói chung và giáo viên chủ nhiệm lớp nói riêng được xác định trong giáo trình là gì?",
+    "options": [
+      "Lòng yêu thương học sinh",
+      "Khả năng diễn thuyết trước đám đông",
+      "Trình độ ngoại ngữ và tin học xuất sắc",
+      "Kinh nghiệm quản lí tài chính lớp học"
+    ],
+    "answer": 0,
+    "explanation": "Yêu thương học sinh là một trong những phẩm chất hàng đầu của nhà giáo nói chung và giáo viên chủ nhiệm nói riêng, giúp giáo viên đến với học sinh bằng tấm lòng chân thành, thiện chí, rộng lượng và bao dung."
+  },
+  {
+    "id": "gdh-c4-187",
+    "level": "nb",
+    "prompt": "Về thái độ nghề nghiệp, người giáo viên chủ nhiệm cần có những phẩm chất nào sau đây?",
+    "options": [
+      "Chỉ làm tròn phần việc giảng dạy trên lớp, hạn chế tham gia hoạt động ngoài giờ",
+      "Yêu nghề, say sưa, nhiệt tình, có trách nhiệm cao, có nghị lực và ý chí vượt khó",
+      "Luôn giữ khoảng cách lạnh lùng để tạo sự uy nghiêm tuyệt đối trước học sinh",
+      "Ưu tiên giải quyết các công việc dễ dàng và né tránh những tình huống phức tạp"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm phải yêu nghề, say sưa, nhiệt tình, có trách nhiệm cao với công tác giáo dục, đồng thời là người có nghị lực, có ý chí vượt khó trước thử thách nghề nghiệp."
+  },
+  {
+    "id": "gdh-c4-188",
+    "level": "nb",
+    "prompt": "Yêu cầu về sự gương mẫu của người giáo viên chủ nhiệm được thể hiện rõ nhất qua nguyên tắc nào?",
+    "options": [
+      "Chỉ cần yêu cầu học sinh thực hiện đúng nội quy mà không cần tự rèn luyện",
+      "Thường xuyên nhắc lại thành tích cá nhân để học sinh ngưỡng mộ và nghe theo",
+      "Luôn là tấm gương cho học sinh noi theo, lời nói phải đi đôi với việc làm",
+      "Giữ kín mọi sai sót của bản thân và tuyệt đối không thừa nhận trước học sinh"
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm phải luôn là những tấm gương cho học sinh noi theo, lời nói phải đi đôi với việc làm; không thể yêu cầu học sinh làm những việc mà bản thân mình không làm được."
+  },
+  {
+    "id": "gdh-c4-189",
+    "level": "nb",
+    "prompt": "Về lối sống và tác phong, giáo viên chủ nhiệm cần rèn luyện phong cách như thế nào để tạo sức ảnh hưởng tích cực với học sinh?",
+    "options": [
+      "Lối sống cầu kì, sang trọng nhằm khẳng định vị thế xã hội của nhà giáo",
+      "Tác phong khép kín, ít giao tiếp với phụ huynh và cộng đồng địa phương",
+      "Phong cách nghiêm khắc cực đoan, không bao giờ chia sẻ cảm xúc cá nhân",
+      "Lối sống giản dị, mẫu mực, gần gũi và có khả năng thuyết phục học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên chủ nhiệm phải có lối sống giản dị, mẫu mực, gần gũi, có khả năng thuyết phục học sinh, đồng thời khiêm tốn học hỏi để không ngừng nâng cao trình độ nghề."
+  },
+  {
+    "id": "gdh-c4-190",
+    "level": "nb",
+    "prompt": "Yêu cầu về hiểu biết chuyên môn sâu rộng của giáo viên chủ nhiệm bao gồm những nội dung nào?",
+    "options": [
+      "Tri thức môn phụ trách và môn liên quan; lí luận sư phạm vận dụng linh hoạt; hiểu biết xã hội",
+      "Chỉ cần nắm vững kiến thức của duy nhất một môn học được phân công giảng dạy",
+      "Chỉ cần thuộc lòng các văn bản hành chính về thi đua khen thưởng hàng năm",
+      "Chỉ cần có kĩ năng sử dụng các thiết bị dạy học hiện đại trong phòng thí nghiệm"
+    ],
+    "answer": 0,
+    "explanation": "Giáo viên chủ nhiệm phải có hiểu biết chuyên môn sâu rộng: tri thức sâu sắc về môn học phụ trách và các môn liên quan; trình độ lí luận sư phạm và kĩ năng vận dụng linh hoạt vào công tác chủ nhiệm; hiểu biết xã hội."
+  },
+  {
+    "id": "gdh-c4-191",
+    "level": "nb",
+    "prompt": "Nhóm năng lực sư phạm nổi bật, cần thiết đối với người giáo viên chủ nhiệm lớp bao gồm những năng lực nào?",
+    "options": [
+      "Năng lực thiết kế phần mềm quản lí và năng lực kiểm toán tài chính trường học",
+      "Năng lực giao tiếp, cảm hóa thuyết phục, xây dựng uy tín, sáng tạo và giải quyết tình huống sư phạm",
+      "Năng lực điều hành sản xuất kinh doanh và năng lực tổ chức sự kiện thương mại",
+      "Năng lực biên soạn luật giáo dục và năng lực thanh tra hành chính cấp sở"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm cần có các năng lực sư phạm nổi bật như: giao tiếp; cảm hóa, thuyết phục, xây dựng uy tín; năng lực sáng tạo trong giáo dục, dạy học; năng lực giải quyết các tình huống sư phạm."
+  },
+  {
+    "id": "gdh-c4-192",
+    "level": "th",
+    "prompt": "Vì sao phẩm chất yêu thương học sinh giúp giáo viên chủ nhiệm vượt qua được những áp lực và thử thách trong công tác chủ nhiệm lớp?",
+    "options": [
+      "Vì lòng yêu thương giúp giáo viên được miễn giảm các nhiệm vụ chuyên môn khác",
+      "Vì học sinh sẽ tự động ngoan ngoãn mà giáo viên không cần lập kế hoạch giáo dục",
+      "Vì lòng yêu thương giúp giáo viên tự giác chấp nhận thử thách, tìm tòi sáng tạo vì điều tốt đẹp cho học sinh",
+      "Vì khi yêu thương học sinh, giáo viên có thể bỏ qua mọi quy định kỉ luật của trường"
+    ],
+    "answer": 2,
+    "explanation": "Phẩm chất yêu thương học sinh giúp giáo viên chủ nhiệm tự giác chấp nhận những thử thách của nghề, luôn tìm tòi, sáng tạo với mong muốn mang đến những điều tốt đẹp nhất cho học sinh, tạo niềm vui nghề nghiệp."
+  },
+  {
+    "id": "gdh-c4-193",
+    "level": "th",
+    "prompt": "Ý nghĩa sư phạm của yêu cầu \"giáo viên chủ nhiệm không thể yêu cầu học sinh làm những việc mà mình không làm được\" là gì?",
+    "options": [
+      "Giáo viên nên hạn chế đặt ra các yêu cầu rèn luyện cao đối với tập thể lớp",
+      "Học sinh chỉ cần làm theo lời nói của giáo viên mà không cần quan sát hành động",
+      "Giáo viên chỉ cần thực hiện tốt công việc khi có sự kiểm tra của ban giám hiệu",
+      "Uy tín và sức thuyết phục giáo dục chỉ bền vững khi giáo viên gương mẫu, lời nói đi đôi với việc làm"
+    ],
+    "answer": 3,
+    "explanation": "Học sinh luôn quan sát và học tập theo tấm gương của thầy cô; sự thống nhất giữa lời nói và việc làm là nền tảng tạo nên uy tín và sức cảm hóa, thuyết phục chân chính của giáo viên chủ nhiệm."
+  },
+  {
+    "id": "gdh-c4-194",
+    "level": "th",
+    "prompt": "Tại sao giáo viên chủ nhiệm bên cạnh tri thức chuyên môn bộ môn còn cần có trình độ lí luận sư phạm và hiểu biết xã hội sâu rộng?",
+    "options": [
+      "Để vận dụng linh hoạt vào tổ chức hoạt động giáo dục đa dạng và định hướng học sinh trước thực tiễn",
+      "Để có thể giảng dạy thay thế tất cả các giáo viên bộ môn khác khi nhà trường thiếu người",
+      "Để chuyển sang làm công tác quản lí hành chính tại ủy ban nhân dân địa phương",
+      "Để viết bài báo khoa học thay vì thực hiện công tác giảng dạy trực tiếp trên lớp"
+    ],
+    "answer": 0,
+    "explanation": "Công tác chủ nhiệm liên quan đến giáo dục toàn diện nhân cách và xử lí nhiều vấn đề đời sống; do đó cần trình độ lí luận sư phạm vững vàng để vận dụng khéo léo và hiểu biết xã hội để định hướng học sinh."
+  },
+  {
+    "id": "gdh-c4-195",
+    "level": "th",
+    "prompt": "Trong các năng lực sư phạm của giáo viên chủ nhiệm, vì sao năng lực cảm hóa, thuyết phục và xây dựng uy tín giữ vai trò đặc biệt quan trọng?",
+    "options": [
+      "Vì giáo viên chủ nhiệm không có quyền áp dụng bất kì quy định nội quy nào",
+      "Vì giáo dục là tác động vào nhận thức, tình cảm để học sinh tự giác chuyển hóa hành vi",
+      "Vì năng lực này giúp giáo viên không cần phối hợp với cha mẹ học sinh và đoàn thể",
+      "Vì uy tín cá nhân cho phép giáo viên thay đổi quy chế đánh giá của Bộ Giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Bản chất của giáo dục là chuyển hóa yêu cầu bên ngoài thành ý thức tự giác bên trong; năng lực cảm hóa, thuyết phục và uy tín giúp giáo viên chinh phục trái tim học sinh, tạo hiệu quả giáo dục bền vững."
+  },
+  {
+    "id": "gdh-c4-196",
+    "level": "th",
+    "prompt": "Thái độ khiêm tốn học hỏi mang lại giá trị thiết thực gì cho người giáo viên chủ nhiệm trong bối cảnh giáo dục hiện đại?",
+    "options": [
+      "Giúp giáo viên tránh phải nhận công tác chủ nhiệm những lớp có nhiều học sinh cá biệt",
+      "Giúp giáo viên giao bớt công việc lập kế hoạch năm học cho ban cán sự lớp",
+      "Giúp giáo viên không ngừng nâng cao trình độ nghề, đáp ứng yêu cầu ngày càng cao",
+      "Giúp giáo viên giữ nguyên các phương pháp giáo dục cũ qua nhiều năm học"
+    ],
+    "answer": 2,
+    "explanation": "Khiêm tốn học hỏi giúp giáo viên chủ nhiệm liên tục cập nhật tri thức, rút kinh nghiệm từ đồng nghiệp và thực tiễn, qua đó nâng cao trình độ nghề để đáp ứng yêu cầu ngày càng cao của công tác chủ nhiệm."
+  },
+  {
+    "id": "gdh-c4-197",
+    "level": "vd",
+    "prompt": "Giáo viên chủ nhiệm lớp 9B thường xuyên yêu cầu học sinh phải đi học đúng giờ và giữ vệ sinh lớp sạch đẹp, nhưng bản thân thầy lại hay đến muộn giờ sinh hoạt lớp và vứt giấy nháp bừa bãi trên bàn giáo viên. Tình huống này vi phạm yêu cầu phẩm chất nào?",
+    "options": [
+      "Yêu cầu về trình độ hiểu biết sâu sắc các môn học liên quan",
+      "Yêu cầu về năng lực sáng tạo trong tổ chức hoạt động ngoại khóa",
+      "Yêu cầu về kĩ năng phối hợp với các lực lượng xã hội ngoài trường",
+      "Yêu cầu về sự gương mẫu, lời nói phải đi đôi với việc làm"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên chủ nhiệm phải luôn là tấm gương cho học sinh noi theo với nguyên tắc lời nói đi đôi với việc làm; hành vi thiếu gương mẫu sẽ làm mất uy tín và khiến yêu cầu giáo dục trở nên vô hiệu."
+  },
+  {
+    "id": "gdh-c4-198",
+    "level": "vd",
+    "prompt": "Trong giờ sinh hoạt lớp, hai học sinh lớp 11D xảy ra tranh cãi gay gắt dẫn đến xúc phạm nhau ngay trước mặt giáo viên chủ nhiệm. Để thể hiện năng lực giải quyết tình huống sư phạm và lòng yêu thương học sinh, giáo viên nên làm gì trước tiên?",
+    "options": [
+      "Bình tĩnh ổn định trật tự, lắng nghe hai em với thái độ bao dung, tìm hiểu nguyên nhân để hòa giải",
+      "Lập tức đuổi cả hai học sinh ra khỏi lớp và gọi điện yêu cầu phụ huynh đón về",
+      "Đứng im quan sát để hai học sinh tự giải quyết mâu thuẫn bằng mọi cách",
+      "Quát mắng thật lớn và hạ hạnh kiểm cả hai em xuống mức thấp nhất ngay tại lớp"
+    ],
+    "answer": 0,
+    "explanation": "Khi xảy ra xung đột, năng lực giải quyết tình huống sư phạm kết hợp lòng bao dung, tôn trọng giúp giáo viên giữ bình tĩnh, hạ nhiệt căng thẳng, lắng nghe thấu đáo và định hướng cách ứng xử văn minh cho học sinh."
+  },
+  {
+    "id": "gdh-c4-199",
+    "level": "vd",
+    "prompt": "Một sinh viên sư phạm sắp tốt nghiệp đặt mục tiêu rèn luyện để trở thành giáo viên chủ nhiệm giỏi trong tương lai. Kế hoạch rèn luyện nào toàn diện và sát với yêu cầu của mục 4.3 nhất?",
+    "options": [
+      "Chỉ tập trung học thuộc các kiến thức chuyên ngành của môn mình sẽ giảng dạy",
+      "Trau dồi lòng yêu thương học sinh, lối sống mẫu mực, kiến thức sư phạm – xã hội và kĩ năng giao tiếp, xử lí tình huống",
+      "Chỉ tham gia các khóa học về kĩ năng quản lí tài chính và kế toán doanh nghiệp",
+      "Học cách áp dụng các biện pháp trừng phạt nghiêm khắc để học sinh phải sợ hãi"
+    ],
+    "answer": 1,
+    "explanation": "Để đáp ứng yêu cầu công tác chủ nhiệm, người giáo viên tương lai cần rèn luyện đồng bộ cả phẩm chất (yêu thương học sinh, yêu nghề, gương mẫu, giản dị) lẫn năng lực (chuyên môn sâu rộng, giao tiếp, cảm hóa, sáng tạo, giải quyết tình huống)."
+  },
+  {
+    "id": "gdh-c4-200",
+    "level": "vd",
+    "prompt": "Khi tiếp nhận chủ nhiệm một lớp có nhiều học sinh cá biệt, thiếu động lực học tập, giáo viên trẻ dễ nảy sinh tâm lí chán nản, muốn xin đổi lớp. Phẩm chất nào cần được phát huy mạnh mẽ nhất trong hoàn cảnh này?",
+    "options": [
+      "Lối sống giản dị trong trang phục và sinh hoạt cá nhân hàng ngày",
+      "Khả năng diễn đạt lưu loát các thuật ngữ chuyên môn sâu trên bục giảng",
+      "Lòng yêu thương học sinh, tinh thần trách nhiệm cao và nghị lực, ý chí vượt khó",
+      "Kĩ năng sử dụng thành thạo các phần mềm trình chiếu và thiết kế đồ họa"
+    ],
+    "answer": 2,
+    "explanation": "Lòng yêu thương học sinh, tinh thần trách nhiệm cao cùng nghị lực và ý chí vượt khó giúp giáo viên chủ nhiệm không bỏ cuộc trước khó khăn, kiên trì tìm tòi giải pháp cảm hóa và nâng đỡ học sinh cá biệt."
+  }
+]

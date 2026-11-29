@@ -16,6 +16,7 @@ import { publishItem, shareUrl } from '@/lib/onlinePublish'
 import { CopyLinkButton } from '@/components/CopyLink'
 import { formatPoints } from '@/lib/math'
 import { COMMUNITY_EXAMS } from '@/data/community'
+import { GDH_POOL_CARDS, loadGdhExam, type GdhPoolCard } from '@/data/gdh'
 import {
   getCommunityDoc,
   listCommunityAuthors,
@@ -36,7 +37,9 @@ interface CardItem {
   grade: string
   school: string
   questions: number
+  poolSize?: number
   minutes: number
+  noTimeLimit?: boolean
   points: number
   preview: string
   /** chữ viết thường dùng để tìm kiếm */
@@ -130,6 +133,23 @@ export default function Community() {
     }
   }
 
+  /** Mở đề từ kho ngân hàng câu hỏi (VD: Giáo dục học): lazy-load, rút 40 câu ngẫu nhiên rồi vào làm ngay. */
+  const openPoolCard = async (card: GdhPoolCard) => {
+    setOpeningId(card.id)
+    setOpenError(null)
+    try {
+      const exam = await loadGdhExam(card.id)
+      const { replacePoolExam, startQuiz } = useApp.getState()
+      const id = replacePoolExam(exam)
+      startQuiz(id)
+      navigate(`/lam-de/${id}`)
+    } catch (err) {
+      setOpenError(err instanceof Error ? err.message : 'Không mở được đề, thử lại sau.')
+    } finally {
+      setOpeningId(null)
+    }
+  }
+
   const items = useMemo<CardItem[]>(() => {
     const mine: CardItem[] = userDocs.map((d) => {
       const author = d.owner_id ? (authors.get(d.owner_id) ?? {}) : {}
@@ -175,7 +195,27 @@ export default function Community() {
       onView: () => navigate(`/de/${e.id}`),
       onQuiz: () => handleInteractive(e),
     }))
-    return [...mine, ...samples]
+    const poolCards: CardItem[] = GDH_POOL_CARDS.map((c) => ({
+      id: c.id,
+      title: c.title,
+      subject: c.subject,
+      grade: c.grade,
+      school: c.school,
+      questions: c.drawCount,
+      poolSize: c.poolSize,
+      minutes: 0,
+      noTimeLimit: true,
+      points: 10,
+      preview: c.preview,
+      text: `${c.title} ${c.school} ${c.subject} ${c.grade} ${c.preview}`.toLowerCase(),
+      mine: false,
+      views: 0,
+      likes: 0,
+      link: `${window.location.origin}/de/${c.id}`,
+      onView: () => navigate(`/de/${c.id}`),
+      onQuiz: () => void openPoolCard(c),
+    }))
+    return [...mine, ...poolCards, ...samples]
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userDocs, authors, navigate])
 
@@ -498,11 +538,11 @@ function ExamCard({ item, index, busy }: { item: CardItem; index: number; busy: 
         <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[12px] font-medium text-ink-3">
           <span className="tnum flex items-center gap-1.5 whitespace-nowrap">
             <Sparkles className="size-3.5 shrink-0" />
-            {item.questions} câu
+            {item.poolSize ? `${item.questions} câu · kho ${item.poolSize}` : `${item.questions} câu`}
           </span>
           <span className="tnum flex items-center gap-1.5 whitespace-nowrap">
             <Clock className="size-3.5 shrink-0" />
-            {item.minutes}′
+            {item.noTimeLimit ? 'Không giới hạn' : `${item.minutes}′`}
           </span>
           <span className="tnum whitespace-nowrap">{formatPoints(item.points)}đ</span>
         </div>
@@ -597,8 +637,8 @@ function ExamRow({ item, busy }: { item: CardItem; busy: boolean }) {
       </button>
       <div className="flex flex-wrap items-center justify-between gap-3 md:shrink-0 md:flex-nowrap md:gap-4">
         <div className="flex items-center gap-3.5 whitespace-nowrap text-[12.5px] font-medium text-ink-3">
-          <span className="tnum">{item.questions} câu</span>
-          <span className="tnum">{item.minutes}′</span>
+          <span className="tnum">{item.poolSize ? `${item.questions}/${item.poolSize} câu` : `${item.questions} câu`}</span>
+          <span className="tnum">{item.noTimeLimit ? 'Không giới hạn' : `${item.minutes}′`}</span>
           {item.mine ? (
             <span className="tnum hidden sm:inline">{formatDate(item.date ?? '')}</span>
           ) : (

@@ -8,6 +8,7 @@ import { blocksToTipTap } from '@/examEditor/convert'
 import type { ExamBlock } from '@/data/docTypes'
 import { useApp } from '@/store/app'
 import { COMMUNITY_EXAMS } from '@/data/community'
+import { isGdhPoolId, loadGdhExam } from '@/data/gdh'
 import { exportDocx } from '@/lib/exportDocx'
 import { totalPoints } from '@/data/types'
 import { formatPoints } from '@/lib/math'
@@ -31,10 +32,44 @@ export default function ExamView() {
   const importExam = useApp((s) => s.importExam)
   const startQuiz = useApp((s) => s.startQuiz)
 
+  const [poolExam, setPoolExam] = useState<Exam | null>(null)
+  const [poolLoading, setPoolLoading] = useState(() => Boolean(id && isGdhPoolId(id)))
+
+  useEffect(() => {
+    if (!id || !isGdhPoolId(id)) {
+      setPoolExam(null)
+      setPoolLoading(false)
+      return
+    }
+    let alive = true
+    setPoolLoading(true)
+    loadGdhExam(id)
+      .then((loaded) => {
+        if (alive) setPoolExam(loaded)
+      })
+      .catch(() => {
+        if (alive) setPoolExam(null)
+      })
+      .finally(() => {
+        if (alive) setPoolLoading(false)
+      })
+    return () => {
+      alive = false
+    }
+  }, [id])
+
   const exam = useMemo(
-    () => myExams.find((e) => e.id === id) ?? COMMUNITY_EXAMS.find((e) => e.id === id),
-    [id, myExams],
+    () => myExams.find((e) => e.id === id) ?? COMMUNITY_EXAMS.find((e) => e.id === id) ?? poolExam ?? undefined,
+    [id, myExams, poolExam],
   )
+
+  if (poolLoading && !exam) {
+    return (
+      <div className="mx-auto max-w-[700px] px-5 py-20 text-center text-[14px] text-ink-3">
+        Đang tải đề thi…
+      </div>
+    )
+  }
 
   if (!exam) {
     return (
@@ -57,7 +92,7 @@ export default function ExamView() {
   const handleInteractive = async () => {
     if (!isMine) {
       if (!(await confirmQuizWithoutKey(exam))) return
-      const importedId = importExam(exam)
+      const importedId = exam.settings?.poolId ? useApp.getState().replacePoolExam(exam) : importExam(exam)
       useApp.getState().startQuiz(importedId)
       navigate(`/lam-de/${importedId}`)
       return
@@ -81,7 +116,7 @@ export default function ExamView() {
             <p className="truncate font-display text-[15px] font-semibold text-ink">{exam.title}</p>
             <p className="mt-0.5 text-[12px] font-medium text-ink-3 tnum">
               {exam.sections.reduce((n, s) => n + s.questions.length, 0)} câu ·{' '}
-              {formatPoints(totalPoints(exam))}đ · {exam.durationMinutes} phút
+              {formatPoints(totalPoints(exam))}đ · {exam.settings?.noTimeLimit ? 'Không giới hạn' : `${exam.durationMinutes} phút`}
             </p>
           </div>
 

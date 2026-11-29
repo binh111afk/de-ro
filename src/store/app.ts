@@ -67,6 +67,8 @@ interface AppState {
   deleteExam: (id: string) => void
   toggleShared: (id: string) => void
   importExam: (exam: Exam) => string
+  /** Cập nhật đề rút từ kho câu hỏi (giữ nguyên id đã nhập để Quiz không mất URL, thay 40 câu mới). */
+  replacePoolExam: (exam: Exam) => string
 
   startQuiz: (examId: string) => void
   setAnswer: (questionId: string, value: string) => void
@@ -380,6 +382,26 @@ export const useApp = create<AppState>()(
         }
         set((s) => ({ myExams: [copy, ...s.myExams] }))
         return copy.id
+      },
+
+      replacePoolExam: (exam) => {
+        const existing = get().myExams.find((e) => e.importedFrom === exam.id)
+        const nextSections = exam.sections.map((sec) => ({
+          ...sec,
+          id: uid(),
+          questions: sec.questions.map((q) => ({ ...q, srcId: q.srcId ?? q.id, id: uid() })),
+        }))
+        if (existing) {
+          set((s) => ({
+            myExams: s.myExams.map((e) =>
+              e.id === existing.id
+                ? { ...e, title: exam.title, settings: exam.settings, sections: nextSections }
+                : e,
+            ),
+          }))
+          return existing.id
+        }
+        return get().importExam(exam)
       },
 
       startQuiz: (examId) =>
