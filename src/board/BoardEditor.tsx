@@ -1736,6 +1736,25 @@ export default function BoardEditor({ id }: { id: string }) {
     setSide('ai')
   }
 
+  /** Kiểm tra các lệnh `figure` trước khi áp để kịp sửa lại khi lỗi cấu hình. */
+  const checkBoardOps = (ops: Record<string, unknown>[]): string[] => {
+    const errors: string[] = []
+    for (const op of ops) {
+      if (op.op !== 'figure') continue
+      try {
+        const doc = figureDoc(op.figure)
+        if (!doc) {
+          errors.push('Cấu hình hình vẽ không hợp lệ')
+          continue
+        }
+        renderTool(doc)
+      } catch {
+        errors.push('Không dựng được hình từ cấu hình AI')
+      }
+    }
+    return errors
+  }
+
   /** thực hiện các lệnh vẽ của AI; cả lượt là một bước hoàn tác */
   const applyBoardOps = (ops: Record<string, unknown>[]): string[] => {
     const out: string[] = []
@@ -2937,7 +2956,7 @@ export default function BoardEditor({ id }: { id: string }) {
           <div className="relative min-h-0 flex-1">
             {mounted.has('ai') && (
               <div className={`absolute inset-0 flex flex-col [&>.ai-panel]:min-h-0 [&>.ai-panel]:w-full [&>.ai-panel]:flex-1 [&>.ai-panel]:border-0 [&_.ai-panel-header]:hidden ${shownSide === 'ai' ? '' : 'invisible'}`}>
-                <Suspense fallback={null}><AiPanel mode="board" attachKey={aiKey} onBoardOps={applyBoardOps} contextSummary={side === 'ai' ? boardSummary() : ''} /></Suspense>
+                <Suspense fallback={null}><AiPanel mode="board" attachKey={aiKey} onBoardOps={applyBoardOps} onCheckBoardOps={checkBoardOps} contextSummary={side === 'ai' ? boardSummary() : ''} /></Suspense>
               </div>
             )}
             {mounted.has('tools') && (

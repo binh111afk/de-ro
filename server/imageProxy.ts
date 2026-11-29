@@ -84,6 +84,24 @@ function upstreamError(status: number, body: Record<string, unknown>): string {
   return `Dịch vụ tạo ảnh trả lỗi ${status}`
 }
 
+/** Kiểm tra magic bytes thật của ảnh (PNG/JPEG/WebP/GIF), chặn HTML/JSON giả mạo. */
+function validateImageBuffer(buf: Buffer): string | null {
+  if (buf.length < 12) return null
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47 && buf[4] === 0x0d && buf[5] === 0x0a && buf[6] === 0x1a && buf[7] === 0x0a) {
+    return 'image/png'
+  }
+  if (buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) {
+    return 'image/jpeg'
+  }
+  if (buf.subarray(0, 4).toString('ascii') === 'RIFF' && buf.subarray(8, 12).toString('ascii') === 'WEBP') {
+    return 'image/webp'
+  }
+  if (buf.subarray(0, 4).toString('ascii') === 'GIF8') {
+    return 'image/gif'
+  }
+  return null
+}
+
 /** Tải ảnh về dạng data URL để deck lưu được offline (URL CDN có thể hết hạn). */
 async function imageToDataUrl(url: string): Promise<string> {
   // URL do nhà cung cấp trả về: chỉ https tới địa chỉ công khai, không theo chuyển hướng (khỏi bị dẫn vào mạng nội bộ)
@@ -94,12 +112,12 @@ async function imageToDataUrl(url: string): Promise<string> {
     if (attempt) await sleep(2500)
     const res = await fetch(safe, { signal: AbortSignal.timeout(30_000), redirect: 'error' })
     const buf = Buffer.from(await res.arrayBuffer())
-    const mime = res.headers.get('content-type')?.split(';')[0] || 'image/png'
     if (!res.ok) failure = `Không tải được ảnh (${res.status})`
-    else if (buf.length === 0 || buf[0] === 0x7b /* '{': lỗi dạng JSON */ || mime.includes('json')) failure = 'Ảnh trả về rỗng'
+    else if (buf.length > MAX_IMAGE_BYTES) throw new Error('Ảnh quá lớn (tối đa 8 MB)')
     else {
-      if (buf.length > MAX_IMAGE_BYTES) throw new Error('Ảnh quá lớn (tối đa 8 MB)')
-      return `data:${mime};base64,${buf.toString('base64')}`
+      const realMime = validateImageBuffer(buf)
+      if (!realMime) failure = 'Ảnh trả về rỗng hoặc không hợp lệ'
+      else return `data:${realMime};base64,${buf.toString('base64')}`
     }
   }
   throw new Error(failure)
@@ -108,7 +126,13 @@ async function imageToDataUrl(url: string): Promise<string> {
 type ImageItem = { url?: string; b64_json?: string }
 
 async function itemToDataUrl(item: ImageItem | undefined): Promise<string | null> {
-  if (item?.b64_json) return `data:image/png;base64,${item.b64_json}`
+  if (item?.b64_json) {
+    const buf = Buffer.from(item.b64_json.trim(), 'base64')
+    if (buf.length > MAX_IMAGE_BYTES) throw new Error('Ảnh quá lớn (tối đa 8 MB)')
+    const realMime = validateImageBuffer(buf)
+    if (!realMime) throw new ImageError(502, 'Ảnh trả về không hợp lệ')
+    return `data:${realMime};base64,${buf.toString('base64')}`
+  }
   if (item?.url) return imageToDataUrl(item.url)
   return null
 }
@@ -148,6 +172,8 @@ export async function chargeAndGenerate(
   getPrompt: () => Promise<string>,
   /** getPrompt có thể đặt `kind` (nhãn log) sau khi đọc body; `photo` bật nhà cung cấp riêng cho ảnh chụp */
   tag: { kind?: string; photo?: boolean } = {},
+  /** Lưu / xác nhận ảnh sau khi vẽ thành công, TRƯỚC khi trừ điểm thật */
+  commit?: (dataUrl: string) => Promise<{ ok: true } | { ok: false; status: number; error: string }>,
 ): Promise<{ dataUrl: string; quota: unknown } | null> {
   // vẽ ảnh AI chỉ cho người đã đăng nhập (máy dev không cần)
   const ip = clientIp(req)
@@ -199,6 +225,13 @@ export async function chargeAndGenerate(
         lastStatus = err instanceof ImageError ? err.status : 502
         errors.push(`${config.model}: ${err instanceof Error ? err.message : String(err)}`)
         continue
+      }
+      if (commit) {
+        const done = await commit(dataUrl)
+        if (!done.ok) {
+          json(res, done.status, { error: done.error })
+          return null
+        }
       }
       const [after] = await Promise.all([
         finish(cost),

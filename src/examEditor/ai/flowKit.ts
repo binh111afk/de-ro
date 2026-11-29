@@ -1,6 +1,6 @@
 /** Phần dùng chung của ba luồng đề / slide / bảng vẽ: ngữ cảnh một lượt, gọi lại, nhật ký chạy theo stream. */
 import type { Dispatch, SetStateAction } from 'react'
-import { callLlm, type LlmMessage, type LlmProgress } from '@/lib/llm'
+import { callLlm, type LlmMessage, type LlmProgress, type LlmRepair } from '@/lib/llm'
 import type { AiApplyResult } from '@/lib/aiDocContext'
 import type { AiSlidePayload, DeckPlan, ProStyle } from '@/lib/aiDeck'
 import type { SlideEditOp } from '@/lib/slideEdit'
@@ -40,12 +40,18 @@ export interface TurnCtx {
   onApplyEdits?: (ops: SlideEditOp[], signal: AbortSignal) => string[] | Promise<string[]>
   /** lỗi nội dung nếu áp thử các lệnh (không đổi bài) */
   onCheckEdits?: (ops: SlideEditOp[]) => string[]
+  onCheckExamFigures?: (text: string) => Array<{ label: string; stem: string; figure: unknown }>
   onBoardOps?: (ops: Record<string, unknown>[]) => string[]
+  onCheckBoardOps?: (ops: Record<string, unknown>[]) => string[]
 }
 
-/** Gọi lại một lượt chưa dùng được: nối thêm lời dặn, hoàn điểm lượt trước qua `retryOf`. */
-export const askAgain = (prior: LlmMessage[], note: string, first: { receipt?: string }, opts: Parameters<typeof callLlm>[1]) =>
-  callLlm([...prior, { role: 'user', content: note }], { ...opts, retryOf: first.receipt })
+/** Gọi lại một lượt chưa dùng được: giữ nguyên `prior` để khớp biên nhận, kèm chỉ dẫn sửa do server dựng. */
+export const askAgain = (
+  prior: LlmMessage[],
+  repair: LlmRepair,
+  first: { receipt?: string },
+  opts: Parameters<typeof callLlm>[1],
+) => callLlm(prior, { ...opts, retryOf: first.receipt, repair })
 
 /** Nhật ký thật theo stream: Suy nghĩ → Viết đề / Trả lời… */
 export function createLiveLog({ mode, text, logSet, logStart, logPatch }: Pick<TurnCtx, 'mode' | 'text' | 'logSet' | 'logStart' | 'logPatch'>) {

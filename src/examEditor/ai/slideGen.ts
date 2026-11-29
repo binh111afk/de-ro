@@ -1,7 +1,7 @@
 /** Sinh nội dung slide từ dàn ý (không đụng giao diện): AiPanel và `scripts/eval-slides` cùng dùng. */
 import { AiQuotaError, callLlm, callLlmChecked, type LlmProgress } from '@/lib/llm'
 import { parseAiObject, type AiSlidePayload, type DeckPlan, type DeckPlanSlide } from '@/lib/aiDeck'
-import { checkSlide, parseBatchSlides, planDecorKit, repairPrompt } from '@/lib/slideAi'
+import { checkSlide, parseBatchSlides, planDecorKit } from '@/lib/slideAi'
 
 /**
  * Mức suy luận của model theo việc. Đo thật (`npm run eval:exam`, `eval:slides --effort`, 11/2026, deepseek-v4.1-flash):
@@ -54,12 +54,14 @@ async function repairSlide(
 ): Promise<AiSlidePayload | null> {
   const slide = plan.slides[index]
   const repaired = await callLlm(
-    [
-      { role: 'user', content: `Viết slide ${index + 1}: "${slide.title}".` },
-      { role: 'assistant', content: raw },
-      { role: 'user', content: repairPrompt([...check.errors, ...check.readability]) },
-    ],
-    { signal, reasoningEffort: AI_EFFORT.slide, retryOf, task: { name: 'slide-trang', input: { plan, index, pro: pro === true || undefined } } },
+    [{ role: 'user', content: `Viết slide ${index + 1}: "${slide.title}".` }],
+    {
+      signal,
+      reasoningEffort: AI_EFFORT.slide,
+      retryOf,
+      repair: { kind: 'slide-page', items: [...check.errors, ...check.readability], previous: raw },
+      task: { name: 'slide-trang', input: { plan, index, pro: pro === true || undefined } },
+    },
   ).catch((error: unknown) => {
     signal.throwIfAborted()
     if (check.errors.length && error instanceof AiQuotaError) throw error

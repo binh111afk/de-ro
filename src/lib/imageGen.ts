@@ -6,6 +6,7 @@
  * localStorage không bị đầy sau vài ảnh.
  */
 import { apiFetch } from '@/lib/apiFetch'
+import { reportQuota } from '@/lib/llm'
 
 const MAX_EDGE = 1280
 const JPEG_QUALITY = 0.85
@@ -91,7 +92,8 @@ export async function generateSlideImage(prompt: string, pro?: boolean): Promise
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ prompt, ...(pro ? { pro: true } : {}) }),
   })
-  const body = (await res.json().catch(() => ({}))) as { dataUrl?: string; model?: string; error?: string }
+  const body = (await res.json().catch(() => ({}))) as { dataUrl?: string; model?: string; error?: string; quota?: unknown }
+  reportQuota(body.quota)
   if (!res.ok) throw new Error(body.error ?? `Tạo ảnh thất bại (${res.status})`)
   const dataUrl = body.dataUrl ?? ''
   if (!dataUrl.startsWith('data:image/')) throw new Error('Máy chủ không trả về ảnh hợp lệ')

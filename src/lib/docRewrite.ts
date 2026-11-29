@@ -49,18 +49,26 @@ export interface PlotPlan {
 }
 
 export async function planPlot(text: string, context: string, signal?: AbortSignal): Promise<PlotPlan> {
-  const res = await callLlm(
-    [{ role: 'user', content: `${context ? `Ngữ cảnh: ${context}\n` : ''}Đề bài:\n${text}` }],
-    { signal, reasoningEffort: 'low', task: { name: 've-do-thi' } },
-  )
-  let raw: Record<string, unknown>
-  try {
-    raw = extractJson(res.content)
-  } catch {
-    throw new Error('AI trả về cấu hình đồ thị không đọc được, thử lại nhé.')
+  const msgs = [{ role: 'user' as const, content: `${context ? `Ngữ cảnh: ${context}\n` : ''}Đề bài:\n${text}` }]
+  const opts = { signal, reasoningEffort: 'low' as const, task: { name: 've-do-thi' } }
+  let res = await callLlm(msgs, opts)
+  const build = (content: string) => {
+    const raw = extractJson<Record<string, unknown>>(content)
+    const p = planFromRaw(raw)
+    return { spec: (p.doc as { spec: PlotSpec }).spec, note: p.note }
   }
-  const p = planFromRaw(raw)
-  return { spec: (p.doc as { spec: PlotSpec }).spec, note: p.note }
+  try {
+    return build(res.content)
+  } catch (err) {
+    if (signal?.aborted) throw err
+    res = await callLlm(msgs, { ...opts, retryOf: res.receipt, repair: { kind: 'figure', previous: res.content } })
+    try {
+      return build(res.content)
+    } catch (err2) {
+      if (err2 instanceof Error && err2.message && !/JSON|extract/i.test(err2.message)) throw err2
+      throw new Error('AI trả về cấu hình đồ thị không đọc được, thử lại nhé.')
+    }
+  }
 }
 
 function planFromRaw(raw: Record<string, unknown>): ToolPlan {
@@ -145,19 +153,27 @@ const num = (v: unknown, d: number) => (Number.isFinite(Number(v)) ? Number(v) :
 const optionalNum = (v: unknown) => v == null || (typeof v === 'string' && !v.trim()) || !Number.isFinite(Number(v)) ? undefined : Number(v)
 
 export async function planTool(text: string, context: string, signal?: AbortSignal): Promise<ToolPlan> {
-  const res = await callLlm(
-    [{ role: 'user', content: `${context ? `Ngữ cảnh: ${context}\n` : ''}Đề bài:\n${text}` }],
-    { signal, reasoningEffort: 'low', task: { name: 'chon-hinh', input: { text } } },
-  )
-  let raw: Record<string, unknown>
-  try {
-    raw = extractJson(res.content)
-  } catch {
-    throw new Error('AI trả về cấu hình hình vẽ không đọc được, thử lại nhé.')
+  const msgs = [{ role: 'user' as const, content: `${context ? `Ngữ cảnh: ${context}\n` : ''}Đề bài:\n${text}` }]
+  const opts = { signal, reasoningEffort: 'low' as const, task: { name: 'chon-hinh', input: { text } } }
+  let res = await callLlm(msgs, opts)
+  const build = async (content: string) => {
+    const raw = extractJson<Record<string, unknown>>(content)
+    const doc = toolFromRaw(raw)
+    await prepareToolDoc(doc)
+    return { doc, note: typeof raw.note === 'string' ? raw.note.trim() : '' }
   }
-  const doc = toolFromRaw(raw)
-  await prepareToolDoc(doc)
-  return { doc, note: typeof raw.note === 'string' ? raw.note.trim() : '' }
+  try {
+    return await build(res.content)
+  } catch (err) {
+    if (signal?.aborted) throw err
+    res = await callLlm(msgs, { ...opts, retryOf: res.receipt, repair: { kind: 'figure', previous: res.content } })
+    try {
+      return await build(res.content)
+    } catch (err2) {
+      if (err2 instanceof Error && err2.message && !/JSON|extract/i.test(err2.message)) throw err2
+      throw new Error('AI trả về cấu hình hình vẽ không đọc được, thử lại nhé.')
+    }
+  }
 }
 
 /** cấu hình chữ AI trả về → ToolDoc đã vẽ thử được; sai thì ném lỗi (kèm note nếu có) */

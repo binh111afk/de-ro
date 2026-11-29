@@ -45,12 +45,20 @@ export async function handleFigureSpriteRequest(req: IncomingMessage, res: Serve
   } catch {
     return json(res, 502, { error: 'Kho hình đang lỗi, thử lại sau.' })
   }
-  const got = await chargeAndGenerate(req, res, async () => `A single ${slug.replace(/-/g, ' ')}, ${STYLE}`)
+  const got = await chargeAndGenerate(
+    req,
+    res,
+    async () => `A single ${slug.replace(/-/g, ' ')}, ${STYLE}`,
+    {},
+    async (dataUrl) => {
+      const m = /^data:image\/png;base64,(.+)$/.exec(dataUrl)
+      if (!m) return { ok: false, status: 502, error: 'Ảnh vẽ ra không phải PNG.' }
+      const ok = await r2Put(key, Buffer.from(m[1], 'base64'), 'image/png').catch(() => false)
+      if (!ok) return { ok: false, status: 502, error: 'Không lưu được hình vào kho.' }
+      return { ok: true }
+    },
+  )
   if (!got) return
-  const m = /^data:image\/png;base64,(.+)$/.exec(got.dataUrl)
-  if (!m) return json(res, 502, { error: 'Ảnh vẽ ra không phải PNG.' })
-  const ok = await r2Put(key, Buffer.from(m[1], 'base64'), 'image/png').catch(() => false)
-  if (!ok) return json(res, 502, { error: 'Không lưu được hình vào kho.' })
   return json(res, 200, { url, cached: false, quota: got.quota })
 }
 

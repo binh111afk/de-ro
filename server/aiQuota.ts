@@ -195,8 +195,12 @@ export function quotaMessage(q: Quota, requiredTokens?: number): string {
 const RECEIPT_TTL = 15 * 60_000
 const receiptKey = () => process.env.AI_RECEIPT_SECRET ?? process.env.SUPABASE_SERVICE_ROLE_KEY ?? ''
 const sign = (data: string) => createHmac('sha256', receiptKey()).update(data).digest('base64url')
-/** h = mã băm yêu cầu đã sinh ra biên nhận: chỉ gửi lại ĐÚNG yêu cầu đó mới được hoàn */
-type Receipt = { u: string; m: string; t: number; e: number; n: string; h?: string }
+/** h = mã băm yêu cầu; rh = mã băm câu trả lời lượt 1 để xác thực `repair.previous` không bị giả mạo */
+type Receipt = { u: string; m: string; t: number; e: number; n: string; h?: string; rh?: string }
+
+export function replyHash(content: string): string {
+  return createHash('sha256').update(content).digest('base64url').slice(0, 16)
+}
 
 /** mã băm MỌI thứ quyết định giá của yêu cầu AI (messages, trần token, model, mức suy luận, nhiệt độ) để gắn biên nhận với đúng lượt gọi lại */
 export function requestHash(messages: unknown, maxTokens: number, extra: { model?: unknown; effort?: unknown; temperature?: unknown } = {}): string {
@@ -207,9 +211,10 @@ export function requestHash(messages: unknown, maxTokens: number, extra: { model
     .slice(0, 22)
 }
 
-export function issueReceipt(userId: string | null, _ip: string, tokens: number, hash?: string): string | undefined {
+export function issueReceipt(userId: string | null, _ip: string, tokens: number, hash?: string, replyContent?: string): string | undefined {
   if (!userId || !receiptKey() || tokens <= 0) return undefined
-  const r: Receipt = { u: userId, m: month(), t: Math.round(tokens), e: Date.now() + RECEIPT_TTL, n: randomUUID(), h: hash }
+  const rh = replyContent ? replyHash(replyContent) : undefined
+  const r: Receipt = { u: userId, m: month(), t: Math.round(tokens), e: Date.now() + RECEIPT_TTL, n: randomUUID(), h: hash, ...(rh ? { rh } : {}) }
   const data = Buffer.from(JSON.stringify(r)).toString('base64url')
   return `${data}.${sign(data)}`
 }

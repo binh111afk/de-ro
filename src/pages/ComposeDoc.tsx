@@ -40,6 +40,7 @@ import { docToExam } from '@/lib/docToExam'
 import { examToDraft } from '@/lib/onlineExam'
 import { DECK_THEMES } from '@/lib/slideTheme'
 import { applyExamMaintenance, applyExamReply } from '@/examEditor/examAiResult'
+import { findBrokenExamFigures } from '@/examEditor/ai/figureRepair'
 import { importedSlides, readImportFile, textToBlocks } from '@/lib/importFile'
 import { IconZoomIn, IconZoomOut } from '@/examEditor/icons'
 import type { ExamBlock, ExamDoc } from '@/data/docTypes'
@@ -1000,6 +1001,11 @@ export default function ComposeDoc() {
             attachKey="exam"
             historyKey={activeDoc?.id}
             onApplyBlocks={handleAiResult}
+            onCheckExamFigures={(text) => findBrokenExamFigures(text, (figure) => {
+              const ti = tools?.ti
+              const doc = ti?.figureDoc(figure)
+              return doc ? ti?.figureImageAttrs(doc) : undefined
+            })}
             onExamMaintenance={handleExamMaintenance}
             documentDigest={documentDigest}
             focusFor={(request) => focusNote(activeContent, request)}

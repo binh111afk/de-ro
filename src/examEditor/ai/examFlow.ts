@@ -1,8 +1,9 @@
 /** Luồng soạn đề: chia nhiều lượt khi đề nguồn dài, và xử lý câu trả lời (áp vào đề hay hiện trong chat). */
-import { callLlm, type LlmMessage, type LlmProgress, type LlmResult } from '@/lib/llm'
+import { AiQuotaError, callLlm, type LlmMessage, type LlmProgress, type LlmResult } from '@/lib/llm'
 import { chatOnly, isExamMutationReply, startsWithJson } from '@/lib/aiDocContext'
 import { rememberAiTurn } from '@/lib/aiFeedback'
 import { mergeChunks, parseChunk, type ChunkJson, type SplitChunk } from '@/lib/examSplit'
+import { mergeRepairedExamFigures } from './figureRepair'
 import { askAgain, type LiveLog, type TurnCtx } from './flowKit'
 import { AI_EFFORT } from './slideGen'
 import { closeLog, tailLine } from './turns'
@@ -65,7 +66,7 @@ export async function runExamSplit(ctx: TurnCtx, split: SplitChunk[], live: Live
 }
 
 export async function finishExam(ctx: TurnCtx, res: LlmResult) {
-  const { mode, originalRequest, revisingExam, userTurn, botId, documentDigest, messages, mainTask, controller, setTurns, onApplyBlocks } = ctx
+  const { mode, originalRequest, revisingExam, userTurn, botId, documentDigest, messages, mainTask, controller, setTurns, logStart, logSet, onApplyBlocks, onCheckExamFigures } = ctx
   // JSON đề đã được áp vào tài liệu → hiện câu tóm tắt thay vì JSON thô;
   // câu trả lời văn bản thường (không sửa tài liệu) giữ nguyên.
   // model tự chọn: JSON thì áp vào đề, chữ thì hiện trong chat. Ngoại lệ: giáo viên bảo chỉ xem trong chat.
@@ -74,18 +75,50 @@ export async function finishExam(ctx: TurnCtx, res: LlmResult) {
   let reply = res.content
   // giáo viên bảo chỉ xem trong chat mà AI vẫn trả JSON: xin lại bằng chữ một lần
   if (only && isExamMutationReply(res.content)) {
-    const again = await askAgain(messages, 'Trả lời bằng chữ ngay trong chat, không trả JSON, không sửa đề.', res,
+    const again = await askAgain(messages, { kind: 'chat-only' }, res,
       { signal: controller.signal, reasoningEffort: AI_EFFORT.exam, task: mainTask })
     controller.signal.throwIfAborted()
     reply = again.content
   }
   const invalidChat = only && isExamMutationReply(reply)
-  let result = !only && startsWithJson(res.content) ? apply(res.content) : undefined
   let applied = res.content
+  let usedReceipt = false
+  if (!only && startsWithJson(res.content) && onCheckExamFigures) {
+    const broken = onCheckExamFigures(res.content)
+    if (broken.length > 0) {
+      logStart('Sửa hình vẽ lỗi', broken.map((b) => b.label).join(', '))
+      const repaired = await askAgain(
+        messages,
+        {
+          kind: 'exam-figure',
+          items: broken.map((b) => b.label),
+          previous: res.content,
+        },
+        res,
+        { signal: controller.signal, reasoningEffort: AI_EFFORT.exam, task: mainTask },
+      ).catch((err: unknown) => {
+        controller.signal.throwIfAborted()
+        if (err instanceof AiQuotaError) throw err
+        return null
+      })
+      usedReceipt = true
+      if (repaired) {
+        const merged = mergeRepairedExamFigures(res.content, repaired.content, (fig) => {
+          // Chấp nhận mọi hình đã sửa nếu caller báo hết lỗi sau khi ghép
+          return onCheckExamFigures(JSON.stringify({ action: 'replace', blocks: [{ type: 'paragraph', text: '', figure: fig }] })).length === 0
+        })
+        if (merged) applied = merged
+        logSet((l) => closeLog(l, 'done'))
+      } else {
+        logSet((l) => closeLog(l, 'failed'))
+      }
+    }
+  }
+  let result = !only && startsWithJson(applied) ? apply(applied) : undefined
   // đề trả JSON hỏng (thường bị cắt cụt): hoàn token lượt đó và soạn lại đúng một lần
-  if (result?.failed && !result.needsConfirm && result.retryable !== false && onApplyBlocks) {
+  if (result?.failed && !result.needsConfirm && result.retryable !== false && onApplyBlocks && !usedReceipt) {
     // gọi lại bằng model mạnh hơn (lượt đầu model nhanh không làm được)
-    const again = await askAgain(messages, 'Kết quả trước chưa đưa được vào đề. Hãy trả đủ thao tác hợp lệ với đúng id và nội dung, không chỉ báo đã hoàn tất.', res,
+    const again = await askAgain(messages, { kind: 'exam-json' }, res,
       { signal: controller.signal, reasoningEffort: AI_EFFORT.exam, strong: true, task: mainTask })
     controller.signal.throwIfAborted()
     result = apply(again.content) ?? result

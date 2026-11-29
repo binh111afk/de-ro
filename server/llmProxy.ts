@@ -17,7 +17,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { json, readBody, safeError } from './http.js'
 import { LOGIN_REQUIRED, clientIp, guard, isLocal, userFromToken } from './guard.js'
-import { checkReceipt, estimatePromptTokens, hasQuotaStore, issueReceipt, quotaMessage, readQuota, requestHash, reserveQuota } from './aiQuota.js'
+import { checkReceipt, estimatePromptTokens, hasQuotaStore, issueReceipt, quotaMessage, readQuota, replyHash, requestHash, reserveQuota } from './aiQuota.js'
 import { buildTaskSystem } from './aiTasks.js'
 import { EMPTY_FREE_PER_DAY, costFromUsage, logAiCall, maintenanceBlock, recentFreeFails, aiKind } from './ops.js'
 import { readAiOverrides } from './aiSettings.js'
@@ -43,6 +43,111 @@ const MIN_SHORT_OUTPUT_TOKENS = 512
 /** body /api/llm tối đa (byte) và phần gửi lên tối đa (token ước) — chặn trước khi tốn tiền gọi model */
 const MAX_LLM_BODY = 2 * 1024 * 1024
 const MAX_PROMPT_TOKENS = 200_000
+
+const REPAIR_KINDS = new Set([
+  'exam-json',
+  'exam-figure',
+  'board-figure',
+  'slide-edit',
+  'slide-plan',
+  'slide-preserve',
+  'slide-page',
+  'figure',
+  'chat-only',
+] as const)
+
+type RepairKind =
+  | 'exam-json'
+  | 'exam-figure'
+  | 'board-figure'
+  | 'slide-edit'
+  | 'slide-plan'
+  | 'slide-preserve'
+  | 'slide-page'
+  | 'figure'
+  | 'chat-only'
+
+const REPAIR_TASK_ALLOW: Record<RepairKind, ReadonlyArray<string>> = {
+  'exam-figure': ['soan-de'],
+  'exam-json': ['soan-de'],
+  'chat-only': ['soan-de'],
+  'board-figure': ['bang-ve'],
+  figure: ['ve-do-thi', 'chon-hinh'],
+  'slide-edit': ['slide-sua'],
+  'slide-plan': ['slide-chat'],
+  'slide-preserve': ['slide-giu-chu'],
+  'slide-page': ['slide-trang'],
+}
+
+function buildRepairMessages(
+  repair: unknown,
+  task: unknown,
+  receipt: { rh?: string } | null,
+): { messages: Array<{ role: 'assistant' | 'user'; content: string }>; kind: RepairKind } | null {
+  if (!repair || typeof repair !== 'object') return null
+  const r = repair as { kind?: unknown; items?: unknown; previous?: unknown }
+  if (typeof r.kind !== 'string' || !REPAIR_KINDS.has(r.kind as RepairKind)) return null
+  const kind = r.kind as RepairKind
+  if (typeof task === 'string' && !REPAIR_TASK_ALLOW[kind].includes(task)) return null
+
+  const rawItems = Array.isArray(r.items)
+    ? r.items.filter((x): x is string => typeof x === 'string').map((x) => x.trim())
+    : []
+  const items =
+    kind === 'exam-figure'
+      ? rawItems.filter((x) => /^(?:Câu|Bài)\s+\d{1,3}$|^đoạn văn$/u.test(x)).slice(0, 10)
+      : kind === 'board-figure'
+        ? []
+        : rawItems
+            .slice(0, 6)
+            .map((x) => x.replace(/[^\p{L}\p{N}\s.,:;()/-]/gu, '').trim().slice(0, 60))
+            .filter(Boolean)
+
+  let verifiedPrev = ''
+  if (typeof r.previous === 'string' && r.previous.trim()) {
+    // Chống prompt injection: `previous` chỉ được chấp nhận khi khớp đúng hash câu trả lời lượt 1 trong biên nhận HMAC.
+    if (receipt?.rh && replyHash(r.previous) !== receipt.rh) return null
+    verifiedPrev = r.previous.trim().slice(0, 8000)
+  }
+
+  const list = items.join(', ')
+  let instruction = ''
+  switch (kind) {
+    case 'exam-figure':
+      instruction = `Các mục sau có cấu hình hình vẽ hoặc bảng chưa dựng được: ${list || 'các hình lỗi'}. Chỉ trả DUY NHẤT một JSON {"figures":[{"label":"...","figure":{...}}]} sửa lại đúng cấu hình công cụ hợp lệ cho đúng các mục này, giữ đúng nhãn label.`
+      break
+    case 'exam-json':
+      instruction = 'Kết quả trước chưa đưa được vào đề. Hãy trả đủ thao tác hợp lệ với đúng id và nội dung, không chỉ báo đã hoàn tất.'
+      break
+    case 'chat-only':
+      instruction = 'Trả lời bằng chữ ngay trong chat, không trả JSON, không sửa đề.'
+      break
+    case 'board-figure':
+      instruction = 'Các hình vẽ trong lệnh vừa trả bị sai cấu hình công cụ nên chưa dựng được trên bảng. Trả lại DUY NHẤT JSON {"say":"...","ops":[...]} hợp lệ để vẽ đầy đủ lên bảng.'
+      break
+    case 'figure':
+      instruction = 'Cấu hình hình vẽ/đồ thị trước bị lỗi cú pháp hoặc thiếu trường bắt buộc nên không dựng được. Trả lại DUY NHẤT một JSON hợp lệ đúng cấu trúc công cụ.'
+      break
+    case 'slide-edit':
+      instruction = list
+        ? `Chưa áp được lệnh sửa slide vì: ${list}. Viết ngắn lại cho vừa giới hạn hoặc sửa đúng trường bắt buộc, rồi trả lại đủ các lệnh hợp lệ.`
+        : 'Chỉ trả lệnh hợp lệ để thực hiện đúng phần được yêu cầu trên bài đang mở.'
+      break
+    case 'slide-plan':
+      instruction = 'JSON dàn ý vừa trả không đọc được (sai dấu hoặc bị cắt). Trả lại DUY NHẤT một JSON hợp lệ, ngắn gọn hơn: mỗi "brief" ≤ 100 ký tự, không xuống dòng trong chuỗi.'
+      break
+    case 'slide-preserve':
+      instruction = 'JSON vừa trả chưa đúng cấu trúc ánh xạ ID. Chỉ trả DUY NHẤT một JSON {"title","theme","slides":[...]} dùng đúng các ID số nguyên đã đánh số, KHÔNG viết lại chữ.'
+      break
+    case 'slide-page':
+      instruction = `Slide vừa viết còn lỗi: ${list || 'thiếu trường bắt buộc'}. Sửa lại đúng các lỗi này và trả DUY NHẤT một JSON slide hợp lệ.`
+      break
+  }
+  const out: Array<{ role: 'assistant' | 'user'; content: string }> = []
+  if (verifiedPrev) out.push({ role: 'assistant', content: verifiedPrev })
+  out.push({ role: 'user', content: instruction })
+  return { messages: out, kind }
+}
 
 /**
  * Thời gian chờ mỗi lượt gọi model. Model reasoning (deepseek) có thể suy luận
@@ -346,6 +451,8 @@ export async function handleLlmRequest(req: IncomingMessage, res: ServerResponse
     stream?: boolean
     /** lượt trước không dùng được: thử model mạnh (DEEPSEEK_STRONG_MODEL) trước, điểm nhân STRONG_POINT_FACTOR */
     strong?: boolean
+    /** chỉ dẫn sửa kết quả hỏng do server dựng mẫu câu, chỉ áp dụng khi có biên nhận hợp lệ */
+    repair?: unknown
   }
   try {
     // 2 MB chữ ≈ 700k token — đủ cho đề + nguồn tham khảo dài nhất app gửi; to hơn là lạm dụng
@@ -374,22 +481,31 @@ export async function handleLlmRequest(req: IncomingMessage, res: ServerResponse
   if (!['low', 'medium', 'high', 'max'].includes(body.reasoningEffort as string)) body.reasoningEffort = undefined
   // chỉ chuyển {role, content} lên model: trường lạ (name, …) cũng bị tính tiền mà trước đây không được đếm
   body.messages = body.messages.map((m) => ({ role: String(m?.role ?? 'user'), content: m?.content })) as typeof body.messages
-  const promptTokens = estimatePromptTokens(body.messages)
-  if (promptTokens > MAX_PROMPT_TOKENS) return json(res, 413, { error: 'Nội dung gửi cho AI quá dài, hãy rút gọn tài liệu nguồn.' })
   // trần token đầu ra mỗi lượt: không tin số client gửi (trước đây gửi 250.000 là gọi được, vượt xa hạn mức)
   const requested = Math.floor(Number(body.maxTokens ?? MAX_OUTPUT_TOKENS)) || MAX_OUTPUT_TOKENS
   const requestedMaxTokens = Math.min(MAX_OUTPUT_TOKENS, Math.max(256, requested))
-  const reqHash = requestHash(body.messages, requestedMaxTokens, { model: body.webSearch ? `web:${body.model ?? ''}` : body.model, effort: body.reasoningEffort, temperature: body.temperature })
+  const baseMessages = body.messages
+  // Hash luôn tính trên messages gốc và requestedMaxTokens gốc (trước khi nối repair) để client không lách biên nhận.
+  const reqHash = requestHash(baseMessages, requestedMaxTokens, { model: body.webSearch ? `web:${body.model ?? ''}` : body.model, effort: body.reasoningEffort, temperature: body.temperature })
 
   // Chỉ tính điểm hoàn trước khi gọi model nếu DB đã giữ biên nhận cho riêng lượt này.
   const retryOf = req.headers['x-ai-retry-of']
   let receipt = typeof retryOf === 'string' && retryOf && quota ? checkReceipt(retryOf, userId, reqHash) : null
-  const receiptFor = (spent: number) => (quota && !retryOf ? issueReceipt(userId, ip, spent, reqHash) : undefined)
+  let repairPlan =
+    body.repair !== undefined && (receipt || (!quota && typeof retryOf === 'string' && retryOf))
+      ? buildRepairMessages(body.repair, body.task, receipt)
+      : null
+  let activeMessages = repairPlan ? [...baseMessages, ...repairPlan.messages] : baseMessages
+  let promptTokens = estimatePromptTokens(activeMessages)
+  if (promptTokens > MAX_PROMPT_TOKENS) return json(res, 413, { error: 'Nội dung gửi cho AI quá dài, hãy rút gọn tài liệu nguồn.' })
+  const receiptFor = (spent: number, replyContent?: string) =>
+    quota && !retryOf ? issueReceipt(userId, ip, spent, reqHash, replyContent) : undefined
   const kind = aiKind(body.task, body.taskInput)
-  const minOutputTokens = Math.min(requestedMaxTokens, kind.startsWith('task-') ? MIN_DOCUMENT_OUTPUT_TOKENS : MIN_SHORT_OUTPUT_TOKENS)
+  const effectiveCap = repairPlan?.kind === 'exam-figure' ? Math.min(requestedMaxTokens, 4096) : requestedMaxTokens
+  const minOutputTokens = Math.min(effectiveCap, kind.startsWith('task-') ? MIN_DOCUMENT_OUTPUT_TOKENS : MIN_SHORT_OUTPUT_TOKENS)
   const outputLimit = () => quota
-    ? Math.min(requestedMaxTokens, Math.floor(quota.limit - quota.used + (receipt?.t ?? 0) - promptTokens))
-    : requestedMaxTokens
+    ? Math.min(effectiveCap, Math.floor(quota.limit - quota.used + (receipt?.t ?? 0) - promptTokens))
+    : effectiveCap
   let maxTokens = outputLimit()
   let reservation: Awaited<ReturnType<typeof reserveQuota>>
   try {
@@ -399,8 +515,13 @@ export async function handleLlmRequest(req: IncomingMessage, res: ServerResponse
     reservation = await reserveQuota(userId, quota, promptTokens + maxTokens, receipt)
     if (reservation === 'receipt_unavailable') {
       receipt = null
-      maxTokens = outputLimit()
-      if (quota && maxTokens < minOutputTokens) {
+      repairPlan = null
+      activeMessages = baseMessages
+      promptTokens = estimatePromptTokens(baseMessages)
+      maxTokens = quota
+        ? Math.min(requestedMaxTokens, Math.floor(quota.limit - quota.used - promptTokens))
+        : requestedMaxTokens
+      if (quota && maxTokens < Math.min(requestedMaxTokens, kind.startsWith('task-') ? MIN_DOCUMENT_OUTPUT_TOKENS : MIN_SHORT_OUTPUT_TOKENS)) {
         return json(res, 429, { error: quotaMessage(quota, promptTokens + minOutputTokens), quota, code: 'quota' })
       }
       reservation = await reserveQuota(userId, quota, promptTokens + maxTokens)
@@ -409,9 +530,10 @@ export async function handleLlmRequest(req: IncomingMessage, res: ServerResponse
     console.error('[llm] Không giữ được chỗ AI:', err)
     return json(res, 503, { error: 'Chưa kiểm tra được hạn mức AI, vui lòng thử lại.' })
   }
+  body.messages = activeMessages
   if (typeof reservation === 'string') return json(res, 429, { error: 'Đang có nhiều yêu cầu AI chạy cùng lúc, vui lòng thử lại sau ít giây.', quota })
   const { finish } = reservation
-  const quotaClamped = maxTokens < requestedMaxTokens
+  const quotaClamped = maxTokens < effectiveCap
 
   // ---- chế độ stream (SSE): chỉ mở luồng khi upstream đầu tiên đã trả 200, lỗi trước đó vẫn trả JSON như cũ.
   // Client đóng tab giữa chừng thì server VẪN đọc hết upstream và tự trừ điểm (client không quyết được việc bị tính).
@@ -592,7 +714,7 @@ export async function handleLlmRequest(req: IncomingMessage, res: ServerResponse
           const spent = billOf(r.usage, r.content, targetMaxTokens)
           log(target, t0, true, null, r.usage, spent)
           const [after] = await Promise.all([settle(spent), ...pending])
-          return reply(200, { content: r.content, reasoning: '', usage: r.usage, ...(isLocal(ip) ? { model: r.model } : {}), finishReason: r.finishReason, quota: after, receipt: receiptFor(spent) })
+          return reply(200, { content: r.content, reasoning: '', usage: r.usage, ...(isLocal(ip) ? { model: r.model } : {}), finishReason: r.finishReason, quota: after, receipt: receiptFor(spent, r.content) })
         }
         const reason = `${selectedModel}: empty content (finish_reason=${r.finishReason})`
         errs.push(reason)
@@ -725,7 +847,7 @@ export async function handleLlmRequest(req: IncomingMessage, res: ServerResponse
           const citations = target.search
             ? [...new Map((msg.annotations ?? []).filter((a) => a.type === 'url_citation' && a.url_citation?.url).map((a) => [a.url_citation!.url!, { url: a.url_citation!.url!, title: a.url_citation!.title || a.url_citation!.url! }])).values()].slice(0, 20)
             : undefined
-          return reply(200, { content, reasoning, usage: data.usage ?? null, ...(isLocal(ip) ? { model: data.model ?? selectedModel } : {}), finishReason: choice?.finish_reason ?? 'unknown', quota: after, receipt: receiptFor(spent), ...(citations ? { citations } : {}) })
+          return reply(200, { content, reasoning, usage: data.usage ?? null, ...(isLocal(ip) ? { model: data.model ?? selectedModel } : {}), finishReason: choice?.finish_reason ?? 'unknown', quota: after, receipt: receiptFor(spent, content), ...(citations ? { citations } : {}) })
         }
         lastErr = `${selectedModel}: empty content (finish_reason=${choice?.finish_reason ?? 'unknown'})`
         // trả rỗng (thường là suy luận hết trần) người dùng không nhận được gì → miễn điểm, chi phí nhà cung cấp do hệ thống chịu.

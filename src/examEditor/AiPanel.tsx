@@ -75,6 +75,7 @@ export function AiPanel({ historyKey, ...props }: Omit<React.ComponentProps<type
 
 function AiConversation({
   onApplyBlocks,
+  onCheckExamFigures,
   onExamMaintenance,
   onApplySlides,
   onAppendSlide,
@@ -92,9 +93,11 @@ function AiConversation({
   storageKey,
   panelOpen = true,
   onBoardOps,
+  onCheckBoardOps,
 }: {
   /** nhận nội dung AI sinh ra để áp vào tài liệu; trả về câu báo lại (failed = không áp được) */
   onApplyBlocks?: (text: string, allowReplace: boolean, request?: string) => AiApplyResult | undefined
+  onCheckExamFigures?: (text: string) => Array<{ label: string; stem: string; figure: unknown }>
   onExamMaintenance?: (request: string) => AiApplyResult | undefined
   /** nguyên văn đầy đủ các khối giáo viên nhắc tới trong yêu cầu (nối vào lượt người dùng) */
   focusFor?: (request: string) => string
@@ -127,6 +130,7 @@ function AiConversation({
   panelOpen?: boolean
   /** bảng vẽ: áp các lệnh vẽ AI trả về; trả các dòng báo lại người dùng */
   onBoardOps?: (ops: Record<string, unknown>[]) => string[]
+  onCheckBoardOps?: (ops: Record<string, unknown>[]) => string[]
 }) {
   // AI chỉ cho người đã đăng nhập (server chặn khách); máy dev vẫn dùng được
   const session = useSession()
@@ -484,7 +488,7 @@ function AiConversation({
         setTurns, patchTurn, logSet, logStart, logPatch, contextSummary, documentDigest, editContext, slidePro,
         proStyle: [text, ...turns.filter((t) => t.role === 'user').slice(-3).reverse().map((t) => t.text)].map(proStyleOf).find(Boolean),
         sourceText: pack.items.map((s) => s.text).filter(Boolean).join('\n\n'),
-        onApplyBlocks, onApplySlides, onAppendSlide, onApplyEdits, onCheckEdits, onBoardOps,
+        onApplyBlocks, onCheckExamFigures, onApplySlides, onAppendSlide, onApplyEdits, onCheckEdits, onBoardOps, onCheckBoardOps,
       }
       if (mode === 'slide' && preserveText) {
         if (await runSlidePreserve(ctx)) setPreserveText(false)
@@ -528,7 +532,7 @@ function AiConversation({
       // nhường một khung hình để bước kịp hiện trước khi áp (việc áp chạy đồng bộ)
       if (apply) await new Promise((r) => setTimeout(r, 350))
       controller.signal.throwIfAborted()
-      if (mode === 'board') return finishBoard(ctx, res)
+      if (mode === 'board') return await finishBoard(ctx, res)
       if (mode === 'slide') return await finishSlide(ctx, res)
       await finishExam(ctx, res)
     } catch (err) {
@@ -555,7 +559,7 @@ function AiConversation({
       setBusy(false)
       abortRef.current = null
     }
-  }, [input, files, refs, picked, busy, turns, contextSummary, documentDigest, mode, onApplyBlocks, onExamMaintenance, onApplySlides, onAppendSlide, slidePro, preserveText, existingSlideCount, editContext, onApplyEdits, onCheckEdits, onBoardOps])
+  }, [input, files, refs, picked, busy, turns, contextSummary, documentDigest, mode, onApplyBlocks, onCheckExamFigures, onExamMaintenance, onApplySlides, onAppendSlide, slidePro, preserveText, existingSlideCount, editContext, onApplyEdits, onCheckEdits, onBoardOps, onCheckBoardOps])
 
   const stop = useCallback(() => {
     abortRef.current?.abort()

@@ -41,10 +41,12 @@ export async function runSlideEdit(ctx: TurnCtx): Promise<boolean> {
     const rejected = result.ops.length ? ctx.onCheckEdits?.(result.ops) ?? [] : []
     if (rejected.length || (!result.ops.length && !result.needsData && !result.say)) {
       const again = await askAgain(
-        rejected.length ? [...messages, { role: 'assistant', content: first.content }] : messages,
-        rejected.length
-          ? `Chưa áp được vì ${rejected.join('; ')}. Viết ngắn lại cho vừa giới hạn (ngắn hơn hẳn mức tối đa), hoặc chia bớt sang slide mới bằng add_slide, rồi trả lại đủ mọi lệnh.`
-          : 'Chỉ trả lệnh hợp lệ để thực hiện đúng phần được yêu cầu trên bài đang mở.',
+        messages,
+        {
+          kind: 'slide-edit',
+          items: rejected.length ? rejected : undefined,
+          previous: rejected.length ? first.content : undefined,
+        },
         first,
         { signal: controller.signal, reasoningEffort: AI_EFFORT.slide, task: editTask })
       const next = read(again.content)
@@ -116,8 +118,8 @@ export async function runSlidePreserve(ctx: TurnCtx): Promise<boolean> {
   let result = assemblePreservedDeck(res.content, blocks, { pro: slidePro, proStyle })
   if (!result) {
     const again = await askAgain(
-      [{ role: 'user', content: userMsg }, { role: 'assistant', content: res.content }],
-      'JSON vừa trả chưa đúng cấu trúc ánh xạ ID. Chỉ trả DUY NHẤT một JSON {"title","theme","slides":[...]} dùng đúng các ID số nguyên đã đánh số, KHÔNG viết lại chữ.',
+      [{ role: 'user', content: userMsg }],
+      { kind: 'slide-preserve', previous: res.content },
       res,
       { signal: controller.signal, reasoningEffort: AI_EFFORT.slide, task: preserveTask },
     ).catch((err: unknown) => {
@@ -171,9 +173,8 @@ export async function finishSlide(ctx: TurnCtx, res: LlmResult) {
   if (planReply && !plan) {
     // Model thỉnh thoảng trả JSON hỏng/cụt: cho đúng một lượt sửa trước khi bỏ cuộc.
     const again = await askAgain(
-      [...messages, { role: 'assistant', content: res.content }],
-      'JSON dàn ý vừa trả không đọc được (sai dấu hoặc bị cắt). Trả lại DUY NHẤT một JSON hợp lệ, ' +
-        'ngắn gọn hơn: mỗi "brief" ≤ 100 ký tự, không xuống dòng trong chuỗi.',
+      messages,
+      { kind: 'slide-plan', previous: res.content },
       res,
       { signal: controller.signal, reasoningEffort: AI_EFFORT.slide, task: mainTask },
     )

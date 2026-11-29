@@ -20,6 +20,23 @@ export interface LlmResult {
   citations?: Array<{ url: string; title: string }>
 }
 
+export type LlmRepairKind =
+  | 'exam-json'
+  | 'exam-figure'
+  | 'board-figure'
+  | 'slide-edit'
+  | 'slide-plan'
+  | 'slide-preserve'
+  | 'slide-page'
+  | 'figure'
+  | 'chat-only'
+
+export interface LlmRepair {
+  kind: LlmRepairKind
+  items?: string[]
+  previous?: string
+}
+
 export interface LlmOptions {
   maxTokens?: number
   reasoningEffort?: 'low' | 'medium' | 'high' | 'max'
@@ -27,6 +44,8 @@ export interface LlmOptions {
   signal?: AbortSignal
   /** biên nhận của lượt trước bị hỏng: server hoàn token lượt đó rồi mới tính lượt này */
   retryOf?: string
+  /** chỉ dẫn sửa kết quả hỏng do server dựng mẫu câu, chỉ áp dụng khi gửi kèm `retryOf` */
+  repair?: LlmRepair
   /** tìm trên web trước khi trả lời (DeepSeek chính hãng), kết quả có `citations` */
   webSearch?: boolean
   /** lượt trước không dùng được: server thử model mạnh hơn trước (tốn điểm hơn) */
@@ -111,6 +130,7 @@ async function callOnce(messages: LlmMessage[], opts: LlmOptions): Promise<LlmRe
         ...(opts.temperature !== undefined ? { temperature: opts.temperature } : {}),
         ...(opts.webSearch ? { webSearch: true } : {}),
         ...(opts.strong ? { strong: true } : {}),
+        ...(opts.repair ? { repair: opts.repair } : {}),
         ...(opts.onProgress && !opts.webSearch ? { stream: true } : {}),
       }),
     })
