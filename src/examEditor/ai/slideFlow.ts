@@ -262,6 +262,7 @@ export async function generateDeck(planTurnId: string, plan: DeckPlan, env: Deck
   /** lô đang chạy (stream): số trang đã viết trong lô, theo chỉ số trang đầu lô */
   const inFlight = new Map<number, number>()
   let live: string | undefined
+  let phase: 'think' | 'write' = 'think'
   let liveAt = 0
   const progress = (current?: string) => {
     // editor vẽ số ô skeleton còn lại = total - cursor (kể cả trang bị bỏ)
@@ -270,12 +271,13 @@ export async function generateDeck(planTurnId: string, plan: DeckPlan, env: Deck
     setTurns((t) =>
       t.map((turn) =>
         turn.id === botId
-          ? { ...turn, progress: { done: cursor, total, current: current ?? turn.progress?.current, written, live } }
+          ? { ...turn, progress: { done: cursor, total, current: current ?? turn.progress?.current, written, live, phase } }
           : turn,
       ),
     )
   }
   const batchProgress = (start: number, size: number) => (p: LlmProgress) => {
+    phase = p.phase === 'write' ? 'write' : 'think'
     if (p.phase === 'retry') {
       inFlight.set(start, 0)
       live = 'Lỗi kết nối, đang thử lại…'

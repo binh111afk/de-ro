@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xem thử mascot AI</title>
+<div id="root"></div>
+<script type="module">
+  import React from 'react'
+  import { createRoot } from 'react-dom/client'
+  import { ActLog, DeckProgress, ThinkingLine } from '/src/examEditor/ai/chatParts.tsx'
+  import '/src/index.css'
+  const h = React.createElement
+  createRoot(document.getElementById('root')).render(h('main', {style: {maxWidth: 400, margin: '32px auto', padding: 16}},
+    ...['Trả lời câu hỏi', 'Đọc đề', 'Tìm trên web', 'Suy nghĩ', 'Viết đề', 'Vẽ lên bảng', 'Đưa vào đề'].map(label => h(ActLog, {key: label, steps: [
+      {label: 'Đọc nguồn', state: 'done'},
+      {label, state: 'active', note: '12 giây', live: 'Nội dung tiến trình AI đang chạy…'},
+    ]})),
+    h(DeckProgress, {done: 2, total: 8, phase: 'think'}),
+    h(DeckProgress, {done: 3, total: 8, phase: 'write', current: 'Hệ thức lượng'}),
+    h(ThinkingLine, {mode: 'exam'}),
+  ))
+</script>
+</html>

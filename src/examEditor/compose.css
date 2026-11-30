@@ -1878,12 +1878,15 @@
     color: #fff;
   }
   .ai-step--active .ai-step__icon {
-    border-color: transparent;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 0;
   }
   .ai-step__mascot {
-    width: 16px;
-    height: 16px;
-    transform: scale(1.55);
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
   }
   .ai-step__spin {
     width: 14px;
@@ -1911,7 +1914,7 @@
   .ai-step__live {
     flex-basis: 100%;
     min-width: 0;
-    padding-left: 24px;
+    padding-left: 56px;
     overflow: hidden;
     font-size: 12px;
     font-weight: 400;
@@ -1920,6 +1923,23 @@
     color: var(--color-text-tertiary, #999);
     white-space: nowrap;
     text-overflow: ellipsis;
+  }
+  .ai-step--active:has(.ai-step__live) {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    row-gap: 2px;
+  }
+  .ai-step--active:has(.ai-step__live) .ai-step__icon {
+    grid-row: 1 / 3;
+  }
+  .ai-step--active:has(.ai-step__live) .ai-step__label,
+  .ai-step--active:has(.ai-step__live) .ai-step__note {
+    align-self: end;
+  }
+  .ai-step--active .ai-step__live {
+    grid-column: 2 / -1;
+    align-self: start;
+    padding-left: 0;
   }
   @keyframes ai-step-spin {
     to {
@@ -1944,25 +1964,16 @@
   .ai-thinking {
     display: flex;
     align-items: center;
-    /* icon phóng 1.55 nên phần vẽ tràn ~3px sang phải; 10px để chữ không dính */
     gap: 10px;
     color: var(--color-text-tertiary);
     font-size: 14px;
   }
 
-  /* Hình trong file gốc chỉ chiếm ~31/64 viewBox (phần còn lại là lề trong
-     suốt), nên phóng 1.55 quanh tâm để nhìn rõ ở khung 22px. */
   .ai-thinking__anim {
-    width: 22px;
-    height: 22px;
+    width: 48px;
+    height: 48px;
     flex-shrink: 0;
-    transform: scale(1.55);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .ai-thinking__anim {
-      display: none;
-    }
+    object-fit: contain;
   }
 
   /* tiến trình sinh từng slide (chặng 26b) */

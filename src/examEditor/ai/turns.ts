@@ -38,7 +38,7 @@ export interface ChatTurn {
   plan?: DeckPlan
   planState?: 'pending' | 'approved' | 'cancelled'
   /** tiến trình sinh từng slide (chặng 26b) */
-  progress?: { done: number; total: number; current?: string; written?: number; live?: string }
+  progress?: { done: number; total: number; current?: string; written?: number; live?: string; phase?: 'think' | 'write' }
   /** soạn đề: nhật ký việc AI đang làm (chỉ bước có thật), bước cuối `active` là bước đang chạy */
   log?: ActStep[]
   /** AI hỏi lại vì yêu cầu mơ hồ; 'open' = panel hỏi đang chờ trả lời */

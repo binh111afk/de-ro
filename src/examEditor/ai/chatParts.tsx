@@ -7,7 +7,7 @@ import { DECK_THEMES, PRO_THEMES } from '@/lib/slideTheme'
 import type { DeckPlan } from '@/lib/aiDeck'
 import { isDocx, isPdf, type PickedSource } from '@/lib/sources'
 import { Markdown } from '@/lib/aiChatMarkdown'
-import aiThinkingAnim from '@/assets/ai-assistant.svg'
+import { AiMascot } from '@/components/AiMascot'
 import { IconPaperclip } from '../icons'
 import type { ActStep, AiMode, ChatTurn } from './turns'
 
@@ -121,7 +121,7 @@ export function ActLog({ steps }: { steps: ActStep[] }) {
       {steps.map((s, i) => (
         <li key={i} className={`ai-step ai-step--${s.state}`}>
           <span className="ai-step__icon" aria-hidden="true">
-            {s.state === 'done' ? '✓' : s.state === 'failed' ? '!' : <img className="ai-step__mascot" src={aiThinkingAnim} alt="" />}
+            {s.state === 'done' ? '✓' : s.state === 'failed' ? '!' : <AiMascot label={s.label} className="ai-step__mascot" />}
           </span>
           <span className="ai-step__label">{s.label}</span>
           {s.note ? <span className="ai-step__note">{s.note}</span> : null}
@@ -315,16 +315,7 @@ export function ThinkingLine({ mode, intent }: { mode: AiMode; intent?: 'doc' | 
   }, [steps])
   return (
     <div className="ai-thinking">
-      {/* animation "Trợ lý giấy" do người dùng cung cấp — SVG tự chạy,
-          không cần lottie-web (~450 KB JS) */}
-      <img
-        className="ai-thinking__anim"
-        src={aiThinkingAnim}
-        alt=""
-        aria-hidden="true"
-        width={22}
-        height={22}
-      />
+      <AiMascot label={steps[step]} className="ai-thinking__anim" />
       <span>{steps[step]}</span>
     </div>
   )
@@ -401,9 +392,11 @@ export function DeckProgress({
   current,
   written,
   live,
+  phase,
 }: {
   done: number
   total: number
+  phase?: 'think' | 'write'
   current?: string
   /** số trang đã viết xong (kể cả trang trong lô đang chạy, chưa chèn) */
   written?: number
@@ -413,7 +406,7 @@ export function DeckProgress({
   const shown = Math.max(done, written ?? 0)
   return (
     <ActLog
-      steps={[{ label: 'Viết slide', state: 'active', note: `${shown}/${total} slide`, live: live ?? (current ? `Đang viết: ${current}` : undefined) }]}
+      steps={[{ label: phase === 'think' ? 'Suy nghĩ' : 'Viết slide', state: 'active', note: `${shown}/${total} slide`, live: live ?? (current ? `Đang viết: ${current}` : undefined) }]}
     />
   )
 }

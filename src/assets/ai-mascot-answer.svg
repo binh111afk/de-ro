@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none" id="nac-do-answer" role="img">
+<title>Nấc đỏ · Trả lời câu hỏi</title><style>
+  #nac-do-answer .head,
+  #nac-do-answer .eye-motion,
+  #nac-do-answer .horn-motion,
+  #nac-do-answer .tail-motion,
+  #nac-do-answer .speech,
+  #nac-do-answer .hand,
+  #nac-do-answer .speech-line-one,
+  #nac-do-answer .speech-line-two,
+  #nac-do-answer .speech-line-three {
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+  }
+  #nac-do-answer .head { transform-origin: 70px 63px; animation-name: answer-nod; }
+  #nac-do-answer .eye-motion { transform-origin: 30px 14px; animation-name: answer-blink; }
+  #nac-do-answer .horn-motion { transform-origin: 21px 26px; animation-name: answer-horns; }
+  #nac-do-answer .tail-motion { transform-origin: 2px 3px; animation-name: answer-tail; }
+  #nac-do-answer .hand { transform-origin: 87px 77px; animation-name: answer-explain; }
+  #nac-do-answer .speech { transform-origin: 107px 43px; animation-name: answer-speech; }
+  #nac-do-answer .speech-line-one { transform-origin: 109px 14px; animation-name: answer-line-one; }
+  #nac-do-answer .speech-line-two { transform-origin: 109px 22px; animation-name: answer-line-two; }
+  #nac-do-answer .speech-line-three { transform-origin: 109px 30px; animation-name: answer-line-three; }
+  @keyframes answer-nod {
+    0%, 100% { transform: rotate(0deg); }
+    18% { transform: rotate(-3deg); }
+    37% { transform: rotate(3deg); }
+    52% { transform: rotate(0deg); }
+    65% { transform: rotate(3deg); }
+    80% { transform: rotate(-1deg); }
+  }
+  @keyframes answer-blink {
+    0%, 8%, 15%, 79%, 86%, 100% { transform: scaleY(1); }
+    11%, 82% { transform: scaleY(.13); }
+  }
+  @keyframes answer-horns {
+    0%, 100% { transform: rotate(0deg); }
+    23% { transform: rotate(3deg); }
+    49% { transform: rotate(-2deg); }
+    73% { transform: rotate(2deg); }
+  }
+  @keyframes answer-tail {
+    0%, 100% { transform: rotate(0deg); }
+    36% { transform: rotate(-3deg); }
+    76% { transform: rotate(2deg); }
+  }
+  @keyframes answer-explain {
+    0%, 8%, 97%, 100% { transform: rotate(32deg); }
+    20%, 30% { transform: rotate(-7deg); }
+    42%, 54%, 83% { transform: rotate(1deg); }
+    48%, 63% { transform: rotate(-5deg); }
+    74% { transform: rotate(-2deg); }
+  }
+  @keyframes answer-speech {
+    0%, 12%, 98%, 100% { transform: scale(.78); opacity: 0; }
+    21%, 88% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes answer-line-one {
+    0%, 24% { transform: scaleX(0); opacity: 0; }
+    28%, 100% { transform: scaleX(1); opacity: 1; }
+  }
+  @keyframes answer-line-two {
+    0%, 43% { transform: scaleX(0); opacity: 0; }
+    49%, 100% { transform: scaleX(1); opacity: 1; }
+  }
+  @keyframes answer-line-three {
+    0%, 63% { transform: scaleX(0); opacity: 0; }
+    69%, 100% { transform: scaleX(1); opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #nac-do-answer * { animation: none !important; }
+  }
+</style><g id="answer-N___c__________Suy_ngh__" clip-path="url(#answer-clip0_56_16292)">
+<g id="answer-R___ng___________v________u_suy_ngh__" transform="translate(8 20)">
+<g id="answer-Body-Thinking" transform="translate(36 48)">
+<path id="answer-Vector" d="M32 0H52V8H60V16H64V32H60V40H52V44H36V48H20V52H16V60H20V64H40V72H16V68H4V60H0V48H4V40H12V36H28V32H44V28H48V20H44V12H32V0Z" fill="#B54131" />
+<path id="answer-Vector_2" transform="translate(4 4)" d="M28 0H44V8H52V16H56V24H52V32H44V36H28V40H12V44H8V56H12V60H24V64H12V60H4V52H0V44H4V40H12V36H28V32H44V28H48V16H44V8H28V0Z" fill="#EC5840" />
+<path d="M14 43H21V40H31V38H42V35H49V37H43V40H33V42H23V45H14Z" fill="#FF8260" /><path d="M6 47H12V45H17V48H12V52H10V56H7V59H5V53H6Z" fill="#FF795A" /><path d="M19 47H28V44H38V42H49V39H55V42H51V44H41V47H31V49H22V51H19Z" fill="#C8493A" /><path d="M53 15H57V19H59V26H57V31H54V27H56V21H53Z" fill="#FF8968" /><path d="M10 59H14V62H19V65H27V67H19V66H13V63H10Z" fill="#F97555" /></g>
+<g id="answer-Tail-Thinking" transform="translate(60 104)"><g class="tail-motion">
+<path id="answer-Vector_3" d="M0 8H16V12H28V8H32V0H36V12H32V16H16V20H12V16H4V12H0V8Z" fill="#B54131" />
+<path id="answer-Vector_4" transform="translate(0 8)" d="M0 0H12V4H28V0H32V4H28V8H16H12V4H0V0Z" fill="#EC5840" />
+<path d="M9 10H16V13H24V12H28V14H22V16H15V14H10V12H9Z" fill="#FF8968" /></g>
+</g><g id="answer-Head-Thinking" class="head">
+<path id="answer-Vector_7" transform="translate(24 16)" d="M8 4H12V8H20V0H24V8H32V4H44V8H56V4H60V12H72V16H64V20H76V24H68V28H72V36H60V44H52V52H48V60H36V56H28V60H16V56H12V48H16V40H8V32H4V20H8V16H0V12H12V8H8V4Z" fill="#B54131" />
+<path id="answer-Vector_8" transform="translate(32 24)" d="M4 4H16V0H24V4H44V0H48V8H56V12H52V16H60V20H52V32H40V40H36V48H28V44H20V48H12V44H8V40H12V32H4V24H0V12H8V8H4V4Z" fill="#EC5840" />
+<path d="M44 30V28H48V26H59V28H65V30H57V29H51V31H47V32H44ZM71 27H77V29H81V32H75V30H71Z" fill="#FF8968" /><path d="M43 55H48V57H54V61H49V63H45V61H43ZM67 56H72V54H79V57H76V60H72V62H67Z" fill="#F97555" /><path d="M45 64H51V67H58V71H51V69H46V67H45ZM63 65H67V62H71V65H69V68H66V70H63Z" fill="#C34536" /><g id="answer-Horns-Thinking" transform="translate(40)"><g class="horn-motion">
+<path d="M0 28V18H2V14H4V9H8V12H10V10H13V7H16V2H18V0H24V7H22V11H20V16H17V20H15V24H12V28H0ZM24 28V22H26V18H29V15H32V9H34V6H37V3H40V0H48V7H46V10H44V13H41V16H44V20H42V23H39V25H34V28H24Z" fill="#211E22" /><path d="M3 26V19H5V15H8V18H11V16H14V12H17V9H20V6H22V8H20V12H18V16H15V20H13V24H10V26H3ZM27 26V23H30V19H33V15H36V10H39V7H42V4H46V7H44V10H42V13H39V17H42V20H39V23H35V25H32V26H27Z" fill="#5F4651" /><path d="M5 24V18H8V20H11V17H14V13H17V10H19V6H22V8H20V11H18V14H16V18H13V22H10V24H5ZM29 24V22H32V18H35V15H37V11H40V8H43V5H46V7H44V10H42V13H39V16H37V20H34V23H31V24H29Z" fill="#AC857D" /><path d="M6 22V18H8V20H10V22H6ZM14 15V13H17V10H19V6H21V8H20V11H18V14H16V15H14ZM33 19H35V16H37V12H39V9H42V7H44V6H46V7H44V9H42V11H40V14H38V17H36V20H33Z" fill="#F5DCC1" /></g>
+</g><g id="answer-Eyes-Thinking" transform="translate(32 32)"><g class="eye-motion">
+<path id="answer-Vector_11" d="M7 0H17V2H21V4H23V7H25V17H23V20H21V22H17V24H8V22H4V20H2V17H0V7H2V4H4V2H7ZM38 1H49V3H53V5H56V8H59V19H57V22H54V24H50V26H39V24H36V22H33V19H31V8H33V5H35V3H38Z" fill="#211E22" />
+<path id="answer-Vector_12" d="M7 2H17V4H21V7H23V17H21V20H17V22H8V20H4V17H2V7H4V4H7ZM38 3H49V5H53V8H57V19H55V22H50V24H39V22H36V19H33V8H35V5H38Z" fill="#FFF8EA" />
+<path d="M4 16H6V19H9V20H17V19H20V21H17V22H8V20H4ZM35 18H37V20H40V22H49V21H54V23H50V24H39V22H36V20H35Z" fill="#E5C7A6" /><path d="M6 7H10V5H17V7H11V9H6ZM36 8H40V6H48V8H41V10H36Z" fill="#FFFDF6" /><g class="pupil-motion"><path id="answer-Vector_13" d="M10 9H16V16H10ZM42 10H49V17H42Z" fill="#161519" />
+</g></g>
+</g><g id="answer-Whiskers-Thinking" transform="translate(0 56)">
+<path id="answer-Vector_16" d="M40 4H28V8H16V4H8V0H0V4H4V8H12V12H28V8H40V4ZM76 4H92V0H104V4H112V8H108H100V4H96V8H76V4Z" fill="#211E22" />
+<path d="M4 3H7V5H11V7H15V9H25V11H14V9H10V7H6V5H4Z" fill="#554148" /></g>
+</g>
+<g class="hand"><path d="M84 72H88V78H93V84H99V82H103V78H100V74H104V75H107V77H112V74H121V77H118V79H122V82H116V84H118V87H112V89H105V91H98V89H92V85H88V81H84Z" fill="#211E22" /><path d="M105 79H110V80H115V82H112V85H107V87H101V85H104V82H105Z" fill="#765860" /><path d="M107 81H110V83H107Z" fill="#96727A" /></g><g class="speech"><path d="M105 5H136V8H141V12H144V31H141V36H136V39H117V42H113V46H104V43H107V38H103V35H99V30H97V13H100V9H105Z" fill="#604045" /><path d="M105 8H136V11H139V14H141V31H138V34H135V36H115V39H111V42H109V35H104V32H101V29H100V14H103V11H105Z" fill="#F7EACD" /><path d="M103 13H106V10H132V12H108V15H103Z" fill="#FFF9ED" /><path d="M102 28H105V31H109V33H134V31H139V33H136V35H113V37H109V34H105V32H102Z" fill="#DDBD94" /><path d="M108 15H133V18H108Z" fill="#A33F36" class="speech-line-one" /><path d="M108 22H117V25H108ZM120 22H134V25H120Z" fill="#855F50" class="speech-line-two" /><path d="M108 29H126V31H108Z" fill="#855F50" class="speech-line-three" /></g></g>
+</g>
+<defs>
+<clipPath id="answer-clip0_56_16292">
+<rect width="160" height="160" fill="white" />
+</clipPath>
+</defs>
+</svg>
