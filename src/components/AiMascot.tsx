@@ -11,7 +11,7 @@ export function mascotPose(label: string): keyof typeof poses {
   if (/đọc|tìm|nghiên cứu|tra cứu|xem/.test(text)) return 'research'
   if (/suy nghĩ|suy luận|phân tích|kiểm tra|rà soát/.test(text)) return 'think'
   if (/trả lời/.test(text)) return 'answer'
-  if (/viết|soạn|slide|vẽ|đưa vào|chèn|dàn ý|bố cục|hoàn thiện|ghi chú/.test(text)) return 'write'
+  if (/viết|soạn|slide|vẽ|đưa vào|chèn|dàn ý|bố cục|hoàn thiện|ghi chú|cập nhật|chuẩn bị thay đổi/.test(text)) return 'write'
   return 'think'
 }
 

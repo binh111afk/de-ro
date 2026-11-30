@@ -21,13 +21,13 @@ export async function runExamSplit(ctx: TurnCtx, split: SplitChunk[], live: Live
   const chunkProgress = (p: LlmProgress) => {
         if (p.phase === 'retry') return
         if (p.phase === 'think' && live.phase() !== 'write') return live.onProgress(p)
-        // '{' để bước mở ra ghi "Viết đề" (chữ rỗng bị hiểu là đang trả lời)
+        // Luồng chia đề đã xác định đang viết câu hỏi mới.
         if (live.phase() !== 'write') live.onProgress({ ...p, phase: 'write', text: '{' })
         if (live.throttled()) return
         const n = (p.text.match(/"type"\s*:\s*"(?:question|essay)"/g) ?? []).length
         const stem = [...p.text.matchAll(/"text"\s*:\s*"((?:[^"\\]|\\.)*)/g)].at(-1)?.[1]
         const line = p.phase === 'think' ? tailLine(p.thinking, 140) : stem ? tailLine(stem.replace(/\\n/g, ' ').replace(/\\(.)/g, '$1'), 110) : ''
-        logPatch({ note: `${Math.min(doneQ + n, total)}/${total} câu`, live: line || undefined })
+        logPatch({ label: 'Viết đề', note: `${Math.min(doneQ + n, total)}/${total} câu`, live: line || undefined })
       }
   for (let i = 0; i < split.length; i++) {
     controller.signal.throwIfAborted()
@@ -143,8 +143,8 @@ export async function finishExam(ctx: TurnCtx, res: LlmResult) {
             // chỉ có bước khi là lượt soạn đề; trả lời thường (không JSON) thì bỏ danh sách bước
             ...(turn.log
               ? confirm
-                // chưa đưa gì vào đề nên không giữ bước "Đưa vào đề"
-                ? { log: closeLog(turn.log.filter((s) => s.label !== 'Đưa vào đề'), 'done') }
+                // Chưa cập nhật đề: bỏ bước áp dụng đang chờ xác nhận.
+                ? { log: closeLog(turn.log.filter((s) => s.label !== 'Cập nhật đề'), 'done') }
                 : summary
                 ? { log: closeLog(turn.log, 'done') }
                 : result?.failed

@@ -528,7 +528,7 @@ function AiConversation({
       // slide: thẻ dàn ý hiện ngay bên dưới nên không cần bước này
       const apply = mode === 'board' ? /"ops"\s*:/.test(res.content)
         : mode === 'exam' && startsWithJson(res.content) && !chatOnly(originalRequest)
-      if (apply) logStart(mode === 'board' ? 'Vẽ lên bảng' : 'Đưa vào đề')
+      if (apply) logStart(mode === 'board' ? 'Cập nhật bảng' : 'Cập nhật đề')
       // nhường một khung hình để bước kịp hiện trước khi áp (việc áp chạy đồng bộ)
       if (apply) await new Promise((r) => setTimeout(r, 350))
       controller.signal.throwIfAborted()

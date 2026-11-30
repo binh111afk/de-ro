@@ -53,9 +53,9 @@ export const askAgain = (
   opts: Parameters<typeof callLlm>[1],
 ) => callLlm(prior, { ...opts, retryOf: first.receipt, repair })
 
-/** Nhật ký thật theo stream: Suy nghĩ → Viết đề / Trả lời… */
+/** Nhật ký theo stream: chưa đọc đủ lệnh thì không khẳng định đang viết, sửa hay xóa. */
 export function createLiveLog({ mode, text, logSet, logStart, logPatch }: Pick<TurnCtx, 'mode' | 'text' | 'logSet' | 'logStart' | 'logPatch'>) {
-  // nhật ký thật khi soạn đề (stream): Suy nghĩ (dòng suy luận chạy theo + số giây) → Viết đề (câu đang viết, N/T câu)
+  // Chỉ luồng chia đề riêng mới biết chắc đang viết câu hỏi mới.
   const totalQ = Number(text.match(/(\d+)\s*câu/i)?.[1]) || 0
   // `as`: được gán trong callback nên TS không được thu hẹp kiểu về ''
   let phase = '' as '' | 'think' | 'write'
@@ -93,8 +93,8 @@ export function createLiveLog({ mode, text, logSet, logStart, logPatch }: Pick<T
       if (phase === 'think') logSet((l) => closeLog(l, 'done', took))
       phase = 'write'
       phaseAt = Date.now()
-      // theo chữ model đang viết: JSON thì đang làm bài, chữ thường thì đang trả lời
-      logStart(!/^\s*[`{[]/.test(p.text) ? 'Trả lời' : mode === 'slide' ? 'Lập dàn ý' : mode === 'board' ? 'Chuẩn bị nét vẽ' : 'Viết đề')
+      // JSON có thể là xóa, sửa, thêm nội dung; chưa khẳng định là viết đề.
+      logStart(!/^\s*[`{[]/.test(p.text) ? 'Trả lời' : mode === 'slide' ? 'Lập dàn ý' : 'Chuẩn bị thay đổi')
     }
     if (Date.now() - liveAt < 200) return
     liveAt = Date.now()
