@@ -14,11 +14,12 @@ import { useSession } from '@/lib/useSession'
 import { Button } from '@/components/ui'
 import { AiQuotaRing, TopupLink } from '@/components/AiQuotaRing'
 import { AiQuotaError, callLlm, TOKENS_PER_POINT, type LlmMessage } from '@/lib/llm'
-import { khungPromptFor } from '@/lib/khungPrompt'
+import { khungPromptFor, selectedKnowledgePrompt, detectSubjectAndGrade, type KnowledgeSelection } from '@/lib/khungPrompt'
+import { KnowledgePicker } from './KnowledgePicker'
 import { proStyleOf, withProStyle, type AiSlidePayload, type DeckPlan } from '@/lib/aiDeck'
 import type { SlideEditOp } from '@/lib/slideEdit'
 import { buildSourcePack, isDocx, pickedKey, type PickedSource, type SourcePack } from '@/lib/sources'
-import { BookOpen, FileText, Globe, RotateCcw, ThumbsDown, ThumbsUp } from 'lucide-react'
+import { BookOpen, FileText, Globe, ListChecks, RotateCcw, ThumbsDown, ThumbsUp } from 'lucide-react'
 import { SiteSelect } from '@/components/SiteSelect'
 import { CONTINUE_EXAM_EDIT, chatOnly, rewritesWholeExam, startsWithJson, type AiApplyResult } from '@/lib/aiDocContext'
 import { looksLikeComplaint, nearlySame, reportAi } from '@/lib/aiFeedback'
@@ -67,10 +68,12 @@ const SLIDE_MODES = [
 ] as const
 const WEB_WARN_KEY = 'dethinhbien-web-search-warned'
 
-export function AiPanel({ historyKey, ...props }: Omit<React.ComponentProps<typeof AiConversation>, 'storageKey'> & { historyKey?: string }) {
+export function AiPanel({ historyKey, ...props }: Omit<React.ComponentProps<typeof AiConversation>, 'storageKey' | 'knowledgeScope' | 'onKnowledgeScopeChange'> & { historyKey?: string }) {
+  const [scopes, setScopes] = useState<Record<string, KnowledgeSelection | null>>({})
   const mode = props.mode ?? 'exam'
   const storageKey = historyKey && mode !== 'board' ? chatHistoryKey(mode, historyKey) : undefined
-  return <AiConversation key={storageKey} {...props} storageKey={storageKey} />
+  const scopeKey = storageKey ?? 'exam'
+  return <AiConversation key={storageKey} {...props} storageKey={storageKey} knowledgeScope={scopes[scopeKey] ?? null} onKnowledgeScopeChange={value => setScopes(current => ({ ...current, [scopeKey]: value }))} />
 }
 
 function AiConversation({
@@ -91,6 +94,8 @@ function AiConversation({
   mode = 'exam',
   attachKey,
   storageKey,
+  knowledgeScope = null,
+  onKnowledgeScopeChange,
   panelOpen = true,
   onBoardOps,
   onCheckBoardOps,
@@ -127,6 +132,8 @@ function AiConversation({
   /** nhận phần đính kèm "Hỏi AI" (attachToAi) có cùng khoá */
   attachKey?: string
   storageKey?: string
+  knowledgeScope?: KnowledgeSelection | null
+  onKnowledgeScopeChange?: (value: KnowledgeSelection | null) => void
   panelOpen?: boolean
   /** bảng vẽ: áp các lệnh vẽ AI trả về; trả các dòng báo lại người dùng */
   onBoardOps?: (ops: Record<string, unknown>[]) => string[]
@@ -146,6 +153,11 @@ function AiConversation({
     lastSaved.current = encoded
   }, [storageKey, turns])
   const [input, setInput] = useState('')
+  const openKnowledge = () => {
+    const inferred = detectSubjectAndGrade([input, contextSummary, documentDigest].filter(Boolean).join(' '))
+    const initial = knowledgeScope ?? (inferred.subject && inferred.grade ? { subject: inferred.subject, grade: inferred.grade, items: [] } : null)
+    void dialog.show(<KnowledgePicker value={initial} onChange={value => onKnowledgeScopeChange?.(value)} />, 'Phạm vi kiến thức')
+  }
   const [files, setFiles] = useState<Attachment[]>([])
   const [refs, setRefs] = useState<AiRef[]>([])
   /** nguồn chọn trong modal "Thêm nguồn" cho lượt đang soạn */
@@ -420,7 +432,7 @@ function AiConversation({
       let khungBlock = ''
       if (mode === 'exam') {
         const prev = turns.filter((t) => t.role === 'user').slice(-3).map((t) => t.text).reverse()
-        khungBlock =
+        khungBlock = knowledgeScope ? await selectedKnowledgePrompt(knowledgeScope) :
           (await khungPromptFor(text)) ||
           (await khungPromptFor([text, ...prev, contextSummary ?? '', (documentDigest ?? '').slice(0, 800)].join('\n')))
       }
@@ -451,7 +463,7 @@ function AiConversation({
 
       // lượt đầu, tài liệu trống, chưa nêu môn: hỏi bằng prompt ngắn (~1.000 token thay vì ~10.000).
       // Model thấy đoán được môn thì trả "proceed" và chạy luồng đầy đủ như cũ.
-      if (askRule && intent === 'doc' && !history.length && !documentDigest && !sentFiles.length && !sentRefs.length && !sentPicked.length && !(mode === 'slide' && (existingSlideCount > 0 || preserveText)) && needsAskFirst(text)) {
+      if (askRule && !knowledgeScope && intent === 'doc' && !history.length && !documentDigest && !sentFiles.length && !sentRefs.length && !sentPicked.length && !(mode === 'slide' && (existingSlideCount > 0 || preserveText)) && needsAskFirst(text)) {
         logStart('Phân tích yêu cầu')
         const quick = await callLlm([{ role: 'user', content: text }], { signal: controller.signal, reasoningEffort: 'low', task: { name: 'hoi-truoc' } })
         const quickAsk = parseAsk(quick.content)
@@ -559,7 +571,7 @@ function AiConversation({
       setBusy(false)
       abortRef.current = null
     }
-  }, [input, files, refs, picked, busy, turns, contextSummary, documentDigest, mode, onApplyBlocks, onCheckExamFigures, onExamMaintenance, onApplySlides, onAppendSlide, slidePro, preserveText, existingSlideCount, editContext, onApplyEdits, onCheckEdits, onBoardOps, onCheckBoardOps])
+  }, [knowledgeScope, input, files, refs, picked, busy, turns, contextSummary, documentDigest, mode, onApplyBlocks, onCheckExamFigures, onExamMaintenance, onApplySlides, onAppendSlide, slidePro, preserveText, existingSlideCount, editContext, onApplyEdits, onCheckEdits, onBoardOps, onCheckBoardOps])
 
   const stop = useCallback(() => {
     abortRef.current?.abort()
@@ -817,6 +829,12 @@ function AiConversation({
         />
       ) : (
       <div className="ai-composer">
+        {mode === 'exam' ? <button type="button" disabled={busy} onClick={openKnowledge}
+          className="mb-2 flex w-full cursor-pointer items-center gap-2 rounded border border-line px-2.5 py-2 text-left text-xs text-ink-2 hover:bg-sunken disabled:cursor-default disabled:opacity-60"
+          aria-haspopup="dialog" aria-label="Phạm vi kiến thức">
+          <ListChecks size={14} className="shrink-0" />
+          <span>{knowledgeScope ? `${knowledgeScope.subject} · Lớp ${knowledgeScope.grade}${knowledgeScope.book ? ` · ${knowledgeScope.book}` : ''} · ${knowledgeScope.items.length} kiến thức` : 'Phạm vi kiến thức'}</span>
+        </button> : null}
         <div className="ai-input-box">
           {refs.length > 0 && (
             <div className="ai-attachments">

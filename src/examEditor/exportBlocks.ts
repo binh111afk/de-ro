@@ -4,6 +4,7 @@
  * Tách riêng khỏi `exportDocx.ts` vì file đó xuất từ mô hình `Exam` (dùng cho
  * đề cộng đồng), còn trình soạn dùng mô hình block `ExamDoc`.
  */
+import { answerParagraph } from '@/lib/answerSpace'
 import { isCodeSpan, splitExamInline } from '@/lib/examCode'
 import katex from 'katex'
 import { trackExport } from '@/lib/exportProgress'
@@ -139,6 +140,7 @@ function formatCss(f: FormatAttrs | undefined): string {
   if (f.spaceBefore != null) st.push(`margin-top:${css(f.spaceBefore)}px`)
   if (f.spaceAfter != null) st.push(`margin-bottom:${css(f.spaceAfter)}px`)
   if (f.shading) st.push(`background-color:${css(f.shading)}`)
+  if (f.answerLine) st.push('border-bottom:1px dotted currentColor', 'min-height:1.65em')
   if (f.borders && f.borders !== 'none') {
     const w = '1px solid #000'
     if (f.borders === 'box') st.push(`border:${w}`)
@@ -198,8 +200,10 @@ function blockToHtml(b: ExamBlock, seq: BlockSeq): string {
     case 'heading':
       return `<h2 class="h${b.level === 2 || b.level === 3 ? b.level : 1}"${formatCss(b.format)}>${richToHtml(b.text)}</h2>`
 
-    case 'paragraph':
-      return `<p class="p"${formatCss(b.format)}>${richToHtml(b.text)}</p>`
+    case 'paragraph': {
+      const normalized = answerParagraph(b.text, b.format)
+      return `<p class="p"${formatCss(normalized.format)}>${richToHtml(normalized.text) || '<br>'}</p>`
+    }
 
     case 'bullets': {
       const tag = b.ordered ? 'ol' : 'ul'
@@ -253,7 +257,7 @@ function blockToHtml(b: ExamBlock, seq: BlockSeq): string {
           b.text,
         )}</p>` +
         (b.sub?.length
-          ? `<div class="subs">${b.sub.map((s) => `<div class="sub">${richToHtml(s)}</div>`).join('')}</div>`
+          ? `<div class="subs">${b.sub.map((s) => { const normalized = answerParagraph(s); return `<div class="sub"${formatCss(normalized.format)}>${richToHtml(normalized.text) || '<br>'}</div>` }).join('')}</div>`
           : '')
       )
 

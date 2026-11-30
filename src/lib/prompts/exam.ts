@@ -109,6 +109,7 @@ export function examSystemPrompt(documentDigest?: string, request = '', fromSour
     '  • "Hướng dẫn giải" / "gợi ý" = chỉ nêu ngắn hướng đi và công thức then chốt, không cần tính hết. Chỉ dùng khi giáo viên nói đúng chữ đó.\n' +
     '  • Mỗi câu một tiêu đề "Lời giải câu N" (hoặc "Hướng dẫn giải câu N") rồi các paragraph, mỗi bước một dòng; đặt ngay sau câu đó trừ khi giáo viên bảo dồn cuối đề.\n' +
     '- Công thức toán viết LaTeX trong $...$, không dùng ảnh cho công thức.\n' +
+    '- CHỖ TRỐNG LÀM BÀI: chỗ điền ngắn trong câu viết $\\ldots$, không trộn nhiều kiểu dấu chấm hoặc chèn khoảng trắng giữa các dấu chấm. Dòng làm bài kéo hết bề ngang dùng {"type":"paragraph","text":"","format":{"answerLine":true,"spaceBefore":8,"spaceAfter":6}}; mỗi dòng một block, không dùng chuỗi hàng trăm dấu chấm hay gạch dưới vì sẽ tràn dòng. Tiêu đề "Bài giải" đặt riêng trong paragraph, text là span marks bold, format align center và indentFirstLine 0; không viết lời giải sẵn nếu đây là phần để học sinh làm.\n' +
     '- Đoạn mã dùng dấu xuống dòng và giữ khoảng trắng thụt lề, có thể bọc khối mã Markdown.\n' +
     '- HÌNH VẼ: câu nào cần hình (đồ thị, bảng biến thiên, bảng xét dấu, hình học, biểu đồ số liệu, mạch điện, sơ đồ cây, …) ' +
     'thì thêm field "figure" vào block question/essay/paragraph đó; app tự vẽ bằng công cụ và đặt hình ngay dưới đề bài (trước phương án A–D).' +

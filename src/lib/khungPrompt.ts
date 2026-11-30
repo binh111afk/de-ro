@@ -371,6 +371,73 @@ function subjectOf(t: string): Subject | undefined {
 
 export const KHUNG_SUBJECTS = SUBJECTS.map((s) => ({ ten: s.ten, lops: s.lops }))
 
+export type BookSeries = 'KNTT' | 'CTST' | 'CD'
+export const BOOK_SERIES: ReadonlyArray<{ value: '' | BookSeries; label: string }> = [
+  { value: '', label: 'Tất cả (GDPT 2018)' },
+  { value: 'KNTT', label: 'Kết nối tri thức' },
+  { value: 'CTST', label: 'Chân trời sáng tạo' },
+  { value: 'CD', label: 'Cánh diều' },
+]
+const BOOK_KEYS: readonly BookSeries[] = ['KNTT', 'CTST', 'CD']
+
+export interface KnowledgeChapter {
+  id: string
+  title: string
+  bookTitles?: Partial<Record<BookSeries, string>>
+  items: Array<{ id: string; label: string }>
+  forbidden: string[]
+}
+export interface KnowledgeSelection {
+  subject: string
+  grade: number
+  book?: BookSeries
+  items: string[]
+}
+
+export function chapterTitleFor(chapter: KnowledgeChapter, book?: BookSeries): string {
+  return (book && chapter.bookTitles?.[book]) || chapter.title
+}
+
+/** Cùng nguồn và bộ lọc môn/lớp với khung tự nhận diện; không chọn các mục chưa được học. */
+export async function getKnowledgeChapters(subjectName: string, grade: number): Promise<KnowledgeChapter[]> {
+  const subject = SUBJECTS.find(s => s.ten === subjectName)
+  if (!subject || grade < subject.lops[0] || grade > subject.lops[1]) return []
+  const parts = await Promise.all(subject.src(grade).map(async source => partOf(source, await source.load())))
+  return parts.flatMap((part, source) => part.lop.filter(l => l.lop === grade).flatMap(l => l.chuong.map(c => {
+    const required = Array.isArray(c.yeu_cau_can_dat) ? c.yeu_cau_can_dat : Object.values(c.yeu_cau_can_dat ?? {}).flat()
+    const fallback = [c.ngu_phap, c.tu_vung, c.mau_cau].flatMap(v => typeof v === 'string' ? [v] : v ?? [])
+    const labels = [...new Set((required.length ? required : c.kien_thuc_duoc_dung?.length ? c.kien_thuc_duoc_dung : c.cac_bai?.length ? c.cac_bai : fallback).map(v => v.trim()).filter(Boolean))]
+    const id = `${source}:${c.id}`
+    const bookTitles: Partial<Record<BookSeries, string>> = {}
+    if (c.ten_theo_sach) {
+      for (const key of BOOK_KEYS) {
+        const raw = typeof c.ten_theo_sach[key] === 'string' ? c.ten_theo_sach[key].trim() : ''
+        if (!raw || /^\(.*\)$/.test(raw) || /đối chiếu|không có mô đun/i.test(raw)) continue
+        bookTitles[key] = [part.nhan, raw].filter(Boolean).join(' · ')
+      }
+    }
+    return {
+      id,
+      title: [part.nhan, c.ten || c.chu_de].filter(Boolean).join(' · '),
+      ...(Object.keys(bookTitles).length ? { bookTitles } : {}),
+      items: labels.map((label, i) => ({ id: `${id}:${i}`, label })),
+      forbidden: c.chua_duoc_dung ?? [],
+    }
+  }))).filter(c => c.items.length)
+}
+
+export async function selectedKnowledgePrompt(selection: KnowledgeSelection): Promise<string> {
+  const chapters = await getKnowledgeChapters(selection.subject, selection.grade)
+  const chosen = new Set(selection.items)
+  const selected = chapters.map(c => ({ ...c, items: c.items.filter(i => chosen.has(i.id)) })).filter(c => c.items.length)
+  if (!selected.length) throw new Error('Phạm vi kiến thức không còn hợp lệ. Bạn chọn lại phạm vi nhé.')
+  const bookLabel = selection.book ? BOOK_SERIES.find(b => b.value === selection.book)?.label : undefined
+  return `PHẠM VI KIẾN THỨC GIÁO VIÊN ĐÃ CHỌN: ${selection.subject}, lớp ${selection.grade}${bookLabel ? `, bộ sách ${bookLabel}` : ''}.\n` +
+    'Khi soạn câu hỏi, chỉ kiểm tra các kiến thức đã tick bên dưới; không tự mở rộng ra cả chương hoặc môn/lớp khác theo lịch sử chat. Nếu yêu cầu mới mâu thuẫn phạm vi, hỏi giáo viên có muốn đổi phạm vi trước khi soạn.\n' +
+    (selection.grade <= 5 ? 'Tiểu học: phân mức theo Mức 1, Mức 2, Mức 3 của GDPT 2018.\n' : '') +
+    selected.map(c => `${chapterTitleFor(c, selection.book)}:\n${c.items.map(i => `- ${i.label}`).join('\n')}${c.forbidden.length ? `\nCHƯA ĐƯỢC DÙNG: ${c.forbidden.join('; ')}` : ''}`).join('\n\n')
+}
+
 export function detectSubjectAndGrade(text: string): { subject?: string; grade?: number } {
   const t = deaccent(text)
   const sub = subjectOf(t)

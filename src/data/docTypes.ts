@@ -40,6 +40,8 @@ export type RichText = string | Span[]
 
 /** Thuộc tính định dạng cấp đoạn (tương ứng pPr của Word). */
 export interface FormatAttrs {
+  /** Dòng chấm để học sinh làm bài, tự kéo hết bề ngang đoạn. */
+  answerLine?: boolean
   align?: 'left' | 'center' | 'right' | 'justify'
   /** hướng viết: trái→phải hoặc phải→trái (RTL) */
   dir?: 'ltr' | 'rtl'

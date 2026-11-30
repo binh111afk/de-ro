@@ -1,3 +1,4 @@
+import { normalizeInlineBlanks } from './answerSpace'
 import type { Span } from '@/data/docTypes'
 
 export const CODE_FONT = 'Consolas, monospace'
@@ -41,7 +42,9 @@ export function splitExamCode(span: Span): Span[] {
 /** Đọc dấu đậm trong dữ liệu AI và đề đã lưu, giữ nguyên công thức và đoạn mã. */
 export function splitExamInline(span: Span): Span[] {
   return splitExamCode(span).flatMap((part) => {
-    if (isCodeSpan(part) || part.image || !part.text.includes('**')) return [part]
+    if (isCodeSpan(part) || part.image) return [part]
+    part = { ...part, text: normalizeInlineBlanks(part.text) }
+    if (!part.text.includes('**')) return [part]
     const spans: Span[] = []
     const marks = part.marks?.some((mark) => mark.type === 'bold') ? part.marks : [...(part.marks ?? []), { type: 'bold' } as const]
     let start = 0

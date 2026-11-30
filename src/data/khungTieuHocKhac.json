@@ -93,8 +93,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi hành vi tự chăm sóc ở mức trong sách; không hỏi kiến thức y tế.",
           "ten": "Chủ đề 1. Tự chăm sóc bản thân",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tự chăm sóc bản thân",
+            "CTST": "Bài 11. Tự chăm sóc bản thân",
             "KNTT": "Chủ đề 1. Tự chăm sóc bản thân"
           },
           "yeu_cau_can_dat": [
@@ -123,8 +123,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi ở mức kể về gia đình của em.",
           "ten": "Chủ đề 2. Yêu thương gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Yêu thương gia đình",
+            "CTST": "Bài 1. Mái ấm gia đình",
             "KNTT": "Chủ đề 2. Yêu thương gia đình"
           },
           "yeu_cau_can_dat": [
@@ -154,8 +154,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi hành vi lễ phép, quan tâm, chăm sóc ở mức trong sách.",
           "ten": "Chủ đề 3. Quan tâm, chăm sóc người thân trong gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Quan tâm, chăm sóc người thân trong gia đình",
+            "CTST": "Bài 2–3. Quan tâm, chăm sóc ông bà, cha mẹ; Anh chị em quan tâm, giúp đỡ nhau",
             "KNTT": "Chủ đề 3. Quan tâm, chăm sóc người thân trong gia đình"
           },
           "yeu_cau_can_dat": [
@@ -189,8 +189,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi hành vi thực hiện nội quy ở mức trong sách.",
           "ten": "Chủ đề 4. Thực hiện nội quy trường, lớp",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Thực hiện nội quy trường, lớp",
+            "CTST": "Bài 10. Cùng thực hiện nội quy trường, lớp",
             "KNTT": "Chủ đề 4. Thực hiện nội quy trường, lớp"
           },
           "yeu_cau_can_dat": [
@@ -221,8 +221,8 @@
           "luu_y_ra_de": "Bài 16: nguồn thư viện ghi 'Học tập, sinh hoạt động giờ' (lỗi OCR), o-study ghi 'đúng giờ' - đã ghi 'đúng giờ'.",
           "ten": "Chủ đề 5. Sinh hoạt nền nếp",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Sinh hoạt nền nếp",
+            "CTST": "Bài 9. Sinh hoạt nề nếp",
             "KNTT": "Chủ đề 5. Sinh hoạt nền nếp"
           },
           "yeu_cau_can_dat": [
@@ -254,8 +254,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi hành vi tự giác ở mức trong sách.",
           "ten": "Chủ đề 6. Tự giác làm việc của mình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tự giác làm việc của mình",
+            "CTST": "Bài 4–5. Tự giác làm việc ở trường; Tự giác làm việc ở nhà",
             "KNTT": "Chủ đề 6. Tự giác làm việc của mình"
           },
           "yeu_cau_can_dat": [
@@ -288,8 +288,8 @@
           "luu_y_ra_de": "Bài 21: nguồn thư viện ghi 'đồ của nguời khác' (lỗi gõ), đã sửa thành 'người'.",
           "ten": "Chủ đề 7. Thật thà",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Thật thà",
+            "CTST": "Bài 6–8. Không nói dối và biết nhận lỗi; Không tự ý lấy và sử dụng đồ dùng của người khác; Trả lại của rơi",
             "KNTT": "Chủ đề 7. Thật thà"
           },
           "yeu_cau_can_dat": [
@@ -326,8 +326,8 @@
           "luu_y_ra_de": "Dấu phẩy ở Bài 28-30 không thống nhất giữa các nguồn (có nguồn ghi 'Phòng, tránh điện giật' / 'Phòng, tránh ngộ độc thực phẩm', có nguồn ghi không dấu phẩy); Bài 30 có nguồn ghi 'Phòng, tránh xâm hại' - cần đối chiếu bản PDF SGK gốc để chốt dấu câu.",
           "ten": "Chủ đề 8. Phòng, tránh tai nạn, thương tích",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Phòng tránh tai nạn, thương tích",
+            "CTST": "Bài 12–14. Phòng, tránh đuối nước; Phòng, tránh tai nạn trong sinh hoạt; Phòng, tránh tai nạn giao thông",
             "KNTT": "Chủ đề 8. Phòng, tránh tai nạn, thương tích"
           },
           "yeu_cau_can_dat": [
@@ -374,8 +374,8 @@
           "luu_y_ra_de": "Bài 4: SGV và giáo án ghi 'An toàn khi sử dụng đồ dùng trong nhà', VBT ghi 'An toàn khi sử dụng đồ trong nhà' - lấy theo SGV.",
           "ten": "Chủ đề 1. Gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Gia đình",
+            "CTST": "Chủ đề: Gia đình",
             "KNTT": "Chủ đề 1. Gia đình"
           },
           "yeu_cau_can_dat": [
@@ -409,8 +409,8 @@
           "luu_y_ra_de": "Bài 9: sytu.vn ghi 'Ôn tập chủ đề Trường học sinh' (lỗi OCR), VBT ghi đúng 'Ôn tập chủ đề Trường học'.",
           "ten": "Chủ đề 2. Trường học",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Trường học",
+            "CTST": "Chủ đề: Trường học",
             "KNTT": "Chủ đề 2. Trường học"
           },
           "yeu_cau_can_dat": [
@@ -446,8 +446,8 @@
           "luu_y_ra_de": "Bài 12: 'Vui đón tết' (VBT) so với 'Vui đón Tết' (SGV), chỉ khác viết hoa chữ 'Tết'.",
           "ten": "Chủ đề 3. Cộng đồng địa phương",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Cộng đồng địa phương",
+            "CTST": "Chủ đề: Cộng đồng địa phương",
             "KNTT": "Chủ đề 3. Cộng đồng địa phương"
           },
           "yeu_cau_can_dat": [
@@ -483,8 +483,8 @@
           "luu_y_ra_de": "Tên Chủ đề 4 trên sytu.vn ghi 'NỘI DUNG THỰC VẬT VÀ ĐỘNG VẬT' - chữ 'NỘI DUNG' là lỗi OCR, tên đúng là 'THỰC VẬT VÀ ĐỘNG VẬT'.",
           "ten": "Chủ đề 4. Thực vật và động vật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Thực vật và động vật",
+            "CTST": "Chủ đề: Thực vật và động vật",
             "KNTT": "Chủ đề 4. Thực vật và động vật"
           },
           "yeu_cau_can_dat": [
@@ -521,8 +521,8 @@
           "luu_y_ra_de": "Bài 22: SGV ghi 'Ăn, Uống hằng ngày', VBT ghi 'Ăn uống hàng ngày' (không dấu phẩy, 'hàng' thay 'hằng') - lấy theo SGV.",
           "ten": "Chủ đề 5. Con người và sức khỏe",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 5. Con người và sức khoẻ",
+            "CTST": "Chủ đề: Con người và sức khỏe",
             "KNTT": "Chủ đề 5. Con người và sức khỏe"
           },
           "yeu_cau_can_dat": [
@@ -556,8 +556,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi ở mức khám phá bầu trời và thời tiết thay đổi; không hỏi hiện tượng thiên văn.",
           "ten": "Chủ đề 6. Trái Đất và bầu trời",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 6. Trái Đất và bầu trời",
+            "CTST": "Chủ đề: Trái Đất và bầu trời",
             "KNTT": "Chủ đề 6. Trái Đất và bầu trời"
           },
           "yeu_cau_can_dat": [
@@ -601,8 +601,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi ở mức cảm nhận vẻ đẹp quê hương; không hỏi địa danh cụ thể ngoài sách.",
           "ten": "Chủ đề 1. Quê hương em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Em yêu quê hương",
+            "CTST": "Chủ đề: Quê hương em",
             "KNTT": "Chủ đề 1. Quê hương em"
           },
           "yeu_cau_can_dat": [
@@ -631,8 +631,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi hành vi kính trọng thầy cô, yêu quý bạn bè ở mức trong sách.",
           "ten": "Chủ đề 2. Kính trọng thầy giáo, cô giáo và yêu quý bạn bè",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Kính trọng thầy giáo, cô giáo và yêu quý bạn bè",
+            "CTST": "Chủ đề: Kính trọng thầy giáo, cô giáo và yêu quý bạn bè",
             "KNTT": "Chủ đề 2. Kính trọng thầy giáo, cô giáo và yêu quý bạn bè"
           },
           "yeu_cau_can_dat": [
@@ -662,8 +662,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; theo kế hoạch dạy học, Bài 5 dạy tuần 10-11 (HK1).",
           "ten": "Chủ đề 3. Quý trọng thời gian",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Quý trọng thời gian",
+            "CTST": "Chủ đề: Quý trọng thời gian",
             "KNTT": "Chủ đề 3. Quý trọng thời gian"
           },
           "yeu_cau_can_dat": [
@@ -691,8 +691,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; theo kế hoạch dạy học, Bài 6 dạy tuần 12-13 (HK1).",
           "ten": "Chủ đề 4. Nhận lỗi và sửa lỗi",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Nhận lỗi và sửa lỗi",
+            "CTST": "Chủ đề: Nhận lỗi và sửa lỗi",
             "KNTT": "Chủ đề 4. Nhận lỗi và sửa lỗi"
           },
           "yeu_cau_can_dat": [
@@ -721,8 +721,8 @@
           "luu_y_ra_de": "Theo kế hoạch dạy học, Bài 7-8 mỗi bài 2 tiết, khoảng tuần 14-17 (HK1).",
           "ten": "Chủ đề 5. Bảo quản đồ dùng cá nhân và gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Bảo quản đồ dùng cá nhân và gia đình",
+            "CTST": "Chủ đề: Bảo quản đồ dùng cá nhân và gia đình",
             "KNTT": "Chủ đề 5. Bảo quản đồ dùng cá nhân và gia đình"
           },
           "yeu_cau_can_dat": [
@@ -751,8 +751,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi nhận biết cảm xúc và kiềm chế cảm xúc tiêu cực ở mức trong sách.",
           "ten": "Chủ đề 6. Thể hiện cảm xúc bản thân",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Thể hiện cảm xúc bản thân",
+            "CTST": "Chủ đề: Thể hiện cảm xúc bản thân",
             "KNTT": "Chủ đề 6. Thể hiện cảm xúc bản thân"
           },
           "yeu_cau_can_dat": [
@@ -782,8 +782,8 @@
           "luu_y_ra_de": "Bài 13: loigiaihay ghi 'Tìm kiếm sự hỗ trợ ở nơi công cộng', danh sách VBT trên tech12h ghi thiếu chữ 'ở' - ghi theo loigiaihay. Tech12h có chỗ gõ sai 'Tìm kiếm sự hổ trợ khi ở nhà' - lỗi chính tả của nguồn, tên đúng là 'hỗ trợ'.",
           "ten": "Chủ đề 7. Tìm kiếm sự hỗ trợ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tìm kiếm sự hỗ trợ",
+            "CTST": "Chủ đề: Tìm kiếm sự hỗ trợ",
             "KNTT": "Chủ đề 7. Tìm kiếm sự hỗ trợ"
           },
           "yeu_cau_can_dat": [
@@ -813,8 +813,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi quy định nơi công cộng ở mức trong sách.",
           "ten": "Chủ đề 8. Tuân thủ quy định nơi công cộng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tuân thủ quy định nơi công cộng",
+            "CTST": "Chủ đề: Tuân thủ quy định nơi công cộng",
             "KNTT": "Chủ đề 8. Tuân thủ quy định nơi công cộng"
           },
           "yeu_cau_can_dat": [
@@ -859,8 +859,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi ở mức kể, mô tả về gia đình; không hỏi nghề nghiệp ngoài sách.",
           "ten": "Chủ đề 1. Gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Gia đình",
+            "CTST": "Chủ đề 1. Gia đình",
             "KNTT": "Chủ đề 1. Gia đình"
           },
           "yeu_cau_can_dat": [
@@ -894,8 +894,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi nội dung trong sách; không hỏi hoạt động ngoài nhà trường.",
           "ten": "Chủ đề 2. Trường học",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Trường học",
+            "CTST": "Chủ đề 2. Trường học",
             "KNTT": "Chủ đề 2. Trường học"
           },
           "yeu_cau_can_dat": [
@@ -930,8 +930,8 @@
           "luu_y_ra_de": "Bài 11-12: kenhgiaovien ghi 'Hoạt động mua bán hàng hoa' (thiếu chữ 'ó', lỗi OCR), tech12h và giáo án ghi 'hàng hóa' - lấy 'hàng hóa'.",
           "ten": "Chủ đề 3. Cộng đồng địa phương",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Cộng đồng địa phương",
+            "CTST": "Chủ đề 3. Cộng đồng địa phương",
             "KNTT": "Chủ đề 3. Cộng đồng địa phương"
           },
           "yeu_cau_can_dat": [
@@ -965,8 +965,8 @@
           "luu_y_ra_de": "Ranh giới học kì chưa xác thực: không tìm được PPCT chính thức cho lớp 2; có bằng chứng gián tiếp cho thấy ranh giới HK1/HK2 không cắt gọn ở hết Chủ đề 3 - bài giảng Bài 16 trên lop2.edu.vn ghi ngày dạy 22/12/2022 và 26/12/2022 (cuối tháng 12, vẫn trong HK1). Khung này xếp Chủ đề 4 vào HK2 theo mẫu lớp 1 và ghi chú điểm chưa chắc này.",
           "ten": "Chủ đề 4. Thực vật và động vật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Thực vật và động vật",
+            "CTST": "Chủ đề 4. Thực vật và động vật",
             "KNTT": "Chủ đề 4. Thực vật và động vật"
           },
           "yeu_cau_can_dat": [
@@ -1005,8 +1005,8 @@
           "luu_y_ra_de": "Bài 25: kenhgiaovien bỏ sót Bài 25 trong danh sách (nhảy từ Bài 24 sang Bài 26); tech12h ghi đầy đủ 'Bài 25: Tìm hiểu cơ quan bài tiết nước tiểu' - đã bổ sung theo tech12h.",
           "ten": "Chủ đề 5. Con người và sức khỏe",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 5. Con người và sức khoẻ",
+            "CTST": "Chủ đề 5. Con người và sức khỏe",
             "KNTT": "Chủ đề 5. Con người và sức khỏe"
           },
           "yeu_cau_can_dat": [
@@ -1040,8 +1040,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi các mùa trong năm và thiên tai thường gặp ở mức trong sách; không hỏi số liệu khí tượng.",
           "ten": "Chủ đề 6. Trái Đất và bầu trời",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 6. Trái Đất và bầu trời",
+            "CTST": "Chủ đề 6. Trái Đất và bầu trời",
             "KNTT": "Chủ đề 6. Trái Đất và bầu trời"
           },
           "yeu_cau_can_dat": [
@@ -1090,8 +1090,8 @@
           "luu_y_ra_de": "Bài 1: sách giáo viên viết hoa 'Tự nhiên và Công nghệ'; SGK ghi 'Tự nhiên và công nghệ' - đã dùng theo SGK.",
           "ten": "Phần 1. Công nghệ và đời sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Công nghệ và đời sống",
+            "CTST": "Phần 1. Công nghệ và đời sống",
             "KNTT": "Phần 1. Công nghệ và đời sống"
           },
           "yeu_cau_can_dat": [
@@ -1125,8 +1125,8 @@
           "luu_y_ra_de": "Một nguồn (sytu.vn) ghi tên Phần 2 là 'Thủ công kĩ thuật tri thức' - gần chắc là lỗi OCR, vì tailieumoi, tech12h, hoatieu đều ghi 'Thủ công kĩ thuật'.",
           "ten": "Phần 2. Thủ công kĩ thuật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Thủ công kĩ thuật",
+            "CTST": "Phần 2. Thủ công kĩ thuật",
             "KNTT": "Phần 2. Thủ công kĩ thuật"
           },
           "yeu_cau_can_dat": [
@@ -1168,8 +1168,8 @@
           "luu_y_ra_de": "Bài 1: có nguồn viết 'hát quốc ca' (thường), có nguồn viết 'hát Quốc ca' (hoa) - ghi 'Quốc ca' theo tailieuhoctap.",
           "ten": "Chủ đề 1. Em yêu Tổ quốc Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Em yêu Tổ quốc Việt Nam",
+            "CTST": "Chủ đề 1. Em yêu Tổ quốc Việt Nam",
             "KNTT": "Chủ đề 1. Em yêu Tổ quốc Việt Nam"
           },
           "yeu_cau_can_dat": [
@@ -1198,8 +1198,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi quan tâm hàng xóm láng giềng ở mức trong sách.",
           "ten": "Chủ đề 2. Quan tâm hàng xóm láng giềng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Quan tâm hàng xóm láng giềng",
+            "CTST": "Chủ đề 2. Quan tâm hàng xóm láng giềng",
             "KNTT": "Chủ đề 2. Quan tâm hàng xóm láng giềng"
           },
           "yeu_cau_can_dat": [
@@ -1226,8 +1226,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi ham học hỏi ở mức trong sách.",
           "ten": "Chủ đề 3. Ham học hỏi",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Ham học hỏi",
+            "CTST": "Chủ đề 3. Ham học hỏi",
             "KNTT": "Chủ đề 3. Ham học hỏi"
           },
           "yeu_cau_can_dat": [
@@ -1255,8 +1255,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi giữ lời hứa ở mức trong sách.",
           "ten": "Chủ đề 4. Giữ lời hứa",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Giữ lời hứa",
+            "CTST": "Chủ đề 4. Giữ lời hứa",
             "KNTT": "Chủ đề 4. Giữ lời hứa"
           },
           "yeu_cau_can_dat": [
@@ -1284,8 +1284,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; theo giáo án HK2 trên hoatieu, Chủ đề 5 bắt đầu HK2 (tuần 19-35).",
           "ten": "Chủ đề 5. Tích cực hoàn thành nhiệm vụ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tích cực hoàn thành nhiệm vụ",
+            "CTST": "Chủ đề 5. Tích cực hoàn thành nhiệm vụ",
             "KNTT": "Chủ đề 5. Tích cực hoàn thành nhiệm vụ"
           },
           "yeu_cau_can_dat": [
@@ -1312,8 +1312,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi khám phá bản thân ở mức trong sách.",
           "ten": "Chủ đề 6. Khám phá bản thân",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Khám phá bản thân",
+            "CTST": "Chủ đề 6. Khám phá bản thân",
             "KNTT": "Chủ đề 6. Khám phá bản thân"
           },
           "yeu_cau_can_dat": [
@@ -1340,8 +1340,8 @@
           "luu_y_ra_de": "Bài 8: có nguồn ghi 'bất hoà', có nguồn ghi 'bất hòa' - ghi 'hòa' theo tech12h.",
           "ten": "Chủ đề 7. Xử lí bất hòa với bạn bè",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Xử lí bất hoà với bạn bè",
+            "CTST": "Chủ đề 7. Xử lí bất hoà với bạn bè",
             "KNTT": "Chủ đề 7. Xử lí bất hòa với bạn bè"
           },
           "yeu_cau_can_dat": [
@@ -1370,8 +1370,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi an toàn giao thông ở mức trong sách.",
           "ten": "Chủ đề 8. Tuân thủ quy tắc an toàn giao thông",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: An toàn giao thông",
+            "CTST": "Chủ đề 8. Tuân thủ quy tắc an toàn giao thông",
             "KNTT": "Chủ đề 8. Tuân thủ quy tắc an toàn giao thông"
           },
           "yeu_cau_can_dat": [
@@ -1418,8 +1418,8 @@
           "luu_y_ra_de": "Bài 2: dùng 'Xử lí thông tin' theo chính tả SGK (một số nguồn ghi 'Xử lý').",
           "ten": "Chủ đề 1. Máy tính và em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề A. Máy tính và em",
+            "CTST": "Chủ đề A. Máy tính và em",
             "KNTT": "Chủ đề 1. Máy tính và em"
           },
           "yeu_cau_can_dat": [
@@ -1451,8 +1451,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi ở mức khám phá thông tin trên Internet, không hỏi kĩ thuật tìm kiếm nâng cao.",
           "ten": "Chủ đề 2. Mạng máy tính và Internet",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề B. Mạng máy tính và Internet",
+            "CTST": "Chủ đề B. Mạng máy tính và Internet",
             "KNTT": "Chủ đề 2. Mạng máy tính và Internet"
           },
           "yeu_cau_can_dat": [
@@ -1485,8 +1485,8 @@
           "luu_y_ra_de": "Chủ đề học dở dang qua hai học kì: Bài 7, 8 ở HK1, Bài 9 ở HK2; đề cuối HK1 chỉ ra Bài 7, 8.",
           "ten": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+            "CTST": "Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
             "KNTT": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin"
           },
           "yeu_cau_can_dat": [
@@ -1517,8 +1517,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi ở mức nhận biết cách bảo vệ thông tin khi dùng máy tính.",
           "ten": "Chủ đề 4. Đạo đức, pháp luật và văn hóa trong môi trường số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề D. Đạo đức, pháp luật và văn hóa trong môi trường số",
+            "CTST": "Chủ đề D. Đạo đức, pháp luật và văn hóa trong môi trường số",
             "KNTT": "Chủ đề 4. Đạo đức, pháp luật và văn hóa trong môi trường số"
           },
           "yeu_cau_can_dat": [
@@ -1550,8 +1550,8 @@
           "luu_y_ra_de": "Bài 11: mục lục SGK ghi 'Bài trình chiếu của em', một trang đề thi VietJack ghi 'Bản trình chiếu của em' - đã dùng theo SGK.",
           "ten": "Chủ đề 5. Tin học ứng dụng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề E. Ứng dụng tin học",
+            "CTST": "Chủ đề E. Ứng dụng tin học",
             "KNTT": "Chủ đề 5. Tin học ứng dụng"
           },
           "yeu_cau_can_dat": [
@@ -1585,8 +1585,8 @@
           "luu_y_ra_de": "Bài 14 giữ dấu '?' theo SGK (một số nguồn bỏ dấu '?'). Đề chỉ hỏi ở mức mô tả các bước thực hiện công việc, không yêu cầu viết chương trình.",
           "ten": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính",
+            "CTST": "Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính",
             "KNTT": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính"
           },
           "yeu_cau_can_dat": [
@@ -1631,8 +1631,8 @@
           "luu_y_ra_de": "Bài 2: tech12h ghi 'Phòng tránh hỏa hoạn', timdapan/kenhgiaovien ghi 'Phòng tránh hoả hoạn' (cùng một từ, khác kiểu đặt dấu) - đã dùng 'hỏa hoạn' theo tech12h.",
           "ten": "Chủ đề 1. Gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Gia đình",
+            "CTST": "Chủ đề: Gia đình",
             "KNTT": "Chủ đề 1. Gia đình"
           },
           "yeu_cau_can_dat": [
@@ -1665,8 +1665,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi nội dung trong sách; không hỏi hoạt động ngoài nhà trường.",
           "ten": "Chủ đề 2. Trường học",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Trường học",
+            "CTST": "Chủ đề: Trường học",
             "KNTT": "Chủ đề 2. Trường học"
           },
           "yeu_cau_can_dat": [
@@ -1700,8 +1700,8 @@
           "luu_y_ra_de": "Bài 11: tech12h ghi 'Di tích lịch sử, văn hóa và cảnh quan thiên nhiên'; kenhgiaovien ghi 'Di tích lịch sử - văn hoá và cảnh quan thiên nhiên' (gạch ngang, 'hoá'); hoatieu.vn ghi gọn 'Di tích lịch sử và cảnh quan thiên nhiên' (thiếu cụm 'văn hóa') - đã lấy theo tech12h, nên đối chiếu lại với SGK in.",
           "ten": "Chủ đề 3. Cộng đồng địa phương",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Cộng đồng địa phương",
+            "CTST": "Chủ đề: Cộng đồng địa phương",
             "KNTT": "Chủ đề 3. Cộng đồng địa phương"
           },
           "yeu_cau_can_dat": [
@@ -1736,8 +1736,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi bộ phận và chức năng ở mức trong sách; không hỏi tên khoa học.",
           "ten": "Chủ đề 4. Thực vật và động vật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Thực vật và động vật",
+            "CTST": "Chủ đề: Thực vật và động vật",
             "KNTT": "Chủ đề 4. Thực vật và động vật"
           },
           "yeu_cau_can_dat": [
@@ -1776,8 +1776,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi cơ quan và cách chăm sóc ở mức trong sách; không hỏi tên chi tiết giải phẫu.",
           "ten": "Chủ đề 5. Con người và sức khỏe",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 5. Con người và sức khỏe",
+            "CTST": "Chủ đề: Con người và sức khỏe",
             "KNTT": "Chủ đề 5. Con người và sức khỏe"
           },
           "yeu_cau_can_dat": [
@@ -1812,8 +1812,8 @@
           "luu_y_ra_de": "Bài 27: sytu.vn ghi 'Trái Đất và các đồi khí hậu' (lỗi OCR), tech12h và VBT đều ghi 'đới khí hậu' - đã dùng 'đới khí hậu'.",
           "ten": "Chủ đề 6. Trái Đất và bầu trời",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 6. Trái Đất và bầu trời",
+            "CTST": "Chủ đề: Trái Đất và bầu trời",
             "KNTT": "Chủ đề 6. Trái Đất và bầu trời"
           },
           "yeu_cau_can_dat": [
@@ -1864,8 +1864,8 @@
           "luu_y_ra_de": "Bài 1 có 3 cách ghi khác nhau giữa các nguồn - đã dùng 'Lợi ích của hoa, cây cảnh đối với đời sống' theo mục lục SGK trên kenhgiaovien và hoatieu.",
           "ten": "Phần 1. Công nghệ và đời sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Công nghệ và đời sống",
+            "CTST": "Phần 1. Công nghệ và đời sống",
             "KNTT": "Phần 1. Công nghệ và đời sống"
           },
           "yeu_cau_can_dat": [
@@ -1903,8 +1903,8 @@
           "luu_y_ra_de": "Bài 9: mục lục SGK ghi 'Lắp ghép mô hình robot'; hoatieu và tech12h ghi 'Lắp ghép mô hình rô - bốt'.",
           "ten": "Phần 2. Thủ công kĩ thuật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Thủ công kĩ thuật",
+            "CTST": "Phần 2. Thủ công kĩ thuật",
             "KNTT": "Phần 2. Thủ công kĩ thuật"
           },
           "yeu_cau_can_dat": [
@@ -1945,8 +1945,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi biết ơn người lao động ở mức trong sách.",
           "ten": "Chủ đề 1. Biết ơn người lao động",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Biết ơn người lao động",
+            "CTST": "Chủ đề: Biết ơn người lao động",
             "KNTT": "Chủ đề 1. Biết ơn người lao động"
           },
           "yeu_cau_can_dat": [
@@ -1973,8 +1973,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi cảm thông, giúp đỡ ở mức trong sách.",
           "ten": "Chủ đề 2. Cảm thông, giúp đỡ người gặp khó khăn",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Cảm thông, giúp đỡ người gặp khó khăn",
+            "CTST": "Chủ đề: Cảm thông, giúp đỡ người gặp khó khăn",
             "KNTT": "Chủ đề 2. Cảm thông, giúp đỡ người gặp khó khăn"
           },
           "yeu_cau_can_dat": [
@@ -2002,8 +2002,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi yêu lao động ở mức trong sách.",
           "ten": "Chủ đề 3. Yêu lao động",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Yêu lao động",
+            "CTST": "Chủ đề: Yêu lao động",
             "KNTT": "Chủ đề 3. Yêu lao động"
           },
           "yeu_cau_can_dat": [
@@ -2031,8 +2031,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi tôn trọng tài sản của người khác ở mức trong sách.",
           "ten": "Chủ đề 4. Tôn trọng tài sản của người khác",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tôn trọng tài sản của người khác",
+            "CTST": "Chủ đề: Tôn trọng tài sản của người khác",
             "KNTT": "Chủ đề 4. Tôn trọng tài sản của người khác"
           },
           "yeu_cau_can_dat": [
@@ -2060,8 +2060,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi bảo vệ của công ở mức trong sách.",
           "ten": "Chủ đề 5. Bảo vệ của công",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Bảo vệ của công",
+            "CTST": "Chủ đề: Bảo vệ của công",
             "KNTT": "Chủ đề 5. Bảo vệ của công"
           },
           "yeu_cau_can_dat": [
@@ -2090,8 +2090,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi cách thiết lập và duy trì quan hệ bạn bè ở mức trong sách.",
           "ten": "Chủ đề 6. Thiết lập và duy trì quan hệ bạn bè",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Thiết lập và duy trì quan hệ bạn bè",
+            "CTST": "Chủ đề: Thiết lập và duy trì quan hệ bạn bè",
             "KNTT": "Chủ đề 6. Thiết lập và duy trì quan hệ bạn bè"
           },
           "yeu_cau_can_dat": [
@@ -2119,8 +2119,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi quý trọng đồng tiền ở mức trong sách.",
           "ten": "Chủ đề 7. Quý trọng đồng tiền",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Quý trọng đồng tiền",
+            "CTST": "Chủ đề: Quý trọng đồng tiền",
             "KNTT": "Chủ đề 7. Quý trọng đồng tiền"
           },
           "yeu_cau_can_dat": [
@@ -2147,8 +2147,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi quyền và bổn phận của trẻ em ở mức trong sách.",
           "ten": "Chủ đề 8. Quyền và bổn phận của trẻ em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Quyền và bổn phận của trẻ em",
+            "CTST": "Chủ đề: Quyền và bổn phận trẻ em",
             "KNTT": "Chủ đề 8. Quyền và bổn phận của trẻ em"
           },
           "yeu_cau_can_dat": [
@@ -2196,8 +2196,8 @@
           "luu_y_ra_de": "Nước và không khí là hai nội dung lớn của chủ đề; đề không hỏi tỉ lệ thành phần không khí bằng số.",
           "ten": "Chủ đề 1. Chất",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Chất",
+            "CTST": "Chủ đề 1. Chất",
             "KNTT": "Chủ đề 1. Chất"
           },
           "yeu_cau_can_dat": [
@@ -2240,8 +2240,8 @@
           "luu_y_ra_de": "Phân biệt vật cho ánh sáng đi qua và vật cản ánh sáng; phân biệt vật dẫn nhiệt tốt và vật dẫn nhiệt kém qua ví dụ.",
           "ten": "Chủ đề 2. Năng lượng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Năng lượng",
+            "CTST": "Chủ đề 2. Năng lượng",
             "KNTT": "Chủ đề 2. Năng lượng"
           },
           "yeu_cau_can_dat": [
@@ -2278,8 +2278,8 @@
           "luu_y_ra_de": "Ranh giới học kì của Bài 18 (Ôn tập chủ đề) chưa chắc chắn: một nguồn xếp vào HK2, logic chương trình xếp vào cuối HK1; khung này xếp cả chủ đề vào HK1 và ghi chú ở ghi_chu_chua_chac.",
           "ten": "Chủ đề 3. Thực vật và động vật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Thực vật và động vật",
+            "CTST": "Chủ đề 3. Thực vật và động vật",
             "KNTT": "Chủ đề 3. Thực vật và động vật"
           },
           "yeu_cau_can_dat": [
@@ -2316,8 +2316,8 @@
           "luu_y_ra_de": "Phân biệt nấm ăn được và nấm độc qua đặc điểm trong sách; đề không yêu cầu kể tên khoa học của nấm.",
           "ten": "Chủ đề 4. Nấm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Nấm",
+            "CTST": "Chủ đề 4. Nấm",
             "KNTT": "Chủ đề 4. Nấm"
           },
           "yeu_cau_can_dat": [
@@ -2357,8 +2357,8 @@
           "luu_y_ra_de": "Bài 23: mục lục SGK ghi 'Vai trò của chất dinh dưỡng với cơ thể', một số nguồn ghi 'đối với cơ thể' - đã dùng theo mục lục SGK.",
           "ten": "Chủ đề 5. Con người và sức khỏe",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 5. Con người và sức khỏe",
+            "CTST": "Chủ đề 5. Con người và sức khỏe",
             "KNTT": "Chủ đề 5. Con người và sức khỏe"
           },
           "yeu_cau_can_dat": [
@@ -2395,8 +2395,8 @@
           "luu_y_ra_de": "Chuỗi thức ăn chỉ ở mức đơn giản (sinh vật sản xuất - sinh vật tiêu thụ); không hỏi lưới thức ăn.",
           "ten": "Chủ đề 6. Sinh vật và môi trường",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 6. Sinh vật và môi trường",
+            "CTST": "Chủ đề 6. Sinh vật và môi trường",
             "KNTT": "Chủ đề 6. Sinh vật và môi trường"
           },
           "yeu_cau_can_dat": [
@@ -2436,8 +2436,8 @@
           "luu_y_ra_de": "Bài mở đầu làm quen với bản đồ, lược đồ, tranh ảnh, bảng số liệu; đề chỉ hỏi ở mức nhận biết.",
           "ten": "Mở đầu",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Mở đầu",
+            "CTST": "Mở đầu",
             "KNTT": "Mở đầu"
           },
           "yeu_cau_can_dat": [
@@ -2468,8 +2468,8 @@
           "luu_y_ra_de": "Nội dung gắn với địa phương nơi học sinh sinh sống; đề ra theo địa phương cụ thể, không hỏi chung chung. Lưu ý: tên tỉnh, thành phố đã thay đổi sau sáp nhập tỉnh năm 2025 (Thông tư 17/2025/TT-BGDĐT).",
           "ten": "Chủ đề 1. Địa phương em (tỉnh, thành phố trực thuộc Trung ương)",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Mở đầu — Bài 2. Địa phương em (tỉnh, thành phố trực thuộc Trung ương)",
+            "CTST": "Chủ đề 1. Địa phương em (Tỉnh, thành phố trực thuộc Trung ương)",
             "KNTT": "Chủ đề 1. Địa phương em (tỉnh, thành phố trực thuộc Trung ương)"
           },
           "yeu_cau_can_dat": [
@@ -2504,8 +2504,8 @@
           "luu_y_ra_de": "Bài 7 Đền Hùng và lễ giỗ Tổ Hùng Vương là bài lịch sử trong chủ đề vùng miền; đề không hỏi ngày giỗ Tổ bằng số liệu chi tiết ngoài sách.",
           "ten": "Chủ đề 2. Trung du và miền núi Bắc Bộ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Vùng Trung du và miền núi Bắc Bộ",
+            "CTST": "Chủ đề 2. Trung du và miền núi Bắc Bộ",
             "KNTT": "Chủ đề 2. Trung du và miền núi Bắc Bộ"
           },
           "yeu_cau_can_dat": [
@@ -2545,8 +2545,8 @@
           "luu_y_ra_de": "Bài 11-13 là các bài lịch sử - văn hoá trong chủ đề vùng; đề chỉ hỏi nội dung trong sách, không hỏi thêm ngoài sách.",
           "ten": "Chủ đề 3. Đồng bằng Bắc Bộ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Vùng Đồng bằng Bắc Bộ",
+            "CTST": "Chủ đề 3. Đồng bằng Bắc Bộ",
             "KNTT": "Chủ đề 3. Đồng bằng Bắc Bộ"
           },
           "yeu_cau_can_dat": [
@@ -2585,8 +2585,8 @@
           "luu_y_ra_de": "Bài 15: tài liệu NXB ghi 'Thiên nhiên vùng Duyên hải miền Trung', một số nguồn ghi 'Thiên nhiên miền Duyên hải miền Trung' - đã dùng bản 'vùng' (3 nguồn).",
           "ten": "Chủ đề 4. Duyên hải miền Trung",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Vùng Duyên hải miền Trung",
+            "CTST": "Chủ đề 4. Duyên hải miền Trung",
             "KNTT": "Chủ đề 4. Duyên hải miền Trung"
           },
           "yeu_cau_can_dat": [
@@ -2623,8 +2623,8 @@
           "luu_y_ra_de": "Bài 22: thứ tự cụm từ 'yêu nước, cách mạng' theo tài liệu NXB và trang giải tech12h; một số nguồn đảo thứ tự - đã dùng theo NXB.",
           "ten": "Chủ đề 5. Tây Nguyên",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Vùng Tây Nguyên",
+            "CTST": "Chủ đề 5. Tây Nguyên",
             "KNTT": "Chủ đề 5. Tây Nguyên"
           },
           "yeu_cau_can_dat": [
@@ -2663,8 +2663,8 @@
           "luu_y_ra_de": "Bài 26: trang giải tech12h ghi 'truyền thống yêu nước, cách mạng của đồng bào Nam Bộ', trang giáo án tech12h ghi 'truyền thống cách mạng, yêu nước của vùng Nam Bộ' - đã dùng theo trang giải (nhất quán với Bài 22). Lưu ý: trang giáo án của tech12h liệt kê nhầm 'Bài 27: Phòng tránh đuối nước' (đó là Bài 27 của Khoa học 4); Bài 27 đúng là 'Thành phố Hồ Chí Minh'.",
           "ten": "Chủ đề 6. Nam Bộ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Vùng Nam Bộ",
+            "CTST": "Chủ đề 6. Nam Bộ",
             "KNTT": "Chủ đề 6. Nam Bộ"
           },
           "yeu_cau_can_dat": [
@@ -2714,8 +2714,8 @@
           "luu_y_ra_de": "Phân biệt phần cứng và phần mềm qua ví dụ; đề không hỏi tên chi tiết linh kiện.",
           "ten": "Chủ đề 1. Máy tính và em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề A. Máy tính và em",
+            "CTST": "Chủ đề A. Máy tính và em",
             "KNTT": "Chủ đề 1. Máy tính và em"
           },
           "yeu_cau_can_dat": [
@@ -2744,8 +2744,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; mục lục SGK ghi 'Thông tin trên trang web' (web thường), một số PPCT viết 'trang Web' (hoa W).",
           "ten": "Chủ đề 2. Mạng máy tính và Internet",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề B. Mạng máy tính và Internet",
+            "CTST": "Chủ đề B. Mạng máy tính và Internet",
             "KNTT": "Chủ đề 2. Mạng máy tính và Internet"
           },
           "yeu_cau_can_dat": [
@@ -2776,8 +2776,8 @@
           "luu_y_ra_de": "Bài 5: một mẫu PPCT trên hoatieu.vn ghi nhầm 'Bài 5: Cây thư mục' ('Cây thư mục' thực ra là Bài 4 của Tin học 5); theo mục lục SGK, Bài 5 là 'Thao tác với tệp và thư mục'.",
           "ten": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+            "CTST": "Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
             "KNTT": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin"
           },
           "yeu_cau_can_dat": [
@@ -2805,8 +2805,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; tên Chủ đề 4: SGK ghi 'văn hóa', một số PPCT ghi 'văn hoá'.",
           "ten": "Chủ đề 4. Đạo đức, pháp luật và văn hóa trong môi trường số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề D. Đạo đức, pháp luật và văn hóa trong môi trường số",
+            "CTST": "Chủ đề D. Đạo đức, pháp luật và văn hóa trong môi trường số",
             "KNTT": "Chủ đề 4. Đạo đức, pháp luật và văn hóa trong môi trường số"
           },
           "yeu_cau_can_dat": [
@@ -2842,8 +2842,8 @@
           "luu_y_ra_de": "Chủ đề học dở dang qua hai học kì: Bài 7, 8, 9 ở HK1, Bài 10, 11, 12A, 12B ở HK2; Bài 9 có thể bị tách làm 2 phần qua ranh giới HK1/HK2 tùy PPCT từng trường, không nên hard-code Bài 9 thuộc hẳn một kì.",
           "ten": "Chủ đề 5. Ứng dụng tin học",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề E. Ứng dụng tin học",
+            "CTST": "Chủ đề E. Ứng dụng tin học",
             "KNTT": "Chủ đề 5. Ứng dụng tin học"
           },
           "yeu_cau_can_dat": [
@@ -2880,8 +2880,8 @@
           "luu_y_ra_de": "Chương trình chỉ ở mức tạo trong môi trường lập trình trực quan (kéo thả khối lệnh); không hỏi cú pháp ngôn ngữ lập trình.",
           "ten": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính",
+            "CTST": "Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính",
             "KNTT": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính"
           },
           "yeu_cau_can_dat": [
@@ -2930,8 +2930,8 @@
           "luu_y_ra_de": "Đề không hỏi về thiết kế sản phẩm ở mức kĩ thuật chi tiết; chỉ ở mức tìm hiểu và mô tả theo sách.",
           "ten": "Phần 1. Công nghệ và đời sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Công nghệ và đời sống",
+            "CTST": "Phần 1. Công nghệ và đời sống",
             "KNTT": "Phần 1. Công nghệ và đời sống"
           },
           "yeu_cau_can_dat": [
@@ -2965,8 +2965,8 @@
           "luu_y_ra_de": "Mâu thuẫn về ranh giới học kì: trang 'Giáo án kì 1' của kenhgiaovien liệt kê cả Bài 7 và Bài 8 trong gói kì 1; hai bảng PPCT/KHBD độc lập (hoatieu và download.vn) đều ghi HK1 kết thúc sau Bài 6, Bài 7 bắt đầu từ tiết 19 của HK2 - đã chọn theo PPCT.",
           "ten": "Phần 2. Thủ công kĩ thuật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Thủ công kĩ thuật",
+            "CTST": "Phần 2. Thủ công kĩ thuật",
             "KNTT": "Phần 2. Thủ công kĩ thuật"
           },
           "yeu_cau_can_dat": [
@@ -3008,8 +3008,8 @@
           "luu_y_ra_de": "Chủ đề 1: có nguồn viết tắt 'Biết ơn những người có công' (tech12h, tiêu đề rút gọn), tên đầy đủ có 'với quê hương, đất nước' theo kenhgiaovien và haylamdo - đã dùng tên đầy đủ.",
           "ten": "Chủ đề 1. Biết ơn những người có công với quê hương, đất nước",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Biết ơn những người có công với quê hương, đất nước",
+            "CTST": "Chủ đề: Biết ơn những người có công với quê hương, đất nước",
             "KNTT": "Chủ đề 1. Biết ơn những người có công với quê hương, đất nước"
           },
           "yeu_cau_can_dat": [
@@ -3036,8 +3036,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi tôn trọng sự khác biệt ở mức trong sách.",
           "ten": "Chủ đề 2. Tôn trọng sự khác biệt của người khác",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tôn trọng sự khác biệt của người khác",
+            "CTST": "Chủ đề: Tôn trọng sự khác biệt của người khác",
             "KNTT": "Chủ đề 2. Tôn trọng sự khác biệt của người khác"
           },
           "yeu_cau_can_dat": [
@@ -3064,8 +3064,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi vượt qua khó khăn ở mức trong sách.",
           "ten": "Chủ đề 3. Vượt qua khó khăn",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Vượt qua khó khăn",
+            "CTST": "Chủ đề: Vượt qua khó khăn",
             "KNTT": "Chủ đề 3. Vượt qua khó khăn"
           },
           "yeu_cau_can_dat": [
@@ -3093,8 +3093,8 @@
           "luu_y_ra_de": "Ranh giới học kì chưa chắc chắn: trang giáo án PPT Kì 2 của kenhgiaovien liệt kê cả Bài 4 trong gói Kì 2 - mâu thuẫn với ranh giới Bài 4/Bài 5 (có thể Bài 4 kéo dài qua ranh giới học kì, hoặc gói Kì 2 gồm cả phần ôn lại); khung này xếp Bài 4 vào HK1 theo nhóm 'Chủ đề 1-4' của tech12h và ghi chú điểm chưa chắc này.",
           "ten": "Chủ đề 4. Bảo vệ cái đúng, cái tốt",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Bảo vệ cái đúng, cái tốt",
+            "CTST": "Chủ đề: Bảo vệ cái đúng, cái tốt",
             "KNTT": "Chủ đề 4. Bảo vệ cái đúng, cái tốt"
           },
           "yeu_cau_can_dat": [
@@ -3122,8 +3122,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi hành vi bảo vệ môi trường sống ở mức trong sách.",
           "ten": "Chủ đề 5. Bảo vệ môi trường sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Bảo vệ môi trường sống",
+            "CTST": "Chủ đề: Bảo vệ môi trường sống",
             "KNTT": "Chủ đề 5. Bảo vệ môi trường sống"
           },
           "yeu_cau_can_dat": [
@@ -3151,8 +3151,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi lập kế hoạch cá nhân ở mức trong sách.",
           "ten": "Chủ đề 6. Lập kế hoạch cá nhân",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Lập kế hoạch cá nhân",
+            "CTST": "Chủ đề: Lập kế hoạch cá nhân",
             "KNTT": "Chủ đề 6. Lập kế hoạch cá nhân"
           },
           "yeu_cau_can_dat": [
@@ -3181,8 +3181,8 @@
           "luu_y_ra_de": "Bài 7: đa số nguồn ghi 'Phòng, tránh xâm hại'; riêng một mục câu hỏi tự luận Kì 2 trên kenhgiaovien ghi 'PHÒNG, CHỐNG, XÂM HẠI' (nhiều khả năng là lỗi của nguồn đó) - ghi theo đa số.",
           "ten": "Chủ đề 7. Phòng, tránh xâm hại",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Phòng, tránh xâm hại",
+            "CTST": "Chủ đề: Phòng, tránh xâm hại",
             "KNTT": "Chủ đề 7. Phòng, tránh xâm hại"
           },
           "yeu_cau_can_dat": [
@@ -3209,8 +3209,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi sử dụng tiền hợp lí ở mức trong sách.",
           "ten": "Chủ đề 8. Sử dụng tiền hợp lí",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Sử dụng tiền hợp lí",
+            "CTST": "Chủ đề: Sử dụng tiền hợp lí",
             "KNTT": "Chủ đề 8. Sử dụng tiền hợp lí"
           },
           "yeu_cau_can_dat": [
@@ -3259,8 +3259,8 @@
           "luu_y_ra_de": "Bài 1: một nguồn ghi 'đối với cây trồng' - đã dùng theo 2 nguồn; Bài 2: đã dùng bản có dấu phẩy 'Ô nhiễm, xói mòn đất và bảo vệ môi trường đất' theo 2 nguồn.",
           "ten": "Chủ đề 1. Chất",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Chất",
+            "CTST": "Chủ đề 1. Chất",
             "KNTT": "Chủ đề 1. Chất"
           },
           "yeu_cau_can_dat": [
@@ -3301,8 +3301,8 @@
           "luu_y_ra_de": "Mạch điện chỉ ở mức đơn giản (pin, dây dẫn, bóng đèn, công tắc); phân biệt vật dẫn điện và vật cách điện qua ví dụ.",
           "ten": "Chủ đề 2. Năng lượng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Năng lượng",
+            "CTST": "Chủ đề 2. Năng lượng",
             "KNTT": "Chủ đề 2. Năng lượng"
           },
           "yeu_cau_can_dat": [
@@ -3342,8 +3342,8 @@
           "luu_y_ra_de": "Sinh sản chỉ ở mức nhận biết qua ví dụ trong sách; không hỏi cơ chế thụ phấn, thụ tinh chi tiết.",
           "ten": "Chủ đề 3. Thực vật và động vật",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Thực vật và động vật",
+            "CTST": "Chủ đề 3. Thực vật và động vật",
             "KNTT": "Chủ đề 3. Thực vật và động vật"
           },
           "yeu_cau_can_dat": [
@@ -3379,8 +3379,8 @@
           "luu_y_ra_de": "Phân biệt vi khuẩn có ích và vi khuẩn gây bệnh qua ví dụ; đề không yêu cầu kể tên khoa học của vi khuẩn.",
           "ten": "Chủ đề 4. Vi khuẩn",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Vi khuẩn",
+            "CTST": "Chủ đề 4. Vi khuẩn",
             "KNTT": "Chủ đề 4. Vi khuẩn"
           },
           "yeu_cau_can_dat": [
@@ -3419,8 +3419,8 @@
           "luu_y_ra_de": "Nội dung tuổi dậy thì và phòng tránh bị xâm hại dạy theo đúng sách; đề chỉ hỏi ở mức nhận biết và xử lí tình huống đơn giản, không hỏi chi tiết nhạy cảm.",
           "ten": "Chủ đề 5. Con người và sức khỏe",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 5. Con người và sức khoẻ",
+            "CTST": "Chủ đề 5. Con người và sức khoẻ",
             "KNTT": "Chủ đề 5. Con người và sức khỏe"
           },
           "yeu_cau_can_dat": [
@@ -3457,8 +3457,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi chức năng của môi trường và tác động của con người ở mức trong sách; không hỏi số liệu biến đổi khí hậu.",
           "ten": "Chủ đề 6. Sinh vật và môi trường",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 6. Sinh vật và môi trường",
+            "CTST": "Chủ đề 6. Sinh vật và môi trường",
             "KNTT": "Chủ đề 6. Sinh vật và môi trường"
           },
           "yeu_cau_can_dat": [
@@ -3507,8 +3507,8 @@
           "luu_y_ra_de": "Bài 1 có nội dung đơn vị hành chính đã thay đổi sau sáp nhập tỉnh năm 2025 (Thông tư 17/2025/TT-BGDĐT); kế hoạch dạy học ghi chú cập nhật, tên bài không đổi.",
           "ten": "Chủ đề 1. Đất nước và con người Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Đất nước và con người Việt Nam",
+            "CTST": "Chủ đề 1. Đất nước và con người Việt Nam",
             "KNTT": "Chủ đề 1. Đất nước và con người Việt Nam"
           },
           "yeu_cau_can_dat": [
@@ -3545,8 +3545,8 @@
           "luu_y_ra_de": "Bài 5: một bảng của hoatieu.vn ghi 'Nước Văn Lang, Âu Lạc' - đã dùng 'Nhà nước Văn Lang, nhà nước Âu Lạc' theo kenhhoctap và mục lục KHBD của NXB.",
           "ten": "Chủ đề 2. Những quốc gia đầu tiên trên lãnh thổ Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Những quốc gia đầu tiên trên lãnh thổ Việt Nam",
+            "CTST": "Chủ đề 2. Những quốc gia đầu tiên trên lãnh thổ Việt Nam",
             "KNTT": "Chủ đề 2. Những quốc gia đầu tiên trên lãnh thổ Việt Nam"
           },
           "yeu_cau_can_dat": [
@@ -3589,8 +3589,8 @@
           "luu_y_ra_de": "Chủ đề này học dở dang qua hai học kì: Bài 8-12 ở HK1, Bài 13 (tiết 1 ở HK1, tiết 2-3 ở HK2), Bài 14-17 ở HK2; đề cuối HK1 chỉ ra Bài 8-12.",
           "ten": "Chủ đề 3. Xây dựng và bảo vệ đất nước Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Xây dựng và bảo vệ đất nước Việt Nam",
+            "CTST": "Chủ đề 3. Xây dựng và bảo vệ đất nước Việt Nam",
             "KNTT": "Chủ đề 3. Xây dựng và bảo vệ đất nước Việt Nam"
           },
           "yeu_cau_can_dat": [
@@ -3631,8 +3631,8 @@
           "luu_y_ra_de": "Bài 19: bảng PPCT ghi 'Cộng hoà Dân chủ Nhân dân Lào' (không có chữ 'Nước' ở đầu) - đã dùng bản của kenhhoctap.",
           "ten": "Chủ đề 4. Các nước láng giềng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Các nước láng giềng",
+            "CTST": "Chủ đề 4. Các nước láng giềng",
             "KNTT": "Chủ đề 4. Các nước láng giềng"
           },
           "yeu_cau_can_dat": [
@@ -3669,8 +3669,8 @@
           "luu_y_ra_de": "Bài 23: bảng PPCT ghi 'Dân số và các chủng tộc trên thế giới' (không có 'chính') - đã dùng bản của kenhhoctap. Bài 24 Văn minh Ai Cập từng bị thiếu trong trang mục lục của kenhhoctap, đã xác minh từ vietjack, tech12h, timdapan.",
           "ten": "Chủ đề 5. Tìm hiểu thế giới",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Tìm hiểu thế giới",
+            "CTST": "Chủ đề 5. Tìm hiểu thế giới",
             "KNTT": "Chủ đề 5. Tìm hiểu thế giới"
           },
           "yeu_cau_can_dat": [
@@ -3706,8 +3706,8 @@
           "luu_y_ra_de": "Bài 28: bảng PPCT ghi 2 tiết + 1 tiết kiểm tra cuối HK2, ghi chú trong cùng tài liệu nói Bài 28 giữ 3 tiết liên tiếp như SGV - mâu thuẫn nội bộ nguồn, cần đối chiếu sách giáo viên.",
           "ten": "Chủ đề 6. Chung tay xây dựng thế giới",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề: Chung tay xây dựng thế giới",
+            "CTST": "Chủ đề 6. Chung tay xây dựng thế giới",
             "KNTT": "Chủ đề 6. Chung tay xây dựng thế giới"
           },
           "yeu_cau_can_dat": [
@@ -3754,8 +3754,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi ở mức kể được những việc có thể làm với máy tính.",
           "ten": "Chủ đề 1. Máy tính và em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề A. Máy tính và em",
+            "CTST": "Chủ đề A. Máy tính và em",
             "KNTT": "Chủ đề 1. Máy tính và em"
           },
           "yeu_cau_can_dat": [
@@ -3784,8 +3784,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; tên Chủ đề 2: loigiaihay ghi 'internet' (thường), một số nguồn ghi 'Internet' (hoa).",
           "ten": "Chủ đề 2. Mạng máy tính và internet",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề B. Mạng máy tính và Internet",
+            "CTST": "Chủ đề B. Mạng máy tính và Internet",
             "KNTT": "Chủ đề 2. Mạng máy tính và internet"
           },
           "yeu_cau_can_dat": [
@@ -3815,8 +3815,8 @@
           "luu_y_ra_de": "Đề chỉ hỏi tìm kiếm thông tin gắn với giải quyết vấn đề ở mức trong sách; cây thư mục chỉ ở mức xem và mô tả.",
           "ten": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+            "CTST": "Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
             "KNTT": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin"
           },
           "yeu_cau_can_dat": [
@@ -3845,8 +3845,8 @@
           "luu_y_ra_de": "Chủ đề chỉ có 1 bài; đề chỉ hỏi ở mức nhận biết bản quyền nội dung thông tin.",
           "ten": "Chủ đề 4. Đạo đức, pháp luật và văn hóa trong môi trường số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề D. Đạo đức, pháp luật và văn hóa trong môi trường số",
+            "CTST": "Chủ đề D. Đạo đức, pháp luật và văn hóa trong môi trường số",
             "KNTT": "Chủ đề 4. Đạo đức, pháp luật và văn hóa trong môi trường số"
           },
           "yeu_cau_can_dat": [
@@ -3880,8 +3880,8 @@
           "luu_y_ra_de": "Chủ đề học dở dang qua hai học kì: HK1 đến Bài 8A, HK2 bắt đầu từ Bài 9A; vị trí của Bài 8B và 9B chưa xác định được chắc chắn. Thứ tự 8A/8B/9A/9B chưa thống nhất giữa các nguồn (nhóm A-rồi-B 8A, 9A, 8B, 9B có khả năng mới là thứ tự thật trong SGK) - cần đối chiếu bản SGK in trước khi chốt.",
           "ten": "Chủ đề 5. Ứng dụng tin học",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề E. Ứng dụng tin học",
+            "CTST": "Chủ đề E. Ứng dụng tin học",
             "KNTT": "Chủ đề 5. Ứng dụng tin học"
           },
           "yeu_cau_can_dat": [
@@ -3919,8 +3919,8 @@
           "luu_y_ra_de": "Cấu trúc chỉ ở mức nhận biết và thực hành trong môi trường lập trình trực quan; không hỏi cú pháp ngôn ngữ lập trình. Bài 12 và Bài 7 không xuất hiện trong danh sách loigiaihay nhưng có trong tech12h, kenhgiaovien, vietjack - độ tin cậy cao.",
           "ten": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính",
+            "CTST": "Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính",
             "KNTT": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính"
           },
           "yeu_cau_can_dat": [

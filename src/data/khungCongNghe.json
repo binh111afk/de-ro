@@ -310,7 +310,7 @@
           "ten_theo_sach": {
             "KNTT": "Chương 1. Trồng trọt",
             "CTST": "Chương 1. Mở đầu về trồng trọt; Chương 2. Trồng và chăm sóc cây trồng",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Trồng trọt và lâm nghiệp"
           },
           "cac_bai": [
             "Bài 1. Giới thiệu về trồng trọt",
@@ -350,7 +350,7 @@
           "ten_theo_sach": {
             "KNTT": "Chương 2. Lâm nghiệp",
             "CTST": "Chương 3. Trồng, chăm sóc và bảo vệ rừng",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Trồng trọt và lâm nghiệp"
           },
           "cac_bai": [
             "Bài 7. Giới thiệu về rừng",
@@ -385,7 +385,7 @@
           "ten_theo_sach": {
             "KNTT": "Chương 3. Chăn nuôi",
             "CTST": "Chương 4. Mở đầu về chăn nuôi; Chương 5. Nuôi dưỡng, chăm sóc và phòng, trị bệnh cho vật nuôi",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Chăn nuôi và thủy sản"
           },
           "cac_bai": [
             "Bài 9. Giới thiệu về chăn nuôi",
@@ -425,7 +425,7 @@
           "ten_theo_sach": {
             "KNTT": "Chương 4. Thủy sản",
             "CTST": "Chương 6. Nuôi thủy sản",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Chăn nuôi và thủy sản"
           },
           "cac_bai": [
             "Bài 14. Giới thiệu về thủy sản",
@@ -456,8 +456,7 @@
         }
       ],
       "ghi_chu_chua_chac": [
-        "Tên chương và tên bài bộ Cánh diều chưa tra đủ, đã ghi '(đối chiếu mục lục)'.",
-        "Ranh giới học kì (Chương 1, 2 học kì 1; Chương 3, 4 học kì 2) theo phân phối chương trình phổ biến, cần đối chiếu với nhà trường."
+        "Ranh giới học kì (Chương 1, 2 học kì 1; Chương 3, 4 học kì 2) theo phân phối chương trình phổ biến, cần kiểm tra với nhà trường."
       ]
     },
     {
@@ -657,7 +656,7 @@
         }
       ],
       "ghi_chu_chua_chac": [
-        "Tên chương bộ CTST và Cánh diều ghi theo chủ đề chung của chương trình (Vẽ kĩ thuật, Cơ khí, An toàn điện, Kĩ thuật điện, Thiết kế kĩ thuật); tên bài cụ thể từng bộ cần đối chiếu mục lục.",
+        "Tên chương bộ CTST và Cánh diều ghi theo chủ đề chung của chương trình (Vẽ kĩ thuật, Cơ khí, An toàn điện, Kĩ thuật điện, Thiết kế kĩ thuật); tên bài cụ thể từng bộ cần kiểm tra mục lục.",
         "Ranh giới học kì (Chương I, II học kì 1; Chương III, IV, V học kì 2) theo phân phối chương trình phổ biến."
       ]
     },
@@ -711,7 +710,6 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Công nghệ 9. Trải nghiệm nghề nghiệp. Mô đun Chế biến thực phẩm",
-            "CTST": "(CTST không có mô đun này; CTST có mô đun Cắt may và Nông nghiệp 4.0)",
             "CD": "Chủ đề 1. Chất dinh dưỡng và an toàn trong chế biến thực phẩm; Chủ đề 2. Thực hành chế biến thực phẩm; Chủ đề 3. Ngành nghề liên quan đến chế biến thực phẩm"
           },
           "cac_bai": [
@@ -799,7 +797,6 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Công nghệ 9. Trải nghiệm nghề nghiệp. Mô đun Trồng cây ăn quả",
-            "CTST": "(CTST không có mô đun này; CTST có mô đun Nông nghiệp 4.0)",
             "CD": "Chủ đề 1. Giới thiệu chung về cây ăn quả; Chủ đề 2. Các phương pháp nhân giống vô tính một số loại cây ăn quả phổ biến; Chủ đề 3. Kĩ thuật trồng và chăm sóc một số loại cây ăn quả phổ biến; Chủ đề 4. Ngành nghề liên quan đến trồng cây hoa quả"
           },
           "cac_bai": [
@@ -850,8 +847,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương I. Đại cương về công nghệ",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Khái quát về công nghệ; Chủ đề 2. Đổi mới công nghệ"
           },
           "cac_bai": [
             "Bài 1. Công nghệ và đời sống",
@@ -897,8 +893,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương II. Vẽ kĩ thuật",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 3. Vẽ kĩ thuật cơ sở; Chủ đề 4. Vẽ kĩ thuật ứng dụng"
           },
           "cac_bai": [
             "Bài 8. Bản vẽ kĩ thuật và tiêu chuẩn trình bày bản vẽ kĩ thuật",
@@ -945,8 +940,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương III. Thiết kế kĩ thuật",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 5. Thiết kế kĩ thuật"
           },
           "cac_bai": [
             "Bài 17. Khái quát về thiết kế kĩ thuật",
@@ -989,8 +983,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương I. Giới thiệu chung về trồng trọt",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Giới thiệu chung về trồng trọt"
           },
           "cac_bai": [
             "Bài 1. Giới thiệu về trồng trọt",
@@ -1025,8 +1018,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương II. Đất trồng",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Đất trồng"
           },
           "cac_bai": [
             "Bài 3. Giới thiệu về đất trồng",
@@ -1064,8 +1056,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương III. Phân bón",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 3. Phân bón"
           },
           "cac_bai": [
             "Bài 7. Giới thiệu về phân bón",
@@ -1104,8 +1095,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương IV. Công nghệ giống cây trồng",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 4. Công nghệ giống cây trồng"
           },
           "cac_bai": [
             "Bài 11. Khái niệm và vai trò của giống cây trồng",
@@ -1143,8 +1133,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương V. Phòng trừ sâu, bệnh hại cây trồng",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 5. Phòng trừ sâu, bệnh hại cây trồng"
           },
           "cac_bai": [
             "Bài 15. Sâu, bệnh hại cây trồng và ý nghĩa của việc phòng trừ",
@@ -1182,8 +1171,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VI. Kĩ thuật trồng trọt",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 6. Kĩ thuật trồng trọt"
           },
           "cac_bai": [
             "Bài 19. Quy trình trồng trọt và cơ giới hóa trong trồng trọt",
@@ -1221,8 +1209,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VII. Trồng trọt công nghệ cao",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 7. Trồng trọt công nghệ cao"
           },
           "cac_bai": [
             "Bài 23. Giới thiệu về trồng trọt công nghệ cao",
@@ -1258,8 +1245,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VIII. Bảo vệ môi trường trong trồng trọt",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 8. Bảo vệ môi trường trong trồng trọt"
           },
           "cac_bai": [
             "Bài 26. Sự cần thiết của bảo vệ môi trường trong trồng trọt",
@@ -1291,9 +1277,9 @@
       ],
       "ghi_chu_chua_chac": [
         "Ranh giới học kì trong định hướng Công nghiệp (Chương III thuộc học kì 2) theo phân phối chương trình phổ biến; một số trường có thể dạy Chương II sang đầu học kì 2.",
-        "Tên chương và tên bài bộ Chân trời sáng tạo, Cánh diều chưa tra, đã ghi '(đối chiếu mục lục)'.",
-        "Các mục Ôn tập chương trong sách Trồng trọt 10 đã xác nhận ở chương I, III, VIII; các chương còn lại ghi theo mẫu chung của bộ sách, cần đối chiếu lại sách.",
-        "Khung này chỉ bao gồm sách giáo khoa chính; sách Chuyên đề học tập Công nghệ 10 (mỗi định hướng 3 chuyên đề) không đưa vào khung."
+        "Các mục Ôn tập chương trong sách Trồng trọt 10 đã xác nhận ở chương I, III, VIII; các chương còn lại ghi theo mẫu chung của bộ sách, cần kiểm tra lại sách.",
+        "Khung này chỉ bao gồm sách giáo khoa chính; sách Chuyên đề học tập Công nghệ 10 (mỗi định hướng 3 chuyên đề) không đưa vào khung.",
+        "Bộ Chân trời sáng tạo không xuất bản SGK Công nghệ 10, 11, 12; tên chủ đề bộ Cánh diều đã tra theo mục lục."
       ]
     },
     {
@@ -1306,8 +1292,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương I. Giới thiệu chung về cơ khí chế tạo",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Giới thiệu chung về cơ khí chế tạo"
           },
           "cac_bai": [
             "Bài 1. Khái quát về cơ khí chế tạo",
@@ -1342,8 +1327,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương II. Vật liệu cơ khí",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Vật liệu cơ khí"
           },
           "cac_bai": [
             "Bài 3. Tổng quan về vật liệu cơ khí",
@@ -1381,8 +1365,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương III. Các phương pháp gia công cơ khí",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 3. Các phương pháp gia công cơ khí"
           },
           "cac_bai": [
             "Bài 7. Khái quát về gia công cơ khí",
@@ -1420,8 +1403,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương IV. Sản xuất cơ khí",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 4. Sản xuất cơ khí"
           },
           "cac_bai": [
             "Bài 11. Quá trình sản xuất cơ khí",
@@ -1459,8 +1441,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương V. Giới thiệu chung về cơ khí động lực",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 5. Giới thiệu chung về cơ khí động lực"
           },
           "cac_bai": [
             "Bài 15. Khái quát về cơ khí động lực",
@@ -1493,8 +1474,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VI. Động cơ đốt trong",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 6. Động cơ đốt trong"
           },
           "cac_bai": [
             "Bài 17. Đại cương về động cơ đốt trong",
@@ -1532,8 +1512,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VII. Ô tô",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 7. Ô tô"
           },
           "cac_bai": [
             "Bài 21. Khái quát chung về ô tô",
@@ -1573,8 +1552,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương I. Giới thiệu chung về chăn nuôi",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Giới thiệu chung về chăn nuôi"
           },
           "cac_bai": [
             "Bài 1. Vai trò và triển vọng của chăn nuôi",
@@ -1608,8 +1586,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương II. Công nghệ giống vật nuôi",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Công nghệ giống vật nuôi"
           },
           "cac_bai": [
             "Bài 3. Khái niệm, vai trò của giống trong chăn nuôi",
@@ -1647,8 +1624,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương III. Công nghệ thức ăn chăn nuôi",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 3. Công nghệ thức ăn chăn nuôi"
           },
           "cac_bai": [
             "Bài 7. Thức ăn và nhu cầu dinh dưỡng của vật nuôi",
@@ -1686,8 +1662,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương IV. Phòng, trị bệnh cho vật nuôi",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 4. Phòng, trị bệnh cho vật nuôi"
           },
           "cac_bai": [
             "Bài 11. Vai trò của phòng, trị bệnh trong chăn nuôi",
@@ -1727,8 +1702,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương V. Công nghệ chăn nuôi",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 5. Công nghệ chăn nuôi"
           },
           "cac_bai": [
             "Bài 16. Chuồng nuôi và biện pháp vệ sinh trong chăn nuôi",
@@ -1768,8 +1742,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VI. Bảo vệ môi trường trong chăn nuôi",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 6. Bảo vệ môi trường trong chăn nuôi"
           },
           "cac_bai": [
             "Bài 21. Sự cần thiết phải bảo vệ môi trường trong chăn nuôi",
@@ -1800,9 +1773,9 @@
       "ghi_chu_chua_chac": [
         "Phân chia học kì định hướng Công nghiệp (Phần một Cơ khí chế tạo học kì 1, Phần hai Cơ khí động lực học kì 2) theo phân phối chương trình (34 tiết + 28 tiết).",
         "Ranh giới học kì định hướng Nông nghiệp (Chương I, II, III học kì 1; Chương IV, V, VI học kì 2) theo phân phối chương trình phổ biến; Chương IV có thể bắt đầu từ cuối học kì 1.",
-        "Chương V Cơ khí động lực không ghi mục Tổng kết chương vì danh sách giáo án đã tra không có mục này; cần đối chiếu lại sách.",
-        "Tên chương và tên bài bộ Chân trời sáng tạo, Cánh diều chưa tra, đã ghi '(đối chiếu mục lục)'.",
-        "Khung này chỉ bao gồm sách giáo khoa chính; sách Chuyên đề học tập Công nghệ 11 không đưa vào khung."
+        "Chương V Cơ khí động lực không ghi mục Tổng kết chương vì danh sách giáo án đã tra không có mục này; cần kiểm tra lại sách.",
+        "Khung này chỉ bao gồm sách giáo khoa chính; sách Chuyên đề học tập Công nghệ 11 không đưa vào khung.",
+        "Bộ Chân trời sáng tạo không xuất bản SGK Công nghệ 10, 11, 12; tên chủ đề bộ Cánh diều đã tra theo mục lục."
       ]
     },
     {
@@ -1815,8 +1788,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương I. Giới thiệu chung về kĩ thuật điện",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Giới thiệu chung về kĩ thuật điện"
           },
           "cac_bai": [
             "Bài 1. Giới thiệu tổng quan về kĩ thuật điện",
@@ -1850,8 +1822,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương II. Hệ thống điện quốc gia",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Hệ thống điện quốc gia"
           },
           "cac_bai": [
             "Bài 3. Mạch điện xoay chiều ba pha",
@@ -1891,8 +1862,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương III. Hệ thống điện trong gia đình",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 3. Hệ thống điện trong gia đình"
           },
           "cac_bai": [
             "Bài 8. Hệ thống điện trong gia đình",
@@ -1929,8 +1899,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương IV. An toàn và tiết kiệm điện năng",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 4. An toàn và tiết kiệm điện năng"
           },
           "cac_bai": [
             "Bài 11. An toàn điện",
@@ -1966,8 +1935,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương V. Giới thiệu chung về kĩ thuật điện tử",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 5. Giới thiệu chung về kĩ thuật điện tử"
           },
           "cac_bai": [
             "Bài 13. Khái quát về kĩ thuật điện tử",
@@ -2001,8 +1969,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VI. Linh kiện điện tử",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 6. Linh kiện điện tử"
           },
           "cac_bai": [
             "Bài 15. Điện trở, tụ điện và cuộn cảm",
@@ -2039,8 +2006,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VII. Điện tử tương tự",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 7. Điện tử tương tự"
           },
           "cac_bai": [
             "Bài 18. Giới thiệu về điện tử tương tự",
@@ -2077,8 +2043,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương VIII. Điện tử số",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 8. Điện tử số"
           },
           "cac_bai": [
             "Bài 21. Tín hiệu số và các cổng logic cơ bản",
@@ -2115,8 +2080,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương IX. Vi điều khiển",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 9. Vi điều khiển"
           },
           "cac_bai": [
             "Bài 24. Khái quát về vi điều khiển",
@@ -2153,8 +2117,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương 1. Giới thiệu chung về lâm nghiệp",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 1. Giới thiệu chung về lâm nghiệp"
           },
           "cac_bai": [
             "Bài 1. Vai trò và triển vọng của lâm nghiệp",
@@ -2188,8 +2151,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương 2. Trồng và chăm sóc rừng",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 2. Trồng và chăm sóc rừng"
           },
           "cac_bai": [
             "Bài 3. Vai trò, nhiệm vụ của trồng và chăm sóc rừng",
@@ -2225,8 +2187,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương 3. Bảo vệ và khai thác tài nguyên rừng bền vững",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 3. Bảo vệ và khai thác tài nguyên rừng bền vững"
           },
           "cac_bai": [
             "Bài 6. Ý nghĩa, nhiệm vụ, thực trạng của việc bảo vệ và khai thác rừng",
@@ -2259,8 +2220,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương 4. Giới thiệu chung về thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 4. Giới thiệu chung về thuỷ sản"
           },
           "cac_bai": [
             "Bài 8. Vai trò và triển vọng của thuỷ sản",
@@ -2293,8 +2253,7 @@
           "hoc_ky": 1,
           "ten_theo_sach": {
             "KNTT": "Chương 5. Môi trường nuôi thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 5. Môi trường nuôi thuỷ sản"
           },
           "cac_bai": [
             "Bài 10. Giới thiệu về môi trường nuôi thuỷ sản",
@@ -2330,8 +2289,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương 6. Công nghệ giống thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 6. Công nghệ giống thuỷ sản"
           },
           "cac_bai": [
             "Bài 13. Vai trò của giống thuỷ sản",
@@ -2366,8 +2324,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương 7. Công nghệ thức ăn thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 7. Công nghệ thức ăn thuỷ sản"
           },
           "cac_bai": [
             "Bài 16. Thức ăn thuỷ sản",
@@ -2402,8 +2359,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương 8. Công nghệ nuôi thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 8. Công nghệ nuôi thuỷ sản"
           },
           "cac_bai": [
             "Bài 19. Công nghệ nuôi một số loài thuỷ sản phổ biến ở Việt Nam",
@@ -2441,8 +2397,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương 9. Phòng, trị bệnh thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 9. Phòng, trị bệnh thuỷ sản"
           },
           "cac_bai": [
             "Bài 23. Vai trò của phòng, trị bệnh thuỷ sản",
@@ -2478,8 +2433,7 @@
           "hoc_ky": 2,
           "ten_theo_sach": {
             "KNTT": "Chương 10. Bảo vệ và khai thác nguồn lợi thuỷ sản",
-            "CTST": "(đối chiếu mục lục)",
-            "CD": "(đối chiếu mục lục)"
+            "CD": "Chủ đề 10. Bảo vệ và khai thác nguồn lợi thuỷ sản"
           },
           "cac_bai": [
             "Bài 26. Bảo vệ nguồn lợi thuỷ sản",
@@ -2508,10 +2462,10 @@
       ],
       "ghi_chu_chua_chac": [
         "Phân chia học kì định hướng Công nghiệp (Phần một Công nghệ điện học kì 1, Phần hai Công nghệ điện tử học kì 2) và định hướng Nông nghiệp (Chương 1-5 học kì 1, Chương 6-10 học kì 2) theo phân phối chương trình phổ biến.",
-        "Tên chương và tên bài bộ Chân trời sáng tạo, Cánh diều chưa tra, đã ghi '(đối chiếu mục lục)'.",
-        "Các mục Ôn tập chương trong sách Lâm nghiệp - Thủy sản 12 đã xác nhận ở chương 1 và chương 3; các chương còn lại ghi theo mẫu chung của bộ sách, cần đối chiếu lại sách.",
+        "Các mục Ôn tập chương trong sách Lâm nghiệp - Thủy sản 12 đã xác nhận ở chương 1 và chương 3; các chương còn lại ghi theo mẫu chung của bộ sách, cần kiểm tra lại sách.",
         "Khung này chỉ bao gồm sách giáo khoa chính; sách Chuyên đề học tập Công nghệ 12 không đưa vào khung.",
-        "Cấu trúc đề thi tốt nghiệp theo Quyết định 764/QĐ-BGDĐT ngày 08/3/2024: 50 phút; Phần I 24 câu trắc nghiệm nhiều lựa chọn (6,0 điểm); Phần II 4 câu trắc nghiệm đúng/sai, 16 ý (4,0 điểm); mức độ Biết 40%, Hiểu 30%, Vận dụng 30%."
+        "Cấu trúc đề thi tốt nghiệp theo Quyết định 764/QĐ-BGDĐT ngày 08/3/2024: 50 phút; Phần I 24 câu trắc nghiệm nhiều lựa chọn (6,0 điểm); Phần II 4 câu trắc nghiệm đúng/sai, 16 ý (4,0 điểm); mức độ Biết 40%, Hiểu 30%, Vận dụng 30%.",
+        "Bộ Chân trời sáng tạo không xuất bản SGK Công nghệ 10, 11, 12; tên chủ đề bộ Cánh diều đã tra theo mục lục."
       ]
     }
   ],

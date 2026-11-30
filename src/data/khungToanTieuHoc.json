@@ -131,8 +131,8 @@
           "pham_vi_so": "Các số từ 0 đến 10",
           "ten": "Các số từ 0 đến 10",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Các số đến 10",
+            "CTST": "Chủ đề 2. Các số đến 10",
             "KNTT": "Chủ đề 1. Các số từ 0 đến 10"
           },
           "yeu_cau_can_dat": [
@@ -166,8 +166,8 @@
           "pham_vi_so": "Các số đến 10 (đếm hình)",
           "ten": "Làm quen với một số hình phẳng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Các số đến 10 (hình vuông, hình tròn, hình tam giác, hình chữ nhật)",
+            "CTST": "Chủ đề 1. Làm quen với một số hình",
             "KNTT": "Chủ đề 2. Làm quen với một số hình phẳng"
           },
           "yeu_cau_can_dat": [
@@ -201,8 +201,8 @@
           "pham_vi_so": "Các số đến 10",
           "ten": "Phép cộng, phép trừ trong phạm vi 10",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Phép cộng, phép trừ trong phạm vi 10",
+            "CTST": "Chủ đề 3. Phép cộng, phép trừ trong phạm vi 10",
             "KNTT": "Chủ đề 3. Phép cộng, phép trừ trong phạm vi 10"
           },
           "yeu_cau_can_dat": [
@@ -235,8 +235,8 @@
           "pham_vi_so": "Các số đến 10",
           "ten": "Làm quen với một số hình khối",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Các số đến 10 (khối hộp chữ nhật, khối lập phương)",
+            "CTST": "Chủ đề 1. Làm quen với một số hình",
             "KNTT": "Chủ đề 4. Làm quen với một số hình khối"
           },
           "yeu_cau_can_dat": [
@@ -267,8 +267,8 @@
           "pham_vi_so": "Các số đến 10",
           "ten": "Ôn tập học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập học kì 1 (cuối Chủ đề 2)",
+            "CTST": "Ôn tập học kì 1 (cuối Chủ đề 3)",
             "KNTT": "Chủ đề 5. Ôn tập học kì 1"
           },
           "yeu_cau_can_dat": [
@@ -302,8 +302,8 @@
           "pham_vi_so": "Các số đến 100",
           "ten": "Các số đến 100",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Các số trong phạm vi 100",
+            "CTST": "Chủ đề 4. Các số đến 20 & Chủ đề 5. Các số đến 100",
             "KNTT": "Chủ đề 6. Các số đến 100"
           },
           "yeu_cau_can_dat": [
@@ -338,8 +338,8 @@
           "pham_vi_so": "Các số đến 100; đơn vị xăng-ti-mét (cm)",
           "ten": "Độ dài và đo độ dài",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Các số trong phạm vi 100 (đo độ dài)",
+            "CTST": "Chủ đề 4. Các số đến 20 & Chủ đề 5. Các số đến 100 (độ dài, xăng-ti-mét)",
             "KNTT": "Chủ đề 7. Độ dài và đo độ dài"
           },
           "yeu_cau_can_dat": [
@@ -375,8 +375,8 @@
           "pham_vi_so": "Các số đến 100 (cộng, trừ không nhớ)",
           "ten": "Phép cộng, phép trừ (không nhớ) trong phạm vi 100",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Phép cộng, phép trừ trong phạm vi 100",
+            "CTST": "Chủ đề 5. Các số đến 100 (phép cộng, phép trừ trong phạm vi 100)",
             "KNTT": "Chủ đề 8. Phép cộng, phép trừ (không nhớ) trong phạm vi 100"
           },
           "yeu_cau_can_dat": [
@@ -410,8 +410,8 @@
           "pham_vi_so": "Các số đến 100 (xem giờ đúng, các ngày trong tuần)",
           "ten": "Thời gian. Giờ và lịch",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Các số trong phạm vi 100 (xem giờ)",
+            "CTST": "Chủ đề 4. Các số đến 20 & Chủ đề 5. Các số đến 100 (ngày trong tuần, xem giờ, lịch)",
             "KNTT": "Chủ đề 9. Thời gian. Giờ và lịch"
           },
           "yeu_cau_can_dat": [
@@ -442,8 +442,8 @@
           "pham_vi_so": "Các số đến 100",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối năm (cuối Chủ đề 4)",
+            "CTST": "Ôn tập cuối năm (cuối Chủ đề 5)",
             "KNTT": "Chủ đề 10. Ôn tập cuối năm"
           },
           "yeu_cau_can_dat": [
@@ -489,8 +489,8 @@
           "pham_vi_so": "Các số đến 100",
           "ten": "Ôn tập và bổ sung",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Ôn tập lớp 1 – Phép cộng, phép trừ (có nhớ) trong phạm vi 20",
+            "CTST": "Chủ đề 1. Ôn tập và bổ sung",
             "KNTT": "Chủ đề 1. Ôn tập và bổ sung"
           },
           "yeu_cau_can_dat": [
@@ -530,8 +530,8 @@
           "pham_vi_so": "Các số đến 100 (cộng, trừ trong phạm vi 20)",
           "ten": "Phép cộng, phép trừ trong phạm vi 20",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Ôn tập lớp 1 – Phép cộng, phép trừ (có nhớ) trong phạm vi 20",
+            "CTST": "Chủ đề 2. Phép cộng, phép trừ qua 10 trong phạm vi 20",
             "KNTT": "Chủ đề 2. Phép cộng, phép trừ trong phạm vi 20"
           },
           "yeu_cau_can_dat": [
@@ -566,8 +566,8 @@
           "pham_vi_so": "Các số đến 100; ki-lô-gam (kg), lít (l)",
           "ten": "Làm quen với khối lượng, dung tích",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Phép cộng, phép trừ (có nhớ) trong phạm vi 100 (ki-lô-gam, lít)",
+            "CTST": "Chủ đề 2. Phép cộng, phép trừ qua 10 trong phạm vi 20 (lít) & Chủ đề 6. Phép cộng, phép trừ trong phạm vi 1 000 (ki-lô-gam)",
             "KNTT": "Chủ đề 3. Làm quen với khối lượng, dung tích"
           },
           "yeu_cau_can_dat": [
@@ -604,8 +604,8 @@
           "pham_vi_so": "Các số đến 100 (cộng, trừ có nhớ)",
           "ten": "Phép cộng, phép trừ (có nhớ) trong phạm vi 100",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Phép cộng, phép trừ (có nhớ) trong phạm vi 100",
+            "CTST": "Chủ đề 3. Phép cộng, phép trừ có nhớ trong phạm vi 100",
             "KNTT": "Chủ đề 4. Phép cộng, phép trừ (có nhớ) trong phạm vi 100"
           },
           "yeu_cau_can_dat": [
@@ -640,8 +640,8 @@
           "pham_vi_so": "Các số đến 100",
           "ten": "Làm quen với hình phẳng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Phép cộng, phép trừ (có nhớ) trong phạm vi 100 (hình tứ giác, điểm, đoạn thẳng, đường gấp khúc)",
+            "CTST": "Chủ đề 1, 2 & Chủ đề 5 (điểm, đoạn thẳng, đường thẳng, đường cong, đường gấp khúc, hình tứ giác)",
             "KNTT": "Chủ đề 5. Làm quen với hình phẳng"
           },
           "yeu_cau_can_dat": [
@@ -676,8 +676,8 @@
           "pham_vi_so": "Các số đến 100 (ngày, giờ, phút, tháng)",
           "ten": "Ngày - giờ, giờ - phút, ngày - tháng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Phép nhân, phép chia (ngày - giờ, giờ - phút, ngày - tháng)",
+            "CTST": "Chủ đề 4. Phép nhân, phép chia (giờ, phút, xem đồng hồ)",
             "KNTT": "Chủ đề 6. Ngày - giờ, giờ - phút, ngày - tháng"
           },
           "yeu_cau_can_dat": [
@@ -709,8 +709,8 @@
           "pham_vi_so": "Các số đến 100",
           "ten": "Ôn tập học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập chung cuối học kì 1 (cuối Chủ đề 2)",
+            "CTST": "Ôn tập học kì 1",
             "KNTT": "Chủ đề 7. Ôn tập học kì 1"
           },
           "yeu_cau_can_dat": [
@@ -749,8 +749,8 @@
           "pham_vi_so": "Các số đến 100 (nhân 2, 5; chia 2, 5)",
           "ten": "Phép nhân, phép chia",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Phép nhân, phép chia",
+            "CTST": "Chủ đề 4. Phép nhân, phép chia",
             "KNTT": "Chủ đề 8. Phép nhân, phép chia"
           },
           "yeu_cau_can_dat": [
@@ -782,8 +782,8 @@
           "pham_vi_so": "Các số đến 100",
           "ten": "Làm quen với hình khối",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Phép nhân, phép chia (khối trụ, khối cầu)",
+            "CTST": "Chủ đề 5. Các số đến 1 000 (khối trụ, khối cầu)",
             "KNTT": "Chủ đề 9. Làm quen với hình khối"
           },
           "yeu_cau_can_dat": [
@@ -818,8 +818,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Các số trong phạm vi 1000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Các số trong phạm vi 1 000. Phép cộng, phép trừ trong phạm vi 1 000",
+            "CTST": "Chủ đề 5. Các số đến 1 000",
             "KNTT": "Chủ đề 10. Các số trong phạm vi 1000"
           },
           "yeu_cau_can_dat": [
@@ -855,8 +855,8 @@
           "pham_vi_so": "Các số đến 1000; đề-xi-mét (dm), mét (m), ki-lô-mét (km); tiền Việt Nam",
           "ten": "Độ dài và đơn vị đo độ dài. Tiền Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1 (đề-xi-mét) & Chủ đề 4 (mét, ki-lô-mét)",
+            "CTST": "Chủ đề 1 (đề-xi-mét) & Chủ đề 5 (mét, ki-lô-mét) & Chủ đề 6 (tiền Việt Nam)",
             "KNTT": "Chủ đề 11. Độ dài và đơn vị đo độ dài. Tiền Việt Nam"
           },
           "yeu_cau_can_dat": [
@@ -892,8 +892,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Phép cộng, phép trừ trong phạm vi 1000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Các số trong phạm vi 1 000. Phép cộng, phép trừ trong phạm vi 1 000",
+            "CTST": "Chủ đề 6. Phép cộng, phép trừ trong phạm vi 1 000",
             "KNTT": "Chủ đề 12. Phép cộng, phép trừ trong phạm vi 1000"
           },
           "yeu_cau_can_dat": [
@@ -927,8 +927,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Làm quen với yếu tố thống kê, xác suất",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Tích hợp trong Chủ đề 4 (kiểm đếm, biểu đồ tranh, chắc chắn - có thể - không thể)",
+            "CTST": "Tích hợp trong Chủ đề 3 & Chủ đề 6 (biểu đồ tranh, chắc chắn - có thể - không thể)",
             "KNTT": "Chủ đề 13. Làm quen với yếu tố thống kê, xác suất"
           },
           "yeu_cau_can_dat": [
@@ -964,8 +964,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập chung cuối năm học (cuối Chủ đề 4)",
+            "CTST": "Ôn tập cuối năm",
             "KNTT": "Chủ đề 14. Ôn tập cuối năm"
           },
           "yeu_cau_can_dat": [
@@ -1013,8 +1013,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Ôn tập và bổ sung",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Bảng nhân, bảng chia (phần ôn tập)",
+            "CTST": "Chủ đề 1. Ôn tập và bổ sung",
             "KNTT": "Chủ đề 1. Ôn tập và bổ sung"
           },
           "yeu_cau_can_dat": [
@@ -1054,8 +1054,8 @@
           "pham_vi_so": "Các số đến 1000 (bảng nhân, bảng chia 2-9)",
           "ten": "Bảng nhân, bảng chia",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Bảng nhân, bảng chia",
+            "CTST": "Chủ đề 2. Phép nhân, phép chia trong phạm vi 1 000 (bảng nhân, chia; một phần mấy)",
             "KNTT": "Chủ đề 2. Bảng nhân, bảng chia"
           },
           "yeu_cau_can_dat": [
@@ -1095,8 +1095,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Làm quen với hình phẳng, hình khối",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Các số trong phạm vi 100 000 (hình phẳng, hình khối)",
+            "CTST": "Chủ đề 1, 2 & Chủ đề 3 (hình phẳng, khối hộp chữ nhật, khối lập phương)",
             "KNTT": "Chủ đề 3. Làm quen với hình phẳng, hình khối"
           },
           "yeu_cau_can_dat": [
@@ -1138,8 +1138,8 @@
           "pham_vi_so": "Các số đến 1000 (nhân, chia trong phạm vi 100)",
           "ten": "Phép nhân, phép chia trong phạm vi 100",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Nhân, chia các số trong phạm vi 1 000 (phạm vi 100)",
+            "CTST": "Chủ đề 2. Phép nhân, phép chia trong phạm vi 1 000 (phạm vi 100)",
             "KNTT": "Chủ đề 4. Phép nhân, phép chia trong phạm vi 100"
           },
           "yeu_cau_can_dat": [
@@ -1178,8 +1178,8 @@
           "pham_vi_so": "Các số đến 1000; mi-li-mét (mm), gam (g), mi-li-lít (ml), độ C",
           "ten": "Một số đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Bảng nhân, bảng chia (mi-li-mét, gam)",
+            "CTST": "Chủ đề 1 (mi-li-mét) & Chủ đề 3 (gam, mi-li-lít)",
             "KNTT": "Chủ đề 5. Một số đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ"
           },
           "yeu_cau_can_dat": [
@@ -1215,8 +1215,8 @@
           "pham_vi_so": "Các số đến 1000 (nhân, chia trong phạm vi 1000)",
           "ten": "Phép nhân, phép chia trong phạm vi 1000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Nhân, chia các số trong phạm vi 1 000",
+            "CTST": "Chủ đề 2. Phép nhân, phép chia trong phạm vi 1 000",
             "KNTT": "Chủ đề 6. Phép nhân, phép chia trong phạm vi 1000"
           },
           "yeu_cau_can_dat": [
@@ -1248,8 +1248,8 @@
           "pham_vi_so": "Các số đến 1000",
           "ten": "Ôn tập học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối học kì 1 (cuối Chủ đề 2)",
+            "CTST": "Ôn tập cuối học kì I",
             "KNTT": "Chủ đề 7. Ôn tập học kì 1"
           },
           "yeu_cau_can_dat": [
@@ -1284,8 +1284,8 @@
           "pham_vi_so": "Các số đến 10000",
           "ten": "Các số đến 10000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Các số trong phạm vi 100 000 (các số đến 10 000, La Mã, làm tròn)",
+            "CTST": "Chủ đề 3. Các số đến 10 000",
             "KNTT": "Chủ đề 8. Các số đến 10000"
           },
           "yeu_cau_can_dat": [
@@ -1322,8 +1322,8 @@
           "pham_vi_so": "Các số đến 10000",
           "ten": "Chu vi, diện tích một số hình phẳng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Cộng, trừ, nhân, chia trong phạm vi 100 000 (diện tích, xăng-ti-mét vuông)",
+            "CTST": "Chủ đề 3 (chu vi) & Chủ đề 4 (diện tích, xăng-ti-mét vuông)",
             "KNTT": "Chủ đề 9. Chu vi, diện tích một số hình phẳng"
           },
           "yeu_cau_can_dat": [
@@ -1359,8 +1359,8 @@
           "pham_vi_so": "Các số đến 10000",
           "ten": "Cộng, trừ, nhân, chia trong phạm vi 10000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Cộng, trừ, nhân, chia trong phạm vi 100 000",
+            "CTST": "Chủ đề 3. Các số đến 10 000",
             "KNTT": "Chủ đề 10. Cộng, trừ, nhân, chia trong phạm vi 10000"
           },
           "yeu_cau_can_dat": [
@@ -1394,8 +1394,8 @@
           "pham_vi_so": "Các số đến 100000",
           "ten": "Các số đến 100000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Các số trong phạm vi 100 000",
+            "CTST": "Chủ đề 4. Các số đến 100 000",
             "KNTT": "Chủ đề 11. Các số đến 100000"
           },
           "yeu_cau_can_dat": [
@@ -1429,8 +1429,8 @@
           "pham_vi_so": "Các số đến 100000 (cộng, trừ)",
           "ten": "Cộng, trừ trong phạm vi 100000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Cộng, trừ, nhân, chia trong phạm vi 100 000 (phép cộng, phép trừ)",
+            "CTST": "Chủ đề 4. Các số đến 100 000 (phép cộng, phép trừ)",
             "KNTT": "Chủ đề 12. Cộng, trừ trong phạm vi 100000"
           },
           "yeu_cau_can_dat": [
@@ -1465,8 +1465,8 @@
           "pham_vi_so": "Các số đến 100000",
           "ten": "Xem đồng hồ. Tháng - năm. Tiền Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3 (xem đồng hồ, tháng - năm) & Chủ đề 4 (tiền Việt Nam)",
+            "CTST": "Chủ đề 1, 2 (xem đồng hồ) & Chủ đề 3 (tháng, năm) & Chủ đề 4 (tiền Việt Nam)",
             "KNTT": "Chủ đề 13. Xem đồng hồ. Tháng - năm. Tiền Việt Nam"
           },
           "yeu_cau_can_dat": [
@@ -1500,8 +1500,8 @@
           "pham_vi_so": "Các số đến 100000 (nhân, chia)",
           "ten": "Nhân, chia trong phạm vi 100000",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Cộng, trừ, nhân, chia trong phạm vi 100 000 (phép nhân, phép chia)",
+            "CTST": "Chủ đề 4. Các số đến 100 000 (phép nhân, phép chia)",
             "KNTT": "Chủ đề 14. Nhân, chia trong phạm vi 100000"
           },
           "yeu_cau_can_dat": [
@@ -1535,8 +1535,8 @@
           "pham_vi_so": "Các số đến 100000",
           "ten": "Làm quen với yếu tố thống kê, xác suất",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Cộng, trừ, nhân, chia trong phạm vi 100 000 (thống kê, xác suất)",
+            "CTST": "Chủ đề 2 & Chủ đề 3 (bảng thống kê số liệu, khả năng xảy ra)",
             "KNTT": "Chủ đề 15. Làm quen với yếu tố thống kê, xác suất"
           },
           "yeu_cau_can_dat": [
@@ -1569,8 +1569,8 @@
           "pham_vi_so": "Các số đến 100000",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối năm (cuối Chủ đề 4)",
+            "CTST": "Ôn tập cuối năm",
             "KNTT": "Chủ đề 16. Ôn tập cuối năm"
           },
           "yeu_cau_can_dat": [
@@ -1615,8 +1615,8 @@
           "pham_vi_so": "Các số đến 100000",
           "ten": "Ôn tập và bổ sung",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Số tự nhiên (phần ôn tập)",
+            "CTST": "Chủ đề 1. Ôn tập và bổ sung",
             "KNTT": "Chủ đề 1. Ôn tập và bổ sung"
           },
           "yeu_cau_can_dat": [
@@ -1651,8 +1651,8 @@
           "pham_vi_so": "Các số đến 100000 (đo góc bằng độ)",
           "ten": "Góc và đơn vị đo góc",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Số tự nhiên (góc nhọn, góc tù, góc bẹt, đơn vị đo góc)",
+            "CTST": "Chủ đề 2. Số tự nhiên (số đo góc, góc nhọn, góc tù, góc bẹt)",
             "KNTT": "Chủ đề 2. Góc và đơn vị đo góc"
           },
           "yeu_cau_can_dat": [
@@ -1689,8 +1689,8 @@
           "pham_vi_so": "Số có nhiều chữ số (đến lớp triệu)",
           "ten": "Số có nhiều chữ số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Số tự nhiên",
+            "CTST": "Chủ đề 2. Số tự nhiên",
             "KNTT": "Chủ đề 3. Số có nhiều chữ số"
           },
           "yeu_cau_can_dat": [
@@ -1729,8 +1729,8 @@
           "pham_vi_so": "Số có nhiều chữ số; yến, tạ, tấn; dm2, m2, mm2; giây, thế kỉ",
           "ten": "Một số đơn vị đo đại lượng",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1 (yến, tạ, tấn, giây, thế kỉ) & Chủ đề 4 (m², dm², mm²)",
+            "CTST": "Chủ đề 1 (dm², m²) & Chủ đề 2 (yến, tạ, tấn, giây, thế kỉ)",
             "KNTT": "Chủ đề 4. Một số đơn vị đo đại lượng"
           },
           "yeu_cau_can_dat": [
@@ -1765,8 +1765,8 @@
           "pham_vi_so": "Số có nhiều chữ số (cộng, trừ)",
           "ten": "Phép cộng và phép trừ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Các phép tính với số tự nhiên (phép cộng, phép trừ)",
+            "CTST": "Chủ đề 3. Các phép tính với số tự nhiên (phép cộng, phép trừ)",
             "KNTT": "Chủ đề 5. Phép cộng và phép trừ"
           },
           "yeu_cau_can_dat": [
@@ -1802,8 +1802,8 @@
           "pham_vi_so": "Số có nhiều chữ số",
           "ten": "Đường thẳng vuông góc. Đường thẳng song song",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1 (hai đường thẳng vuông góc, song song) & Chủ đề 4 (hình bình hành, hình thoi)",
+            "CTST": "Chủ đề 2. Số tự nhiên (hai đường thẳng vuông góc, hai đường thẳng song song)",
             "KNTT": "Chủ đề 6. Đường thẳng vuông góc. Đường thẳng song song"
           },
           "yeu_cau_can_dat": [
@@ -1836,8 +1836,8 @@
           "pham_vi_so": "Số có nhiều chữ số (đến lớp triệu)",
           "ten": "Ôn tập học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập học kì 1 (cuối Chủ đề 2)",
+            "CTST": "Ôn tập cuối học kì 1 (cuối Chủ đề 2)",
             "KNTT": "Chủ đề 7. Ôn tập học kì 1"
           },
           "yeu_cau_can_dat": [
@@ -1880,8 +1880,8 @@
           "pham_vi_so": "Số có nhiều chữ số (nhân, chia)",
           "ten": "Phép nhân và phép chia",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Các phép tính với số tự nhiên (phép nhân, phép chia)",
+            "CTST": "Chủ đề 3. Các phép tính với số tự nhiên (phép nhân, phép chia)",
             "KNTT": "Chủ đề 8. Phép nhân và phép chia"
           },
           "yeu_cau_can_dat": [
@@ -1917,8 +1917,8 @@
           "pham_vi_so": "Số có nhiều chữ số",
           "ten": "Làm quen với yếu tố thống kê, xác suất",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Các phép tính với phân số (dãy số liệu, biểu đồ cột, xác suất)",
+            "CTST": "Chủ đề 1. Ôn tập và bổ sung (dãy số liệu, biểu đồ cột, số lần lặp lại)",
             "KNTT": "Chủ đề 9. Làm quen với yếu tố thống kê, xác suất"
           },
           "yeu_cau_can_dat": [
@@ -1957,8 +1957,8 @@
           "pham_vi_so": "Phân số (tử số, mẫu số; phân số bằng nhau)",
           "ten": "Phân số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Phân số",
+            "CTST": "Chủ đề 4. Phân số",
             "KNTT": "Chủ đề 10. Phân số"
           },
           "yeu_cau_can_dat": [
@@ -1992,8 +1992,8 @@
           "pham_vi_so": "Phân số (cộng, trừ)",
           "ten": "Phép cộng, phép trừ phân số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Các phép tính với phân số (phép cộng, phép trừ phân số)",
+            "CTST": "Chủ đề 4. Phân số (phép cộng, phép trừ phân số)",
             "KNTT": "Chủ đề 11. Phép cộng, phép trừ phân số"
           },
           "yeu_cau_can_dat": [
@@ -2028,8 +2028,8 @@
           "pham_vi_so": "Phân số (nhân, chia; tìm phân số của một số)",
           "ten": "Phép nhân, phép chia phân số",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Các phép tính với phân số (phép nhân, phép chia phân số)",
+            "CTST": "Chủ đề 4. Phân số (phép nhân, phép chia phân số)",
             "KNTT": "Chủ đề 12. Phép nhân, phép chia phân số"
           },
           "yeu_cau_can_dat": [
@@ -2064,8 +2064,8 @@
           "pham_vi_so": "Số tự nhiên đến lớp triệu; phân số",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối năm (cuối Chủ đề 4)",
+            "CTST": "Ôn tập cuối năm học (cuối Chủ đề 4)",
             "KNTT": "Chủ đề 13. Ôn tập cuối năm"
           },
           "yeu_cau_can_dat": [
@@ -2115,8 +2115,8 @@
           "pham_vi_so": "Số tự nhiên; phân số; hỗn số",
           "ten": "Ôn tập và bổ sung",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Ôn tập và bổ sung về số tự nhiên, phân số. Số thập phân",
+            "CTST": "Chủ đề 1. Ôn tập và bổ sung",
             "KNTT": "Chủ đề 1. Ôn tập và bổ sung"
           },
           "yeu_cau_can_dat": [
@@ -2153,8 +2153,8 @@
           "pham_vi_so": "Số thập phân",
           "ten": "Số thập phân",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Ôn tập và bổ sung về số tự nhiên, phân số. Số thập phân",
+            "CTST": "Chủ đề 2. Số thập phân",
             "KNTT": "Chủ đề 2. Số thập phân"
           },
           "yeu_cau_can_dat": [
@@ -2189,8 +2189,8 @@
           "pham_vi_so": "Số thập phân; ki-lô-mét vuông (km2), héc-ta (ha)",
           "ten": "Một số đơn vị đo diện tích",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1. Ôn tập và bổ sung về số tự nhiên, phân số. Số thập phân (héc-ta, ki-lô-mét vuông)",
+            "CTST": "Chủ đề 1. Ôn tập và bổ sung (héc-ta, ki-lô-mét vuông)",
             "KNTT": "Chủ đề 3. Một số đơn vị đo diện tích"
           },
           "yeu_cau_can_dat": [
@@ -2226,8 +2226,8 @@
           "pham_vi_so": "Số thập phân (cộng, trừ, nhân, chia)",
           "ten": "Các phép tính với số thập phân",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 2. Các phép tính với số thập phân",
+            "CTST": "Chủ đề 2. Số thập phân (cộng, trừ, nhân, chia số thập phân)",
             "KNTT": "Chủ đề 4. Các phép tính với số thập phân"
           },
           "yeu_cau_can_dat": [
@@ -2265,8 +2265,8 @@
           "pham_vi_so": "Số thập phân (diện tích hình tam giác, hình thang, hình tròn)",
           "ten": "Một số hình phẳng. Chu vi và diện tích",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Hình học và đo lường (hình tam giác, hình thang, hình tròn)",
+            "CTST": "Chủ đề 3. Hình tam giác, hình thang, hình tròn",
             "KNTT": "Chủ đề 5. Một số hình phẳng. Chu vi và diện tích"
           },
           "yeu_cau_can_dat": [
@@ -2300,8 +2300,8 @@
           "pham_vi_so": "Số thập phân",
           "ten": "Ôn tập học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập học kì 1 (trong Chủ đề 2 & Chủ đề 3)",
+            "CTST": "Chủ đề 4. Ôn tập học kì 1",
             "KNTT": "Chủ đề 6. Ôn tập học kì 1"
           },
           "yeu_cau_can_dat": [
@@ -2341,8 +2341,8 @@
           "pham_vi_so": "Số thập phân; tỉ số phần trăm",
           "ten": "Tỉ số và các bài toán liên quan",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 1 (tỉ số) & Chủ đề 2 (tỉ số phần trăm)",
+            "CTST": "Chủ đề 1 (tỉ số, tỉ lệ bản đồ) & Chủ đề 5. Tỉ số phần trăm",
             "KNTT": "Chủ đề 7. Tỉ số và các bài toán liên quan"
           },
           "yeu_cau_can_dat": [
@@ -2379,8 +2379,8 @@
           "pham_vi_so": "Số thập phân; xăng-ti-mét khối (cm3), đề-xi-mét khối (dm3), mét khối (m3)",
           "ten": "Thể tích. Đơn vị đo thể tích",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Hình học và đo lường (thể tích, đơn vị đo thể tích)",
+            "CTST": "Chủ đề 6. Hình hộp chữ nhật, hình lập phương, hình trụ (thể tích, đơn vị đo thể tích)",
             "KNTT": "Chủ đề 8. Thể tích. Đơn vị đo thể tích"
           },
           "yeu_cau_can_dat": [
@@ -2419,8 +2419,8 @@
           "pham_vi_so": "Số thập phân",
           "ten": "Diện tích và thể tích của một số hình khối",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Hình học và đo lường (hình hộp chữ nhật, hình lập phương, hình trụ)",
+            "CTST": "Chủ đề 6. Hình hộp chữ nhật, hình lập phương, hình trụ",
             "KNTT": "Chủ đề 9. Diện tích và thể tích của một số hình khối"
           },
           "yeu_cau_can_dat": [
@@ -2458,8 +2458,8 @@
           "pham_vi_so": "Số thập phân; số đo thời gian; vận tốc",
           "ten": "Số đo thời gian. Vận tốc. Các bài toán liên quan đến chuyển động đều",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 3. Hình học và đo lường (số đo thời gian, chuyển động đều)",
+            "CTST": "Chủ đề 7. Số đo thời gian. Vận tốc, quãng đường, thời gian",
             "KNTT": "Chủ đề 10. Số đo thời gian. Vận tốc. Các bài toán liên quan đến chuyển động đều"
           },
           "yeu_cau_can_dat": [
@@ -2495,8 +2495,8 @@
           "pham_vi_so": "Số thập phân",
           "ten": "Một số yếu tố thống kê và xác suất",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề 4. Thống kê và xác suất",
+            "CTST": "Chủ đề 5. Tỉ số phần trăm (biểu đồ hình quạt tròn) & Chủ đề 8 (xác suất)",
             "KNTT": "Chủ đề 11. Một số yếu tố thống kê và xác suất"
           },
           "yeu_cau_can_dat": [
@@ -2531,8 +2531,8 @@
           "pham_vi_so": "Số tự nhiên, phân số, số thập phân",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối năm",
+            "CTST": "Chủ đề 8. Ôn tập cuối năm",
             "KNTT": "Chủ đề 12. Ôn tập cuối năm"
           },
           "yeu_cau_can_dat": [

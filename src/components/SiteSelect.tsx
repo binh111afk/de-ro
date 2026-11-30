@@ -55,20 +55,18 @@ export function SiteSelect<K extends string>({
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return
-      if (inline) {
-        e.preventDefault()
-        e.stopPropagation()
-      }
-      if (inline || searchable) triggerRef.current?.focus({ preventScroll: true })
+      e.preventDefault()
+      e.stopPropagation()
+      triggerRef.current?.focus({ preventScroll: true })
       setOpen(false)
     }
     // capture: vẫn nhận được khi khung chứa (vd BankModal) chặn mousedown bằng stopPropagation,
     // nếu không thì mở ô khác mà ô cũ không đóng
     document.addEventListener('mousedown', onDown, true)
-    document.addEventListener('keydown', onKey)
+    document.addEventListener('keydown', onKey, true)
     return () => {
       document.removeEventListener('mousedown', onDown, true)
-      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('keydown', onKey, true)
     }
   }, [inline, open, searchable])
 

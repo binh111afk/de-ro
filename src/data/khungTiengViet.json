@@ -139,8 +139,8 @@
           "luu_y_ra_de": "Đây là phần làm quen, không ra đề kiểm tra định kì; chỉ dùng để đánh giá thường xuyên bằng quan sát.",
           "ten": "Chào em vào lớp 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Mở đầu: Làm quen với các nét chữ cơ bản",
+            "CTST": "Làm quen với lớp 1 (mở đầu Chủ đề 1. Những bài học đầu tiên)",
             "KNTT": "Chào em vào lớp 1"
           },
           "van_ban_trong_sach": [],
@@ -177,8 +177,8 @@
           "luu_y_ra_de": "Đề kiểm tra chỉ dùng âm, vần đã học tới thời điểm kiểm tra; tuyệt đối không ra vần chưa học.",
           "ten": "Học âm, chữ cái và dấu thanh",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 1–31: Học vần – Âm, chữ cái và dấu thanh",
+            "CTST": "Chủ đề 1–6: Những bài học đầu tiên – Đi sở thú (Học âm, chữ cái và dấu thanh)",
             "KNTT": "Bài 1-30: Học âm, chữ cái và dấu thanh"
           },
           "van_ban_trong_sach": [
@@ -225,8 +225,8 @@
           "luu_y_ra_de": "Bài 23, 24 đã xuất hiện vần ia, ua, ưa trong khi học âm th; ranh giới âm - vần ở Bài 30/31 là theo giai đoạn chính của sách.",
           "ten": "Học vần",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 32–83 (Tập 1) và phần Học vần đầu Tập 2",
+            "CTST": "Chủ đề 7–17 và đầu Tập 2: Thể thao – Vườn ươm và các vần nâng cao (Học vần)",
             "KNTT": "Bài 31-80: Học vần"
           },
           "van_ban_trong_sach": [
@@ -261,8 +261,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối học kì 1 là toàn bộ tập 1; không ra nội dung tập 2.",
           "ten": "Ôn tập học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối học kì 1 (cuối Tập 1)",
+            "CTST": "Chủ đề 18. Những điều em đã học (Ôn tập cuối học kì 1)",
             "KNTT": "Ôn tập học kì 1"
           },
           "van_ban_trong_sach": [],
@@ -298,8 +298,8 @@
           "luu_y_ra_de": "Văn bản đọc hiểu trong đề nên lấy trong chủ điểm hoặc văn bản mới cùng chủ điểm, độ dài tương đương văn bản trong sách.",
           "ten": "Tôi và các bạn",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Chủ điểm Trường học (tình bạn, lớp học)",
+            "CTST": "Chủ đề 24. Những người bạn đầu tiên; Chủ đề 27. Bạn cùng học cùng chơi",
             "KNTT": "Chủ điểm 1. Tôi và các bạn"
           },
           "van_ban_trong_sach": [
@@ -342,8 +342,8 @@
           "luu_y_ra_de": "Ưu tiên văn bản về tình cảm gia đình; câu hỏi đọc hiểu chỉ hỏi chi tiết có trong văn bản.",
           "ten": "Mái ấm gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Chủ điểm Gia đình",
+            "CTST": "Chủ đề 25. Mẹ và cô (phần Gia đình)",
             "KNTT": "Chủ điểm 2. Mái ấm gia đình"
           },
           "van_ban_trong_sach": [
@@ -387,8 +387,8 @@
           "luu_y_ra_de": "Văn bản thơ trong chủ điểm (Đi học, Giờ ra chơi) chỉ dùng để đọc thành tiếng, không ra câu hỏi phân tích thơ.",
           "ten": "Mái trường mến yêu",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Chủ điểm Trường học",
+            "CTST": "Chủ đề 28. Trong chiếc cặp của em; Chủ đề 29. Đường đến trường",
             "KNTT": "Chủ điểm 3. Mái trường mến yêu"
           },
           "van_ban_trong_sach": [
@@ -431,8 +431,8 @@
           "luu_y_ra_de": "Câu hỏi đọc hiểu gắn với kĩ năng sống (vệ sinh, an toàn, ứng xử); không ra câu hỏi suy luận vượt quá nội dung văn bản.",
           "ten": "Điều em cần biết",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Kĩ năng sống và nề nếp (Gia đình, Trường học)",
+            "CTST": "Chủ đề 20. Ngày tuyệt vời; Chủ đề 33. Chúng mình thật đặc biệt",
             "KNTT": "Chủ điểm 4. Điều em cần biết"
           },
           "van_ban_trong_sach": [
@@ -474,8 +474,8 @@
           "luu_y_ra_de": "Truyện ngụ ngôn chỉ hỏi bài học rút ra ở mức đơn giản, gắn với một chi tiết trong truyện; không yêu cầu phân tích nhân vật.",
           "ten": "Bài học từ cuộc sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Truyện kể và bài học cuộc sống (Gia đình, Trường học, Thiên nhiên)",
+            "CTST": "Chủ đề 26. Những người bạn im lặng; Chủ đề 33. Chúng mình thật đặc biệt",
             "KNTT": "Chủ điểm 5. Bài học từ cuộc sống"
           },
           "van_ban_trong_sach": [
@@ -517,8 +517,8 @@
           "luu_y_ra_de": "Văn bản thông tin về thiên nhiên chỉ hỏi chi tiết có trong văn bản; không ra câu hỏi kiến thức khoa học ngoài sách.",
           "ten": "Thiên nhiên kì thú",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Chủ điểm Thiên nhiên",
+            "CTST": "Chủ đề 19. Ngàn hoa khoe sắc; Chủ đề 21. Những bông hoa nhỏ; Chủ đề 22. Mưa và nắng",
             "KNTT": "Chủ điểm 6. Thiên nhiên kì thú"
           },
           "van_ban_trong_sach": [
@@ -562,8 +562,8 @@
           "luu_y_ra_de": "Văn bản thơ trong chủ điểm chỉ dùng để đọc thành tiếng và cảm nhận; không ra câu hỏi phân tích biện pháp tu từ.",
           "ten": "Thế giới trong mắt em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Chủ điểm Thiên nhiên (cảnh vật quanh em)",
+            "CTST": "Chủ đề 22. Mưa và nắng; Chủ đề 30. Làng quê yên bình; Chủ đề 31. Phố xá nhộn nhịp",
             "KNTT": "Chủ điểm 7. Thế giới trong mắt em"
           },
           "van_ban_trong_sach": [
@@ -608,8 +608,8 @@
           "luu_y_ra_de": "Văn bản về đất nước, con người chỉ hỏi chi tiết có trong văn bản; không ra câu hỏi kiến thức lịch sử, địa lí ngoài sách.",
           "ten": "Đất nước và con người",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Luyện tập tổng hợp: Chủ điểm Thiên nhiên – Đất nước",
+            "CTST": "Chủ đề 23. Tết quê em; Chủ đề 30. Làng quê yên bình; Chủ đề 32. Biển đảo yêu thương",
             "KNTT": "Chủ điểm 8. Đất nước và con người"
           },
           "van_ban_trong_sach": [
@@ -648,8 +648,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối năm là toàn bộ chương trình lớp 1; văn bản đọc hiểu trong đề lấy trong các chủ điểm đã học hoặc văn bản mới cùng chủ điểm.",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập cuối năm học (cuối Tập 2)",
+            "CTST": "Chủ đề 34. Gửi lời chào lớp một; Chủ đề 35. Những điều em đã học (Ôn tập cuối năm)",
             "KNTT": "Ôn tập và đánh giá cuối năm học"
           },
           "van_ban_trong_sach": [],
@@ -702,8 +702,8 @@
           "luu_y_ra_de": "Lớp 2 bắt đầu viết đoạn văn và luyện từ và câu; đề nên có cả 4 phần: đọc hiểu, chính tả, luyện từ và câu, viết đoạn.",
           "ten": "Em lớn lên từng ngày",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em là búp măng non: Bài 1. Cuộc sống quanh em; Bài 2. Thời gian của em",
+            "CTST": "Chủ điểm 1. Em đã lớn hơn; Chủ điểm 2. Mỗi người một vẻ",
             "KNTT": "Chủ điểm 1. Em lớn lên từng ngày"
           },
           "van_ban_trong_sach": [
@@ -753,8 +753,8 @@
           "luu_y_ra_de": "Chủ điểm này có nhiều văn bản dạng danh sách, thời khóa biểu; đề đọc hiểu có thể dùng văn bản thông tin ngắn dạng danh sách.",
           "ten": "Đi học vui sao",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em là búp măng non: Bài 5–8 (Ngôi nhà thứ hai, Thầy cô của em, Em đi học, Em yêu thầy cô)",
+            "CTST": "Chủ điểm 6. Ngôi nhà thứ hai; Chủ điểm 7. Bạn thân ở trường",
             "KNTT": "Chủ điểm 2. Đi học vui sao"
           },
           "van_ban_trong_sach": [
@@ -792,8 +792,8 @@
           "luu_y_ra_de": "Phạm vi ôn tập giữa học kì 1 là chủ điểm 1 và 2; không ra nội dung chủ điểm 3, 4.",
           "ten": "Ôn tập giữa học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập giữa học kì I",
+            "CTST": "Ôn tập giữa học kì I (Tuần 9)",
             "KNTT": "Ôn tập giữa học kì 1"
           },
           "van_ban_trong_sach": [],
@@ -834,8 +834,8 @@
           "luu_y_ra_de": "Chủ điểm về tình bạn và trò chơi; câu hỏi đọc hiểu nên hỏi về cảm xúc, tình cảm bạn bè ở mức nhận biết.",
           "ten": "Niềm vui tuổi thơ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em là búp măng non: Bài 3. Bạn bè của em; Bài 4. Em yêu bạn bè",
+            "CTST": "Chủ điểm 5. Những người bạn nhỏ",
             "KNTT": "Chủ điểm 3. Niềm vui tuổi thơ"
           },
           "van_ban_trong_sach": [
@@ -885,8 +885,8 @@
           "luu_y_ra_de": "Chủ điểm về tình cảm gia đình; đề viết đoạn nên cho đề mở về người thân, tránh đề yêu cầu kể chuyện dài.",
           "ten": "Mái ấm gia đình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em ở nhà: Bài 19–22 (Tập 2)",
+            "CTST": "Chủ điểm 3. Bố mẹ yêu thương; Chủ điểm 4. Ông bà yêu quý",
             "KNTT": "Chủ điểm 4. Mái ấm gia đình"
           },
           "van_ban_trong_sach": [
@@ -924,8 +924,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối học kì 1 là toàn bộ chủ điểm 1-4; không ra nội dung học kì 2.",
           "ten": "Ôn tập cuối học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 18. Ôn tập cuối học kì I",
+            "CTST": "Ôn tập cuối học kì I (Tuần 18)",
             "KNTT": "Ôn tập và Đánh giá cuối học kì 1"
           },
           "van_ban_trong_sach": [],
@@ -966,8 +966,8 @@
           "luu_y_ra_de": "Văn bản về thiên nhiên, mùa trong năm; câu hỏi đọc hiểu chỉ hỏi chi tiết có trong văn bản.",
           "ten": "Vẻ đẹp quanh em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em yêu thiên nhiên: Bài 26. Cây cối; Bài 27. Mùa màng; Bài 28. Bốn mùa",
+            "CTST": "Chủ điểm 9. Nơi chốn thân quen; Chủ điểm 10. Bốn mùa tươi đẹp",
             "KNTT": "Chủ điểm 5. Vẻ đẹp quanh em"
           },
           "van_ban_trong_sach": [
@@ -1017,8 +1017,8 @@
           "luu_y_ra_de": "Văn bản về động vật, thực vật và bảo vệ môi trường; không ra câu hỏi kiến thức khoa học ngoài sách.",
           "ten": "Hành tinh xanh của em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em yêu thiên nhiên: Bài 23. Chim chóc; Bài 24. Muông thú; Bài 25. Sông biển",
+            "CTST": "Chủ điểm 11. Thiên nhiên muôn màu; Chủ điểm 15. Bài ca Trái Đất",
             "KNTT": "Chủ điểm 6. Hành tinh xanh của em"
           },
           "van_ban_trong_sach": [
@@ -1056,8 +1056,8 @@
           "luu_y_ra_de": "Phạm vi ôn tập giữa học kì 2 là chủ điểm 5 và 6; không ra nội dung chủ điểm 7, 8, 9.",
           "ten": "Ôn tập giữa học kì 2",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập giữa học kì II",
+            "CTST": "Ôn tập giữa học kì II (Tuần 27)",
             "KNTT": "Ôn tập giữa học kì 2"
           },
           "van_ban_trong_sach": [],
@@ -1094,8 +1094,8 @@
           "luu_y_ra_de": "Chủ điểm chỉ có 4 bài; đề kiểm tra nên kết hợp với chủ điểm 8, 9 khi ra đề cuối năm.",
           "ten": "Giao tiếp và kết nối",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em ở nhà: Bài 19. Bạn trong nhà; Chủ điểm Em yêu Tổ quốc Việt Nam: Bài 33. Những người quanh ta",
+            "CTST": "Chủ điểm 7. Bạn thân ở trường và các bài kĩ năng giao tiếp, kết nối",
             "KNTT": "Chủ điểm 7. Giao tiếp và kết nối"
           },
           "van_ban_trong_sach": [
@@ -1137,8 +1137,8 @@
           "luu_y_ra_de": "Truyện lịch sử chỉ hỏi chi tiết có trong truyện; không ra câu hỏi kiến thức lịch sử ngoài sách.",
           "ten": "Con người Việt Nam",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em yêu Tổ quốc Việt Nam: Bài 31. Bác Hồ kính yêu; Bài 33. Những người quanh ta; Bài 34. Thiếu nhi Việt Nam",
+            "CTST": "Chủ điểm 8. Nghề nào cũng quý; Chủ điểm 13. Bác Hồ kính yêu",
             "KNTT": "Chủ điểm 8. Con người Việt Nam"
           },
           "van_ban_trong_sach": [
@@ -1182,8 +1182,8 @@
           "luu_y_ra_de": "Văn bản về quê hương, đất nước; câu hỏi đọc hiểu chỉ hỏi chi tiết có trong văn bản.",
           "ten": "Việt Nam quê hương em",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Em yêu Tổ quốc Việt Nam: Bài 29. Đất nước mình đẹp lắm; Bài 30. Quê hương em; Bài 32. Cờ đỏ sao vàng",
+            "CTST": "Chủ điểm 12. Sắc màu quê hương; Chủ điểm 14. Việt Nam mến yêu",
             "KNTT": "Chủ điểm 9. Việt Nam quê hương em"
           },
           "van_ban_trong_sach": [
@@ -1219,8 +1219,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối năm là toàn bộ chương trình lớp 2; văn bản đọc hiểu trong đề lấy trong các chủ điểm đã học hoặc văn bản mới cùng chủ điểm.",
           "ten": "Ôn tập cuối học kì 2",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 35. Ôn tập cuối năm",
+            "CTST": "Ôn tập cuối học kì II (Tuần 35)",
             "KNTT": "Ôn tập và đánh giá cuối học kì 2"
           },
           "van_ban_trong_sach": [],
@@ -1271,8 +1271,8 @@
           "luu_y_ra_de": "Lớp 3 bắt đầu viết đoạn văn 5-7 câu; đề viết đoạn nên cho đề mở về trải nghiệm, hoạt động quen thuộc.",
           "ten": "Những trải nghiệm thú vị",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Măng non: Bài 2. Em đã lớn; Bài 3. Niềm vui của em",
+            "CTST": "Chủ điểm 1. Vào năm học mới; Chủ điểm 5. Ước mơ tuổi thơ",
             "KNTT": "Chủ điểm 1. Những trải nghiệm thú vị"
           },
           "van_ban_trong_sach": [
@@ -1322,8 +1322,8 @@
           "luu_y_ra_de": "Văn bản thơ trong chủ điểm (Đi học vui sao, Bàn tay cô giáo) chỉ dùng để đọc thành tiếng và cảm nhận; không ra câu hỏi phân tích thơ.",
           "ten": "Cổng trường rộng mở",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Măng non: Bài 1. Chào năm học mới; Chủ đề Cộng đồng: Bài 8. Trẻ em như búp trên cành",
+            "CTST": "Chủ điểm 2. Mái trường mến yêu; Chủ điểm 4. Em là đội viên",
             "KNTT": "Chủ điểm 2. Cổng trường rộng mở"
           },
           "van_ban_trong_sach": [
@@ -1361,8 +1361,8 @@
           "luu_y_ra_de": "Phạm vi ôn tập giữa học kì 1 là chủ điểm 1 và 2; không ra nội dung chủ điểm 3, 4.",
           "ten": "Ôn tập giữa học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 5. Ôn tập giữa học kì I",
+            "CTST": "Ôn tập giữa học kì 1 (Tuần 9)",
             "KNTT": "Ôn tập giữa học kì 1"
           },
           "van_ban_trong_sach": [],
@@ -1403,8 +1403,8 @@
           "luu_y_ra_de": "Chủ điểm về tình cảm gia đình; đề viết đoạn nên cho đề mở về người thân, tránh đề yêu cầu kể chuyện dài.",
           "ten": "Mái nhà yêu thương",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Măng non: Bài 4. Mái ấm gia đình",
+            "CTST": "Chủ điểm 8. Mái ấm gia đình",
             "KNTT": "Chủ điểm 3. Mái nhà yêu thương"
           },
           "van_ban_trong_sach": [
@@ -1454,8 +1454,8 @@
           "luu_y_ra_de": "Văn bản về cộng đồng, nghề nghiệp; câu hỏi đọc hiểu chỉ hỏi chi tiết có trong văn bản.",
           "ten": "Cộng đồng gắn bó",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Cộng đồng: Bài 6. Yêu thương, chia sẻ; Bài 7. Khối óc và bàn tay; Bài 9. Cộng đồng gắn kết",
+            "CTST": "Chủ điểm 7. Vòng tay bè bạn",
             "KNTT": "Chủ điểm 4. Cộng đồng gắn bó"
           },
           "van_ban_trong_sach": [
@@ -1493,8 +1493,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối học kì 1 là toàn bộ chủ điểm 1-4; không ra nội dung học kì 2.",
           "ten": "Ôn tập cuối học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 10. Ôn tập cuối học kì I",
+            "CTST": "Ôn tập cuối học kì 1 (Tuần 18)",
             "KNTT": "Ôn tập và đánh giá cuối học kì 1"
           },
           "van_ban_trong_sach": [],
@@ -1535,8 +1535,8 @@
           "luu_y_ra_de": "Chủ điểm này bắt đầu học biện pháp so sánh, nhân hóa ở mức nhận biết; đề chỉ hỏi tìm hình ảnh so sánh, nhân hóa có trong văn bản, không yêu cầu phân tích tác dụng.",
           "ten": "Những sắc màu thiên nhiên",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Đất nước: Bài 11. Cảnh đẹp non sông; Chủ đề Ngôi nhà chung: Bài 18. Bạn là thiên nhiên, là cuộc sống",
+            "CTST": "Chủ điểm 9. Bốn mùa mở hội; Chủ điểm 12. Thiên nhiên kì thú",
             "KNTT": "Chủ điểm 5. Những sắc màu thiên nhiên"
           },
           "van_ban_trong_sach": [
@@ -1586,8 +1586,8 @@
           "luu_y_ra_de": "Đề viết đoạn nêu lí do thích hoặc không thích nhân vật nên cho văn bản đã học; không ra đề yêu cầu phân tích nhân vật.",
           "ten": "Bài học từ cuộc sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Đất nước: Bài 13. Khúc ca lao động; Chủ đề Ngôi nhà chung: Bài 17. Sáng tạo",
+            "CTST": "Chủ điểm 6. Cùng em sáng tạo; Chủ điểm 10. Nghệ sĩ tí hon; Chủ điểm 11. Niềm vui thể thao",
             "KNTT": "Chủ điểm 6. Bài học từ cuộc sống"
           },
           "van_ban_trong_sach": [
@@ -1625,8 +1625,8 @@
           "luu_y_ra_de": "Phạm vi ôn tập giữa học kì 2 là chủ điểm 5 và 6; không ra nội dung chủ điểm 7, 8.",
           "ten": "Ôn tập giữa học kì 2",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Ôn tập giữa học kì II",
+            "CTST": "Ôn tập giữa học kì 2 (Tuần 27)",
             "KNTT": "Ôn tập giữa học kì 2"
           },
           "van_ban_trong_sach": [],
@@ -1667,8 +1667,8 @@
           "luu_y_ra_de": "Văn bản lịch sử, địa lí chỉ hỏi chi tiết có trong văn bản; không ra câu hỏi kiến thức lịch sử, địa lí ngoài sách.",
           "ten": "Đất nước ngàn năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Đất nước: Bài 11–12, 14; Chủ đề Ngôi nhà chung: Bài 16. Bảo vệ Tổ quốc",
+            "CTST": "Chủ điểm 13. Quê hương tươi đẹp; Chủ điểm 14. Đất nước mến yêu",
             "KNTT": "Chủ điểm 7. Đất nước ngàn năm"
           },
           "van_ban_trong_sach": [
@@ -1716,8 +1716,8 @@
           "luu_y_ra_de": "Chủ điểm chỉ có 6 bài; đề kiểm tra cuối năm nên kết hợp với chủ điểm 7 khi ra đề.",
           "ten": "Trái Đất của chúng mình",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Ngôi nhà chung: Bài 15. Trái Đất của chúng mình",
+            "CTST": "Chủ điểm 15. Một mái nhà chung",
             "KNTT": "Chủ điểm 8. Trái Đất của chúng mình"
           },
           "van_ban_trong_sach": [
@@ -1754,8 +1754,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối năm là toàn bộ chương trình lớp 3; văn bản đọc hiểu trong đề lấy trong các chủ điểm đã học hoặc văn bản mới cùng chủ điểm.",
           "ten": "Ôn tập cuối học kì 2",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 19. Ôn tập cuối năm học",
+            "CTST": "Ôn tập cuối học kì 2 (Tuần 35)",
             "KNTT": "Ôn tập và Đánh giá cuối học kì 2"
           },
           "van_ban_trong_sach": [],
@@ -1806,8 +1806,8 @@
           "luu_y_ra_de": "Lớp 4 bắt đầu học từ loại (danh từ, động từ, tính từ) và viết đoạn văn nêu ý kiến; đề luyện từ và câu chỉ hỏi nhận biết, phân loại ở mức đơn giản.",
           "ten": "Mỗi người một vẻ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Măng non: Bài 1. Chân dung của em; Bài 2. Chăm học, chăm làm",
+            "CTST": "Chủ điểm 1. Tuổi nhỏ làm việc nhỏ",
             "KNTT": "Chủ điểm 1. Mỗi người một vẻ"
           },
           "van_ban_trong_sach": [
@@ -1857,8 +1857,8 @@
           "luu_y_ra_de": "Bài 11 Tập làm văn là bài hướng dẫn cách làm văn, không phải văn bản đọc; đề không ra câu hỏi đọc hiểu cho bài này.",
           "ten": "Trải nghiệm và khám phá",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Ngôi nhà chung: Bài 17. Khám phá thế giới",
+            "CTST": "Chủ điểm 7. Thế giới quanh ta",
             "KNTT": "Chủ điểm 2. Trải nghiệm và khám phá"
           },
           "van_ban_trong_sach": [
@@ -1895,8 +1895,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra giữa học kì 1 là chủ điểm 1 và 2; không ra nội dung chủ điểm 3, 4.",
           "ten": "Ôn tập giữa học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 5. Ôn tập giữa học kì I",
+            "CTST": "Ôn tập giữa học kì 1",
             "KNTT": "Ôn tập và Đánh giá giữa học kì I"
           },
           "van_ban_trong_sach": [],
@@ -1937,8 +1937,8 @@
           "luu_y_ra_de": "Bài 21, 22 là văn bản hướng dẫn làm đồ thủ công; đề viết đoạn có thể yêu cầu viết theo các bước, không yêu cầu kể chuyện.",
           "ten": "Niềm vui sáng tạo",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Cộng đồng: Bài 8. Người ta là hoa đất; Chủ đề Đất nước: Bài 13. Niềm vui lao động",
+            "CTST": "Chủ điểm 3. Những người tài trí",
             "KNTT": "Chủ điểm 3. Niềm vui sáng tạo"
           },
           "van_ban_trong_sach": [
@@ -1988,8 +1988,8 @@
           "luu_y_ra_de": "Câu ước, câu điều kiện chỉ hỏi ở mức nhận biết; đề viết đoạn nêu ước mơ cần có lí do, không chỉ một câu muốn trở thành.",
           "ten": "Chắp cánh ước mơ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Cộng đồng: Bài 6. Ước mơ của em; Chủ đề Ngôi nhà chung: Bài 16. Tuổi nhỏ chí lớn",
+            "CTST": "Chủ điểm 4. Những ước mơ xanh",
             "KNTT": "Chủ điểm 4. Chắp cánh ước mơ"
           },
           "van_ban_trong_sach": [
@@ -2027,8 +2027,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối học kì 1 là toàn bộ chủ điểm 1-4; không ra nội dung học kì 2.",
           "ten": "Ôn tập cuối học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 10. Ôn tập cuối học kì I",
+            "CTST": "Ôn tập cuối học kì 1 (Tuần 18)",
             "KNTT": "Ôn tập và Đánh giá cuối học kì I"
           },
           "van_ban_trong_sach": [],
@@ -2069,8 +2069,8 @@
           "luu_y_ra_de": "Văn bản về tình cảm gia đình, lòng tốt; đề viết đoạn nên cho đề mở, tránh đề yêu cầu kể chuyện dài.",
           "ten": "Sống để yêu thương",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Đất nước: Bài 11. Trái tim yêu thương; Chủ đề Cộng đồng: Bài 7. Họ hàng, làng xóm",
+            "CTST": "Chủ điểm 2. Mảnh ghép yêu thương; Chủ điểm 5. Cuộc sống mến yêu; Chủ điểm 8. Vòng tay thân ái",
             "KNTT": "Chủ điểm 5. Sống để yêu thương"
           },
           "van_ban_trong_sach": [
@@ -2120,8 +2120,8 @@
           "luu_y_ra_de": "Văn bản lịch sử, biển đảo cần giữ đúng sự thật đã học (Hoàng Sa, Trường Sa là của Việt Nam); không thêm tình tiết bịa.",
           "ten": "Uống nước nhớ nguồn",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Đất nước: Bài 12. Những người dũng cảm; Bài 14. Bài ca giữ nước",
+            "CTST": "Chủ điểm 1. Tuổi nhỏ làm việc nhỏ (Người thiếu niên anh hùng); Chủ điểm 6. Việt Nam quê hương em",
             "KNTT": "Chủ điểm 6. Uống nước nhớ nguồn"
           },
           "van_ban_trong_sach": [
@@ -2159,8 +2159,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra giữa học kì 2 là chủ điểm 5 và 6; không ra nội dung chủ điểm 7, 8.",
           "ten": "Ôn tập giữa học kì 2",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 15. Ôn tập giữa học kì II",
+            "CTST": "Ôn tập giữa học kì 2",
             "KNTT": "Ôn tập và đánh giá giữa học kì 2"
           },
           "van_ban_trong_sach": [],
@@ -2201,8 +2201,8 @@
           "luu_y_ra_de": "Văn bản tả cảnh quê hương; đề viết đoạn tả cảnh nên cho địa điểm cụ thể, quen thuộc.",
           "ten": "Quê hương trong tôi",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Cộng đồng: Bài 7. Họ hàng, làng xóm; Chủ đề Đất nước: Bài 14. Bài ca giữ nước",
+            "CTST": "Chủ điểm 6. Việt Nam quê hương em",
             "KNTT": "Chủ điểm 7. Quê hương trong tôi"
           },
           "van_ban_trong_sach": [
@@ -2250,8 +2250,8 @@
           "luu_y_ra_de": "Chủ điểm chỉ có 6 bài; đề kiểm tra cuối năm nên kết hợp với chủ điểm 7 khi ra đề.",
           "ten": "Vì một thế giới bình yên",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ đề Cộng đồng: Bài 9. Trái Đất yêu quý; Chủ đề Ngôi nhà chung: Bài 18. Vì cuộc sống con người",
+            "CTST": "Chủ điểm 7. Thế giới quanh ta; Chủ điểm 8. Vòng tay thân ái",
             "KNTT": "Chủ điểm 8. Vì một thế giới bình yên"
           },
           "van_ban_trong_sach": [
@@ -2287,8 +2287,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối năm là toàn bộ chương trình lớp 4; văn bản đọc hiểu trong đề lấy trong các chủ điểm đã học hoặc văn bản mới cùng chủ điểm.",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 19. Ôn tập cuối năm học",
+            "CTST": "Ôn tập cuối năm học (Tuần 35)",
             "KNTT": "Ôn tập và đánh giá cuối năm học"
           },
           "van_ban_trong_sach": [],
@@ -2339,8 +2339,8 @@
           "luu_y_ra_de": "Lớp 5 bắt đầu viết bài văn kể chuyện sáng tạo và báo cáo công việc; đề kiểm tra chỉ hỏi ở mức tìm hiểu, lập dàn ý, không yêu cầu viết trọn bài văn dài.",
           "ten": "Thế giới tuổi thơ",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 1. Trẻ em như búp trên cành; Bài 2. Bạn nam, bạn nữ",
+            "CTST": "Chủ điểm 1. Khung trời tuổi thơ",
             "KNTT": "Chủ điểm 1. Thế giới tuổi thơ"
           },
           "van_ban_trong_sach": [
@@ -2390,8 +2390,8 @@
           "luu_y_ra_de": "Từ đồng nghĩa, từ đa nghĩa chỉ hỏi ở mức nhận biết, tìm từ đồng nghĩa với từ cho trước; không yêu cầu giải thích nghĩa từ.",
           "ten": "Thiên nhiên kì thú",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Đất nước: Bài 11. Cuộc sống muôn màu",
+            "CTST": "Chủ điểm 5. Giữ mãi màu xanh",
             "KNTT": "Chủ điểm 2. Thiên nhiên kì thú"
           },
           "van_ban_trong_sach": [
@@ -2429,8 +2429,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra giữa học kì 1 là chủ điểm 1 và 2; không ra nội dung chủ điểm 3, 4.",
           "ten": "Ôn tập giữa học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 5. Ôn tập giữa học kì I",
+            "CTST": "Ôn tập giữa học kì I (Tuần 9)",
             "KNTT": "Ôn tập và Đánh giá giữa học kì I"
           },
           "van_ban_trong_sach": [],
@@ -2471,8 +2471,8 @@
           "luu_y_ra_de": "Dấu gạch ngang chỉ hỏi ở mức nhận biết công dụng; không yêu cầu phân tích dấu câu trong văn bản dài.",
           "ten": "Trên con đường học tập",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 3. Có học mới hay; Bài 4. Có chí thì nên",
+            "CTST": "Chủ điểm 2. Chủ nhân tương lai",
             "KNTT": "Chủ điểm 3. Trên con đường học tập"
           },
           "van_ban_trong_sach": [
@@ -2522,8 +2522,8 @@
           "luu_y_ra_de": "Biện pháp điệp từ, điệp ngữ chỉ hỏi ở mức nhận biết trong văn bản thơ; kết từ chỉ hỏi ở mức nhận biết.",
           "ten": "Nghệ thuật muôn màu",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 6. Nghề nào cũng quý; Chủ điểm Đất nước: Bài 11. Cuộc sống muôn màu",
+            "CTST": "Chủ điểm 6. Đất nước ngàn năm (nghệ thuật dân gian)",
             "KNTT": "Chủ điểm 4. Nghệ thuật muôn màu"
           },
           "van_ban_trong_sach": [
@@ -2561,8 +2561,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối học kì 1 là toàn bộ chủ điểm 1-4; không ra nội dung học kì 2.",
           "ten": "Ôn tập cuối học kì 1",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 10. Ôn tập cuối học kì I",
+            "CTST": "Ôn tập cuối học kì I (Tuần 18)",
             "KNTT": "Ôn tập và đánh giá cuối học kì I"
           },
           "van_ban_trong_sach": [],
@@ -2603,8 +2603,8 @@
           "luu_y_ra_de": "Câu ghép chỉ hỏi ở mức nhận biết câu đơn, câu ghép và cách nối các vế câu; không yêu cầu phân tích cấu tạo câu ghép phức tạp.",
           "ten": "Vẻ đẹp cuộc sống",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 7. Chung sức, chung lòng; Bài 8. Có lí có tình; Bài 9. Vì cuộc sống yên bình",
+            "CTST": "Chủ điểm 3. Chung sống yêu thương; Chủ điểm 4. Cộng đồng gắn bó",
             "KNTT": "Chủ điểm 5. Vẻ đẹp cuộc sống"
           },
           "van_ban_trong_sach": [
@@ -2654,8 +2654,8 @@
           "luu_y_ra_de": "Liên kết câu chỉ hỏi ở mức nhận biết cách liên kết trong đoạn văn ngắn; không yêu cầu phân tích liên kết trong văn bản dài.",
           "ten": "Hương sắc trăm miền",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Đất nước: Bài 11. Cuộc sống muôn màu",
+            "CTST": "Chủ điểm 4. Cộng đồng gắn bó; Chủ điểm 6. Đất nước ngàn năm",
             "KNTT": "Chủ điểm 6. Hương sắc trăm miền"
           },
           "van_ban_trong_sach": [
@@ -2693,8 +2693,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra giữa học kì 2 là chủ điểm 5 và 6; không ra nội dung chủ điểm 7, 8.",
           "ten": "Ôn tập giữa học kì 2",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 15. Ôn tập giữa học kì II",
+            "CTST": "Ôn tập giữa học kì II (Tuần 27)",
             "KNTT": "Ôn tập và Đánh giá giữa học kì II"
           },
           "van_ban_trong_sach": [],
@@ -2735,8 +2735,8 @@
           "luu_y_ra_de": "Đoạn văn nêu ý kiến tán thành cần có lí lẽ và dẫn chứng đơn giản từ văn bản đã học; không yêu cầu tranh luận phức tạp.",
           "ten": "Tiếp bước cha ông",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Đất nước: Bài 12. Người công dân; Bài 13. Chủ nhân tương lai; Bài 14. Gương kiến quốc",
+            "CTST": "Chủ điểm 6. Đất nước ngàn năm",
             "KNTT": "Chủ điểm 7. Tiếp bước cha ông"
           },
           "van_ban_trong_sach": [
@@ -2783,8 +2783,8 @@
           "luu_y_ra_de": "Chủ điểm chỉ có 6 bài; đề kiểm tra cuối năm nên kết hợp với chủ điểm 7 khi ra đề.",
           "ten": "Thế giới của chúng ta",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Chủ điểm Ngôi nhà chung: Bài 16. Cánh chim hoà bình; Bài 17. Vươn tới trời cao; Bài 18. Sánh vai bè bạn",
+            "CTST": "Chủ điểm 7. Khúc ca hòa bình; Chủ điểm 8. Chân trời rộng mở",
             "KNTT": "Chủ điểm 8. Thế giới của chúng ta"
           },
           "van_ban_trong_sach": [
@@ -2819,8 +2819,8 @@
           "luu_y_ra_de": "Phạm vi đề kiểm tra cuối năm là toàn bộ chương trình lớp 5; đây là đề cuối cấp tiểu học, cần bao quát đủ các mạch: đọc hiểu, chính tả, luyện từ và câu, viết đoạn.",
           "ten": "Ôn tập cuối năm",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Bài 19. Ôn tập cuối năm học",
+            "CTST": "Ôn tập cuối năm học (Tuần 35)",
             "KNTT": "Ôn tập và Đánh giá cuối năm học"
           },
           "van_ban_trong_sach": [],

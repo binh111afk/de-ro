@@ -93,6 +93,7 @@ function formatAttrs() {
     spaceAfter: { default: null },
     borders: { default: null },
     shading: { default: null },
+    answerLine: { default: null },
   }
 }
 
@@ -115,6 +116,10 @@ function formatStyle(attrs: Record<string, unknown>): string {
   if (attrs.spaceBefore != null) s['margin-top'] = `${Number(attrs.spaceBefore)}px`
   if (attrs.spaceAfter != null) s['margin-bottom'] = `${Number(attrs.spaceAfter)}px`
   if (attrs.shading) s['background-color'] = String(attrs.shading)
+  if (attrs.answerLine) {
+    s['border-bottom'] = '1px dotted currentColor'
+    s['min-height'] = '1.65em'
+  }
   const b = attrs.borders as string | null | undefined
   if (b && b !== 'none') {
     const w = '1px solid #000'
@@ -644,7 +649,7 @@ export const EssaySubNode = Node.create({
       'div',
       mergeAttributes(
         { 'data-exam-node': 'examEssaySub' },
-        { style: formatStyle(HTMLAttributes as Record<string, unknown>) },
+        { style: `${formatStyle(HTMLAttributes as Record<string, unknown>)}${HTMLAttributes.align === 'center' || HTMLAttributes.answerLine ? '; padding-left: 0' : ''}` },
       ),
       0,
     ]

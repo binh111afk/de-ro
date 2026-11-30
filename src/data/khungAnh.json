@@ -39,8 +39,8 @@
           ],
           "ten": "Unit 1: Hello",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started",
+            "CTST": "Starter: Hello!",
             "KNTT": "Unit 1: Hello"
           },
           "tu_vung": [
@@ -89,8 +89,8 @@
           ],
           "ten": "Unit 2: Our names",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started (số đếm 1–20)",
+            "CTST": "Starter: Hello! (hỏi tên, số đếm)",
             "KNTT": "Unit 2: Our names"
           },
           "tu_vung": [
@@ -147,8 +147,8 @@
           ],
           "ten": "Unit 3: Our friends",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: My Classroom (cùng Getting Started)",
+            "CTST": "Unit 6: I have a new friend! (cùng Unit 1–2: this/that)",
             "KNTT": "Unit 3: Our friends"
           },
           "tu_vung": [
@@ -198,8 +198,8 @@
           ],
           "ten": "Unit 4: Our bodies",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 7: My Body",
+            "CTST": "Unit 6: I have a new friend!",
             "KNTT": "Unit 4: Our bodies"
           },
           "tu_vung": [
@@ -247,8 +247,8 @@
           ],
           "ten": "Unit 5: My hobbies",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: My Toys (vui chơi, sở thích; không có unit riêng)",
+            "CTST": "Unit 9: He can run! (cùng Unit 4: like)",
             "KNTT": "Unit 5: My hobbies"
           },
           "tu_vung": [
@@ -296,8 +296,8 @@
           ],
           "ten": "Unit 6: Our school",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: My Classroom",
+            "CTST": "Unit 12: Those are our computers",
             "KNTT": "Unit 6: Our school"
           },
           "tu_vung": [
@@ -346,8 +346,8 @@
           ],
           "ten": "Unit 7: Classroom instructions",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started (mệnh lệnh lớp học)",
+            "CTST": "Starter: Hello! (mệnh lệnh lớp học)",
             "KNTT": "Unit 7: Classroom instructions"
           },
           "tu_vung": [
@@ -393,8 +393,8 @@
           ],
           "ten": "Unit 8: My school things",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: My Classroom",
+            "CTST": "Unit 2: That is his ruler!",
             "KNTT": "Unit 8: My school things"
           },
           "tu_vung": [
@@ -443,8 +443,8 @@
           ],
           "ten": "Unit 9: Colours",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started (màu sắc)",
+            "CTST": "Starter: Hello! (cùng Unit 7: màu sắc)",
             "KNTT": "Unit 9: Colours"
           },
           "tu_vung": [
@@ -494,8 +494,8 @@
           ],
           "ten": "Unit 10: Break time activities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: My Toys (vui chơi; không có unit riêng về giờ ra chơi)",
+            "CTST": "Unit 9: He can run! (vận động; không có unit riêng về giờ ra chơi)",
             "KNTT": "Unit 10: Break time activities"
           },
           "tu_vung": [
@@ -546,8 +546,8 @@
           ],
           "ten": "Unit 11: My family",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 3: My Family",
+            "CTST": "Unit 3: Let's find Mom!",
             "KNTT": "Unit 11: My family"
           },
           "tu_vung": [
@@ -592,8 +592,8 @@
           ],
           "ten": "Unit 12: Jobs",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "(Không có unit riêng ở lớp 3; nghề nghiệp học ở lớp 4 – Unit 4: Wonderful Jobs)",
+            "CTST": "(Không có unit riêng ở lớp 3; nghề nghiệp học ở lớp 4 – Unit 1: They're firefighters!)",
             "KNTT": "Unit 12: Jobs"
           },
           "tu_vung": [
@@ -643,8 +643,8 @@
           ],
           "ten": "Unit 13: My house",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 4: My House",
+            "CTST": "Unit 8: I'm dancing with Dad",
             "KNTT": "Unit 13: My house"
           },
           "tu_vung": [
@@ -697,8 +697,8 @@
           ],
           "ten": "Unit 14: My bedroom",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 4: My House",
+            "CTST": "Unit 11: There is a doll on the rug (cùng Unit 8)",
             "KNTT": "Unit 14: My bedroom"
           },
           "tu_vung": [
@@ -748,8 +748,8 @@
           ],
           "ten": "Unit 15: At the dining table",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Good Food",
+            "CTST": "Unit 5: Do you like yogurt?",
             "KNTT": "Unit 15: At the dining table"
           },
           "tu_vung": [
@@ -801,8 +801,8 @@
           ],
           "ten": "Unit 16: My pets",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 2: My World (tự nhiên, chim muông; không có unit riêng về thú cưng)",
+            "CTST": "Unit 4: I like monkeys! (động vật)",
             "KNTT": "Unit 16: My pets"
           },
           "tu_vung": [
@@ -851,8 +851,8 @@
           ],
           "ten": "Unit 17: Our toys",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: My Toys",
+            "CTST": "Unit 1: This is your doll!",
             "KNTT": "Unit 17: Our toys"
           },
           "tu_vung": [
@@ -902,8 +902,8 @@
           ],
           "ten": "Unit 18: Playing and doing",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 5: Cool Clothes / Unit 6: My Toys (không có unit riêng)",
+            "CTST": "Unit 8: I'm dancing with Dad",
             "KNTT": "Unit 18: Playing and doing"
           },
           "tu_vung": [
@@ -950,8 +950,8 @@
           ],
           "ten": "Unit 19: Outdoor activities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 2: My World (cùng Unit 6: My Toys)",
+            "CTST": "Unit 10: May I take a photo? (cùng Unit 9: He can run!)",
             "KNTT": "Unit 19: Outdoor activities"
           },
           "tu_vung": [
@@ -999,8 +999,8 @@
           ],
           "ten": "Unit 20: At the zoo",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "(Không có unit riêng ở lớp 3; động vật học ở lớp 4 – Unit 5 & Unit 7)",
+            "CTST": "Unit 4: I like monkeys!",
             "KNTT": "Unit 20: At the zoo"
           },
           "tu_vung": [
@@ -1059,8 +1059,8 @@
           ],
           "ten": "Unit 1: My friends",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started",
+            "CTST": "Starter: Welcome Back!",
             "KNTT": "Unit 1: My friends"
           },
           "tu_vung": [
@@ -1114,8 +1114,8 @@
           ],
           "ten": "Unit 2: Time and daily routines",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 2: Day by Day",
+            "CTST": "Unit 9: What time is it?",
             "KNTT": "Unit 2: Time and daily routines"
           },
           "tu_vung": [
@@ -1169,8 +1169,8 @@
           ],
           "ten": "Unit 3: My week",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 2: Day by Day",
+            "CTST": "Starter: Welcome Back! (thứ trong tuần) & Unit 4: We have English!",
             "KNTT": "Unit 3: My week"
           },
           "tu_vung": [
@@ -1224,8 +1224,8 @@
           ],
           "ten": "Unit 4: My birthday party",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Our Feelings (không có unit riêng về sinh nhật)",
+            "CTST": "Unit 8: Let's buy presents! (cùng Unit 3: Would you like a bubble tea?)",
             "KNTT": "Unit 4: My birthday party"
           },
           "tu_vung": [
@@ -1277,8 +1277,8 @@
           ],
           "ten": "Unit 5: Things we can do",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: Amazing Activities",
+            "CTST": "Unit 10: Do they like fishing?",
             "KNTT": "Unit 5: Things we can do"
           },
           "tu_vung": [
@@ -1329,8 +1329,8 @@
           ],
           "ten": "Unit 6: Our school facilities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 3: Fun at School",
+            "CTST": "Unit 4: We have English! (trường học; không có unit riêng về cơ sở vật chất)",
             "KNTT": "Unit 6: Our school facilities"
           },
           "tu_vung": [
@@ -1381,8 +1381,8 @@
           ],
           "ten": "Unit 7: Our timetables",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 3: Fun at School",
+            "CTST": "Unit 4: We have English!",
             "KNTT": "Unit 7: Our timetables"
           },
           "tu_vung": [
@@ -1432,8 +1432,8 @@
           ],
           "ten": "Unit 8: My favourite subjects",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 3: Fun at School",
+            "CTST": "Unit 4: We have English!",
             "KNTT": "Unit 8: My favourite subjects"
           },
           "tu_vung": [
@@ -1481,8 +1481,8 @@
           ],
           "ten": "Unit 9: Our sports day",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: Amazing Activities",
+            "CTST": "Unit 10: Do they like fishing? & Unit 5: We're having fun at the beach!",
             "KNTT": "Unit 9: Our sports day"
           },
           "tu_vung": [
@@ -1532,8 +1532,8 @@
           ],
           "ten": "Unit 10: Our summer holidays",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: Amazing Activities (hoạt động ngoài trời; không có unit riêng về kỳ nghỉ hè)",
+            "CTST": "Unit 5: We're having fun at the beach!",
             "KNTT": "Unit 10: Our summer holidays"
           },
           "tu_vung": [
@@ -1587,8 +1587,8 @@
           ],
           "ten": "Unit 11: My home",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "(Không có unit riêng ở lớp 4; nhà ở học ở lớp 3 – Unit 4: My House)",
+            "CTST": "Unit 11: How do we get to the hospital? (địa điểm, đường phố)",
             "KNTT": "Unit 11: My home"
           },
           "tu_vung": [
@@ -1638,8 +1638,8 @@
           ],
           "ten": "Unit 12: Jobs",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 4: Wonderful Jobs",
+            "CTST": "Unit 1: They're firefighters! & Unit 2: Does he work in a police station?",
             "KNTT": "Unit 12: Jobs"
           },
           "tu_vung": [
@@ -1694,8 +1694,8 @@
           ],
           "ten": "Unit 13: Appearance",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Our Feelings (miêu tả con người; không có unit riêng về ngoại hình)",
+            "CTST": "Unit 12: A smart baby!",
             "KNTT": "Unit 13: Appearance"
           },
           "tu_vung": [
@@ -1745,8 +1745,8 @@
           ],
           "ten": "Unit 14: Daily activities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 2: Day by Day",
+            "CTST": "Unit 9: What time is it?",
             "KNTT": "Unit 14: Daily activities"
           },
           "tu_vung": [
@@ -1797,8 +1797,8 @@
           ],
           "ten": "Unit 15: My family's weekends",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: Amazing Activities",
+            "CTST": "Unit 10: Do they like fishing? & Unit 2: Does he work in a police station?",
             "KNTT": "Unit 15: My family's weekends"
           },
           "tu_vung": [
@@ -1847,8 +1847,8 @@
           ],
           "ten": "Unit 16: Weather",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: Weather and Clothes",
+            "CTST": "Unit 7: It isn't cold today!",
             "KNTT": "Unit 16: Weather"
           },
           "tu_vung": [
@@ -1898,8 +1898,8 @@
           ],
           "ten": "Unit 17: In the city",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "(Không có unit riêng ở lớp 4; giao thông/đường phố học ở lớp 5 – Unit 3: On the Move!)",
+            "CTST": "Unit 11: How do we get to the hospital?",
             "KNTT": "Unit 17: In the city"
           },
           "tu_vung": [
@@ -1947,8 +1947,8 @@
           ],
           "ten": "Unit 18: At the shopping centre",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: Weather and Clothes (trang phục; không có unit riêng về mua sắm)",
+            "CTST": "Unit 8: Let's buy presents! & Unit 3: Would you like a bubble tea?",
             "KNTT": "Unit 18: At the shopping centre"
           },
           "tu_vung": [
@@ -1999,8 +1999,8 @@
           ],
           "ten": "Unit 19: The animal world",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 5: Animal Friends & Unit 7: Awesome Animals",
+            "CTST": "Unit 6: Funny monkeys!",
             "KNTT": "Unit 19: The animal world"
           },
           "tu_vung": [
@@ -2050,8 +2050,8 @@
           ],
           "ten": "Unit 20: At summer camp",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: Amazing Activities",
+            "CTST": "Unit 5: We're having fun at the beach!",
             "KNTT": "Unit 20: At summer camp"
           },
           "tu_vung": [
@@ -2112,8 +2112,8 @@
           ],
           "ten": "Unit 1: All about me!",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started",
+            "CTST": "Starter: Back together! & Unit 1: Jim's day!",
             "KNTT": "Unit 1: All about me!"
           },
           "tu_vung": [
@@ -2160,8 +2160,8 @@
           ],
           "ten": "Unit 2: Our homes",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: Animal Habitats (môi trường sống; không có unit riêng về nhà ở)",
+            "CTST": "Unit 2: Places to go! (địa điểm; không có unit riêng về nhà ở)",
             "KNTT": "Unit 2: Our homes"
           },
           "tu_vung": [
@@ -2208,8 +2208,8 @@
           ],
           "ten": "Unit 3: My foreign friends",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started (không có unit riêng về bạn bè nước ngoài)",
+            "CTST": "Unit 5: They had a long trip (các quốc gia)",
             "KNTT": "Unit 3: My foreign friends"
           },
           "tu_vung": [
@@ -2257,8 +2257,8 @@
           ],
           "ten": "Unit 4: Our free-time activities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Fantastic Holidays and Festivals (không có unit riêng về thời gian rảnh)",
+            "CTST": "Unit 2: Places to go! & Unit 12: Something new to watch!",
             "KNTT": "Unit 4: Our free-time activities"
           },
           "tu_vung": [
@@ -2306,8 +2306,8 @@
           ],
           "ten": "Unit 5: My future job",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 7: The World of Work",
+            "CTST": "Unit 11: Will it really happen? (nói về tương lai với will)",
             "KNTT": "Unit 5: My future job"
           },
           "tu_vung": [
@@ -2353,8 +2353,8 @@
           ],
           "ten": "Unit 6: Our school rooms",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: The World of School",
+            "CTST": "Starter: Back together! & Unit 1: Jim's day!",
             "KNTT": "Unit 6: Our school rooms"
           },
           "tu_vung": [
@@ -2405,8 +2405,8 @@
           ],
           "ten": "Unit 7: Our favourite school activities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: The World of School",
+            "CTST": "Unit 1: Jim's day!",
             "KNTT": "Unit 7: Our favourite school activities"
           },
           "tu_vung": [
@@ -2455,8 +2455,8 @@
           ],
           "ten": "Unit 8: In our classroom",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: The World of School",
+            "CTST": "Starter: Back together! (đồ dùng, hoạt động lớp học)",
             "KNTT": "Unit 8: In our classroom"
           },
           "tu_vung": [
@@ -2504,8 +2504,8 @@
           ],
           "ten": "Unit 9: Our outdoor activities",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 1: Animal Habitats & Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 9: In the park",
             "KNTT": "Unit 9: Our outdoor activities"
           },
           "tu_vung": [
@@ -2552,8 +2552,8 @@
           ],
           "ten": "Unit 10: Our school trip",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 6: The World of School & Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 7: The dinosaur museum & Unit 5: They had a long trip",
             "KNTT": "Unit 10: Our school trip"
           },
           "tu_vung": [
@@ -2598,8 +2598,8 @@
           ],
           "ten": "Unit 11: Family time",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 5: They had a long trip",
             "KNTT": "Unit 11: Family time"
           },
           "tu_vung": [
@@ -2643,8 +2643,8 @@
           ],
           "ten": "Unit 12: Our Tet holiday",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 6: The ancient Mayans (từ vựng Tết, lễ hội)",
             "KNTT": "Unit 12: Our Tet holiday"
           },
           "tu_vung": [
@@ -2688,8 +2688,8 @@
           ],
           "ten": "Unit 13: Our special days",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 2: Let's Eat & Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 3: Could you give me a melon, please? & Unit 6: The ancient Mayans",
             "KNTT": "Unit 13: Our special days"
           },
           "tu_vung": [
@@ -2736,8 +2736,8 @@
           ],
           "ten": "Unit 14: Staying healthy",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 5: Our Health & Unit 2: Let's Eat",
+            "CTST": "Unit 10: What's the matter? & Unit 3: Could you give me a melon, please?",
             "KNTT": "Unit 14: Staying healthy"
           },
           "tu_vung": [
@@ -2782,8 +2782,8 @@
           ],
           "ten": "Unit 15: Our health",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 5: Our Health (cùng Unit 4: Our Senses)",
+            "CTST": "Unit 10: What's the matter?",
             "KNTT": "Unit 15: Our health"
           },
           "tu_vung": [
@@ -2829,8 +2829,8 @@
           ],
           "ten": "Unit 16: Seasons and the weather",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Getting Started (mùa và thời tiết)",
+            "CTST": "Unit 5: They had a long trip (thời tiết)",
             "KNTT": "Unit 16: Seasons and the weather"
           },
           "tu_vung": [
@@ -2879,8 +2879,8 @@
           ],
           "ten": "Unit 17: Stories for children",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "(Không có unit riêng về truyện thiếu nhi ở lớp 5)",
+            "CTST": "Unit 6: The ancient Mayans & Unit 12: Something new to watch!",
             "KNTT": "Unit 17: Stories for children"
           },
           "tu_vung": [
@@ -2927,8 +2927,8 @@
           ],
           "ten": "Unit 18: Means of transport",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 3: On the Move!",
+            "CTST": "Unit 4: Getting around",
             "KNTT": "Unit 18: Means of transport"
           },
           "tu_vung": [
@@ -2973,8 +2973,8 @@
           ],
           "ten": "Unit 19: Places of interest",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối чтение mục lục)",
+            "CD": "Unit 1: Animal Habitats & Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 8: Mountains high, oceans deep & Unit 7: The dinosaur museum",
             "KNTT": "Unit 19: Places of interest"
           },
           "tu_vung": [
@@ -3019,8 +3019,8 @@
           ],
           "ten": "Unit 20: Our summer holidays",
           "ten_theo_sach": {
-            "CD": "(đối chiếu mục lục)",
-            "CTST": "(đối chiếu mục lục)",
+            "CD": "Unit 8: Fantastic Holidays and Festivals",
+            "CTST": "Unit 11: Will it really happen? & Unit 5: They had a long trip",
             "KNTT": "Unit 20: Our summer holidays"
           },
           "tu_vung": [

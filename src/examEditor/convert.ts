@@ -9,6 +9,7 @@
  * (`string` = plain text, `Span[]` = có marks). Chuyển đổi giữ nguyên marks
  * và `FormatAttrs` (align/lineHeight/indent/space/borders/shading).
  */
+import { answerParagraph } from '../lib/answerSpace'
 import { isCodeSpan, splitExamInline } from '../lib/examCode'
 import type { JSONContent } from '@tiptap/core'
 import type { ExamBlock, FormatAttrs, Mark, MarkType, RichText, Span, TableCellData } from '@/data/docTypes'
@@ -152,6 +153,7 @@ function formatFromAttrs(attrs: Record<string, unknown> | undefined): FormatAttr
   if (attrs.spaceAfter != null) f.spaceAfter = Number(attrs.spaceAfter)
   if (attrs.borders) f.borders = attrs.borders as FormatAttrs['borders']
   if (attrs.shading) f.shading = String(attrs.shading)
+  if (attrs.answerLine === true) f.answerLine = true
   return Object.keys(f).length ? f : undefined
 }
 
@@ -167,6 +169,7 @@ function attrsFromFormat(format: FormatAttrs | undefined): Record<string, unknow
   if (format.spaceAfter != null) a.spaceAfter = format.spaceAfter
   if (format.borders) a.borders = format.borders
   if (format.shading) a.shading = format.shading
+  if (format.answerLine) a.answerLine = true
   return a
 }
 
@@ -302,7 +305,7 @@ export function tipTapToBlocks(doc: JSONContent): ExamBlock[] {
         flushHeader()
         const children = node.content ?? []
         const promptNode = children.find((c) => c.type === 'examEssayPrompt')
-        const subs = children.filter((c) => c.type === 'examEssaySub').map((c) => richOf(c))
+        const subs = children.filter((c) => c.type === 'examEssaySub').map((c) => c.attrs?.answerLine && !plainText(richOf(c)).trim() ? '……………………' : richOf(c))
         out.push({
           type: 'essay',
           no: Number(node.attrs?.no ?? out.length + 1),
@@ -584,13 +587,15 @@ export function blocksToTipTap(blocks: ExamBlock[]): JSONContent {
         })
         break
 
-      case 'paragraph':
+      case 'paragraph': {
+        const normalized = answerParagraph(b.text, b.format)
         content.push({
           type: 'examParagraph',
-          attrs: { id: `p${content.length}`, ...attrsFromFormat(b.format) },
-          content: richNodes(b.text),
+          attrs: { id: `p${content.length}`, ...attrsFromFormat(normalized.format) },
+          content: richNodes(normalized.text),
         })
         break
+      }
 
       case 'bullets':
         content.push({
@@ -655,11 +660,10 @@ export function blocksToTipTap(blocks: ExamBlock[]): JSONContent {
               attrs: { id: `ep${content.length}` },
               content: richNodes(b.text),
             },
-            ...(b.sub ?? []).map((s, i) => ({
-              type: 'examEssaySub',
-              attrs: { id: `es${i}` },
-              content: richNodes(s),
-            })),
+            ...(b.sub ?? []).map((s, i) => {
+              const normalized = answerParagraph(s)
+              return { type: 'examEssaySub', attrs: { id: `es${i}`, ...attrsFromFormat(normalized.format) }, content: richNodes(normalized.text) }
+            }),
           ],
         })
         break

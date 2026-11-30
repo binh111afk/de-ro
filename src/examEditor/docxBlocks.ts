@@ -4,6 +4,7 @@
  *
  * Công thức `$…$` / `$$…$$` thành equation Word (xem `lib/latexMath.ts`).
  */
+import { answerParagraph } from '@/lib/answerSpace'
 import { isCodeSpan, splitExamInline } from '@/lib/examCode'
 import {
   AlignmentType,
@@ -284,6 +285,10 @@ function fmtOpts(f: FormatAttrs | undefined): IParagraphOptions {
     const b = { style: BorderStyle.SINGLE, size: 4, color: '000000', space: 1 }
     o.border = f.borders === 'box' ? { top: b, bottom: b, left: b, right: b } : { [f.borders]: b }
   }
+  if (f.answerLine) {
+    o.border = { bottom: { style: BorderStyle.DOTTED, size: 4, color: '000000', space: 1 } }
+    o.spacing = { ...o.spacing, line: Math.round((f.lineHeight ?? 1.65) * 240) }
+  }
   return o
 }
 
@@ -427,9 +432,11 @@ function blockToDocx(b: ExamBlock, ctx: Ctx): Out[] {
       ]
     }
 
-    case 'paragraph':
-      return [para(runs(b.text), { alignment: justify(b.text), spacing: { after: 90 }, ...fmtOpts(b.format), ...(multiline(b.text) && b.format?.align === 'justify' ? { alignment: AlignmentType.LEFT } : {}) })]
+    case 'paragraph': {
+      const normalized = answerParagraph(b.text, b.format)
+      return [para(runs(normalized.text), { alignment: justify(b.text), spacing: { after: 90 }, ...fmtOpts(normalized.format), ...(multiline(b.text) && b.format?.align === 'justify' ? { alignment: AlignmentType.LEFT } : {}) })]
 
+    }
     case 'bullets': {
       const instance = ++ctx.lists
       return b.items.map((item, n) =>
@@ -532,7 +539,10 @@ function blockToDocx(b: ExamBlock, ctx: Ctx): Out[] {
       })
       const out: Out[] = [...pre, side ? sideTable(side.pos, [headPara], side.imgs) : headPara]
       if (trail) out.push(para(trail.imgs.flatMap((s) => imageRun(s.image!)), { alignment: AlignmentType.CENTER, spacing: { after: 45 } }))
-      for (const s of b.sub ?? []) out.push(para(runs(s), { indent: { left: OPT_INDENT }, spacing: { after: 45 } }))
+      for (const s of b.sub ?? []) {
+        const normalized = answerParagraph(s)
+        out.push(para(runs(normalized.text), { indent: { left: OPT_INDENT }, spacing: { after: 45 }, ...fmtOpts(normalized.format) }))
+      }
       return out
     }
 
