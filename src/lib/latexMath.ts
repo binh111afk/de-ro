@@ -32,6 +32,7 @@ type Node =
   | { t: 'sqrt'; deg?: Node[]; body: Node[] }
   | { t: 'script'; base: Node[]; sub?: Node[]; sup?: Node[]; pre?: boolean }
   | { t: 'cases'; rows: Node[][] }
+  | { t: 'array'; rows: Node[][]; align: string; lines: number[] }
   | { t: 'brackets'; open: string; close: string; body: Node[] }
   | { t: 'nary'; kind: 'sum' | 'int'; sub?: Node[]; sup?: Node[]; body: Node[] }
   | { t: 'lim'; name: string; sub: Node[]; body: Node[] }
@@ -223,20 +224,27 @@ class Parser {
       case 'begin': {
         const env = flatText(this.arg())
         if (!ARRAYS.has(env)) return []
-        if (env === 'array') this.arg()
+        const alignment = env === 'array' ? flatText(this.arg()).trim() : ''
+        const singleColumn = /^[rlc]$/.test(alignment)
         const rows: Node[][] = [[]]
+        const lines: number[] = []
         for (;;) {
           const t = this.peek()
           if (!t || t.k === 'close' || (t.k === 'cmd' && t.v === 'end')) break
           if (t.k === 'cmd' && t.v === '\\') {
             this.i++
             rows.push([])
+          } else if (singleColumn && t.k === 'cmd' && t.v === 'hline') {
+            this.i++
+            const above = rows.length - (rows[rows.length - 1].length ? 1 : 2)
+            if (above >= 0) lines.push(above)
           } else rows[rows.length - 1].push(...this.term())
         }
         if (this.peek()?.v === 'end') {
           this.i++
           this.arg()
         }
+        if (singleColumn) return [{ t: 'array', rows: rows.filter(row => row.length), align: alignment === 'r' ? 'right' : alignment === 'l' ? 'left' : 'center', lines }]
         return env === 'cases'
           ? [{ t: 'cases', rows: rows.filter((row) => row.length) }]
           : rows.flatMap((row, i) => i ? [{ t: 'text', s: '; ', style: 'normal' }, ...row] : row)
@@ -332,6 +340,20 @@ function emit(nodes: Node[]): MathComponent[] {
         else out.push(new MathSubScript({ children: base, subScript: emit(n.sub ?? []) }))
         break
       }
+      case 'array':
+        out.push(mathElement('m', [
+          mathElement('mPr', [mathElement('mcs', [mathElement('mc', [mathElement('mcPr', [
+            mathElement('count', [], '1'), mathElement('mcJc', [], n.align),
+          ])])])]),
+          ...n.rows.map((row, i) => {
+            const body = emit(row)
+            const content = n.lines.includes(i)
+              ? [mathElement('bar', [mathElement('barPr', [mathElement('pos', [], 'bot')]), mathElement('e', body)])]
+              : body
+            return mathElement('mr', [mathElement('e', content)])
+          }),
+        ]) as unknown as MathComponent)
+        break
       case 'cases':
         if (n.rows.length) out.push(mathElement('d', [
           mathElement('dPr', [mathElement('begChr', [], '{'), mathElement('endChr', [], '')]),
@@ -388,7 +410,7 @@ function attachBodies(nodes: Node[]): Node[] {
     } else out.push(n)
   }
   return out.map((n) => {
-    if (n.t === 'cases') return { ...n, rows: n.rows.map(attachBodies) }
+    if (n.t === 'cases' || n.t === 'array') return { ...n, rows: n.rows.map(attachBodies) }
     if (n.t === 'frac') return { ...n, n: attachBodies(n.n), d: attachBodies(n.d) }
     if (n.t === 'brackets') return { ...n, body: attachBodies(n.body) }
     if (n.t === 'sqrt' || n.t === 'acc') return { ...n, body: attachBodies(n.body) }

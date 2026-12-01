@@ -1,51 +1,51 @@
 [
- {
-  "name": "toan12",
-  "topic": "Soạn đề thi thử tốt nghiệp THPT môn Toán 12 theo cấu trúc 2025 (12 câu nhiều lựa chọn, 4 câu đúng/sai, 6 câu trả lời ngắn), có đáp án, có các câu đọc hình.",
-  "len": 31099,
-  "sha256": "f5f67ef8b0e6c2cab53b11af209af521f4c37554b227270586c9de7e1b0dc53b"
- },
- {
-  "name": "ly11",
-  "topic": "Soạn đề kiểm tra Vật lí 11 chương Dao động cơ, 20 câu trắc nghiệm 4 phương án, có đáp án, vài câu có đồ thị.",
-  "len": 29723,
-  "sha256": "7b4bcbddc12fee9003d4b22b4c080e15c17a0ed6e07e661c9a7621172a90caf3"
- },
- {
-  "name": "van9",
-  "topic": "Soạn đề kiểm tra giữa kì Ngữ văn 9 gồm phần đọc hiểu một đoạn văn bản (4 câu) và phần viết đoạn văn nghị luận, có hướng dẫn chấm.",
-  "len": 43567,
-  "sha256": "a54d8162c054553b3885fb5d203411d6255e1a6cb285dc78bbf53d0815a08980"
- },
- {
-  "name": "hinh9",
-  "topic": "Soạn đề Toán 9 chương Hệ thức lượng trong tam giác vuông, 10 câu trắc nghiệm 4 phương án, ít nhất 4 câu có hình vẽ, có đáp án.",
-  "len": 37635,
-  "sha256": "edc19d49d7831caec2e8b1801ab1b049c8e73530d2a629b1c3f872c90d471bd4"
- },
- {
-  "name": "toan8",
-  "topic": "Soạn đề kiểm tra 15 phút Toán 8 chương Phân thức đại số, 10 câu trắc nghiệm 4 phương án và 2 câu tự luận, có đáp án và thang điểm.",
-  "len": 37635,
-  "sha256": "edc19d49d7831caec2e8b1801ab1b049c8e73530d2a629b1c3f872c90d471bd4"
- },
- {
-  "name": "hoa10",
-  "topic": "Soạn đề kiểm tra Hoá học 10 bài Liên kết hoá học, 15 câu trắc nghiệm và 2 câu tự luận, có đáp án.",
-  "len": 24278,
-  "sha256": "d34903964d552e789a8cd3875107c2d8d8797858c8a46d01892c5ce82263e960"
- },
- {
-  "name": "su12",
-  "topic": "Soạn đề kiểm tra Lịch sử 12 bài Cách mạng tháng Tám năm 1945, 20 câu trắc nghiệm 4 phương án, có đáp án.",
-  "len": 43567,
-  "sha256": "a54d8162c054553b3885fb5d203411d6255e1a6cb285dc78bbf53d0815a08980"
- },
- {
-  "name": "hoi-dap",
-  "topic": "Giải thích cân bằng phản ứng hóa học.",
-  "intent": "chat",
-  "len": 42740,
-  "sha256": "f9f4f2453eb68e6bca0334c0d9f3bf66ee30ea6403e89876fde9c78fe18b159b"
- }
+  {
+    "name": "toan12",
+    "topic": "Soạn đề thi thử tốt nghiệp THPT môn Toán 12 theo cấu trúc 2025 (12 câu nhiều lựa chọn, 4 câu đúng/sai, 6 câu trả lời ngắn), có đáp án, có các câu đọc hình.",
+    "len": 32311,
+    "sha256": "2822f31f960acfaf96e528dff584066609775a3367ed111d7438e10576e85c57"
+  },
+  {
+    "name": "ly11",
+    "topic": "Soạn đề kiểm tra Vật lí 11 chương Dao động cơ, 20 câu trắc nghiệm 4 phương án, có đáp án, vài câu có đồ thị.",
+    "len": 30935,
+    "sha256": "6123f07f693ca0da7a7729ef3fd1728de15c58dd226366dc595cb08f87d7d1a2"
+  },
+  {
+    "name": "van9",
+    "topic": "Soạn đề kiểm tra giữa kì Ngữ văn 9 gồm phần đọc hiểu một đoạn văn bản (4 câu) và phần viết đoạn văn nghị luận, có hướng dẫn chấm.",
+    "len": 44779,
+    "sha256": "e959470a03ea7c6e6c7948b6bdd25df3e93c46d6e4f7486c245913e9d870642d"
+  },
+  {
+    "name": "hinh9",
+    "topic": "Soạn đề Toán 9 chương Hệ thức lượng trong tam giác vuông, 10 câu trắc nghiệm 4 phương án, ít nhất 4 câu có hình vẽ, có đáp án.",
+    "len": 38847,
+    "sha256": "0349e7fc0ff9002f394f447ba3596c9ede0c09f58a2395d1b95856500a632f2f"
+  },
+  {
+    "name": "toan8",
+    "topic": "Soạn đề kiểm tra 15 phút Toán 8 chương Phân thức đại số, 10 câu trắc nghiệm 4 phương án và 2 câu tự luận, có đáp án và thang điểm.",
+    "len": 38847,
+    "sha256": "0349e7fc0ff9002f394f447ba3596c9ede0c09f58a2395d1b95856500a632f2f"
+  },
+  {
+    "name": "hoa10",
+    "topic": "Soạn đề kiểm tra Hoá học 10 bài Liên kết hoá học, 15 câu trắc nghiệm và 2 câu tự luận, có đáp án.",
+    "len": 25490,
+    "sha256": "8a9ecc1be97a49e92b65e343ce2062b288dbbf4292554dbfdeac056723ddff6f"
+  },
+  {
+    "name": "su12",
+    "topic": "Soạn đề kiểm tra Lịch sử 12 bài Cách mạng tháng Tám năm 1945, 20 câu trắc nghiệm 4 phương án, có đáp án.",
+    "len": 44779,
+    "sha256": "e959470a03ea7c6e6c7948b6bdd25df3e93c46d6e4f7486c245913e9d870642d"
+  },
+  {
+    "name": "hoi-dap",
+    "topic": "Giải thích cân bằng phản ứng hóa học.",
+    "intent": "chat",
+    "len": 43952,
+    "sha256": "27044557e8b2bfaf16fb3b552df7070c22a3414d7e556397703afd581a8f8af3"
+  }
 ]
