@@ -19,11 +19,24 @@ const TERMS_TABS = [
   { id: 'giai-quyet-khieu-nai', label: 'Giải quyết khiếu nại' },
 ] as const
 
+const PRIVACY_TABS = [
+  { id: 'muc-dich-thu-thap', label: 'Mục đích thu thập' },
+  { id: 'pham-vi-su-dung', label: 'Phạm vi sử dụng' },
+  { id: 'du-lieu-google', label: 'Dữ liệu từ Google' },
+  { id: 'thoi-gian-luu-tru', label: 'Thời gian lưu trữ' },
+  { id: 'ai-tiep-can', label: 'Bên tiếp cận thông tin' },
+  { id: 'bien-phap-bao-mat', label: 'Biện pháp bảo mật' },
+  { id: 'xem-sua-xoa-du-lieu', label: 'Xem, sửa và xoá dữ liệu' },
+  { id: 'du-lieu-hoc-sinh', label: 'Dữ liệu của học sinh' },
+  { id: 'khieu-nai-du-lieu', label: 'Giải quyết khiếu nại' },
+] as const
+
 const PRIVACY_INTRO =
   "'đề rõ' (dero.id.vn) do Nguyễn Quang Bình vận hành với tư cách cá nhân. Chính sách này cho biết chúng tôi xử lý dữ liệu cá nhân của bạn thế nào, theo quy định của pháp luật về thương mại điện tử và bảo vệ dữ liệu cá nhân."
 
 const PRIVACY: Section[] = [
   {
+    id: 'muc-dich-thu-thap',
     h: '1. Mục đích và phạm vi thu thập',
     b: [
       'Chúng tôi chỉ thu thập dữ liệu cần để cung cấp dịch vụ soạn đề, slide và nạp điểm:',
@@ -37,6 +50,7 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'pham-vi-su-dung',
     h: '2. Phạm vi sử dụng thông tin',
     b: [
       [
@@ -50,6 +64,7 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'du-lieu-google',
     h: '3. Dữ liệu từ Google',
     b: [
       'Khi bạn đăng nhập bằng Google, chúng tôi chỉ nhận email, tên và ảnh đại diện. Chúng tôi không truy cập Gmail, Drive hay dữ liệu Google nào khác.',
@@ -57,6 +72,7 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'thoi-gian-luu-tru',
     h: '4. Thời gian lưu trữ',
     b: [
       'Thông tin tài khoản và nội dung của bạn được lưu trong suốt thời gian tài khoản còn hoạt động. Đề, tài liệu, bài thi bạn xoá sẽ bị xoá khỏi hệ thống.',
@@ -65,6 +81,7 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'ai-tiep-can',
     h: '5. Ai có thể tiếp cận thông tin',
     b: [
       [
@@ -78,6 +95,7 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'bien-phap-bao-mat',
     h: '6. Biện pháp bảo mật',
     b: [
       "Toàn bộ kết nối tới 'đề rõ' dùng HTTPS. Mật khẩu được băm một chiều, không ai đọc được mật khẩu gốc, kể cả quản trị viên. Khoá truy cập dịch vụ bên ngoài được mã hoá khi lưu.",
@@ -85,6 +103,7 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'xem-sua-xoa-du-lieu',
     h: '7. Xem, chỉnh sửa và xoá dữ liệu',
     b: [
       'Bạn xem thông tin tài khoản, số dư và lịch sử dùng điểm trong trang Hồ sơ; xem, sửa và xoá đề, slide, tài liệu, lớp và bài thi của mình bất cứ lúc nào.',
@@ -92,12 +111,14 @@ const PRIVACY: Section[] = [
     ],
   },
   {
+    id: 'du-lieu-hoc-sinh',
     h: '8. Dữ liệu của học sinh',
     b: [
       'Khi dùng tính năng thi online, giáo viên là người quyết định thu thập dữ liệu của học sinh và chịu trách nhiệm thông báo, xin sự đồng ý của học sinh hoặc cha mẹ, người giám hộ khi pháp luật yêu cầu. Chúng tôi chỉ xử lý dữ liệu này để tổ chức thi và trả kết quả cho giáo viên.',
     ],
   },
   {
+    id: 'khieu-nai-du-lieu',
     h: '9. Tiếp nhận và giải quyết khiếu nại về dữ liệu cá nhân',
     b: ['Gửi phản ánh qua email hoặc Zalo bên dưới, nêu email tài khoản và nội dung cần xử lý. Chúng tôi phản hồi trong 24 giờ và giải quyết trong 72 giờ.', 'contact'],
   },
@@ -257,15 +278,16 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
   const privacy = kind === 'privacy'
   const welcome = String(useWelcomePoints())
   const sections = privacy ? PRIVACY : TERMS
+  const tabs = privacy ? PRIVACY_TABS : TERMS_TABS
+  const navLabel = privacy ? 'Mục lục quyền riêng tư' : 'Mục lục điều khoản'
   const { hash } = useLocation()
-  const [active, setActive] = useState<string>(TERMS_TABS[0].id)
+  const [active, setActive] = useState<string>(tabs[0].id)
   const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({})
 
   useEffect(() => {
-    if (privacy) return
     const target = hash.replace(/^#/, '')
-    if (!target || !TERMS_TABS.some((t) => t.id === target)) {
-      setActive(TERMS_TABS[0].id)
+    if (!target || !tabs.some((t) => t.id === target)) {
+      setActive(tabs[0].id)
       return
     }
     setActive(target)
@@ -273,19 +295,18 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
       document.getElementById(target)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     })
     return () => cancelAnimationFrame(raf)
-  }, [hash, privacy])
+  }, [hash, tabs])
 
   useEffect(() => {
-    if (privacy) return
     const onScroll = () => {
       const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24
       if (atBottom) {
-        setActive(TERMS_TABS[TERMS_TABS.length - 1].id)
+        setActive(tabs[tabs.length - 1].id)
         return
       }
       const threshold = window.innerWidth >= 1024 ? 120 : 160
-      let current: string = TERMS_TABS[0].id
-      for (const tab of TERMS_TABS) {
+      let current: string = tabs[0].id
+      for (const tab of tabs) {
         const el = document.getElementById(tab.id)
         if (el && el.getBoundingClientRect().top <= threshold) current = tab.id
       }
@@ -294,12 +315,11 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
-  }, [privacy])
+  }, [tabs])
 
   useEffect(() => {
-    if (privacy) return
     tabRefs.current[active]?.scrollIntoView({ inline: 'nearest', block: 'nearest' })
-  }, [active, privacy])
+  }, [active])
 
   const jumpTo = (id: string) => {
     setActive(id)
@@ -307,72 +327,11 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
-  const content = (
-    <div className="min-w-0">
-      <p className="eyebrow mb-3">Cập nhật {UPDATED}</p>
-      <h1 className="font-display text-[34px] font-semibold leading-tight tracking-[-0.02em] text-ink">
-        {privacy ? 'Chính sách quyền riêng tư' : 'Điều khoản sử dụng'}
-      </h1>
-      <p className="mt-5 text-[14.5px] leading-[1.75] text-ink-2">{privacy ? PRIVACY_INTRO : TERMS_INTRO}</p>
-      {!privacy ? (
-        <nav aria-label="Mục lục điều khoản" className="sticky top-[68px] z-30 -mx-5 mt-6 flex gap-1.5 overflow-x-auto border-y border-line/70 bg-canvas/95 px-5 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6 lg:hidden">
-          {TERMS_TABS.map((tab) => {
-            const on = active === tab.id
-            return (
-              <button
-                key={tab.id}
-                ref={(el) => { tabRefs.current[tab.id] = el }}
-                type="button"
-                aria-current={on ? 'location' : undefined}
-                onClick={() => jumpTo(tab.id)}
-                className={cn(
-                  'shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[12.5px] font-semibold transition-colors',
-                  on ? 'bg-ink text-white' : 'text-ink-3 hover:bg-sunken hover:text-ink',
-                )}
-              >
-                {tab.label}
-              </button>
-            )
-          })}
-        </nav>
-      ) : null}
-      <div className="mt-8 space-y-8">
-        {sections.map((s) => (
-          <section key={s.h} id={s.id} className={s.id ? 'scroll-mt-36 lg:scroll-mt-24' : undefined}>
-            <h2 className="mb-2.5 text-[17px] font-semibold text-ink">{s.h}</h2>
-            <div className="space-y-2 text-[14.5px] leading-[1.75] text-ink-2">
-              {s.b.map((block, i) =>
-                block === 'contact' ? (
-                  <ContactLinks key={i} className="pt-1 text-[14px]" />
-                ) : Array.isArray(block) ? (
-                  <ul key={i} className="list-disc space-y-1 pl-5 marker:text-ink-4">
-                    {block.map((t) => <li key={t}>{t.replace('{WELCOME}', welcome)}</li>)}
-                  </ul>
-                ) : (
-                  <p key={i}>{block.replace('{WELCOME}', welcome)}</p>
-                ),
-              )}
-            </div>
-          </section>
-        ))}
-      </div>
-      <p className="mt-10 text-[14px] text-ink-3">
-        <Link to={privacy ? '/dieu-khoan' : '/quyen-rieng-tu'} className="font-semibold text-clay hover:underline">
-          {privacy ? 'Điều khoản sử dụng' : 'Chính sách quyền riêng tư'}
-        </Link>
-      </p>
-    </div>
-  )
-
-  if (privacy) {
-    return <article className="mx-auto max-w-[760px] px-5 py-12 sm:px-6">{content}</article>
-  }
-
   return (
-    <article className="mx-auto max-w-[1040px] px-5 py-12 sm:px-6 lg:grid lg:grid-cols-[230px_minmax(0,1fr)] lg:items-start lg:gap-12">
+    <article className="mx-auto max-w-[1180px] px-5 py-12 sm:px-6 lg:grid lg:grid-cols-[260px_minmax(0,1fr)] lg:items-start lg:gap-14">
       <aside className="hidden lg:sticky lg:top-[92px] lg:block">
-        <nav aria-label="Mục lục điều khoản" className="flex flex-col gap-1 border-l border-line pl-3">
-          {TERMS_TABS.map((tab) => {
+        <nav aria-label={navLabel} className="flex flex-col gap-1 border-l border-line pl-3">
+          {tabs.map((tab) => {
             const on = active === tab.id
             return (
               <button
@@ -391,7 +350,58 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
           })}
         </nav>
       </aside>
-      {content}
+      <div className="min-w-0">
+        <p className="eyebrow mb-3">Cập nhật {UPDATED}</p>
+        <h1 className="font-display text-[34px] font-semibold leading-tight tracking-[-0.02em] text-ink">
+          {privacy ? 'Chính sách quyền riêng tư' : 'Điều khoản sử dụng'}
+        </h1>
+        <p className="mt-5 text-[14.5px] leading-[1.75] text-ink-2">{privacy ? PRIVACY_INTRO : TERMS_INTRO}</p>
+        <nav aria-label={navLabel} className="sticky top-[68px] z-30 -mx-5 mt-6 flex gap-1.5 overflow-x-auto border-y border-line/70 bg-canvas/95 px-5 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6 lg:hidden">
+          {tabs.map((tab) => {
+            const on = active === tab.id
+            return (
+              <button
+                key={tab.id}
+                ref={(el) => { tabRefs.current[tab.id] = el }}
+                type="button"
+                aria-current={on ? 'location' : undefined}
+                onClick={() => jumpTo(tab.id)}
+                className={cn(
+                  'shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[12.5px] font-semibold transition-colors',
+                  on ? 'bg-ink text-white' : 'text-ink-3 hover:bg-sunken hover:text-ink',
+                )}
+              >
+                {tab.label}
+              </button>
+            )
+          })}
+        </nav>
+        <div className="mt-8 space-y-8">
+          {sections.map((s) => (
+            <section key={s.h} id={s.id} className={s.id ? 'scroll-mt-36 lg:scroll-mt-24' : undefined}>
+              <h2 className="mb-2.5 text-[17px] font-semibold text-ink">{s.h}</h2>
+              <div className="space-y-2 text-[14.5px] leading-[1.75] text-ink-2">
+                {s.b.map((block, i) =>
+                  block === 'contact' ? (
+                    <ContactLinks key={i} className="pt-1 text-[14px]" />
+                  ) : Array.isArray(block) ? (
+                    <ul key={i} className="list-disc space-y-1 pl-5 marker:text-ink-4">
+                      {block.map((t) => <li key={t}>{t.replace('{WELCOME}', welcome)}</li>)}
+                    </ul>
+                  ) : (
+                    <p key={i}>{block.replace('{WELCOME}', welcome)}</p>
+                  ),
+                )}
+              </div>
+            </section>
+          ))}
+        </div>
+        <p className="mt-10 text-[14px] text-ink-3">
+          <Link to={privacy ? '/dieu-khoan' : '/quyen-rieng-tu'} className="font-semibold text-clay hover:underline">
+            {privacy ? 'Điều khoản sử dụng' : 'Chính sách quyền riêng tư'}
+          </Link>
+        </p>
+      </div>
     </article>
   )
 }
