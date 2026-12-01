@@ -2,50 +2,50 @@
   {
     "name": "toan12",
     "topic": "Soạn đề thi thử tốt nghiệp THPT môn Toán 12 theo cấu trúc 2025 (12 câu nhiều lựa chọn, 4 câu đúng/sai, 6 câu trả lời ngắn), có đáp án, có các câu đọc hình.",
-    "len": 32311,
-    "sha256": "2822f31f960acfaf96e528dff584066609775a3367ed111d7438e10576e85c57"
+    "len": 32322,
+    "sha256": "3caad856eab6c98e0f54cfbb5af3400f2d62721eb2af8555ba15810988031b6b"
   },
   {
     "name": "ly11",
     "topic": "Soạn đề kiểm tra Vật lí 11 chương Dao động cơ, 20 câu trắc nghiệm 4 phương án, có đáp án, vài câu có đồ thị.",
-    "len": 30935,
-    "sha256": "6123f07f693ca0da7a7729ef3fd1728de15c58dd226366dc595cb08f87d7d1a2"
+    "len": 30946,
+    "sha256": "6875921b73d4a3c349e08c889e3b9e95de45bea4c096940e7d07ebb1477accb0"
   },
   {
     "name": "van9",
     "topic": "Soạn đề kiểm tra giữa kì Ngữ văn 9 gồm phần đọc hiểu một đoạn văn bản (4 câu) và phần viết đoạn văn nghị luận, có hướng dẫn chấm.",
-    "len": 44779,
-    "sha256": "e959470a03ea7c6e6c7948b6bdd25df3e93c46d6e4f7486c245913e9d870642d"
+    "len": 44790,
+    "sha256": "cefdc6ec76feede643a75d5b28d8bf476a6daff0ff2fff08a5f398a2640c09f7"
   },
   {
     "name": "hinh9",
     "topic": "Soạn đề Toán 9 chương Hệ thức lượng trong tam giác vuông, 10 câu trắc nghiệm 4 phương án, ít nhất 4 câu có hình vẽ, có đáp án.",
-    "len": 38847,
-    "sha256": "0349e7fc0ff9002f394f447ba3596c9ede0c09f58a2395d1b95856500a632f2f"
+    "len": 38858,
+    "sha256": "b3b688d052c4cec1a6c17f6d7ec6876cb8cf5174e21ece3dd50dcea766bb8a8d"
   },
   {
     "name": "toan8",
     "topic": "Soạn đề kiểm tra 15 phút Toán 8 chương Phân thức đại số, 10 câu trắc nghiệm 4 phương án và 2 câu tự luận, có đáp án và thang điểm.",
-    "len": 38847,
-    "sha256": "0349e7fc0ff9002f394f447ba3596c9ede0c09f58a2395d1b95856500a632f2f"
+    "len": 38858,
+    "sha256": "b3b688d052c4cec1a6c17f6d7ec6876cb8cf5174e21ece3dd50dcea766bb8a8d"
   },
   {
     "name": "hoa10",
     "topic": "Soạn đề kiểm tra Hoá học 10 bài Liên kết hoá học, 15 câu trắc nghiệm và 2 câu tự luận, có đáp án.",
-    "len": 25490,
-    "sha256": "8a9ecc1be97a49e92b65e343ce2062b288dbbf4292554dbfdeac056723ddff6f"
+    "len": 25501,
+    "sha256": "72eb46e6fad04e2063bd5b62cf1085943fa8a22601fd35d129e76672412caaf7"
   },
   {
     "name": "su12",
     "topic": "Soạn đề kiểm tra Lịch sử 12 bài Cách mạng tháng Tám năm 1945, 20 câu trắc nghiệm 4 phương án, có đáp án.",
-    "len": 44779,
-    "sha256": "e959470a03ea7c6e6c7948b6bdd25df3e93c46d6e4f7486c245913e9d870642d"
+    "len": 44790,
+    "sha256": "cefdc6ec76feede643a75d5b28d8bf476a6daff0ff2fff08a5f398a2640c09f7"
   },
   {
     "name": "hoi-dap",
     "topic": "Giải thích cân bằng phản ứng hóa học.",
     "intent": "chat",
-    "len": 43952,
-    "sha256": "27044557e8b2bfaf16fb3b552df7070c22a3414d7e556397703afd581a8f8af3"
+    "len": 43963,
+    "sha256": "1a7fffb82fc76d9fe8cc9a1cf25c9588f8639fe1e4101560b7fbed80471709d2"
   }
 ]

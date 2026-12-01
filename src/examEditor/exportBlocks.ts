@@ -70,14 +70,15 @@ function richLines(rt: RichText): string {
  * CSS/font KaTeX; Chrome và Edge vẽ MathML gốc, ra PDF đúng công thức.
  */
 function textToHtml(text: string): string {
+  const esc = (s: string) => escapeHtml(s).replace(/\t/g, '<span style="white-space:pre">\t</span>')
   let out = ''
   let at = 0
   for (const m of text.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)) {
-    out += escapeHtml(text.slice(at, m.index))
+    out += esc(text.slice(at, m.index))
     out += katex.renderToString(m[1] ?? m[2], { output: 'mathml', displayMode: m[1] !== undefined, throwOnError: false })
     at = m.index + m[0].length
   }
-  return out + escapeHtml(text.slice(at))
+  return out + esc(text.slice(at))
 }
 
 function spanToHtml(s: Span): string {
@@ -352,7 +353,7 @@ function fmt(n: number): string {
 /** CSS dùng chung cho bản in (và bản HTML cũ của Word, còn dùng trong test) — một nguồn, tránh hai nơi lệch nhau. */
 const EXPORT_CSS = `
   @page { size: A4; margin: 1.8cm 1.6cm; }
-  body { font-family: "Times New Roman", serif; font-size: 13pt; line-height: 1.5; color: #000; }
+  body { font-family: "Times New Roman", serif; font-size: 13pt; line-height: 1.5; color: #000; tab-size: 1.27cm; }
   .hdr { width: 100%; table-layout: fixed; border: none; margin: 0 0 6px; font-weight: bold; font-size: 11.5pt; line-height: 1.5; }
   .hdr td { border: none; vertical-align: top; text-align: center; }
   .hdr td:first-child { width: 31%; }

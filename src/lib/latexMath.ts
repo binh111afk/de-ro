@@ -228,9 +228,11 @@ class Parser {
         const singleColumn = /^[rlc]$/.test(alignment)
         const rows: Node[][] = [[]]
         const lines: number[] = []
+        let hasAmp = false
         for (;;) {
           const t = this.peek()
           if (!t || t.k === 'close' || (t.k === 'cmd' && t.v === 'end')) break
+          if (t.k === 'amp') hasAmp = true
           if (t.k === 'cmd' && t.v === '\\') {
             this.i++
             rows.push([])
@@ -244,7 +246,10 @@ class Parser {
           this.i++
           this.arg()
         }
-        if (singleColumn) return [{ t: 'array', rows: rows.filter(row => row.length), align: alignment === 'r' ? 'right' : alignment === 'l' ? 'left' : 'center', lines }]
+        if (singleColumn || (env === 'aligned' && !hasAmp)) {
+          const align = singleColumn ? (alignment === 'r' ? 'right' : alignment === 'l' ? 'left' : 'center') : 'right'
+          return [{ t: 'array', rows: rows.filter(row => row.length), align, lines }]
+        }
         return env === 'cases'
           ? [{ t: 'cases', rows: rows.filter((row) => row.length) }]
           : rows.flatMap((row, i) => i ? [{ t: 'text', s: '; ', style: 'normal' }, ...row] : row)

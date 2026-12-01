@@ -295,8 +295,8 @@ export function Footer() {
         </svg>
       </div>
 
-      <div className="mx-auto grid max-w-[1180px] grid-cols-2 gap-x-6 gap-y-7 px-5 pb-8 pt-2 sm:px-6 md:gap-10 md:pb-14 lg:grid-cols-4">
-        <div className="col-span-2 md:col-span-1">
+      <div className="mx-auto grid max-w-[1180px] grid-cols-2 gap-x-6 gap-y-7 px-5 pb-8 pt-2 sm:px-6 md:grid-cols-3 md:gap-10 md:pb-14 lg:grid-cols-[1.2fr_0.9fr_0.95fr_1.25fr_1.1fr]">
+        <div className="col-span-2 md:col-span-3 lg:col-span-1">
           <div className="flex items-center gap-2.5">
             <Logo className="h-7 w-auto" />
           </div>
@@ -322,6 +322,18 @@ export function Footer() {
             { label: 'Làm đề tương tác', to: '/de-cong-dong' },
             { label: 'Xuất Word', to: '/soan-de' },
             { label: 'In đề A4', to: '/soan-de' },
+          ]}
+        />
+        <FooterCol
+          title="Chính sách"
+          items={[
+            { label: 'Điều khoản dịch vụ', to: '/dieu-khoan' },
+            { label: 'Chính sách bảo mật', to: '/quyen-rieng-tu' },
+            { label: 'Chính sách về giá', to: '/dieu-khoan#chinh-sach-gia' },
+            { label: 'Chính sách thanh toán', to: '/dieu-khoan#chinh-sach-thanh-toan' },
+            { label: 'Điều kiện cung cấp dịch vụ', to: '/dieu-khoan#dieu-kien-cung-cap-dich-vu' },
+            { label: 'Chấm dứt dịch vụ và hoàn tiền', to: '/dieu-khoan#cham-dut-va-hoan-tien' },
+            { label: 'Giải quyết khiếu nại', to: '/dieu-khoan#giai-quyet-khieu-nai' },
           ]}
         />
         <div className="col-span-2 md:col-span-1">

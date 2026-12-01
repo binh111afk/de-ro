@@ -10,7 +10,7 @@
  * của TipTap) nên mọi ô đều sửa trực tiếp được trong editor.
  */
 import { TocNode } from './toc'
-import { Mark, Node, mergeAttributes, nodeInputRule } from '@tiptap/core'
+import { Extension, Mark, Node, mergeAttributes, nodeInputRule } from '@tiptap/core'
 import katex from 'katex'
 import { mathTableImageSrc } from '@/lib/table'
 
@@ -991,6 +991,27 @@ declare module '@tiptap/core' {
   }
 }
 
+/** Chèn ký tự tab kiểu Word khi không ở trong danh sách hay bảng (`priority: 50` chạy sau BulletNode/Table). */
+export const TabInsert = Extension.create({
+  name: 'tabInsert',
+  priority: 50,
+  addKeyboardShortcuts() {
+    return {
+      Tab: () => this.editor.commands.command(({ tr, dispatch }) => {
+        if (dispatch) tr.insertText('\t')
+        return true
+      }),
+      'Shift-Tab': () => this.editor.commands.command(({ tr, state, dispatch }) => {
+        const { empty, from } = state.selection
+        if (!empty || from <= 1) return false
+        if (state.doc.textBetween(from - 1, from) !== '\t') return false
+        if (dispatch) tr.delete(from - 1, from)
+        return true
+      }),
+    }
+  },
+})
+
 export const EXAM_NODES = [
   HeaderNode,
   HeaderColumnNode,
@@ -1020,6 +1041,7 @@ export const EXAM_NODES = [
   ImageNode,
   InlineMathNode,
   TocNode,
+  TabInsert,
 ]
 
 /** Node cấp cao nhất — đơn vị đo cho phân trang A4. */

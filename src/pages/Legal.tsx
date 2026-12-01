@@ -1,12 +1,23 @@
-import { Link } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { ContactLinks } from '@/components/ContactLinks'
+import { cn } from '@/lib/cn'
 import { useWelcomePoints } from '@/lib/useWelcomePoints'
 
 const UPDATED = '18/11/2026'
 
 /** Đoạn văn là chuỗi; mảng chuỗi là danh sách gạch đầu dòng; 'contact' chèn khối liên hệ. */
 type Block = string | string[] | 'contact'
-type Section = { h: string; b: Block[] }
+type Section = { id?: string; h: string; b: Block[] }
+
+const TERMS_TABS = [
+  { id: 'dieu-khoan-chung', label: 'Điều khoản dịch vụ' },
+  { id: 'chinh-sach-gia', label: 'Chính sách về giá' },
+  { id: 'chinh-sach-thanh-toan', label: 'Chính sách thanh toán' },
+  { id: 'dieu-kien-cung-cap-dich-vu', label: 'Điều kiện cung cấp dịch vụ' },
+  { id: 'cham-dut-va-hoan-tien', label: 'Chấm dứt dịch vụ và hoàn tiền' },
+  { id: 'giai-quyet-khieu-nai', label: 'Giải quyết khiếu nại' },
+] as const
 
 const PRIVACY_INTRO =
   "'đề rõ' (dero.id.vn) do Nguyễn Quang Bình vận hành với tư cách cá nhân. Chính sách này cho biết chúng tôi xử lý dữ liệu cá nhân của bạn thế nào, theo quy định của pháp luật về thương mại điện tử và bảo vệ dữ liệu cá nhân."
@@ -97,6 +108,7 @@ const TERMS_INTRO =
 
 const TERMS: Section[] = [
   {
+    id: 'dieu-khoan-chung',
     h: '1. Đơn vị cung cấp dịch vụ',
     b: ["Website 'đề rõ' (dero.id.vn) do Nguyễn Quang Bình vận hành với tư cách cá nhân.", 'contact'],
   },
@@ -132,6 +144,7 @@ const TERMS: Section[] = [
     ],
   },
   {
+    id: 'chinh-sach-gia',
     h: '6. Sản phẩm và giá niêm yết',
     b: [
       "'đề rõ' bán điểm AI theo các gói: 2.000đ → 50 điểm; 5.000đ → 131 điểm; 10.000đ → 275 điểm; 20.000đ → 575 điểm; 50.000đ → 1.500 điểm. Giá niêm yết bằng đồng Việt Nam, là số tiền cuối cùng bạn trả: đã bao gồm thuế, không thu thêm phí xử lý hay phí nào khác. Phí chuyển khoản (nếu có) do ngân hàng của bạn quy định.",
@@ -139,6 +152,7 @@ const TERMS: Section[] = [
     ],
   },
   {
+    id: 'chinh-sach-thanh-toan',
     h: '7. Thanh toán',
     b: [
       'Hiện chúng tôi chỉ nhận thanh toán bằng chuyển khoản ngân hàng qua mã VietQR (cổng PayOS), vào tài khoản đứng tên Nguyễn Quang Bình. Không thu tiền mặt, không nhận thẻ và không lưu thông tin tài khoản ngân hàng của bạn.',
@@ -153,6 +167,7 @@ const TERMS: Section[] = [
     ],
   },
   {
+    id: 'dieu-kien-cung-cap-dich-vu',
     h: '8. Điều kiện và hạn chế cung cấp dịch vụ',
     b: [
       [
@@ -165,6 +180,7 @@ const TERMS: Section[] = [
     ],
   },
   {
+    id: 'cham-dut-va-hoan-tien',
     h: '9. Chấm dứt dịch vụ và hoàn tiền',
     b: [
       [
@@ -212,6 +228,7 @@ const TERMS: Section[] = [
     ],
   },
   {
+    id: 'giai-quyet-khieu-nai',
     h: '13. Tiếp nhận và giải quyết phản ánh, khiếu nại',
     b: [
       'Kênh tiếp nhận: email hoặc Zalo ở mục 1. Hãy nêu email tài khoản, mã đơn (nếu có) và mô tả vấn đề kèm ảnh chụp.',
@@ -240,16 +257,88 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
   const privacy = kind === 'privacy'
   const welcome = String(useWelcomePoints())
   const sections = privacy ? PRIVACY : TERMS
-  return (
-    <article className="mx-auto max-w-[760px] px-5 py-12 sm:px-6">
+  const { hash } = useLocation()
+  const [active, setActive] = useState<string>(TERMS_TABS[0].id)
+  const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({})
+
+  useEffect(() => {
+    if (privacy) return
+    const target = hash.replace(/^#/, '')
+    if (!target || !TERMS_TABS.some((t) => t.id === target)) {
+      setActive(TERMS_TABS[0].id)
+      return
+    }
+    setActive(target)
+    const raf = requestAnimationFrame(() => {
+      document.getElementById(target)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    })
+    return () => cancelAnimationFrame(raf)
+  }, [hash, privacy])
+
+  useEffect(() => {
+    if (privacy) return
+    const onScroll = () => {
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24
+      if (atBottom) {
+        setActive(TERMS_TABS[TERMS_TABS.length - 1].id)
+        return
+      }
+      const threshold = window.innerWidth >= 1024 ? 120 : 160
+      let current: string = TERMS_TABS[0].id
+      for (const tab of TERMS_TABS) {
+        const el = document.getElementById(tab.id)
+        if (el && el.getBoundingClientRect().top <= threshold) current = tab.id
+      }
+      setActive(current)
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [privacy])
+
+  useEffect(() => {
+    if (privacy) return
+    tabRefs.current[active]?.scrollIntoView({ inline: 'nearest', block: 'nearest' })
+  }, [active, privacy])
+
+  const jumpTo = (id: string) => {
+    setActive(id)
+    window.history.replaceState(null, '', `#${id}`)
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+
+  const content = (
+    <div className="min-w-0">
       <p className="eyebrow mb-3">Cập nhật {UPDATED}</p>
       <h1 className="font-display text-[34px] font-semibold leading-tight tracking-[-0.02em] text-ink">
         {privacy ? 'Chính sách quyền riêng tư' : 'Điều khoản sử dụng'}
       </h1>
       <p className="mt-5 text-[14.5px] leading-[1.75] text-ink-2">{privacy ? PRIVACY_INTRO : TERMS_INTRO}</p>
+      {!privacy ? (
+        <nav aria-label="Mục lục điều khoản" className="sticky top-[68px] z-30 -mx-5 mt-6 flex gap-1.5 overflow-x-auto border-y border-line/70 bg-canvas/95 px-5 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6 lg:hidden">
+          {TERMS_TABS.map((tab) => {
+            const on = active === tab.id
+            return (
+              <button
+                key={tab.id}
+                ref={(el) => { tabRefs.current[tab.id] = el }}
+                type="button"
+                aria-current={on ? 'location' : undefined}
+                onClick={() => jumpTo(tab.id)}
+                className={cn(
+                  'shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[12.5px] font-semibold transition-colors',
+                  on ? 'bg-ink text-white' : 'text-ink-3 hover:bg-sunken hover:text-ink',
+                )}
+              >
+                {tab.label}
+              </button>
+            )
+          })}
+        </nav>
+      ) : null}
       <div className="mt-8 space-y-8">
         {sections.map((s) => (
-          <section key={s.h}>
+          <section key={s.h} id={s.id} className={s.id ? 'scroll-mt-36 lg:scroll-mt-24' : undefined}>
             <h2 className="mb-2.5 text-[17px] font-semibold text-ink">{s.h}</h2>
             <div className="space-y-2 text-[14.5px] leading-[1.75] text-ink-2">
               {s.b.map((block, i) =>
@@ -272,6 +361,37 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
           {privacy ? 'Điều khoản sử dụng' : 'Chính sách quyền riêng tư'}
         </Link>
       </p>
+    </div>
+  )
+
+  if (privacy) {
+    return <article className="mx-auto max-w-[760px] px-5 py-12 sm:px-6">{content}</article>
+  }
+
+  return (
+    <article className="mx-auto max-w-[1040px] px-5 py-12 sm:px-6 lg:grid lg:grid-cols-[230px_minmax(0,1fr)] lg:items-start lg:gap-12">
+      <aside className="hidden lg:sticky lg:top-[92px] lg:block">
+        <nav aria-label="Mục lục điều khoản" className="flex flex-col gap-1 border-l border-line pl-3">
+          {TERMS_TABS.map((tab) => {
+            const on = active === tab.id
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                aria-current={on ? 'location' : undefined}
+                onClick={() => jumpTo(tab.id)}
+                className={cn(
+                  'cursor-pointer rounded-[8px] px-3 py-2 text-left text-[13.5px] leading-snug transition-colors',
+                  on ? 'bg-clay-soft/70 font-semibold text-clay' : 'font-medium text-ink-3 hover:bg-sunken hover:text-ink',
+                )}
+              >
+                {tab.label}
+              </button>
+            )
+          })}
+        </nav>
+      </aside>
+      {content}
     </article>
   )
 }

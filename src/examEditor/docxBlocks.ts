@@ -235,11 +235,21 @@ function spanRuns(s: Span, base: Base): ParagraphChild[] {
   // công thức tách riêng thành equation; '\n' trong chữ thường thành xuống dòng mềm
   const out: ParagraphChild[] = []
   let at = 0
-  const text = (t: string) => {
-    if (t) t.split('\n').forEach((line, i) => out.push(new TextRun({ ...opts, text: line, break: i > 0 ? 1 : undefined })))
+  const text = (t: string, keepTab = true) => {
+    if (!t) return
+    t.split('\n').forEach((line, i) => {
+      if (!keepTab || !line.includes('\t')) {
+        out.push(new TextRun({ ...opts, text: line, break: i > 0 ? 1 : undefined }))
+        return
+      }
+      line.split('\t').forEach((part, j) => {
+        if (j > 0) out.push(new TextRun({ ...opts, children: [new Tab()] }))
+        if (part || (j === 0 && i > 0)) out.push(new TextRun({ ...opts, text: part, break: i > 0 && j === 0 ? 1 : undefined }))
+      })
+    })
   }
   if (isCodeSpan(s)) {
-    text(s.text.replace(/\t/g, '    '))
+    text(s.text.replace(/\t/g, '    '), false)
     return out
   }
   for (const m of s.text.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)) {

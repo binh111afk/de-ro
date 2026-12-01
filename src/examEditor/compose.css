@@ -3038,6 +3038,7 @@
 
   .doc-flow .doc-content {
     outline: none;
+    tab-size: 1.27cm;
   }
 
   /* đẩy cả dòng bảng sang trang sau: che viền dọc phía trên và vẽ viền trên dòng mới */

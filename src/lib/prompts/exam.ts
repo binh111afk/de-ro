@@ -12,9 +12,9 @@ import { sourceSection, webSection, type SourceInput } from './sources.js'
 export const EXAM_COMPACT_MATH_EXAMPLE = {
   type: 'grid', cols: 3,
   cells: [
-    String.raw`a) $\begin{array}{r}+\!\begin{array}{r}46\\35\end{array}\\\hline\ldots\end{array}$`,
-    String.raw`b) $\begin{array}{r}+\!\begin{array}{r}58\\29\end{array}\\\hline\ldots\end{array}$`,
-    String.raw`c) $\begin{array}{r}-\!\begin{array}{r}92\\56\end{array}\\\hline\ldots\end{array}$`,
+    String.raw`a) $\begin{array}{r}+\,\begin{aligned}46\\35\end{aligned}\\\hline\ldots\end{array}$`,
+    String.raw`b) $\begin{array}{r}+\,\begin{aligned}58\\29\end{aligned}\\\hline\ldots\end{array}$`,
+    String.raw`c) $\begin{array}{r}-\,\begin{aligned}92\\56\end{aligned}\\\hline\ldots\end{array}$`,
   ],
 } as const
 
@@ -120,7 +120,7 @@ export function examSystemPrompt(documentDigest?: string, request = '', fromSour
     '  • Mỗi câu một tiêu đề "Lời giải câu N" (hoặc "Hướng dẫn giải câu N") rồi các paragraph, mỗi bước một dòng; đặt ngay sau câu đó trừ khi giáo viên bảo dồn cuối đề.\n' +
     '- Công thức toán viết LaTeX trong $...$, không dùng ảnh cho công thức.\n' +
     '- BỐ CỤC CÁC Ý NGẮN: các phép tính, biểu thức hoặc chỗ điền a), b), c) độc lập và ngắn thì dùng block grid 2 hoặc 3 cột ngay sau block câu hỏi/lời dẫn; mỗi ô chứa trọn một ý cùng nhãn. Không xếp mỗi ý thành nhiều paragraph dọc khi còn đủ bề ngang, không dùng dấu cách/tab để giả cột. Ý dài, cần nhiều bước làm hoặc giáo viên yêu cầu trình bày dọc thì giữ một cột. Không lặp các ý đã đưa vào grid trong text/sub của câu hỏi.\n' +
-    '- ĐẶT TÍNH theo cột: dùng LaTeX array căn phải trong $...$, đặt dấu cộng/trừ nằm giữa bên trái hai số theo đúng SGK bằng array lồng nhau (+\\!\\begin{array}{r}...\\\\...\\end{array}), dùng \\hline cho gạch ngang và \\ldots cho ô kết quả chưa điền. Không giả phép tính bằng chuỗi số xuống dòng, dấu gạch dưới hoặc ảnh. Không điền đáp số vào chỗ học sinh phải làm. Trong JSON, mỗi dấu gạch chéo ngược LaTeX phải escape thành hai dấu. Ví dụ ba ý đặt tính đặt trong một grid:\n' +
+    '- ĐẶT TÍNH theo cột: dùng LaTeX array căn phải trong $...$, đặt dấu cộng/trừ nằm giữa bên trái hai số theo đúng SGK bằng aligned lồng bên trong (+\\,\\begin{aligned}...\\\\...\\end{aligned}), dùng \\hline cho gạch ngang và \\ldots cho ô kết quả chưa điền. Không giả phép tính bằng chuỗi số xuống dòng, dấu gạch dưới hoặc ảnh. Không điền đáp số vào chỗ học sinh phải làm. Trong JSON, mỗi dấu gạch chéo ngược LaTeX phải escape thành hai dấu. Ví dụ ba ý đặt tính đặt trong một grid:\n' +
     JSON.stringify(EXAM_COMPACT_MATH_EXAMPLE) + '\n' +
     '- CHỖ TRỐNG LÀM BÀI: chỗ điền ngắn trong câu viết $\\ldots$, không trộn nhiều kiểu dấu chấm hoặc chèn khoảng trắng giữa các dấu chấm. Dòng làm bài kéo hết bề ngang dùng {"type":"paragraph","text":"","format":{"answerLine":true,"spaceBefore":8,"spaceAfter":6}}; mỗi dòng một block, không dùng chuỗi hàng trăm dấu chấm hay gạch dưới vì sẽ tràn dòng. Tiêu đề "Bài giải" đặt riêng trong paragraph, text là span marks bold, format align center và indentFirstLine 0; không viết lời giải sẵn nếu đây là phần để học sinh làm.\n' +
     '- Đoạn mã dùng dấu xuống dòng và giữ khoảng trắng thụt lề, có thể bọc khối mã Markdown.\n' +
