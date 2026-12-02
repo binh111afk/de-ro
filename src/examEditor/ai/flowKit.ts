@@ -1,7 +1,7 @@
 /** Phần dùng chung của ba luồng đề / slide / bảng vẽ: ngữ cảnh một lượt, gọi lại, nhật ký chạy theo stream. */
 import type { Dispatch, SetStateAction } from 'react'
 import { callLlm, type LlmMessage, type LlmProgress, type LlmRepair } from '@/lib/llm'
-import type { AiApplyResult } from '@/lib/aiDocContext'
+import { chatOnly, isExamMutationReply, type AiApplyResult } from '@/lib/aiDocContext'
 import type { AiSlidePayload, DeckPlan, ProStyle } from '@/lib/aiDeck'
 import type { SlideEditOp } from '@/lib/slideEdit'
 import { closeLog, tailLine, type ActStep, type AiMode, type ChatTurn } from './turns'
@@ -55,12 +55,12 @@ export const askAgain = (
 
 /** Nhật ký theo stream: chưa đọc đủ lệnh thì không khẳng định đang viết, sửa hay xóa. */
 export function createLiveLog({ mode, text, logSet, logStart, logPatch }: Pick<TurnCtx, 'mode' | 'text' | 'logSet' | 'logStart' | 'logPatch'>) {
-  // Chỉ luồng chia đề riêng mới biết chắc đang viết câu hỏi mới.
-  const totalQ = Number(text.match(/(\d+)\s*câu/i)?.[1]) || 0
+  const onlyChat = chatOnly(text)
   // `as`: được gán trong callback nên TS không được thu hẹp kiểu về ''
   let phase = '' as '' | 'think' | 'write'
   let phaseAt = Date.now()
   let liveAt = 0
+  let writeLabel = 'Trả lời'
   const secs = () => {
     const s = Math.max(1, Math.round((Date.now() - phaseAt) / 1000))
     const h = Math.floor(s / 3600)
@@ -93,15 +93,27 @@ export function createLiveLog({ mode, text, logSet, logStart, logPatch }: Pick<T
       if (phase === 'think') logSet((l) => closeLog(l, 'done', took))
       phase = 'write'
       phaseAt = Date.now()
-      // JSON có thể là xóa, sửa, thêm nội dung; chưa khẳng định là viết đề.
-      logStart(!/^\s*[`{[]/.test(p.text) ? 'Trả lời' : mode === 'slide' ? 'Lập dàn ý' : 'Chuẩn bị thay đổi')
+      // Dấu mở JSON / markdown chưa cho biết AI đang làm gì.
+      writeLabel = 'Trả lời'
+      logStart(writeLabel)
+    }
+    const mutation = (mode === 'exam' || mode === 'online') && !onlyChat && isExamMutationReply(p.text)
+    const label = mutation ? 'Chuẩn bị thay đổi'
+      : /^\s*(?:```(?:json)?\s*)?\{\s*"action"\s*:\s*"ask"/.test(p.text) ? 'Hỏi thêm thông tin'
+      : mode === 'slide' && /"slides"\s*:\s*\[/.test(p.text) ? 'Lập dàn ý'
+      : mode === 'board' && /"ops"\s*:\s*\[\s*\{/.test(p.text) ? 'Chuẩn bị thay đổi'
+      : 'Trả lời'
+    // Nhãn phải theo kịp lệnh vừa nhận, kể cả khi phần chữ chạy theo đang bị giới hạn tần suất.
+    if (label !== writeLabel) {
+      writeLabel = label
+      logPatch({ label })
     }
     if (Date.now() - liveAt < 200) return
     liveAt = Date.now()
-    const n = (p.text.match(/"type"\s*:\s*"question"/g) ?? []).length
+    const n = mutation ? (p.text.match(/"type"\s*:\s*"(?:question|essay)"/g) ?? []).length : 0
     const stem = [...p.text.matchAll(/"text"\s*:\s*"((?:[^"\\]|\\.)*)/g)].at(-1)?.[1]
     logPatch({
-      note: n ? (totalQ ? `${Math.min(n, totalQ)}/${totalQ} câu` : `${n} câu`) : undefined,
+      note: n ? `${n} câu` : undefined,
       live: stem ? tailLine(stem.replace(/\\n/g, ' ').replace(/\\(.)/g, '$1'), 110) : undefined,
     })
   }

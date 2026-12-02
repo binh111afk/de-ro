@@ -23,7 +23,7 @@ import type { SlideEditOp } from '@/lib/slideEdit'
 import { buildSourcePack, isDocx, pickedKey, type PickedSource, type SourcePack } from '@/lib/sources'
 import { BookOpen, FileText, Globe, ListChecks, RotateCcw, ThumbsDown, ThumbsUp } from 'lucide-react'
 import { SiteSelect } from '@/components/SiteSelect'
-import { CONTINUE_EXAM_EDIT, chatOnly, rewritesWholeExam, startsWithJson, type AiApplyResult } from '@/lib/aiDocContext'
+import { CONTINUE_EXAM_EDIT, chatOnly, rewritesWholeExam, isExamMutationReply, type AiApplyResult } from '@/lib/aiDocContext'
 import { looksLikeComplaint, nearlySame, reportAi } from '@/lib/aiFeedback'
 import { dialog } from '@/components/Dialog'
 import { SourcePicker } from './SourcePicker'
@@ -561,13 +561,15 @@ function AiConversation({
         patchTurn(() => ({ text: ask.intro || 'Mình cần biết thêm vài điều trước khi soạn.', ask, askState: 'open', intent: 'doc', pending: false, log: undefined, askSourcePack: pack }))
         return
       }
-      const n = (res.content.match(mode === 'online' ? /"prompt"\s*:/g : /"type"\s*:\s*"question"/g) ?? []).length
+      const n = mode === 'online' ? (res.content.match(/"prompt"\s*:/g) ?? []).length
+        : (mode === 'exam' && isExamMutationReply(res.content) && !chatOnly(originalRequest))
+          ? (res.content.match(/"type"\s*:\s*"(?:question|essay)"/g) ?? []).length : 0
       const note = live.phase() === 'write' ? (n ? `${n} câu` : undefined) : live.phase() === 'think' ? live.secs() : undefined
       logSet((l) => closeLog(l, 'done', note))
       // lượt hỏi chuyện không kèm sửa đề thì không có bước này
       // slide: thẻ dàn ý hiện ngay bên dưới nên không cần bước này
       const apply = mode === 'board' ? /"ops"\s*:/.test(res.content)
-        : mode === 'exam' && startsWithJson(res.content) && !chatOnly(originalRequest)
+        : mode === 'exam' && isExamMutationReply(res.content) && !chatOnly(originalRequest)
       if (apply) logStart(mode === 'board' ? 'Cập nhật bảng' : 'Cập nhật đề')
       // nhường một khung hình để bước kịp hiện trước khi áp (việc áp chạy đồng bộ)
       if (apply) await new Promise((r) => setTimeout(r, 350))
