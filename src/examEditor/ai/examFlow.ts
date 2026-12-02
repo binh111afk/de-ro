@@ -55,7 +55,7 @@ export async function runExamSplit(ctx: TurnCtx, split: SplitChunk[], live: Live
   const ok = !!result && !result.failed
   const missing = skipped.map((k) => split[k - 1].sourceRange)
   const note = missing.length ? `\n\nCòn thiếu ${missing.join('; ')} trong đề mẫu.` : ''
-  if (ok) rememberAiTurn({ mode, request: userTurn.text, reply: result.text, context: documentDigest })
+  if (ok) rememberAiTurn({ mode: mode === 'online' ? 'exam' : mode, request: userTurn.text, reply: result.text, context: documentDigest })
   patchTurn((t) => ({
     text: (result?.text ?? '') + note,
     pending: false,
@@ -130,7 +130,7 @@ export async function finishExam(ctx: TurnCtx, res: LlmResult) {
   const summary = result && !failed ? result.text : undefined
   const text = invalidChat ? 'AI chưa trả lời được câu hỏi này.' : result?.text ?? reply
   if (failed && import.meta.env.DEV) console.warn('[AI] JSON không áp được:', res.content)
-  if (summary) rememberAiTurn({ mode, request: userTurn.text, reply: summary, context: documentDigest })
+  if (summary) rememberAiTurn({ mode: mode === 'online' ? 'exam' : mode, request: userTurn.text, reply: summary, context: documentDigest })
   setTurns((t) =>
     t.map((turn) =>
       turn.id === botId

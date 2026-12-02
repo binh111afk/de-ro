@@ -4,7 +4,10 @@ import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Check, Copy, Eye, Link2, Mon
 import { TrashIcon } from '@/components/appIcons'
 import { Button, Checkbox, EmptyState, Field, inputClass } from '@/components/ui'
 import { CopyLink } from '@/components/CopyLink'
-import { OnlineAiBox } from '@/components/OnlineAiBox'
+import { Segmented } from '@/components/Segmented'
+import { AiPanel } from '@/examEditor/AiPanel'
+import '@/examEditor/genoffice-tokens.css'
+import '@/examEditor/compose.css'
 import { SiteSelect } from '@/components/SiteSelect'
 import { cn } from '@/lib/cn'
 import { formatPoints } from '@/lib/math'
@@ -51,6 +54,8 @@ export default function OnlineBuilder() {
   const [linking, setLinking] = useState(false)
   const [notice, setNotice] = useState<string | null>(null)
   const [preview, setPreview] = useState(false)
+  const [sideTab, setSideTab] = useState<'outline' | 'ai'>('outline')
+  const [aiBusy, setAiBusy] = useState(false)
   const fileRef = useRef<HTMLInputElement>(null)
 
   if (!item) return <Navigate to="/tao-de-online" replace />
@@ -222,13 +227,30 @@ export default function OnlineBuilder() {
       ) : null}
 
       {!preview && step === 0 ? (
-        <div className="grid items-start gap-6 lg:grid-cols-[300px_1fr]">
-          <aside className="rounded-[8px] bg-surface p-5 shadow-[0_1px_2px_rgba(60,48,32,0.03)] lg:sticky lg:top-[88px]">
-            <p className="eyebrow mb-1">Mục lục câu hỏi</p>
-            <p className="tnum mb-4 text-[12.5px] text-ink-3">
-              {questions.length} câu · {formatPoints(totalOf(questions))}đ
-              {issueCount ? <span className="font-semibold text-clay"> · {issueCount} câu chưa xong</span> : null}
-            </p>
+        <div className="grid items-start gap-6 lg:grid-cols-[340px_minmax(0,1fr)]">
+          <aside className="overflow-hidden rounded-[8px] bg-surface shadow-[0_1px_2px_rgba(60,48,32,0.03)] lg:sticky lg:top-[88px]">
+            <div className="border-b border-line-2 p-3">
+              <Segmented
+                label="Chế độ bảng bên trái"
+                value={sideTab}
+                onChange={setSideTab}
+                className="w-full [&>button]:flex-1 [&>button]:justify-center"
+                options={[
+                  { key: 'outline', label: 'Mục lục', count: questions.length },
+                  {
+                    key: 'ai',
+                    label: 'Trợ lý AI',
+                    icon: aiBusy ? <span className="size-2 rounded-full bg-clay animate-pulse" /> : undefined,
+                  },
+                ]}
+              />
+            </div>
+
+            <div className={cn('p-5 pt-4', sideTab !== 'outline' && 'hidden')}>
+              <p className="tnum mb-4 text-[12.5px] text-ink-3">
+                {questions.length} câu · {formatPoints(totalOf(questions))}đ
+                {issueCount ? <span className="font-semibold text-clay"> · {issueCount} câu chưa xong</span> : null}
+              </p>
 
             <input
               ref={fileRef}
@@ -319,17 +341,26 @@ export default function OnlineBuilder() {
                 Chia đều thang 10 điểm
               </button>
             ) : null}
+            </div>
+
+            <div className={cn('flex h-[560px] max-h-[calc(100dvh-190px)] flex-col [&>.ai-panel]:min-h-0 [&>.ai-panel]:w-full [&>.ai-panel]:flex-1 [&>.ai-panel]:border-0 [&_.ai-panel-header]:hidden', sideTab !== 'ai' && 'hidden')}>
+              <AiPanel
+                mode="online"
+                historyKey={item.id}
+                panelOpen={sideTab === 'ai'}
+                contextSummary={[item.meta.title, item.meta.subject, item.meta.grade].filter(Boolean).join(' · ')}
+                onlineMeta={{ title: item.meta.title, subject: item.meta.subject, grade: item.meta.grade }}
+                onlineQuestions={questions.map((q) => ({ number: q.number, type: q.type, prompt: q.prompt }))}
+                onApplyOnlineQuestions={(qs) => {
+                  setQuestions([...questions, ...qs])
+                  setSelectedId(qs[0].id)
+                }}
+                onBusyChange={setAiBusy}
+              />
+            </div>
           </aside>
 
           <section className="min-w-0">
-            <OnlineAiBox
-              meta={item.meta}
-              questions={questions}
-              onAdd={(qs) => {
-                setQuestions([...questions, ...qs])
-                setSelectedId(qs[0].id)
-              }}
-            />
             {current ? (
               <QuestionEditor
                 key={current.id}

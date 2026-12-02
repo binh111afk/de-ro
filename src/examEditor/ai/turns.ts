@@ -7,7 +7,7 @@ import { askHistoryText, type AiAsk } from '../AiAskPanel'
 import type { Attachment } from './chatParts'
 
 /** soạn đề, soạn slide, hay bảng vẽ (chỉ trò chuyện, chưa vẽ lên bảng) */
-export type AiMode = 'exam' | 'slide' | 'board'
+export type AiMode = 'exam' | 'slide' | 'board' | 'online'
 
 export interface ChatTurn {
   id: string
@@ -88,7 +88,7 @@ export const spentSince = (start: number | null) => {
 /** Đoán nhanh yêu cầu có sửa tài liệu không, để chọn dải trạng thái phù hợp. */
 export function detectIntent(text: string, mode: AiMode): 'doc' | 'chat' {
   if (mode === 'board') return 'chat'
-  if (mode === 'exam') return examIntent(text)
+  if (mode === 'exam' || mode === 'online') return examIntent(text)
   const t = text.toLowerCase()
   const hints = ['slide', 'bài giảng', 'dàn ý', 'tóm tắt', 'hình ảnh', 'thêm', 'sửa', 'đổi', 'soạn', 'sinh', 'viết']
   return hints.some((h) => t.includes(h)) ? 'doc' : 'chat'

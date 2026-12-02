@@ -3,7 +3,7 @@ import type { ChatTurn } from '../examEditor/AiPanel'
 type HistoryTurn = Pick<ChatTurn, 'id' | 'role' | 'text' | 'sent' | 'intent' | 'sources' | 'webSources' | 'sourceNote' | 'error' | 'refs' | 'fileNames' | 'pickedSources' | 'cost'>
 const MAX_TURNS = 60
 
-export const chatHistoryKey = (mode: 'exam' | 'slide', id: string) => `derou.ai-chat.${mode}.${id}`
+export const chatHistoryKey = (mode: 'exam' | 'slide' | 'online', id: string) => `derou.ai-chat.${mode}.${id}`
 
 export function encodeChatHistory(turns: ChatTurn[]): string {
   return JSON.stringify(turns

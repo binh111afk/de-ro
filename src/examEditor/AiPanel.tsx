@@ -10,6 +10,8 @@
  */
 import { useCallback, useEffect, useRef, useState, type DragEvent } from 'react'
 import { Link } from 'react-router-dom'
+import type { Question } from '@/data/types'
+import { attachmentsPrompt, parseAiReply } from '@/lib/onlineAi'
 import { useSession } from '@/lib/useSession'
 import { Button } from '@/components/ui'
 import { AiQuotaRing, TopupLink } from '@/components/AiQuotaRing'
@@ -99,6 +101,10 @@ function AiConversation({
   panelOpen = true,
   onBoardOps,
   onCheckBoardOps,
+  onlineMeta,
+  onlineQuestions,
+  onApplyOnlineQuestions,
+  onBusyChange,
 }: {
   /** nhận nội dung AI sinh ra để áp vào tài liệu; trả về câu báo lại (failed = không áp được) */
   onApplyBlocks?: (text: string, allowReplace: boolean, request?: string) => AiApplyResult | undefined
@@ -138,6 +144,11 @@ function AiConversation({
   /** bảng vẽ: áp các lệnh vẽ AI trả về; trả các dòng báo lại người dùng */
   onBoardOps?: (ops: Record<string, unknown>[]) => string[]
   onCheckBoardOps?: (ops: Record<string, unknown>[]) => string[]
+  /** đề online: thông tin đề, danh sách câu hiện có và callback thêm câu mới */
+  onlineMeta?: { title: string; subject: string; grade: string }
+  onlineQuestions?: Array<{ number: number; type: string; prompt: string }>
+  onApplyOnlineQuestions?: (qs: Question[]) => void
+  onBusyChange?: (busy: boolean) => void
 }) {
   // AI chỉ cho người đã đăng nhập (server chặn khách); máy dev vẫn dùng được
   const session = useSession()
@@ -232,6 +243,9 @@ function AiConversation({
   }, [attachKey])
   const [removingFiles, setRemovingFiles] = useState<string[]>([])
   const [busy, setBusy] = useState(false)
+  useEffect(() => {
+    onBusyChange?.(busy)
+  }, [busy, onBusyChange])
 
   /** dàn ý vừa duyệt khi deck đã có slide: chờ người dùng chọn ghi đè / nối tiếp */
   const [overwriteAsk, setOverwriteAsk] = useState<{ turnId: string; plan: DeckPlan } | null>(null)
@@ -359,7 +373,7 @@ function AiConversation({
     const prevUser = [...turns].reverse().find((t) => t.role === 'user')
     const prevBot = turns[turns.length - 1]
     if (prevUser && prevBot?.role === 'assistant' && !answeringAsk) {
-      const info = { mode, request: prevUser.text, reply: prevBot.text || prevBot.error || '', context: documentDigest }
+      const info = { mode: mode === 'online' ? 'exam' : mode, request: prevUser.text, reply: prevBot.text || prevBot.error || '', context: documentDigest }
       if (looksLikeComplaint(text)) reportAi('complaint', info, text)
       else if (override == null && nearlySame(text, prevUser.text)) reportAi('resend', info, text)
     }
@@ -430,7 +444,7 @@ function AiConversation({
       }
       // khung chương trình Toán: đoán lớp/chương từ yêu cầu; lượt nối tiếp ("thêm 2 câu") thì lấy từ các lượt trước và đầu đề
       let khungBlock = ''
-      if (mode === 'exam') {
+      if (mode === 'exam' || mode === 'online') {
         const prev = turns.filter((t) => t.role === 'user').slice(-3).map((t) => t.text).reverse()
         khungBlock = knowledgeScope ? await selectedKnowledgePrompt(knowledgeScope) :
           (await khungPromptFor(text)) ||
@@ -439,9 +453,9 @@ function AiConversation({
 
       // lượt cũ gộp thành bản tóm tắt ngắn để token đầu vào không phình theo độ dài cuộc trò chuyện
       const history = compactHistory(historyOf(turns))
-      // vừa hỏi lại xong thì không hỏi nữa; bảng vẽ không dùng panel hỏi
+      // vừa hỏi lại xong thì không hỏi nữa; bảng vẽ & đề online không dùng panel hỏi
       const justAsked = turns.slice(-2).some((t) => t.ask)
-      const askRule = !(mode === 'board' || justAsked || revisingExam)
+      const askRule = !(mode === 'board' || mode === 'online' || justAsked || revisingExam)
       // server ghép system prompt từ `task` + dữ liệu người dùng này (client không giữ chữ prompt)
       const srcInput = {
         withSources: examDoc || pack.items.length > 0,
@@ -454,11 +468,19 @@ function AiConversation({
           ? { name: 'bang-ve', input: { ops: !!onBoardOps, contextSummary, ...srcInput } }
           : mode === 'slide'
           ? { name: 'slide-chat', input: { variant: 'plan', ask: askRule, contextSummary, ...srcInput, pro: slidePro || undefined } }
+          : mode === 'online'
+          ? { name: 'de-online', input: { meta: onlineMeta ?? { title: '', subject: '', grade: '' }, questions: onlineQuestions ?? [] } }
           : { name: 'soan-de', input: { text: requestWithAnswer, intent, digest: documentDigest, contextSummary, ask: askRule, ...srcInput } }
+
+      const onlineSuffix =
+        mode === 'online'
+          ? (khungBlock ? `\n\n${khungBlock}` : '') +
+            attachmentsPrompt(pack.items.map((s) => ({ name: s.name, text: s.text })))
+          : ''
 
       const messages: LlmMessage[] = [
         ...history,
-        { role: 'user', content: (requestWithAnswer || (sentRefs.length ? 'Giải thích hoặc góp ý cho phần đang chọn.' : sentFiles.length ? 'Hãy xử lý các tệp đính kèm sau.' : 'Hãy xử lý các nguồn đã chọn.')) + fileNote + refNote + (mode === 'exam' && focusFor ? focusFor(originalRequest) : '') },
+        { role: 'user', content: (requestWithAnswer || (sentRefs.length ? 'Giải thích hoặc góp ý cho phần đang chọn.' : sentFiles.length ? 'Hãy xử lý các tệp đính kèm sau.' : 'Hãy xử lý các nguồn đã chọn.')) + fileNote + refNote + (mode === 'exam' && focusFor ? focusFor(originalRequest) : '') + onlineSuffix },
       ]
 
       // lượt đầu, tài liệu trống, chưa nêu môn: hỏi bằng prompt ngắn (~1.000 token thay vì ~10.000).
@@ -492,6 +514,12 @@ function AiConversation({
           { signal: controller.signal, webSearch: true, maxTokens: 4000, task: { name: 'tim-web' } },
         )
         mainTask.input.webFound = found.content.trim()
+        if (mode === 'online' && found.content.trim()) {
+          messages[messages.length - 1] = {
+            ...messages[messages.length - 1],
+            content: `${messages[messages.length - 1].content}\n\n[Nguồn tìm trên web]\n${found.content.trim()}`,
+          }
+        }
         patchTurn(() => ({ webSources: found.citations }))
         logSet((l) => closeLog(l, 'done', found.citations?.length ? `${found.citations.length} trang web` : undefined))
       }
@@ -533,7 +561,7 @@ function AiConversation({
         patchTurn(() => ({ text: ask.intro || 'Mình cần biết thêm vài điều trước khi soạn.', ask, askState: 'open', intent: 'doc', pending: false, log: undefined, askSourcePack: pack }))
         return
       }
-      const n = (res.content.match(/"type"\s*:\s*"question"/g) ?? []).length
+      const n = (res.content.match(mode === 'online' ? /"prompt"\s*:/g : /"type"\s*:\s*"question"/g) ?? []).length
       const note = live.phase() === 'write' ? (n ? `${n} câu` : undefined) : live.phase() === 'think' ? live.secs() : undefined
       logSet((l) => closeLog(l, 'done', note))
       // lượt hỏi chuyện không kèm sửa đề thì không có bước này
@@ -546,6 +574,16 @@ function AiConversation({
       controller.signal.throwIfAborted()
       if (mode === 'board') return await finishBoard(ctx, res)
       if (mode === 'slide') return await finishSlide(ctx, res)
+      if (mode === 'online') {
+        const { message, questions: qs } = parseAiReply(res.content)
+        if (qs.length) {
+          onApplyOnlineQuestions?.(qs)
+          patchTurn(() => ({ text: message || `Đã thêm ${qs.length} câu vào đề.`, pending: false }))
+        } else {
+          patchTurn(() => ({ text: message || 'Bạn nói rõ số câu, dạng câu và nội dung giúp mình nhé.', pending: false }))
+        }
+        return
+      }
       await finishExam(ctx, res)
     } catch (err) {
       const aborted = (err as Error)?.name === 'AbortError'
@@ -571,7 +609,7 @@ function AiConversation({
       setBusy(false)
       abortRef.current = null
     }
-  }, [knowledgeScope, input, files, refs, picked, busy, turns, contextSummary, documentDigest, mode, onApplyBlocks, onCheckExamFigures, onExamMaintenance, onApplySlides, onAppendSlide, slidePro, preserveText, existingSlideCount, editContext, onApplyEdits, onCheckEdits, onBoardOps, onCheckBoardOps])
+  }, [knowledgeScope, input, files, refs, picked, busy, turns, contextSummary, documentDigest, mode, onApplyBlocks, onCheckExamFigures, onExamMaintenance, onApplySlides, onAppendSlide, slidePro, preserveText, existingSlideCount, editContext, onApplyEdits, onCheckEdits, onBoardOps, onCheckBoardOps, onlineMeta, onlineQuestions, onApplyOnlineQuestions])
 
   const stop = useCallback(() => {
     abortRef.current?.abort()
@@ -776,7 +814,7 @@ function AiConversation({
                       onClick={() => {
                         const i = turns.findIndex((t) => t.id === turn.id)
                         const req = [...turns.slice(0, i)].reverse().find((t) => t.role === 'user')
-                        reportAi(v, { mode, request: req?.text ?? '', reply: turn.text || turn.error || '', context: documentDigest })
+                        reportAi(v, { mode: mode === 'online' ? 'exam' : mode, request: req?.text ?? '', reply: turn.text || turn.error || '', context: documentDigest })
                         setTurns((ts) => ts.map((t) => (t.id === turn.id ? { ...t, vote: v } : t)))
                       }}
                     >
@@ -829,7 +867,7 @@ function AiConversation({
         />
       ) : (
       <div className="ai-composer">
-        {mode === 'exam' ? <button type="button" disabled={busy} onClick={openKnowledge}
+        {mode === 'exam' || mode === 'online' ? <button type="button" disabled={busy} onClick={openKnowledge}
           className="mb-2 flex w-full cursor-pointer items-center gap-2 rounded border border-line px-2.5 py-2 text-left text-xs text-ink-2 hover:bg-sunken disabled:cursor-default disabled:opacity-60"
           aria-haspopup="dialog" aria-label="Phạm vi kiến thức">
           <ListChecks size={14} className="shrink-0" />
