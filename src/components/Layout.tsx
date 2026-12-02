@@ -363,18 +363,12 @@ export function Footer() {
         <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 py-4 sm:px-6 sm:py-5">
           <p className="text-[12px] text-ink-4">
             © 2026 đề rõ
+            <span className="hidden sm:inline"> · Dành cho giáo viên Việt Nam</span>
           </p>
-          <div className="flex flex-wrap items-center gap-4">
-            <button
-              type="button"
-              onClick={handleOpenFeedback}
-              className="hidden text-[12px] font-medium text-ink-3 hover:text-ink hover:underline sm:block"
-            >
-              Hòm thư góp ý
-            </button>
-            <Link to="/quyen-rieng-tu" className="text-[12px] font-medium text-ink-3 hover:text-ink hover:underline">Quyền riêng tư</Link>
-            <Link to="/dieu-khoan" className="text-[12px] font-medium text-ink-3 hover:text-ink hover:underline">Điều khoản</Link>
-            <p className="hidden text-[12px] font-semibold text-ink-3 sm:block">Dành cho giáo viên Việt Nam</p>
+          <div className="flex items-center gap-2 text-[12px] font-medium text-ink-3">
+            <Link to="/dieu-khoan" className="hover:text-ink hover:underline">Điều khoản</Link>
+            <span aria-hidden="true" className="text-ink-4">·</span>
+            <Link to="/quyen-rieng-tu" className="hover:text-ink hover:underline">Bảo mật</Link>
           </div>
         </div>
       </div>
