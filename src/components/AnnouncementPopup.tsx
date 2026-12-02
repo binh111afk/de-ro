@@ -31,6 +31,7 @@ export function AnnouncementPopup({ items, onPreviewClose, onDismiss, asOf }: { 
   const navigate = useNavigate()
   const [closed, setClosed] = useState(() => !preview && seenAnnouncementsThisVisit())
   const [page, setPage] = useState(0)
+  const [dragX, setDragX] = useState(0)
   const touchX = useRef<number | null>(null)
 
   const shown = useMemo(() => activeAnnouncements(items, asOf), [items, asOf])
@@ -61,7 +62,8 @@ export function AnnouncementPopup({ items, onPreviewClose, onDismiss, asOf }: { 
   })
 
   if (!open) return null
-  const a = shown[Math.min(page, count - 1)]
+  const safePage = Math.min(page, count - 1)
+  const a = shown[safePage]
   const heading = a.title || 'Thông báo'
 
   return (
@@ -72,12 +74,20 @@ export function AnnouncementPopup({ items, onPreviewClose, onDismiss, asOf }: { 
           aria-modal="true"
           aria-label={heading}
           onClick={(e) => e.stopPropagation()}
-          onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
+          onTouchStart={(e) => {
+            touchX.current = e.touches[0].clientX
+            setDragX(0)
+          }}
+          onTouchMove={(e) => {
+            if (touchX.current === null || count <= 1) return
+            setDragX(e.touches[0].clientX - touchX.current)
+          }}
           onTouchEnd={(e) => {
             if (touchX.current === null) return
             const dx = e.changedTouches[0].clientX - touchX.current
             touchX.current = null
-            if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1)
+            setDragX(0)
+            if (Math.abs(dx) > 45) go(dx < 0 ? 1 : -1)
           }}
           className="anim-pop relative flex max-h-[90dvh] w-full max-w-[480px] flex-col md:max-w-[720px] overflow-hidden rounded-[10px] border border-line bg-surface shadow-xl"
         >
@@ -90,28 +100,37 @@ export function AnnouncementPopup({ items, onPreviewClose, onDismiss, asOf }: { 
             <X className="size-4" />
           </button>
 
-          <div className="min-h-0 flex-1 overflow-y-auto">
-            {a.image ? <img key={a.id} src={a.image} alt="" className="max-h-[45dvh] w-full bg-sunken object-contain md:max-h-[60dvh]" /> : null}
-            {a.title || a.text ? (
-              <div className={cn('px-5 pb-1 pt-4 sm:px-6', !a.image && 'pr-12 pt-5')}>
-                {a.title ? <h2 className="text-[18px] font-bold tracking-tight text-ink md:text-[22px]">{a.title}</h2> : null}
-                {a.text ? <p className={cn('whitespace-pre-line text-[14px] leading-relaxed text-ink-2 md:text-[15.5px]', a.title && 'mt-1.5')}>{a.text}</p> : null}
-              </div>
-            ) : null}
+          <div className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden">
+            <div
+              className={cn('flex items-start', !dragX && 'transition-transform duration-300 ease-out motion-reduce:transition-none')}
+              style={{ transform: `translateX(calc(${-safePage * 100}% + ${dragX}px))` }}
+            >
+              {shown.map((item) => (
+                <div key={item.id} className="w-full shrink-0">
+                  {item.image ? <img src={item.image} alt="" className="max-h-[45dvh] w-full bg-sunken object-contain md:max-h-[60dvh]" /> : null}
+                  {item.title || item.text ? (
+                    <div className={cn('px-5 pb-1 pt-4 sm:px-6', !item.image && 'pr-12 pt-5')}>
+                      {item.title ? <h2 className="text-[18px] font-bold tracking-tight text-ink md:text-[22px]">{item.title}</h2> : null}
+                      {item.text ? <p className={cn('whitespace-pre-line text-[14px] leading-relaxed text-ink-2 md:text-[15.5px]', item.title && 'mt-1.5')}>{item.text}</p> : null}
+                    </div>
+                  ) : null}
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="flex items-center justify-between gap-3 px-5 py-4 sm:px-6">
             {count > 1 ? (
               <div className="flex items-center">
-                <button type="button" onClick={() => go(-1)} disabled={page === 0} aria-label="Thông báo trước" className="rounded p-1.5 text-ink-3 hover:text-ink disabled:opacity-30">
+                <button type="button" onClick={() => go(-1)} disabled={safePage === 0} aria-label="Thông báo trước" className="rounded p-1.5 text-ink-3 hover:text-ink disabled:opacity-30">
                   <ChevronLeft className="size-4" />
                 </button>
                 {shown.map((x, i) => (
-                  <button key={x.id} type="button" onClick={() => setPage(i)} aria-label={`Thông báo ${i + 1} trên ${count}`} aria-current={i === page} className="p-1">
-                    <span className={cn('block size-2 rounded-full transition-colors', i === page ? 'bg-clay' : 'bg-line-2')} />
+                  <button key={x.id} type="button" onClick={() => setPage(i)} aria-label={`Thông báo ${i + 1} trên ${count}`} aria-current={i === safePage} className="p-1">
+                    <span className={cn('block size-2 rounded-full transition-colors', i === safePage ? 'bg-clay' : 'bg-line-2')} />
                   </button>
                 ))}
-                <button type="button" onClick={() => go(1)} disabled={page === count - 1} aria-label="Thông báo sau" className="rounded p-1.5 text-ink-3 hover:text-ink disabled:opacity-30">
+                <button type="button" onClick={() => go(1)} disabled={safePage === count - 1} aria-label="Thông báo sau" className="rounded p-1.5 text-ink-3 hover:text-ink disabled:opacity-30">
                   <ChevronRight className="size-4" />
                 </button>
               </div>
