@@ -592,9 +592,10 @@ const ACTIONS: ActionMap = {
       const page = Math.max(1, Math.floor(Number(b.page) || 1))
       const perPage = Math.min(100, Math.max(1, Math.floor(Number(b.perPage) || 30)))
       const from = (page - 1) * perPage
+      const filter = 'or=(action.neq.bank.save,detail-%3E%3EisNew.is.null,detail-%3E%3EisNew.neq.true)'
       const { data, res } = await call<Array<{ id: number; admin_id: string | null; action: string; target: string | null; detail: unknown; created_at: string }>>(
         s,
-        `/rest/v1/admin_audit?select=*&order=created_at.desc&offset=${from}&limit=${perPage}`,
+        `/rest/v1/admin_audit?select=*&${filter}&order=created_at.desc&offset=${from}&limit=${perPage}`,
         { headers: { Prefer: 'count=exact' } },
       )
       const total = Number(res.headers.get('content-range')?.split('/')[1] ?? data.length)

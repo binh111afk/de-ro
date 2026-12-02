@@ -131,7 +131,7 @@ export const BANK_ACTIONS: ActionMap = {
         }),
       })
 
-      await audit(ctx, 'bank.save', id, { subject, type, isNew })
+      if (!isNew) await audit(ctx, 'bank.save', id, { subject, type, isNew })
       return { ok: true, id, entry: cleanEntry }
     },
   },

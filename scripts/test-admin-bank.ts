@@ -2,8 +2,8 @@
  * Test admin giai đoạn 4 (Ngân hàng câu hỏi):
  * - Quyền: moderator / user thường bị chặn 403, không token bị 401, admin được phép.
  * - Validation bank.save: từ chối câu thiếu nội dung, đáp án trỏ sai, môn lạ, điểm sai, khối lớp sai.
- * - Câu mới: tự sinh id tiền tố db-..., ghi nhận isNew: true trong audit.
- * - Các thao tác bank.save, bank.hide, bank.unhide, bank.revert đều ghi admin_audit.
+ * - Câu mới: tự sinh id tiền tố db-..., không ghi admin_audit (tránh loãng nhật ký).
+ * - Các thao tác bank.save (sửa câu cũ), bank.hide, bank.unhide, bank.revert đều ghi admin_audit.
  * - Hàm gộp mergeBank: ghi đè đúng id, bỏ câu ẩn, thêm câu mới.
  * - loadFullBank fallback: lỗi mạng hoặc timeout trả nguyên bản tĩnh.
  */
@@ -31,6 +31,7 @@ interface AuditLogItem {
 }
 
 const auditLogs: AuditLogItem[] = []
+const auditListUrls: string[] = []
 const dbRows: (BankOverrideRow & { data: BankEntry })[] = []
 let bankRpcCalls = 0
 let networkFail = false
@@ -54,6 +55,10 @@ globalThis.fetch = (async (input: string | URL, init: RequestInit = {}) => {
   }
 
   if (url.includes('/rest/v1/admin_audit')) {
+    if (method === 'GET') {
+      auditListUrls.push(url)
+      return new Response(JSON.stringify([]), { status: 200, headers: { 'content-range': '0-0/0' } })
+    }
     if (init.body) {
       try {
         auditLogs.push(JSON.parse(String(init.body)) as AuditLogItem)
@@ -237,12 +242,7 @@ const saveNewRes = await hit({ action: 'bank.save', entry: sampleValidEntry }, '
 check('bank.save câu mới → 200', saveNewRes.status === 200)
 const createdId = String(saveNewRes.data.id || '')
 check('câu mới được sinh id tiền tố db-…', createdId.startsWith('db-'))
-check(
-  'câu mới ghi audit bank.save với isNew = true',
-  auditLogs.some(
-    (l) => l.action === 'bank.save' && l.target === createdId && (l.detail as Record<string, unknown>).isNew === true,
-  ),
-)
+check('câu mới không ghi audit bank.save', auditLogs.length === 0)
 
 auditLogs.length = 0
 const updateRes = await hit(
@@ -299,6 +299,14 @@ assert.equal(bankWithPublishedOverride.find((q) => q.id === 'toan-l6-01')?.promp
 const revertRes = await hit({ action: 'bank.revert', id: 'toan-l6-01' }, 'tAdmin')
 check('bank.revert hợp lệ → 200', revertRes.status === 200)
 check('bank.revert ghi nhật ký audit', auditLogs.some((l) => l.action === 'bank.revert' && l.target === 'toan-l6-01'))
+
+auditListUrls.length = 0
+const auditListRes = await hit({ action: 'audit.list', page: 1, perPage: 20 }, 'tAdmin')
+check(
+  'audit.list lọc bỏ dòng thêm câu mới cũ',
+  auditListRes.status === 200 &&
+    auditListUrls.some((u) => u.includes('or=(action.neq.bank.save,detail-%3E%3EisNew.is.null,detail-%3E%3EisNew.neq.true)')),
+)
 
 console.log('--- 5. Kiểm tra hàm gộp pure mergeBank ---')
 const staticSample: BankEntry[] = [
