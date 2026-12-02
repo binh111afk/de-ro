@@ -725,47 +725,44 @@ export function render(
     ctx.restore()
   }
 
-  // bút laser: quầng đỏ mềm + lõi sáng, đuôi thon và mờ dần theo tuổi từng điểm, đầu có chấm sáng
+  // Mỗi lớp là một dải liền: không chồng các đầu nét tròn thành đốt sáng.
   const now = performance.now()
   ctx.save()
-  ctx.lineCap = 'round'
-  ctx.lineJoin = 'round'
-  const segs = (tr: LaserTrail, pass: (a: number) => void) => {
-    const P = tr.pts
-    for (let i = 1; i < P.length; i++) {
-      const a = 1 - (now - tr.ts[i]) / (tr.life ?? LASER_LIFE)
-      if (a <= 0) continue
-      // đoạn cong qua trung điểm để vệt trơn, không gãy khúc
-      const m0: Pt = i > 1 ? [(P[i - 2][0] + P[i - 1][0]) / 2, (P[i - 2][1] + P[i - 1][1]) / 2] : P[0]
-      const m1: Pt = [(P[i - 1][0] + P[i][0]) / 2, (P[i - 1][1] + P[i][1]) / 2]
-      ctx.beginPath()
-      ctx.moveTo(m0[0], m0[1])
-      ctx.quadraticCurveTo(P[i - 1][0], P[i - 1][1], m1[0], m1[1])
-      pass(a)
-      ctx.stroke()
+  for (const tr of overlay.laser) {
+    const life = tr.life ?? LASER_LIFE
+    const points = tr.pts.flatMap(([x, y], i) => {
+      const remaining = Math.max(0, Math.min(1, 1 - (now - tr.ts[i]) / life))
+      return remaining > 0 ? [[x, y, remaining * remaining * (3 - 2 * remaining)]] : []
+    })
+    const head = points.at(-1)
+    if (!head) continue
+    const rgb = rgbOf(tr.color), k = (tr.size ?? 1) / view.zoom
+    const outline = (size: number) => new Path2D(svgPathFromStroke(getStroke(points, {
+      size: size * k, thinning: 1, smoothing: 0.6, streamline: 0.12,
+      simulatePressure: false, easing: (t) => t, last: true,
+    })))
+    ctx.globalAlpha = head[2]
+    if (points.length > 1) {
+      ctx.shadowColor = `rgba(${rgb}, 0.65)`
+      ctx.shadowBlur = 7 * k * view.zoom * dpr
+      ctx.fillStyle = `rgba(${rgb}, 0.9)`
+      ctx.fill(outline(2.2))
+      ctx.shadowBlur = 0
+      // Lõi mảnh để màu laser vẫn rõ trên cả nền trắng và bảng tối.
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.65)'
+      ctx.fill(outline(0.65))
     }
-  }
-  const lz = view.zoom
-  for (const tr of overlay.laser) {
-    const rgb = rgbOf(tr.color), k = tr.size ?? 1
-    ctx.shadowColor = `rgba(${rgb}, 0.85)`
-    ctx.shadowBlur = 14 * k * dpr
-    segs(tr, (a) => { ctx.strokeStyle = `rgba(${rgb}, ${0.55 * a})`; ctx.lineWidth = ((3 + 6 * a) * k) / lz })
-    ctx.shadowBlur = 0
-    // lõi sáng: màu laser pha trắng
-    segs(tr, (a) => { ctx.strokeStyle = `rgba(255, 255, 255, ${0.85 * a})`; ctx.lineWidth = ((1 + 1.6 * a) * k) / lz })
-  }
-  for (const tr of overlay.laser) {
-    const last = tr.pts[tr.pts.length - 1]
-    if (!last || now - tr.ts[tr.ts.length - 1] > 120) continue
-    const rgb = rgbOf(tr.color), r = (9 * (tr.size ?? 1)) / lz
-    const g = ctx.createRadialGradient(last[0], last[1], 0, last[0], last[1], r)
-    g.addColorStop(0, 'rgba(255,255,255,1)')
-    g.addColorStop(0.35, `rgba(${rgb},0.9)`)
-    g.addColorStop(1, `rgba(${rgb},0)`)
-    ctx.fillStyle = g
+
+    const [x, y, strength] = head
+    const r = 6 * k * Math.sqrt(strength)
+    const glow = ctx.createRadialGradient(x, y, 0, x, y, r)
+    glow.addColorStop(0, 'rgba(255,255,255,0.95)')
+    glow.addColorStop(0.18, `rgba(${rgb},0.95)`)
+    glow.addColorStop(0.5, `rgba(${rgb},0.25)`)
+    glow.addColorStop(1, `rgba(${rgb},0)`)
+    ctx.fillStyle = glow
     ctx.beginPath()
-    ctx.arc(last[0], last[1], r, 0, Math.PI * 2)
+    ctx.arc(x, y, r, 0, Math.PI * 2)
     ctx.fill()
   }
   ctx.restore()
