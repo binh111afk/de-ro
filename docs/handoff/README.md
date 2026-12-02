@@ -2,6 +2,8 @@
 
 Chỉ mở phiên liên quan đến việc đang làm. Mới nhất ở trên.
 
+- [phiên 63](phien-63.md): **Phạm vi kiến thức theo bộ sách** (`KNTT`/`CTST`/`CD`, điền mục lục SGK thật 5 file `khung*.json`), dòng chấm `answerLine` & `Bài giải`, **đặt tính dọc LaTeX `aligned`/`array`** + `grid` 2–3 cột + xuất Word, **phím `Tab` kiểu Word** (`TabInsert`), **Footer 5 cột BCT + tab dọc bám cuộn** ở `/dieu-khoan` và `/quyen-rieng-tu`, đổi email liên hệ `lienhe@dero.id.vn`
+- [phiên 62](phien-62.md): admin **Tổng điểm đã dùng**, tạm đóng nạp điểm chờ BCT (`PRICING_PUBLIC=false`), hoàn điểm & tự sửa an toàn khi hình/ảnh AI lỗi (`replyHash`, `figureRepair`, `imageProxy`)
 - [phiên 61](phien-61.md): **chế độ slide Giữ nguyên chữ** (`slidePreserve.ts`, `slide-giu-chu`, nút icon `FileText`), **bảng Hiệu ứng kiểu Canva & chuyển trang Morph**, ảnh AI **SenseNova chính hãng `sensenova-u1.6-lite`** (bỏ Xkiro), giảm dung lượng function Vercel ~75% (`appServer.ts`, `urlGuard.ts`), sửa prompt `slide-sua` phân biệt `new_deck` vs `add_slide`, **vá bảo mật 28/11** (XSS SVG/In, `ai_request_holds` migration `20261225`, `payments.credit`, OOM/DoS `extract.ts`, JWT `exp` cache)
 - [phiên 60](phien-60.md): **kiểu "Học thuật"** (Đỏ son, Đại học, Địa lí), khung chờ ảnh, **khung chọn slide tràn mép / quét từ phần khoá**, thẻ xuất file; chưa thử trên bản chạy thật
 - [phiên 59](phien-59.md): **slide Chuyên nghiệp** thêm các bộ vẽ tay (38 bộ), chữ to hơn, **chọn doodle / tạp chí sau khi duyệt dàn ý**; [cách thêm template](../huong-dan-them-bo-slide.md)
