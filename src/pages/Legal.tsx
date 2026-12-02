@@ -68,7 +68,7 @@ const PRIVACY: Section[] = [
     h: '3. Dữ liệu từ Google',
     b: [
       'Khi bạn đăng nhập bằng Google, chúng tôi chỉ nhận email, tên và ảnh đại diện. Chúng tôi không truy cập Gmail, Drive hay dữ liệu Google nào khác.',
-      'Việc sử dụng thông tin nhận từ Google API tuân theo Chính sách dữ liệu người dùng của Google API Services, bao gồm các yêu cầu về Sử dụng giới hạn (Limited Use).',
+      'Thông tin nhận từ tài khoản Google chỉ dùng cho việc đăng nhập và tuân thủ chính sách dữ liệu người dùng của Google, bao gồm các yêu cầu về sử dụng giới hạn.',
     ],
   },
   {
@@ -98,8 +98,8 @@ const PRIVACY: Section[] = [
     id: 'bien-phap-bao-mat',
     h: '6. Biện pháp bảo mật',
     b: [
-      "Toàn bộ kết nối tới 'đề rõ' dùng HTTPS. Mật khẩu được băm một chiều, không ai đọc được mật khẩu gốc, kể cả quản trị viên. Khoá truy cập dịch vụ bên ngoài được mã hoá khi lưu.",
-      'Không hệ thống nào an toàn tuyệt đối. Nếu xảy ra sự cố lộ lọt dữ liệu, chúng tôi sẽ thông báo cho người dùng bị ảnh hưởng và cơ quan có thẩm quyền theo quy định.',
+      "Toàn bộ dữ liệu trao đổi giữa thiết bị của bạn và 'đề rõ' đều được mã hoá an toàn. Mật khẩu tài khoản của bạn được bảo vệ nên không ai có thể xem được mật khẩu gốc, kể cả quản trị viên.",
+      'Trường hợp xảy ra sự cố ảnh hưởng đến dữ liệu cá nhân, chúng tôi sẽ kịp thời thông báo cho người dùng liên quan và cơ quan chức năng theo quy định.',
     ],
   },
   {
