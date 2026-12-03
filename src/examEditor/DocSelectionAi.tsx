@@ -193,10 +193,10 @@ export function DocSelectionAi({
       if (!boxRef.current?.contains(e.target as Node)) close()
     }
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close()
-    document.addEventListener('mousedown', onDown, true)
+    document.addEventListener('pointerdown', onDown, true)
     window.addEventListener('keydown', onKey)
     return () => {
-      document.removeEventListener('mousedown', onDown, true)
+      document.removeEventListener('pointerdown', onDown, true)
       window.removeEventListener('keydown', onKey)
     }
   }, [range, phase, close])

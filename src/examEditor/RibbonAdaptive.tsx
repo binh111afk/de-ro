@@ -151,16 +151,17 @@ function CollapsedGroupButton({ group }: { group: RibbonGroupDef }) {
 
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
+      if ((e.target as Element).closest('.rb-page-menu')) return
       if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) setOpen(false)
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey)
     return () => {
-      document.removeEventListener('mousedown', onDown)
+      document.removeEventListener('pointerdown', onDown, true)
       document.removeEventListener('keydown', onKey)
     }
   }, [open])
@@ -204,16 +205,17 @@ function OverflowGroupsButton({ groups }: { groups: RibbonGroupDef[] }) {
 
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
+      if ((e.target as Element).closest('.rb-page-menu')) return
       if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) setOpen(false)
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey)
     return () => {
-      document.removeEventListener('mousedown', onDown)
+      document.removeEventListener('pointerdown', onDown, true)
       document.removeEventListener('keydown', onKey)
     }
   }, [open])
@@ -332,7 +334,7 @@ export function PhoneRibbon({
 
   useEffect(() => {
     if (!openPop) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       const t = e.target as Node
       if (
         !colorRef.current?.contains(t) &&
@@ -345,10 +347,10 @@ export function PhoneRibbon({
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpenPop(null)
     }
-    document.addEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey)
     return () => {
-      document.removeEventListener('mousedown', onDown)
+      document.removeEventListener('pointerdown', onDown, true)
       document.removeEventListener('keydown', onKey)
     }
   }, [openPop])

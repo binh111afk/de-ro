@@ -101,12 +101,12 @@ export function ContextMenu({ menu, onClose }: { menu: MenuState; onClose: () =>
       onClose()
     }
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
-    document.addEventListener('mousedown', close)
+    document.addEventListener('pointerdown', close, true)
     document.addEventListener('keydown', onKey)
     window.addEventListener('scroll', close, true)
     window.addEventListener('resize', close)
     return () => {
-      document.removeEventListener('mousedown', close)
+      document.removeEventListener('pointerdown', close, true)
       document.removeEventListener('keydown', onKey)
       window.removeEventListener('scroll', close, true)
       window.removeEventListener('resize', close)

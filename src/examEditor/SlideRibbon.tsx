@@ -376,11 +376,11 @@ export function SlideRibbon(props: SlideRibbonProps) {
 
   useEffect(() => {
     if (!popup) return
-    const close = (e: MouseEvent) => {
+    const close = (e: PointerEvent) => {
       if (!(e.target as HTMLElement).closest('.rb-drop-wrap, .slide-ribbon-menu')) setPopup(null)
     }
-    window.addEventListener('mousedown', close)
-    return () => window.removeEventListener('mousedown', close)
+    window.addEventListener('pointerdown', close, true)
+    return () => window.removeEventListener('pointerdown', close, true)
   }, [popup])
 
   const toggle = (key: string) => setPopup((p) => (p === key ? null : key))

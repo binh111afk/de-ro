@@ -50,7 +50,7 @@ export function SiteSelect<K extends string>({
     const root = rootRef.current
     if (inline) root?.scrollIntoView({ block: 'nearest' })
     searchRef.current?.focus({ preventScroll: true })
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (!root?.contains(e.target as Node)) setOpen(false)
     }
     const onKey = (e: KeyboardEvent) => {
@@ -62,10 +62,10 @@ export function SiteSelect<K extends string>({
     }
     // capture: vẫn nhận được khi khung chứa (vd BankModal) chặn mousedown bằng stopPropagation,
     // nếu không thì mở ô khác mà ô cũ không đóng
-    document.addEventListener('mousedown', onDown, true)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey, true)
     return () => {
-      document.removeEventListener('mousedown', onDown, true)
+      document.removeEventListener('pointerdown', onDown, true)
       document.removeEventListener('keydown', onKey, true)
     }
   }, [inline, open, searchable])

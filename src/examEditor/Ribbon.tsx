@@ -12,6 +12,7 @@
  */
 import { Fragment, Suspense, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Spinner } from '@/components/ui'
+import { Portal } from '@/components/Portal'
 import type { PageMargins } from './ExamEditor'
 import { ColorPalette } from './ColorPalette'
 import { DEFAULT_PAGE_NUMBER, PAGE_SIZES, type BandSetup, type PageNumberSetup, type PageSizeId } from './pageSetup'
@@ -972,7 +973,7 @@ export function Ribbon({
         id: 'layoutPara',
         label: 'Khoảng cách & thụt lề',
         render: () => (
-          <div className="rb-col">
+          <div className="rb-col rb-paragraph-grid">
             <div className="rb-row">
               <label className="rb-inline-label">
                 Trước
@@ -1190,11 +1191,11 @@ function StylePaneButton({
 
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
+    return () => document.removeEventListener('pointerdown', onDown, true)
   }, [open])
 
   return (
@@ -1278,16 +1279,16 @@ function ColorDropdown({
 
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey)
     return () => {
-      document.removeEventListener('mousedown', onDown)
+      document.removeEventListener('pointerdown', onDown, true)
       document.removeEventListener('keydown', onKey)
     }
   }, [open])
@@ -1436,19 +1437,20 @@ function MenuButton({
 }) {
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
-  const { triggerRef, pos } = useAnchoredPopover(open, minWidth)
+  const menuRef = useRef<HTMLDivElement>(null)
+  const { triggerRef, pos } = useAnchoredPopover(open, minWidth, menuRef)
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
+    const onDown = (e: PointerEvent) => {
+      if (!ref.current?.contains(e.target as Node) && !menuRef.current?.contains(e.target as Node)) setOpen(false)
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey)
     return () => {
-      document.removeEventListener('mousedown', onDown)
+      document.removeEventListener('pointerdown', onDown, true)
       document.removeEventListener('keydown', onKey)
     }
   }, [open])
@@ -1465,10 +1467,12 @@ function MenuButton({
         />
       </span>
       {open && (
-        <div className="rb-color-menu" role="menu" aria-label={title} style={{ ...popoverStyle(pos), width: 'auto', minWidth }}>
-          <div className="rb-color-menu__title">{title}</div>
-          {children(() => setOpen(false))}
-        </div>
+        <Portal>
+          <div ref={menuRef} className="rb-color-menu rb-page-menu" role="menu" aria-label={title} style={popoverStyle(pos)} onMouseDown={(e) => e.stopPropagation()} onClick={(e) => e.stopPropagation()}>
+            <div className="rb-color-menu__title">{title}</div>
+            {children(() => setOpen(false))}
+          </div>
+        </Portal>
       )}
     </div>
   )

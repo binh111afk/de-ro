@@ -168,11 +168,11 @@ function TabListMenu({ tabs, activeId, startActive, onSelect, onSelectStart }: {
   const popAnim = useAnimatedPresence(open, 140)
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => { const t = e.target as Node; if (boxRef.current && !boxRef.current.contains(t) && !popRef.current?.contains(t)) setOpen(false) }
+    const onDown = (e: PointerEvent) => { const t = e.target as Node; if (boxRef.current && !boxRef.current.contains(t) && !popRef.current?.contains(t)) setOpen(false) }
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false) }
-    document.addEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
     document.addEventListener('keydown', onKey)
-    return () => { document.removeEventListener('mousedown', onDown); document.removeEventListener('keydown', onKey) }
+    return () => { document.removeEventListener('pointerdown', onDown, true); document.removeEventListener('keydown', onKey) }
   }, [open])
   const pick = (fn: () => void) => { setOpen(false); fn() }
   return (
@@ -254,12 +254,12 @@ function NewDocMenu({
   // đóng khi bấm ra ngoài
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       const t = e.target as Node
       if (menuRef.current && !menuRef.current.contains(t) && !popRef.current?.contains(t)) setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
+    return () => document.removeEventListener('pointerdown', onDown, true)
   }, [open])
 
   // đóng bằng Escape

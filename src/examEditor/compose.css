@@ -5495,3 +5495,30 @@ div[data-exam-node='examQuestionPrompt'] > .exam-image:has(+ .ProseMirror-separa
 .rb-margin-item__sub { font-size: 11px; color: var(--muted, #8a8580); font-weight: 400; }
 .rb-margin-grid { display: grid; grid-template-columns: repeat(2, auto); gap: 6px 10px; padding: 4px 10px 10px; }
 .rb-margin-grid .rb-inline-label { justify-content: space-between; }
+
+
+/* Hai cặp nhãn/giá trị dùng chung cột, không lệch theo độ dài nhãn. */
+.rb-paragraph-grid {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 3px 10px;
+}
+.rb-paragraph-grid > .rb-row { display: contents; }
+.rb-paragraph-grid .rb-inline-label {
+  display: grid;
+  grid-template-columns: 60px 48px;
+  column-gap: 8px;
+}
+.rb-margin-item__text { min-width: 0; }
+.rb-margin-item__sub { white-space: normal; }
+
+@media (max-width: 639px) {
+  .rb-page-menu .rb-color-item { min-height: 44px; }
+  .rb-page-menu .rb-num-input,
+  .ribbon-phone-sheet-body .rb-paragraph-grid .rb-num-input { height: 36px; font-size: 16px; }
+  .rb-page-menu .rb-inline-label { min-height: 36px; }
+  .rb-page-menu .rb-margin-grid { gap: 8px 12px; }
+  .rb-paragraph-grid { gap: 8px 12px; }
+  .rb-paragraph-grid .rb-inline-label { grid-template-columns: 60px 52px; }
+  .rb-paragraph-grid .rb-num-input { width: 52px; }
+}

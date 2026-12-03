@@ -33,11 +33,11 @@ export function TablePicker({ editor, disabled }: { editor: Editor | null; disab
 
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
+    return () => document.removeEventListener('pointerdown', onDown, true)
   }, [open])
 
   const insert = (rows: number, cols: number) => {
@@ -109,11 +109,11 @@ export function SymbolPicker({ editor, disabled }: { editor: Editor | null; disa
 
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
+    return () => document.removeEventListener('pointerdown', onDown, true)
   }, [open])
 
   return (
@@ -480,11 +480,11 @@ export function ShapePicker({ editor, disabled }: { editor: Editor | null; disab
     if (!open) return
     // thư viện hình chỉ nạp khi mở lần đầu
     if (!Gallery) void import('./ShapeGallery').then((m) => setGallery(() => m.ShapeGallery))
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
+    document.addEventListener('pointerdown', onDown, true)
+    return () => document.removeEventListener('pointerdown', onDown, true)
   }, [open, Gallery])
 
   const pick = async (prst: string) => {

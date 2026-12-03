@@ -97,14 +97,19 @@ export function Dropdown<K extends string>({
     setActive(i >= 0 ? i : 0)
   }, [open, value, options])
 
-  // click ngoài để đóng
+  // Capture pointerdown: chọn/kéo phần tử có thể chặn sự kiện và huỷ mousedown tương thích.
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => {
+    const onDown = (e: PointerEvent) => {
       if (rootRef.current && !rootRef.current.contains(e.target as Node)) setOpen(false)
     }
-    document.addEventListener('mousedown', onDown)
-    return () => document.removeEventListener('mousedown', onDown)
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false) }
+    document.addEventListener('pointerdown', onDown, true)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onDown, true)
+      document.removeEventListener('keydown', onKey)
+    }
   }, [open])
 
   // cuộn mục active vào tầm nhìn

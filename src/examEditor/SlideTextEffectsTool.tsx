@@ -63,8 +63,8 @@ export function SlideTextEffectsTool({ el, accent, onUpdate, ribbon }: {
       const node = e.target as Node
       if (!panel.current?.contains(node) && !triggerRef.current?.contains(node)) setOpen(false)
     }
-    window.addEventListener('pointerdown', closeOutside)
-    return () => window.removeEventListener('pointerdown', closeOutside)
+    window.addEventListener('pointerdown', closeOutside, true)
+    return () => window.removeEventListener('pointerdown', closeOutside, true)
   }, [open, triggerRef])
 
   const stroke = el?.textStroke ?? { width: 2, color: '#111827' }
