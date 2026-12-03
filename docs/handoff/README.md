@@ -2,6 +2,7 @@
 
 Chỉ mở phiên liên quan đến việc đang làm. Mới nhất ở trên.
 
+- [phiên 64](phien-64.md): **nhật ký AI phản ánh đúng thao tác** (`6bd00f9`), **vệt laser mượt / tan dần** (`e904a4b`), audit viết tay XP-Pen + bút bi; **nhánh thử lực nhấn/nét run đã hủy và xóa**, **gateway AI Hay đang thử chưa commit**
 - [phiên 63](phien-63.md): **Phạm vi kiến thức theo bộ sách** (`KNTT`/`CTST`/`CD`, điền mục lục SGK thật 5 file `khung*.json`), dòng chấm `answerLine` & `Bài giải`, **đặt tính dọc LaTeX `aligned`/`array`** + `grid` 2–3 cột + xuất Word, **phím `Tab` kiểu Word** (`TabInsert`), **Footer 5 cột BCT + tab dọc bám cuộn** ở `/dieu-khoan` và `/quyen-rieng-tu`, đổi email liên hệ `lienhe@dero.id.vn`
 - [phiên 62](phien-62.md): admin **Tổng điểm đã dùng**, tạm đóng nạp điểm chờ BCT (`PRICING_PUBLIC=false`), hoàn điểm & tự sửa an toàn khi hình/ảnh AI lỗi (`replyHash`, `figureRepair`, `imageProxy`)
 - [phiên 61](phien-61.md): **chế độ slide Giữ nguyên chữ** (`slidePreserve.ts`, `slide-giu-chu`, nút icon `FileText`), **bảng Hiệu ứng kiểu Canva & chuyển trang Morph**, ảnh AI **SenseNova chính hãng `sensenova-u1.6-lite`** (bỏ Xkiro), giảm dung lượng function Vercel ~75% (`appServer.ts`, `urlGuard.ts`), sửa prompt `slide-sua` phân biệt `new_deck` vs `add_slide`, **vá bảo mật 28/11** (XSS SVG/In, `ai_request_holds` migration `20261225`, `payments.credit`, OOM/DoS `extract.ts`, JWT `exp` cache)
