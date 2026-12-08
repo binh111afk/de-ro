@@ -145,7 +145,7 @@ export function UsersPanel({ me: _me }: UsersPanelProps) {
               <tr>
                 <th className="px-4 py-3">Người dùng</th>
                 <th className="px-4 py-3">Ngày tạo</th>
-                <th className="px-4 py-3">Đăng nhập gần nhất</th>
+                <th className="px-4 py-3">Hoạt động gần nhất</th>
                 <th className="whitespace-nowrap px-4 py-3 text-right">Quay lại</th>
                 <th className="px-4 py-3 text-right">Số đề</th>
                 <th className="px-4 py-3 text-right">Số slide</th>
@@ -213,9 +213,9 @@ export function UsersPanel({ me: _me }: UsersPanelProps) {
                         {formatViDate(u.createdAt)}
                       </td>
 
-                      {/* Đăng nhập gần nhất */}
+                      {/* Hoạt động gần nhất */}
                       <td className="tnum whitespace-nowrap px-4 py-3 text-ink-2">
-                        {u.lastSignInAt ? formatViDateTime(u.lastSignInAt) : 'Chưa từng'}
+                        {u.lastActiveAt ? formatViDateTime(u.lastActiveAt) : 'Chưa ghi nhận'}
                       </td>
 
                       <td className="tnum whitespace-nowrap px-4 py-3 text-right font-medium text-ink-2">
@@ -625,9 +625,9 @@ function UserDetailDrawer({
                 <span className="font-medium text-ink">{formatViDateTime(user.createdAt)}</span>
               </div>
               <div>
-                <span className="block text-[12px] text-ink-3">Đăng nhập gần nhất</span>
+                <span className="block text-[12px] text-ink-3">Hoạt động gần nhất</span>
                 <span className="font-medium text-ink">
-                  {user.lastSignInAt ? formatViDateTime(user.lastSignInAt) : 'Chưa từng'}
+                  {user.lastActiveAt ? formatViDateTime(user.lastActiveAt) : 'Chưa ghi nhận'}
                 </span>
               </div>
               <div>

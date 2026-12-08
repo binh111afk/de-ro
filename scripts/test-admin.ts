@@ -16,6 +16,9 @@ const ADMIN2 = '66666666-6666-4666-8666-666666666666'
 const ROLES: Record<string, string> = { [ADMIN]: 'admin', [MOD]: 'moderator', [ADMIN2]: 'admin' }
 let adminBanned = false
 let noCreditRow = false
+const LAST_SIGN_IN = '2026-11-02T01:23:45Z'
+const RECENT_SIGN_IN = new Date().toISOString()
+let userSignIn: string | null = LAST_SIGN_IN
 let presenceUnavailable = false
 let returnColumnsUnavailable = false
 const calls: string[] = []
@@ -50,8 +53,8 @@ globalThis.fetch = (async (input: string | URL, init: RequestInit = {}) => {
   }
   if (url.includes('/auth/v1/admin/users?')) {
     const filter = new URL(url).searchParams.get('filter')
-    const user = { id: USER, email: 'u@x.vn', created_at: '2026-11-01T00:00:00Z', user_metadata: { display_name: 'Cô Lan', avatar_url: 'https://x/a.jpg' } }
-    const users = filter ? [user] : [user, ...[ADMIN2, MOD, ADMIN].map((id) => ({ id, created_at: user.created_at }))]
+    const user = { id: USER, email: 'u@x.vn', created_at: '2026-11-01T00:00:00Z', last_sign_in_at: userSignIn, user_metadata: { display_name: 'Cô Lan', avatar_url: 'https://x/a.jpg' } }
+    const users = filter ? [user] : [user, ...[ADMIN2, MOD, ADMIN].map((id) => ({ id, created_at: user.created_at, last_sign_in_at: id === ADMIN2 ? RECENT_SIGN_IN : id === MOD ? LAST_SIGN_IN : null }))]
     return ok({ users }, { 'x-total-count': String(users.length) })
   }
   if (url.includes('/rpc/admin_user_stats')) return ok([{ user_id: USER, docs: 3, decks: 1, tokens: 500, role: null }])
@@ -65,14 +68,13 @@ globalThis.fetch = (async (input: string | URL, init: RequestInit = {}) => {
         ? [{ user_id: USER, visits: 5, active_days: 3, first_day: '2020-01-01' }]
         : [])
     }
-    const since = Date.parse(params.get('last_seen')?.match(/^gte\.(.*)$/)?.[1] ?? '')
     const now = Date.now()
     const rows = [
       { user_id: ADMIN, lastSeen: now - 10_000 },
       { user_id: USER, lastSeen: now - 180_000 },
       { user_id: ADMIN2, lastSeen: now - 60_000 },
     ]
-    return ok(rows.filter((r) => ids?.includes(r.user_id) && r.lastSeen >= since).map(({ user_id }) => ({ user_id })))
+    return ok(rows.filter((r) => ids?.includes(r.user_id)).map(({ user_id, lastSeen }) => ({ user_id, last_seen: new Date(lastSeen).toISOString() })))
   }
   if (url.endsWith(`/auth/v1/admin/users/${USER}`) && method === 'GET') return ok({ id: USER, email: 'u@x.vn', created_at: '', user_metadata: { full_name: 'Cô Lan' } })
   if (url.endsWith(`/auth/v1/admin/users/${LOOKUP_UNAVAILABLE}`) && method === 'GET') return new Response('{}', { status: 503 })
@@ -173,7 +175,7 @@ check('users.list lấy tên hiển thị + ảnh đại diện', u?.name === 'C
 check('users.list gửi filter email', calls.some((c) => c.includes('/auth/v1/admin/users?') && c.includes('filter=u%40')))
 
 const onlineList = await hit({ action: 'users.list' }, 'tAdmin')
-type ListedUser = { id: string; online: boolean; visits: number; returnDays: number; returnRate: number | null }
+type ListedUser = { id: string; lastActiveAt: string | null; online: boolean; visits: number; returnDays: number; returnRate: number | null }
 const onlineUsers = onlineList.data.users as ListedUser[] | undefined
 check('users.list gắn online trong 2 phút và giữ thứ tự trong từng nhóm', onlineList.status === 200 &&
   onlineUsers?.map((row) => row.id).join(',') === [ADMIN2, ADMIN, USER, MOD].join(',') &&
@@ -184,6 +186,12 @@ check('users.list ghép số quay lại cho người dùng offline', returningUs
   returningUser.visits === 5 && returningUser.returnDays === 2 &&
   returningUser.returnRate != null && returningUser.returnRate > 0)
 check('users.list trả tỉ lệ null khi không có dòng presence', onlineUsers?.find((row) => row.id === MOD)?.returnRate === null)
+check('hoạt động gần nhất lấy presence kể cả người dùng đã offline',
+  returningUser?.lastActiveAt != null && Math.abs(Date.now() - Date.parse(returningUser.lastActiveAt) - 180_000) < 3000)
+check('đăng nhập mới hơn presence thì dùng mốc đăng nhập', onlineUsers?.find((row) => row.id === ADMIN2)?.lastActiveAt === RECENT_SIGN_IN)
+check('không có presence thì dùng lần đăng nhập đã ghi nhận', onlineUsers?.find((row) => row.id === MOD)?.lastActiveAt === new Date(LAST_SIGN_IN).toISOString())
+check('hoạt động gần nhất không làm đổi ngày tạo', u?.createdAt === '2026-11-01T00:00:00Z')
+
 
 returnColumnsUnavailable = true
 const beforeMigration = await hit({ action: 'users.list' }, 'tAdmin')
@@ -195,8 +203,13 @@ check('users.list vẫn trả người dùng online khi chưa có các cột qua
 
 presenceUnavailable = true
 const offlineList = await hit({ action: 'users.list' }, 'tAdmin')
+userSignIn = null
+const withoutActivity = await hit({ action: 'users.list', q: 'u@' }, 'tAdmin')
+userSignIn = LAST_SIGN_IN
 presenceUnavailable = false
+check('không có cả presence và đăng nhập thì trả null, không lấy ngày tạo', (withoutActivity.data.users as ListedUser[])[0]?.lastActiveAt === null)
 const offlineUsers = offlineList.data.users as typeof onlineUsers
+check('presence lỗi vẫn trả mốc đăng nhập gần nhất đã biết', offlineUsers?.find((row) => row.id === USER)?.lastActiveAt === new Date(LAST_SIGN_IN).toISOString())
 check('users.list giữ danh sách và thứ tự cũ khi presence lỗi', offlineList.status === 200 &&
   offlineUsers?.map((row) => row.id).join(',') === [USER, ADMIN2, MOD, ADMIN].join(',') &&
   offlineUsers.every((row) => row.online === false))

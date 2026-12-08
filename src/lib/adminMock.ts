@@ -30,7 +30,7 @@ const MOCK_USERS: AdminUser[] = Array.from({ length: 57 }, (_, i) => ({
   name: i === 0 ? 'Chủ app' : `Giáo viên ${i}`,
   avatar: i % 3 === 1 ? `https://i.pravatar.cc/96?img=${i % 70}` : null,
   createdAt: new Date(Date.UTC(2026, 9, 1 + (i % 40))).toISOString(),
-  lastSignInAt: i % 5 === 4 ? null : new Date(Date.UTC(2026, 10, 1 + (i % 9))).toISOString(),
+  lastActiveAt: i % 5 === 4 ? null : new Date(Date.UTC(2026, 10, 1 + (i % 9))).toISOString(),
   bannedUntil: i === 7 ? '2126-01-01T00:00:00Z' : null,
   role: i === 0 ? 'admin' : i === 1 ? 'moderator' : null,
   docs: (i * 7) % 23,

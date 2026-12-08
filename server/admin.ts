@@ -209,7 +209,7 @@ function toRow(u: AuthUser, st?: { docs: number; decks: number; tokens: number; 
     name: adminDisplayName(u),
     avatar: u.user_metadata?.avatar_url || null,
     createdAt: u.created_at,
-    lastSignInAt: u.last_sign_in_at ?? null,
+    lastActiveAt: u.last_sign_in_at ?? null,
     bannedUntil: banned ? u.banned_until! : null,
     role: st?.role ?? null,
     docs: Number(st?.docs ?? 0),
@@ -340,7 +340,7 @@ const ACTIONS: ActionMap = {
       const { users, total } = await readAdminUsers(s, page, perPage, q)
       const ids = users.map((u) => u.id)
       const now = Date.now()
-      const since = new Date(now - 2 * 60_000).toISOString()
+      const onlineSince = now - 2 * 60_000
       const [stats, flags, presence, returns] = ids.length
         ? await Promise.all([
             readAdminUserStats(s, ids),
@@ -348,7 +348,7 @@ const ACTIONS: ActionMap = {
             call<FlagRow[]>(s, `/rest/v1/security_flags?user_id=in.(${ids.join(',')})&select=user_id,strikes,last_at,last_action,last_ip`)
               .then((r) => r.data)
               .catch(() => [] as FlagRow[]),
-            call<Array<{ user_id: string }>>(s, `/rest/v1/presence?user_id=in.(${ids.join(',')})&last_seen=gte.${encodeURIComponent(since)}&select=user_id`)
+            call<Array<{ user_id: string; last_seen: string | null }>>(s, `/rest/v1/presence?user_id=in.(${ids.join(',')})&select=user_id,last_seen`)
               .then((r) => r.data ?? [])
               .catch(() => []),
             call<PresenceReturnRow[]>(s, `/rest/v1/presence?user_id=in.(${ids.join(',')})&select=user_id,visits,active_days,first_day`)
@@ -358,13 +358,19 @@ const ACTIONS: ActionMap = {
         : [[], [], [], []]
       const byId = new Map(stats.map((x) => [x.user_id, x]))
       const flagById = new Map(flags.map((f) => [f.user_id, f]))
-      const onlineIds = new Set(presence.map((r) => r.user_id))
+      const seenById = new Map(presence.map((r) => [r.user_id, r.last_seen]))
       const returnById = new Map(returns.map((r) => [r.user_id, r]))
-      const rows = users.map((u) => ({
-        ...toRow(u, byId.get(u.id), flagById.get(u.id)),
-        online: onlineIds.has(u.id),
-        ...presenceReturnStats(returnById.get(u.id), now),
-      }))
+      const rows = users.map((u) => {
+        const seenAt = Date.parse(seenById.get(u.id) ?? '') || 0
+        // Đăng nhập cũng là hoạt động; giữ mốc mới hơn nếu nhịp presence chưa kịp cập nhật.
+        const activeAt = Math.max(seenAt, Date.parse(u.last_sign_in_at ?? '') || 0)
+        return {
+          ...toRow(u, byId.get(u.id), flagById.get(u.id)),
+          lastActiveAt: activeAt ? new Date(activeAt).toISOString() : null,
+          online: seenAt >= onlineSince,
+          ...presenceReturnStats(returnById.get(u.id), now),
+        }
+      })
       rows.sort((a, b) => Number(b.online) - Number(a.online))
       return { users: rows, total, page, perPage }
     },

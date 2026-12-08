@@ -26,7 +26,7 @@ export interface AdminUser {
   returnRate: number | null
   /** ISO */
   createdAt: string
-  lastSignInAt: string | null
+  lastActiveAt: string | null
   /** đang bị khoá đến lúc nào (ISO); null = không khoá */
   bannedUntil: string | null
   role: AdminRole | null
