@@ -150,7 +150,8 @@ async function call(method: string, path: string, opts: { body?: unknown; auth?:
 const U = 'user-a'
 const tk = token(U)
 
-check('trang nạp đóng: người dùng thường tạo đơn → 403', (await call('POST', '/api/pay', { body: { vnd: 10000 }, auth: token('user-b') })).status === 403)
+const regularOrder = await call('POST', '/api/pay', { body: { vnd: 10000 }, auth: token('user-b') })
+check('trang nạp mở: người dùng thường tạo đơn → 200 + link PayOS + 275 điểm', regularOrder.status === 200 && String(regularOrder.data.checkoutUrl).startsWith('https://pay.payos.vn/') && regularOrder.data.points === 275)
 check('khách tạo đơn → 401', (await call('POST', '/api/pay', { body: { vnd: 10000 } })).status === 401)
 check('số tiền ngoài khoảng → 400', (await call('POST', '/api/pay', { body: { vnd: 500 }, auth: tk })).status === 400)
 check('số tiền lẻ (không bội 1.000) → 400', (await call('POST', '/api/pay', { body: { vnd: 10500 }, auth: tk })).status === 400)

@@ -10,14 +10,13 @@ import {
   PRICING_PUBLIC,
   USAGE,
   basePoints,
-  boughtPacks,
   clampVnd,
   packPoints,
   usesFor,
   vndFor,
 } from '../src/lib/pricing.ts'
 
-assert.equal(PRICING_PUBLIC, false, 'PRICING_PUBLIC mặc định phải là false')
+assert.equal(PRICING_PUBLIC, true, 'trang nạp điểm phải mở công khai')
 assert.equal(PACKS.length, 5, 'phải có đủ 5 gói')
 assert.equal(PACKS[0].vnd, 2_000)
 assert.equal(PACKS[0].bonus, 0, 'gói 2.000đ không có thưởng')
@@ -65,12 +64,9 @@ for (let p = 1; p <= maxPts; p++) {
 // usesFor
 const uses = usesFor(275)
 assert.equal(uses.length, USAGE.length)
-assert.equal(uses.find((u) => u.id === 'exam')?.count, 9)
-assert.equal(uses.find((u) => u.id === 'slide')?.count, 6)
+assert.equal(uses.find((u) => u.id === 'exam')?.count, 10)
+assert.equal(uses.find((u) => u.id === 'slide')?.count, 7)
 assert.equal(uses.find((u) => u.id === 'ask')?.count, 27)
 assert.equal(uses.find((u) => u.id === 'edit')?.count, 55)
-
-// boughtPacks
-assert.deepEqual(await boughtPacks(), [])
 
 console.log('test:pricing OK')
