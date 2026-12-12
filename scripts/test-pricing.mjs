@@ -4,14 +4,17 @@
  */
 import assert from 'node:assert/strict'
 import {
+  DEFAULT_PRICING,
   MAX_VND,
   MIN_VND,
   PACKS,
   PRICING_PUBLIC,
   USAGE,
+  applyPricing,
   basePoints,
   clampVnd,
   packPoints,
+  pricingPolicySummary,
   usesFor,
   vndFor,
 } from '../src/lib/pricing.ts'
@@ -68,5 +71,19 @@ assert.equal(uses.find((u) => u.id === 'exam')?.count, 10)
 assert.equal(uses.find((u) => u.id === 'slide')?.count, 7)
 assert.equal(uses.find((u) => u.id === 'ask')?.count, 27)
 assert.equal(uses.find((u) => u.id === 'edit')?.count, 55)
+
+// Chính sách phải đổi theo tỉ lệ, gói, thưởng và giới hạn admin đã lưu.
+applyPricing({
+  pointsPer1000: 20, minVnd: 2000, maxVnd: 80000, defaultVnd: 10000,
+  packs: [{ vnd: 10000, bonus: 0.08 }, { vnd: 2000, bonus: 0 }, { vnd: 5000, bonus: 0.05 }],
+})
+assert.equal(pricingPolicySummary(), "'đề rõ' bán điểm AI theo các gói: 2.000đ → 40 điểm; 5.000đ → 100 điểm (lần nạp đầu: 105 điểm); 10.000đ → 200 điểm (lần nạp đầu: 216 điểm). Nạp lẻ theo tỷ lệ 20 điểm/1.000đ, từ 2.000đ đến 80.000đ.")
+applyPricing({ pointsPer1000: 17, minVnd: 3000, maxVnd: 30000, defaultVnd: 3000, packs: [{ vnd: 3000, bonus: 0.05 }] })
+assert.ok(pricingPolicySummary().includes('3.000đ → 51 điểm (lần nạp đầu: 53 điểm)'))
+applyPricing({ pointsPer1000: 10, minVnd: 3000, maxVnd: 30000, defaultVnd: 3000, packs: [{ vnd: 3000, bonus: 0 }] })
+assert.ok(pricingPolicySummary().includes('3.000đ → 30 điểm.'))
+assert.ok(!pricingPolicySummary().includes('lần nạp đầu'))
+assert.ok(!pricingPolicySummary().includes('10.000đ →'))
+applyPricing(DEFAULT_PRICING)
 
 console.log('test:pricing OK')

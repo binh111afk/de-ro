@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { ContactLinks } from '@/components/ContactLinks'
 import { cn } from '@/lib/cn'
 import { useWelcomePoints } from '@/lib/useWelcomePoints'
+import { loadPricing, pricingPolicySummary } from '@/lib/pricing'
 
 const UPDATED = '18/11/2026'
 
@@ -168,7 +169,7 @@ const TERMS: Section[] = [
     id: 'chinh-sach-gia',
     h: '6. Sản phẩm và giá niêm yết',
     b: [
-      "'đề rõ' bán điểm AI theo các gói: 2.000đ → 50 điểm; 5.000đ → 131 điểm; 10.000đ → 275 điểm; 20.000đ → 575 điểm; 50.000đ → 1.500 điểm. Giá niêm yết bằng đồng Việt Nam, là số tiền cuối cùng bạn trả: đã bao gồm thuế, không thu thêm phí xử lý hay phí nào khác. Phí chuyển khoản (nếu có) do ngân hàng của bạn quy định.",
+      '{PRICING} Giá niêm yết bằng đồng Việt Nam, là số tiền cuối cùng bạn trả: đã bao gồm thuế, không thu thêm phí xử lý hay phí nào khác. Phí chuyển khoản (nếu có) do ngân hàng của bạn quy định.',
       'Giá áp dụng là giá hiển thị tại thời điểm bạn đặt hàng. Khi thay đổi giá, chúng tôi cập nhật trên trang Bảng giá trước khi áp dụng. Giá mới không ảnh hưởng đến đơn đã tạo hoặc đã thanh toán trước đó.',
     ],
   },
@@ -277,12 +278,21 @@ const TERMS: Section[] = [
 export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
   const privacy = kind === 'privacy'
   const welcome = String(useWelcomePoints())
+  const [pricingText, setPricingText] = useState<string | null>(null)
   const sections = privacy ? PRIVACY : TERMS
   const tabs = privacy ? PRIVACY_TABS : TERMS_TABS
   const navLabel = privacy ? 'Mục lục quyền riêng tư' : 'Mục lục điều khoản'
   const { hash } = useLocation()
   const [active, setActive] = useState<string>(tabs[0].id)
   const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({})
+
+  useEffect(() => {
+    let alive = true
+    void loadPricing().then(() => {
+      if (alive) setPricingText(pricingPolicySummary())
+    })
+    return () => { alive = false }
+  }, [])
 
   useEffect(() => {
     const target = hash.replace(/^#/, '')
@@ -389,7 +399,9 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
                       {block.map((t) => <li key={t}>{t.replace('{WELCOME}', welcome)}</li>)}
                     </ul>
                   ) : (
-                    <p key={i}>{block.replace('{WELCOME}', welcome)}</p>
+                    <p key={i}>{block.includes('{PRICING}') && pricingText === null
+                      ? 'Đang tải bảng giá…'
+                      : block.replace('{WELCOME}', welcome).replace('{PRICING}', pricingText ?? '')}</p>
                   ),
                 )}
               </div>

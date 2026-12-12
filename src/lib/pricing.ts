@@ -96,6 +96,17 @@ export function packPoints(pack: { vnd: number; bonus: number }, firstTime: bool
   return Math.floor(base * (1 + pack.bonus) + 1e-9)
 }
 
+/** Chính sách giá dùng cùng cấu hình và cách tính điểm với trang nạp. */
+export function pricingPolicySummary(): string {
+  const fmt = (n: number) => n.toLocaleString('vi-VN')
+  const packs = PACKS.map((pack) => {
+    const base = packPoints(pack, false)
+    const first = packPoints(pack, true)
+    return `${fmt(pack.vnd)}đ → ${fmt(base)} điểm${first > base ? ` (lần nạp đầu: ${fmt(first)} điểm)` : ''}`
+  }).join('; ')
+  return `'đề rõ' bán điểm AI theo các gói: ${packs}. Nạp lẻ theo tỷ lệ ${fmt(POINTS_PER_1000)} điểm/1.000đ, từ ${fmt(MIN_VND)}đ đến ${fmt(MAX_VND)}đ.`
+}
+
 /** Làm tròn lên bội số 1.000đ và kẹp trong [MIN_VND, MAX_VND]. */
 export function clampVnd(vnd: number): number {
   if (!Number.isFinite(vnd) || vnd <= 0) return MIN_VND
