@@ -355,6 +355,22 @@ export function Footer() {
                 <span>Gửi góp ý</span>
               </button>
             </li>
+            <li>
+              <a
+                href="https://online.gov.vn/nen-tang/5a846e84-ab8a-44ba-ab97-ab8f00056c05"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-tip="Đã xác nhận với Bộ Công Thương"
+                className="inline-flex"
+              >
+                <img
+                  src="https://fileserver.online.gov.vn/uploads/Resources/iconxacnhan/DaThongBao.png"
+                  alt="Đã thông báo Bộ Công Thương"
+                  height={44}
+                  className="h-11 w-auto max-w-full object-contain"
+                />
+              </a>
+            </li>
           </ul>
         </div>
       </div>
