@@ -349,7 +349,7 @@ export function Footer() {
               <button
                 type="button"
                 onClick={handleOpenFeedback}
-                className="reveal inline-flex items-center gap-1.5 font-medium text-clay hover:underline max-[359px]:min-h-9"
+                className="reveal flex items-center gap-1.5 font-medium text-clay hover:underline max-[359px]:min-h-9"
               >
                 <MessageSquare className="size-3.5" />
                 <span>Gửi góp ý</span>
@@ -361,7 +361,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-tip="Đã xác nhận với Bộ Công Thương"
-                className="inline-flex"
+                className="-ml-[5px] block w-fit"
               >
                 <img
                   src="https://fileserver.online.gov.vn/uploads/Resources/iconxacnhan/DaThongBao.png"
