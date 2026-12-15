@@ -2598,5 +2598,278 @@
     ],
     "answer": 2,
     "explanation": "Lòng yêu thương học sinh, tinh thần trách nhiệm cao cùng nghị lực và ý chí vượt khó giúp giáo viên chủ nhiệm không bỏ cuộc trước khó khăn, kiên trì tìm tòi giải pháp cảm hóa và nâng đỡ học sinh cá biệt."
+  },
+  {
+    "id": "gdh-c4-201",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là biện pháp để giáo viên chủ nhiệm tổ chức hoạt động giáo dục toàn diện cho lớp học?",
+    "options": [
+      "Phát động phong trào thi đua",
+      "Bồi dưỡng học sinh giỏi",
+      "Đổi mới nội quy liên tục",
+      "Xây dựng nề nếp nghiêm túc"
+    ],
+    "answer": 2,
+    "explanation": "Phát động thi đua, bồi dưỡng học sinh giỏi, xây dựng nề nếp đều là biện pháp giáo dục toàn diện; đổi mới nội quy liên tục gây xáo trộn nên không phải biện pháp."
+  },
+  {
+    "id": "gdh-c4-202",
+    "level": "vd",
+    "prompt": "Cô A ở trường THPT X đang là GVCN ở lớp 10A1, cô thường xuyên bị học sinh góp ý khi hay nói chuyện lớn tiếng, ngữ điệu đe dọa. Hỏi ra nguyên nhân thì được biết cô vốn không muốn làm chủ nhiệm lớp 10A1. Theo anh/chị, cô A nên rèn luyện điều gì?",
+    "options": [
+      "Khả năng tiếp thu trong giao tiếp ứng xử sư phạm",
+      "Khả năng hoạch định chính sách giáo dục cho lớp học",
+      "Khả năng cân bằng giữa việc giảng dạy và quản lí lớp học",
+      "Khả năng định hướng đường lối phát triển"
+    ],
+    "answer": 0,
+    "explanation": "Cô A dùng ngữ điệu đe dọa nên cần rèn khả năng giao tiếp, ứng xử sư phạm."
+  },
+  {
+    "id": "gdh-c4-203",
+    "level": "vd",
+    "prompt": "H là học sinh lớp 10/5 do thầy D chủ nhiệm. Thời gian gần đây, H thường xuyên la cà quán net ở trước cổng trường mà không lo học tập, thầy D đã liên hệ với phụ huynh của H để cùng nhau hỗ trợ, giúp đỡ H học tập mà không lâm vào nghiện game. Điều này thể hiện vai trò gì của giáo viên chủ nhiệm?",
+    "options": [
+      "Định hướng học sinh theo các chuẩn mực đạo đức.",
+      "Phối hợp với các lực lượng giáo dục ngoài nhà trường",
+      "Quản lí học sinh",
+      "Đại diện cho nhà trường để khuyên bảo học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Thầy D liên hệ phụ huynh để cùng giúp H, thể hiện việc phối hợp với các lực lượng giáo dục ngoài nhà trường."
+  },
+  {
+    "id": "gdh-c4-204",
+    "level": "th",
+    "prompt": "Vì sao giáo viên chủ nhiệm phải tìm hiểu tập thể học sinh?",
+    "options": [
+      "Giúp hình thành một số phẩm chất bổ trợ cho học sinh",
+      "Nắm được tình hình của lớp học",
+      "Vạch ra phương hướng phát triển đi lên của tập thể",
+      "Làm cho hoạt động thực hiện chương trình giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm tìm hiểu tập thể học sinh trước hết để nắm được tình hình của lớp học."
+  },
+  {
+    "id": "gdh-c4-205",
+    "level": "nb",
+    "prompt": "Giáo viên chủ nhiệm có vai trò gì đối với lớp học?",
+    "options": [
+      "Người cố vấn",
+      "Người quát tháo",
+      "Người đưa đò",
+      "Người dùng vũ lực để quản lí lớp học"
+    ],
+    "answer": 0,
+    "explanation": "Giáo viên chủ nhiệm là người cố vấn, định hướng và hỗ trợ tập thể lớp tự quản."
+  },
+  {
+    "id": "gdh-c4-206",
+    "level": "nb",
+    "prompt": "Việc xây dựng kế hoạch phát triển tập thể học sinh đòi hỏi người giáo viên chủ nhiệm phải có năng lực gì?",
+    "options": [
+      "Khả năng giao tiếp tốt",
+      "Chỉ đạo các hoạt động phát triển tập thể học sinh",
+      "Kiểm tra, đánh giá kết quả học tập, rèn luyện",
+      "Tìm hiểu tập thể học sinh và tập thể lớp"
+    ],
+    "answer": 3,
+    "explanation": "Muốn xây dựng kế hoạch phát triển tập thể, giáo viên chủ nhiệm phải tìm hiểu học sinh và tập thể lớp trước."
+  },
+  {
+    "id": "gdh-c4-207",
+    "level": "nb",
+    "prompt": "Giáo viên chủ nhiệm có thể tìm hiểu đặc điểm của học sinh KHÔNG THÔNG QUA nghiên cứu điều nào dưới đây?",
+    "options": [
+      "Đơn xin chuyển lớp",
+      "Lí lịch cơ bản",
+      "Học bạ",
+      "Sổ liên lạc"
+    ],
+    "answer": 0,
+    "explanation": "Lí lịch, học bạ, sổ liên lạc cung cấp thông tin về học sinh; đơn xin chuyển lớp không phải nguồn tìm hiểu đặc điểm học sinh."
+  },
+  {
+    "id": "gdh-c4-208",
+    "level": "nb",
+    "prompt": "Giáo viên chủ nhiệm có thể tìm hiểu tập thể học sinh thông qua cách nào sau đây?",
+    "options": [
+      "Trao đổi, trò chuyện tâm tình với học sinh",
+      "Điều tra kĩ càng gia đình của học sinh",
+      "Tìm hiểu tâm sinh lý của học sinh",
+      "Hỏi sâu quá mức thông tin cá nhân của học sinh."
+    ],
+    "answer": 0,
+    "explanation": "Trao đổi, trò chuyện tâm tình là cách tìm hiểu học sinh hợp lí; các cách còn lại quá mức hoặc không phù hợp."
+  },
+  {
+    "id": "gdh-c4-211",
+    "level": "nb",
+    "prompt": "Ý nào sau đây đúng khi nói về “Giáo viên chủ nhiệm”?",
+    "options": [
+      "Giáo viên chủ nhiệm là người chỉ thực hiện quản lí lớp học.",
+      "Giáo viên chủ nhiệm là người chỉ có vị trí thứ yếu trong nhà trường.",
+      "Giáo viên chủ nhiệm giáo dục học sinh của một lớp.",
+      "Giáo viên chủ nhiệm là đường dây đứt đoạn trong mối quan hệ giữa học sinh và nhà trường."
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên chủ nhiệm là người giáo dục học sinh của một lớp, không chỉ quản lí."
+  },
+  {
+    "id": "gdh-c4-212",
+    "level": "nb",
+    "prompt": "Đâu là một trong những hình thức tổ chức Hoạt động giáo dục cụ thể ở nhà trường phổ thông?",
+    "options": [
+      "Đưa ra câu hỏi gợi mở",
+      "Hỗ trọ giáo viên giảng dạy",
+      "Dự giờ tổ chuyên môn",
+      "Đóng vai"
+    ],
+    "answer": 3,
+    "explanation": "Đóng vai là một hình thức tổ chức hoạt động giáo dục cụ thể; các phương án khác là hoạt động chuyên môn hoặc dạy học."
+  },
+  {
+    "id": "gdh-c4-213",
+    "level": "nb",
+    "prompt": "Đội ngũ nào là lực lượng hỗ trợ giáo viên chủ nhiệm đắc lực nhất trong việc quản lí lớp học?",
+    "options": [
+      "Bộ phận giáo vụ",
+      "Ban cán sự lớp",
+      "Bộ phận thiết bị",
+      "Hiệu trưởng nhà trường"
+    ],
+    "answer": 1,
+    "explanation": "Ban cán sự lớp là lực lượng gần học sinh nhất, hỗ trợ đắc lực giáo viên chủ nhiệm quản lí lớp."
+  },
+  {
+    "id": "gdh-c4-214",
+    "level": "nb",
+    "prompt": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức trong tiết sinh hoạt lớp bên cạnh hoạt động nào sau đây?",
+    "options": [
+      "Tổng kết hành chính lớp học",
+      "Hoạt động lao động lớp học",
+      "Tổ chức đóng góp ý kiến",
+      "Thực hiện tham gia vui chơi"
+    ],
+    "answer": 0,
+    "explanation": "Tiết sinh hoạt lớp gồm hoạt động trải nghiệm, hướng nghiệp cùng với phần tổng kết hành chính lớp học."
+  },
+  {
+    "id": "gdh-c4-215",
+    "level": "vd",
+    "prompt": "Lớp 12A4 đang ôn thi để chuẩn bị cho kỳ thi tốt nghiệp và xét tuyển cao đẳng, đại học. Tuy nhiên, thầy G là giáo viên bộ môn Toán của lớp gần đây không thường xuyên lên lớp do buồn chuyện gia đình khiến cho học sinh hoang mang và lo lắng vì chỉ còn 2 tháng nữa là kỳ thi sẽ đến. Thấy thế, cô H là GVCN đã chủ động liên hệ thầy G để hỏi rõ nguyên nhân và động viên thầy cố gắng để cùng cô hỗ trợ ôn thi cho tập thể lớp. Điều nào sau đây KHÔNG THỂ HIỆN rõ nhất vai trò của cô H?",
+    "options": [
+      "Bảo vệ lợi ích chính đáng của người học",
+      "Phối hợp với các lực lượng giáo dục trong nhà trường.",
+      "Xây dựng tinh thần trách nhiệm với công việc",
+      "Khả năng thuyết phục và thiết lập mối quan hệ tốt đẹp"
+    ],
+    "answer": 2,
+    "explanation": "Thầy G vắng lớp làm học sinh hoang mang, cần xây dựng tinh thần trách nhiệm với công việc."
+  },
+  {
+    "id": "gdh-c4-216",
+    "level": "th",
+    "prompt": "Theo điều 20, Thông tư 27/2020/TT-BGDĐT về đánh giá học sinh THCS và THPT, giáo viên chủ nhiệm cần thực hiện công việc nào sau đây đối với học sinh?",
+    "options": [
+      "Đánh giá kết quả rèn luyện theo quyết định của tổ bộ môn",
+      "Đánh giá kết quả rèn luyện mỗi ngày",
+      "Đánh giá kết quả rèn luyện trên giấy",
+      "Đánh giá kết quả rèn luyện từng học kỳ và cả năm học"
+    ],
+    "answer": 3,
+    "explanation": "Theo Thông tư 27/2020, giáo viên chủ nhiệm đánh giá kết quả rèn luyện từng học kỳ và cả năm học."
+  },
+  {
+    "id": "gdh-c4-217",
+    "level": "vd",
+    "prompt": "Cô B là Giáo viên chủ nhiệm của lớp 11A5. Khi nhà trường thông báo về vấn đề đóng học phí cho học kỳ sắp tới, cô chủ động thông báo cho học sinh ngay lập tức. Điều này thể hiện rằng người giáo viên đã:",
+    "options": [
+      "bác bỏ chủ trương của nhà trường",
+      "đề xuất các nguyện vọng của học sinh về học phí đến Ban giám hiệu.",
+      "lắng nghe học sinh",
+      "truyền đạt chủ trương của nhà trường cho học sinh"
+    ],
+    "answer": 3,
+    "explanation": "Cô thông báo ngay chủ trương đóng học phí cho học sinh là truyền đạt chủ trương của nhà trường."
+  },
+  {
+    "id": "gdh-c4-219",
+    "level": "nb",
+    "prompt": "Để thiết kế kế hoạch giáo dục cho lớp học (kế hoạch chủ nhiệm), người giáo viên chủ nhiệm cần căn cứ vào:",
+    "options": [
+      "Mục tiêu, nhiệm vụ, kế hoạch giáo dục của nhà trường",
+      "Phán đoán của bản thân",
+      "Đặc điểm môn học",
+      "Điều kiện tổ chức hoạt động giảng dạy"
+    ],
+    "answer": 0,
+    "explanation": "Kế hoạch chủ nhiệm phải dựa vào mục tiêu, nhiệm vụ và kế hoạch giáo dục của nhà trường."
+  },
+  {
+    "id": "gdh-c4-220",
+    "level": "th",
+    "prompt": "Bạn là giáo viên chủ nhiệm và muốn áp dụng phương pháp thi đua để thúc đẩy sự tham gia tích cực của học sinh trong lớp học. Trong trường hợp này, bạn nên thực hiện cách nào để phương pháp này hiệu quả nhất?",
+    "options": [
+      "Đặt ra mục tiêu chung cho cả lớp, nhưng không cụ thể về tiêu chí đánh giá.",
+      "Phát động thi đua với tiêu chí rõ ràng, công bằng, đồng thời theo dõi, động viên và tổng kết sau mỗi giai đoạn.",
+      "Chỉ tập trung khen thưởng nhóm học sinh xuất sắc nhất trong lớp.",
+      "Sử dụng thi đua làm hình thức đánh giá cuối kỳ, không cần khuyến khích giữa chừng."
+    ],
+    "answer": 1,
+    "explanation": "Thi đua hiệu quả cần tiêu chí rõ ràng, công bằng, đồng thời theo dõi, động viên học sinh trong quá trình."
+  },
+  {
+    "id": "gdh-c4-221",
+    "level": "th",
+    "prompt": "Khi được giao làm công tác chủ nhiệm ở một lớp mới, công việc đầu tiên mà bạn sẽ làm là gì? Chọn một trong số các công việc sau đây mà bạn cho rằng cần phải làm trước tiên:",
+    "options": [
+      "Xây dựng kế hoạch chủ nhiệm.",
+      "Tìm hiểu tình hình học sinh một cách toàn diện",
+      "Lựa chọn đội ngũ cán bộ lớp.",
+      "Tổ chức họp phụ huynh."
+    ],
+    "answer": 1,
+    "explanation": "Khi nhận lớp mới, việc đầu tiên là tìm hiểu toàn diện học sinh để làm cơ sở lập kế hoạch."
+  },
+  {
+    "id": "gdh-c4-222",
+    "level": "nb",
+    "prompt": "Chức năng đầu tiên của người giáo viên chủ nhiệm lớp là gì?",
+    "options": [
+      "Là cầu nối giữa Hiệu trưởng, các tổ chức trong trường, các giáo viên bộ môn với tập thể học sinh lớp chủ nhiệm.",
+      "Là người thay thế Hiệu trưởng quản lý toàn diện học sinh của một lớp.",
+      "Là cố vấn cho hoạt động tự quản của tập thể học sinh.",
+      "Là người chịu trách nhiệm phối hợp các lực lương giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Chức năng đầu tiên của giáo viên chủ nhiệm là thay mặt hiệu trưởng quản lí, giáo dục toàn diện học sinh của lớp."
+  },
+  {
+    "id": "gdh-c4-223",
+    "level": "vd",
+    "prompt": "Lớp 10B được cô X, dạy môn Anh văn. Một học kì trôi qua mà cả lớp hầu như không nắm được văn phạm tiếng Anh. Lo lắng vì Anh văn là môn thi tốt nghiệp THPT, cả lớp đã làm đơn và nhờ cô chủ nhiệm gửi lên trường, đề nghị nhà trường cho đổi giáo viên anh văn khác. Nếu bạn là giáo viên chủ nhiệm của lớp 10 B, bạn sẽ chọn cách xử sự nào dưới đây :",
+    "options": [
+      "Gửi đơn đề nghị của lớp lên nhà trường",
+      "Gặp cô X trao đổi về những băn khoăn, lo lắng của học sinh",
+      "Yêu cầu học sinh không nên có những đề nghị với thầy cô giáo",
+      "Nhắc nhở học sinh xem lại tinh thần, thái độ học tập của bản thân đối với môn Anh văn"
+    ],
+    "answer": 1,
+    "explanation": "Giáo viên chủ nhiệm nên trao đổi trực tiếp với cô X về lo lắng của học sinh để giải quyết trong khuôn khổ nhà trường."
+  },
+  {
+    "id": "gdh-c4-224",
+    "level": "th",
+    "prompt": "Trong một tập thể học sinh, thỉnh thoảng sẽ có các học sinh không tuân theo kỷ luật của lớp học. Ta gọi đây là nhóm học sinh như thế nào?",
+    "options": [
+      "Cá biệt",
+      "Thụ động",
+      "Tích cực",
+      "Mâu thuẫn"
+    ],
+    "answer": 0,
+    "explanation": "Học sinh thường xuyên vi phạm kỷ luật lớp là nhóm học sinh cá biệt."
   }
 ]

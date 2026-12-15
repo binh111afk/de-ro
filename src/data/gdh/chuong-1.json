@@ -2598,5 +2598,356 @@
     ],
     "answer": 1,
     "explanation": "Phát triển nghề nghiệp chỉ thực sự có ý nghĩa khi tạo ra sự thay đổi tích cực trong lao động nghề nghiệp thực tế của giáo viên và lan tỏa giá trị đó trong cộng đồng chuyên môn."
+  },
+  {
+    "id": "gdh-c1-201",
+    "level": "nb",
+    "prompt": "Điền vào chỗ trống trong câu sau: “Giáo viên là _________ giáo dục và đào tạo thế hệ trẻ - thế hệ tương lai của đất nước.”",
+    "options": [
+      "Lực lượng đắc lực",
+      "Lực lượng gián tiếp",
+      "Lực lượng hỗ trợ",
+      "Lực lượng trực tiếp"
+    ],
+    "answer": 3,
+    "explanation": "Giáo viên là lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ, thế hệ tương lai của đất nước."
+  },
+  {
+    "id": "gdh-c1-202",
+    "level": "nb",
+    "prompt": "Hoạt động sư phạm là một dạng lao động sản xuất như thế nào?",
+    "options": [
+      "Phi vật chất",
+      "Vật chất",
+      "Có hệ thống",
+      "Có chủ đích"
+    ],
+    "answer": 0,
+    "explanation": "Sản phẩm của hoạt động sư phạm là nhân cách con người, không phải vật chất cụ thể nên đây là lao động sản xuất phi vật chất."
+  },
+  {
+    "id": "gdh-c1-203",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là một trong những tiêu chuẩn chung của giáo viên theo Điều 67, Luật Giáo dục (2019)?",
+    "options": [
+      "Đáp ứng chuẩn nghề nghiệp theo vị trí việc làm.",
+      "Kỹ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ.",
+      "Phẩm chất, tư tưởng, đạo đức ở mức khá.",
+      "Bảo đảm sức khỏe theo yêu cầu nghề nghiệp."
+    ],
+    "answer": 2,
+    "explanation": "Điều 67 Luật Giáo dục 2019 yêu cầu nhà giáo có phẩm chất, đạo đức, tư tưởng tốt; không quy định chỉ ở mức khá."
+  },
+  {
+    "id": "gdh-c1-204",
+    "level": "nb",
+    "prompt": "Đâu là phẩm chất nghề nghiệp của người giáo viên phổ thông?",
+    "options": [
+      "Lập trường, tư tưởng dễ bị dao động",
+      "Tính vô kỷ luật",
+      "Tình cảm trong sáng và cao thượng",
+      "Thế giới quan bất định"
+    ],
+    "answer": 2,
+    "explanation": "Phẩm chất nghề nghiệp của giáo viên gồm lập trường tư tưởng vững vàng, tính kỷ luật, thế giới quan khoa học và tình cảm trong sáng, cao thượng; các phương án còn lại là biểu hiện tiêu cực."
+  },
+  {
+    "id": "gdh-c1-205",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là một trong những năng lực thuộc nhóm năng lực tổ chức dạy học và giáo dục?",
+    "options": [
+      "Thiết kế kế hoạch dạy học và giáo dục.",
+      "Nghiên cứu khoa học và sư phạm ứng dụng",
+      "Đánh giá kết quả dạy học và giáo dục.",
+      "Tổ chức hoạt động dạy học và giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Nghiên cứu khoa học và sư phạm ứng dụng là một nhóm năng lực riêng, không thuộc nhóm năng lực tổ chức dạy học và giáo dục (thiết kế, tổ chức, đánh giá)."
+  },
+  {
+    "id": "gdh-c1-206",
+    "level": "nb",
+    "prompt": "Theo nhà sư phạm dân chủ người Đức F. Đixtecvec: “…người giáo viên giỏi biết dạy cho trò ______ chân lí.”. Hãy điền vào chỗ trống.",
+    "options": [
+      "đi tìm",
+      "nghiên cứu",
+      "tìm kiếm",
+      "khám phá"
+    ],
+    "answer": 0,
+    "explanation": "Theo Đixtécvéc, người giáo viên giỏi là người biết dạy cho học trò đi tìm chân lí."
+  },
+  {
+    "id": "gdh-c1-207",
+    "level": "nb",
+    "prompt": "Hãy hoàn thành câu nói sau của Cố Thủ tướng Phạm Văn Đồng: “Nghề dạy học là một nghề _____ bậc nhất trong các nghề _____...”",
+    "options": [
+      "Đáng tự hào",
+      "Đáng trân trọng",
+      "Sáng tạo",
+      "Trân quý"
+    ],
+    "answer": 2,
+    "explanation": "Theo Thủ tướng Phạm Văn Đồng, nghề dạy học là nghề sáng tạo bậc nhất trong các nghề sáng tạo."
+  },
+  {
+    "id": "gdh-c1-208",
+    "level": "nb",
+    "prompt": "Môi trường sư phạm là:",
+    "options": [
+      "không gian, hoàn cảnh phương tiện đáp ứng những yêu cầu của đời sống.",
+      "không gian, hoàn cảnh phương tiện đáp ứng những yêu cầu chuẩn mực sư phạm.",
+      "không gian, hoàn cảnh phương tiện đáp ứng những yêu cầu của nhân loại",
+      "không gian, hoàn cảnh phương tiện đáp ứng những yêu cầu của đất nước."
+    ],
+    "answer": 1,
+    "explanation": "Môi trường sư phạm là không gian, hoàn cảnh, phương tiện đáp ứng những yêu cầu chuẩn mực sư phạm."
+  },
+  {
+    "id": "gdh-c1-210",
+    "level": "nb",
+    "prompt": "Đâu là một trong các tổ chức, đoàn thể gắn liền với giáo viên tại nhà trường phổ thông?",
+    "options": [
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+      "Đội Thiếu niên Tiền phong Hồ Chí Minh",
+      "Bộ phận tham vấn học đường",
+      "Công đoàn"
+    ],
+    "answer": 3,
+    "explanation": "Công đoàn là tổ chức gắn liền với giáo viên; Đoàn và Đội gắn với học sinh."
+  },
+  {
+    "id": "gdh-c1-211",
+    "level": "nb",
+    "prompt": "Đâu là một trong những công cụ quan trọng nhất của hoạt động sư phạm?",
+    "options": [
+      "Cơ sở vật chất",
+      "Các quyết định của Hiệu trưởng",
+      "Học liệu số",
+      "Nhân cách của người giáo viên"
+    ],
+    "answer": 3,
+    "explanation": "Nhân cách của người giáo viên là công cụ quan trọng nhất của hoạt động sư phạm vì giáo viên tác động đến học sinh bằng chính nhân cách của mình."
+  },
+  {
+    "id": "gdh-c1-212",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là một trong những năng lực thuộc nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh?",
+    "options": [
+      "Xác định cách thức để tìm hiểu, nắm vững học sinh",
+      "Xác định mục tiêu tìm hiểu học sinh",
+      "Lập kế hoạch cụ thể để tìm hiểu học sinh.",
+      "Xác định nội dung tìm hiểu học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh gồm xác định nội dung, cách thức, lập kế hoạch tìm hiểu; \"xác định mục tiêu\" không nằm trong nhóm này."
+  },
+  {
+    "id": "gdh-c1-213",
+    "level": "nb",
+    "prompt": "Theo nhà thơ Ấn Độ Tagore: “… Giáo dục một người thầy được cả một _____.”. Hãy điền vào chỗ trống.",
+    "options": [
+      "Gia đình",
+      "Người đàn ông",
+      "Xã hội",
+      "Người đàn bà"
+    ],
+    "answer": 2,
+    "explanation": "Theo Tagore, giáo dục một người thầy được cả một xã hội, nhấn mạnh tầm ảnh hưởng của giáo viên."
+  },
+  {
+    "id": "gdh-c1-214",
+    "level": "nb",
+    "prompt": "Cụm từ nào sau đây miêu tả rõ nhất vai trò, trọng trách của giáo viên?",
+    "options": [
+      "“Dũng sĩ áo trắng”",
+      "“Sợi dây chuyền giữa các thế hệ”",
+      "“Bàn tay thầm lặng”",
+      "“Người bảo vệ công lý”"
+    ],
+    "answer": 1,
+    "explanation": "J.A. Cômenxki gọi giáo viên là \"sợi dây chuyền giữa các thế hệ\", nói lên vai trò truyền thừa văn hoá."
+  },
+  {
+    "id": "gdh-c1-215",
+    "level": "nb",
+    "prompt": "Hãy hoàn thành nhận định sau của Hồ Chí Minh: “Người thầy giáo tốt là những ____”.",
+    "options": [
+      "anh hùng áo vải",
+      "người lính vẻ vang",
+      "chiến sĩ mặt trận",
+      "anh hùng vô danh"
+    ],
+    "answer": 3,
+    "explanation": "Hồ Chí Minh: những người thầy giáo tốt là những anh hùng vô danh."
+  },
+  {
+    "id": "gdh-c1-216",
+    "level": "th",
+    "prompt": "Người giáo viên trong quá trình tổ chức hoạt động sư phạm cần phải nắm được kiến thức về tâm lý và giáo dục có hệ thống. Điều này phản ánh tính chất gì trong hoạt động sư phạm của giáo viên?",
+    "options": [
+      "Tính nghệ thuật",
+      "Tính khoa học.",
+      "Tính sáng tạo",
+      "Tính độc lập"
+    ],
+    "answer": 1,
+    "explanation": "Nắm kiến thức tâm lí, giáo dục một cách hệ thống thể hiện tính khoa học của hoạt động sư phạm."
+  },
+  {
+    "id": "gdh-c1-217",
+    "level": "nb",
+    "prompt": "“Sư phạm” được hiểu theo nghĩa thông thường là:",
+    "options": [
+      "Người định hướng chiến lược phát triển nhân cách của học sinh.",
+      "Người soi đường cho con đường học tập của học sinh.",
+      "Người thầy khuôn phép, mẫu mực, tấm gương sáng.",
+      "Người chuyển giao của thế hệ"
+    ],
+    "answer": 2,
+    "explanation": "Theo nghĩa thông thường, \"sư phạm\" là khuôn phép, mẫu mực, tấm gương sáng của người thầy (sư = thầy, phạm = khuôn mẫu)."
+  },
+  {
+    "id": "gdh-c1-218",
+    "level": "nb",
+    "prompt": "Hoạt động của học sinh có tính chất nào trong việc thực hiện hoạt động giáo dục?",
+    "options": [
+      "Chủ động, tự giác",
+      "Thụ động, tự vấn",
+      "Chăm chỉ, kiên trì",
+      "Chủ động, an toàn"
+    ],
+    "answer": 0,
+    "explanation": "Học sinh là chủ thể của hoạt động giáo dục nên phải chủ động, tự giác tham gia."
+  },
+  {
+    "id": "gdh-c1-219",
+    "level": "th",
+    "prompt": "Đâu không phải là một thành tố thuộc nhóm năng lực hoạt động xã hội của người giáo viên?",
+    "options": [
+      "Tự bồi dưỡng chuyên môn.",
+      "Phối hợp với các lực lượng giáo dục",
+      "Giao tiếp, tham vấn, hỗ trợ học sinh",
+      "Xử lí tình huống giáo dục"
+    ],
+    "answer": 0,
+    "explanation": "Tự bồi dưỡng chuyên môn thuộc nhóm năng lực phát triển nghề nghiệp, không thuộc nhóm hoạt động xã hội."
+  },
+  {
+    "id": "gdh-c1-220",
+    "level": "nb",
+    "prompt": "Năng lực nghề nghiệp của giáo viên phổ thông là gì?",
+    "options": [
+      "khả năng hoàn thành công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết.",
+      "khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng đời sống cần thiết.",
+      "khả năng thực hiện công việc, nhiệm vụ giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết.",
+      "khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết."
+    ],
+    "answer": 3,
+    "explanation": "Năng lực nghề nghiệp là khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục, hình thành trên cơ sở kiến thức và kỹ năng sư phạm cần thiết."
+  },
+  {
+    "id": "gdh-c1-221",
+    "level": "nb",
+    "prompt": "Hoạt động sư phạm của người giáo viên có tính nghệ thuật vì:",
+    "options": [
+      "người giáo viên phải có kiến thức chuyên môn tốt.",
+      "người giáo viên phải thấu hiểu tâm lý của học sinh.",
+      "người giáo viên phải có sự khéo léo trong ứng xử sư phạm.",
+      "người giáo viên phải tích cực đổi mới bài học."
+    ],
+    "answer": 2,
+    "explanation": "Tính nghệ thuật của hoạt động sư phạm thể hiện ở sự khéo léo trong ứng xử sư phạm."
+  },
+  {
+    "id": "gdh-c1-222",
+    "level": "nb",
+    "prompt": "Người giáo viên là______ giữa nền văn hóa xã hội và việc tái sản xuất nền văn hóa đó ở thế hệ trẻ",
+    "options": [
+      "“ Cầu nối”.",
+      "“Sợi dây liên kết”.",
+      "“Dấu nối”.",
+      "“Sợi dây nối”."
+    ],
+    "answer": 2,
+    "explanation": "Giáo viên được ví như \"dấu nối\" giữa nền văn hoá xã hội và việc tái sản xuất nền văn hoá đó ở thế hệ trẻ."
+  },
+  {
+    "id": "gdh-c1-224",
+    "level": "th",
+    "prompt": "“Nghề dạy học là một nghề sáng tạo bậc nhất trong các nghề sáng tạo.... Nghề sáng tạo bậc nhất vì nó sáng tạo ra những con người sáng tạo” Câu nói trên là của ai?",
+    "options": [
+      "Thủ tướng Phạm Minh Chính.",
+      "Thủ tướng Phạm Văn Đồng.",
+      "Chủ tịch Hồ Chí Minh.",
+      "Tổng Bí Thư Nguyễn Phú Trọng."
+    ],
+    "answer": 1,
+    "explanation": "Thủ tướng Phạm Văn Đồng nói: nghề dạy học là nghề sáng tạo bậc nhất vì nó sáng tạo ra những con người sáng tạo."
+  },
+  {
+    "id": "gdh-c1-225",
+    "level": "nb",
+    "prompt": "Công cụ của hoạt động sư phạm nào sau đây là quan trọng nhất và chủ yếu nhất?",
+    "options": [
+      "Hệ thống tri thức, kỹ năng, kỹ xảo.",
+      "Các dạng hoạt động giao lưu.",
+      "Các loại phương tiện dạy học và giáo dục.",
+      "Nhân cách của người giáo viên."
+    ],
+    "answer": 3,
+    "explanation": "Nhân cách của giáo viên là công cụ quan trọng nhất và chủ yếu nhất; các phương tiện khác chỉ hỗ trợ."
+  },
+  {
+    "id": "gdh-c1-227",
+    "level": "nb",
+    "prompt": "Hoạt động sư phạm là một dạng hoạt động vừa mang___, vừa mang_____ cao",
+    "options": [
+      "Tính đặc thù, tính riêng biệt.",
+      "Tính khoa học, tính nghệ thuật .",
+      "Tính khoa học, tính tri thức.",
+      "Tính nghệ thuật, tính cá biệt."
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động sư phạm vừa mang tính khoa học, vừa mang tính nghệ thuật cao."
+  },
+  {
+    "id": "gdh-c1-228",
+    "level": "nb",
+    "prompt": "Nhóm năng lực nghề nghiệp của giáo viên phổ thông có mấy nhóm năng lực?",
+    "options": [
+      "3.",
+      "5.",
+      "2.",
+      "1."
+    ],
+    "answer": 1,
+    "explanation": "Năng lực nghề nghiệp của giáo viên phổ thông gồm 5 nhóm năng lực."
+  },
+  {
+    "id": "gdh-c1-229",
+    "level": "nb",
+    "prompt": "Nhóm năng lực hoạt động xã hội gồm:",
+    "options": [
+      "Phối hợp các lực lượng giáo dục, xử lí tình huống giáo dục, giao tiếp tham vấn, tư vấn.",
+      "Lập đề cương, tổ chức nghiên cứu.",
+      "Thu thập và xử lí thông tin về học sinh.",
+      "Phát triển năng lực thích ứng, thích nghi với sự thay đổi, tự học, tự bồi dưỡng chuyên môn nghiệp vụ nghề giáo."
+    ],
+    "answer": 0,
+    "explanation": "Nhóm năng lực hoạt động xã hội gồm phối hợp các lực lượng giáo dục, xử lí tình huống giáo dục, giao tiếp, tham vấn, tư vấn."
+  },
+  {
+    "id": "gdh-c1-230",
+    "level": "nb",
+    "prompt": "Về chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông theo Thông tư số 20/2018/TT- BGDĐT quy định có mấy chuẩn ?",
+    "options": [
+      "8.",
+      "6.",
+      "5.",
+      "4."
+    ],
+    "answer": 2,
+    "explanation": "Thông tư 20/2018/TT-BGDĐT quy định chuẩn nghề nghiệp giáo viên phổ thông gồm 5 tiêu chuẩn."
   }
 ]

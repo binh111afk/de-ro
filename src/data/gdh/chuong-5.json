@@ -2598,5 +2598,239 @@
     ],
     "answer": 3,
     "explanation": "Đánh giá kết quả HĐTN hướng tới phẩm chất và năng lực thực tiễn thông qua cả sản phẩm lẫn hành vi, thái độ trong quá trình tham gia; do đó cần kết hợp đánh giá sản phẩm với quan sát hành vi để giáo dục và điều chỉnh kịp thời."
+  },
+  {
+    "id": "gdh-c5-201",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là mục đích của việc kiểm tra, đánh giá hoạt động trải nghiệm?",
+    "options": [
+      "Căn cứ để chính giáo viên, đội ngũ cán bộ quản lí nhà trường điều chỉnh, hạn chế bớt việc tổ chức thường xuyên",
+      "Thu thập các thông tin về sự tiến bộ của học sinh trong và sau hoạt động trải nghiệm",
+      "Thu thập thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt",
+      "Định hướng học sinh tiếp tục rèn luyện hoàn thiện bản thân"
+    ],
+    "answer": 0,
+    "explanation": "Kiểm tra, đánh giá hoạt động trải nghiệm nhằm ghi nhận sự tiến bộ, đáp ứng yêu cầu cần đạt và định hướng học sinh; phương án A không phải mục đích."
+  },
+  {
+    "id": "gdh-c5-203",
+    "level": "th",
+    "prompt": "Loại hình nào sau đây giúp học sinh phát triển các năng khiếu đặc biệt, tạo cơ hội để học sinh chia sẻ hiểu biết, kiến thức, kinh nghiệm của bản thân?",
+    "options": [
+      "Hoạt động giáo dục theo chủ đề",
+      "Sinh hoạt lớp",
+      "Sinh hoạt dưới cờ",
+      "Hoạt động câu lạc bộ"
+    ],
+    "answer": 3,
+    "explanation": "Câu lạc bộ giúp học sinh phát triển năng khiếu và chia sẻ hiểu biết, kinh nghiệm."
+  },
+  {
+    "id": "gdh-c5-204",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là nội dung cần đánh giá trong việc tổ chức hoạt động trải nghiệm, hướng nghiệp dưới hình thức sinh hoạt lớp?",
+    "options": [
+      "Sự thụ động của học sinh cho các hoạt động tập thể",
+      "Việc thực hiện có hiệu quả, có kết quả hoạt động chung của tập thể",
+      "Động cơ, tinh thần, thái độ, ý thức trách nhiệm, tính tích cực đối với hoạt động chung của học sinh",
+      "Số giờ tham gia hoạt động"
+    ],
+    "answer": 0,
+    "explanation": "Sự thụ động của học sinh là biểu hiện cần khắc phục, không phải nội dung đánh giá tích cực khi sinh hoạt lớp."
+  },
+  {
+    "id": "gdh-c5-205",
+    "level": "nb",
+    "prompt": "Đâu là một trong những loại hình tổ chức hoạt động trải nghiệm?",
+    "options": [
+      "Sinh hoạt đoàn thanh niên",
+      "Sinh hoạt tập thể",
+      "Sinh hoạt lửa trại",
+      "Sinh hoạt dưới cờ"
+    ],
+    "answer": 3,
+    "explanation": "Sinh hoạt dưới cờ là một trong các loại hình tổ chức hoạt động trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-206",
+    "level": "nb",
+    "prompt": "Đâu KHÔNG THUỘC loại hình tổ chức hoạt động trải nghiệm bắt buộc?",
+    "options": [
+      "Hoạt động giáo dục theo chủ đề",
+      "Sinh hoạt lớp",
+      "Hoạt động câu lạc bộ",
+      "Sinh hoạt dưới cờ"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động giáo dục theo chủ đề, sinh hoạt lớp và sinh hoạt dưới cờ là bắt buộc; câu lạc bộ không bắt buộc."
+  },
+  {
+    "id": "gdh-c5-208",
+    "level": "nb",
+    "prompt": "Có bao nhiêu bước tổ chức trong tiến trình tổ chức cho học sinh hợp tác trong nhóm?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Tiến trình hợp tác trong nhóm gồm 3 bước tổ chức."
+  },
+  {
+    "id": "gdh-c5-209",
+    "level": "nb",
+    "prompt": "Ý nào sau đây là một trong những mạch nội dung trong chương trình Hoạt động trải nghiệm, hướng nghiệp (2018)?",
+    "options": [
+      "Hướng đến giao tiếp",
+      "Hướng đến kinh tế",
+      "Hướng đến xã hội",
+      "Hướng đến giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Chương trình Hoạt động trải nghiệm, hướng nghiệp 2018 có các mạch nội dung hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên và hướng nghiệp."
+  },
+  {
+    "id": "gdh-c5-210",
+    "level": "th",
+    "prompt": "Cấp học nào có tỷ trọng mạch nội dung “Hoạt động hướng nghiệp” trong chương trình hoạt động trải nghiệm, hướng nghiệp (2018) cao nhất?",
+    "options": [
+      "Tiểu học",
+      "Trung học phổ thông",
+      "Trung học cơ sở",
+      "Mầm non"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động hướng nghiệp có tỷ trọng cao nhất ở cấp trung học phổ thông."
+  },
+  {
+    "id": "gdh-c5-211",
+    "level": "nb",
+    "prompt": "Hình thức hoạt động giáo dục theo chủ đề trong việc tổ chức hoạt động trải nghiệm được tổ chức thành 2 dạng:",
+    "options": [
+      "học kỳ - năm học",
+      "tuần – tháng",
+      "thường xuyên – định kỳ",
+      "quý – năm học"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động giáo dục theo chủ đề được tổ chức thành hai dạng: thường xuyên và định kỳ."
+  },
+  {
+    "id": "gdh-c5-212",
+    "level": "th",
+    "prompt": "“Tổ chức trò chơi” là một hình thức có thể tổ chức trong hoạt động nào sau đây thuộc Chương trình hoạt động trải nghiệm, hướng nghiệp (2018)?",
+    "options": [
+      "Hoạt động thực hành",
+      "Hoạt động kết nối kinh nghiệm",
+      "Hoạt động khám phá",
+      "Hoạt động đánh giá"
+    ],
+    "answer": 1,
+    "explanation": "Tổ chức trò chơi phù hợp với hoạt động kết nối kinh nghiệm trong chu trình trải nghiệm."
+  },
+  {
+    "id": "gdh-c5-213",
+    "level": "th",
+    "prompt": "Lớp 10/5 có một số học sinh chưa hòa nhập với lớp học đầu năm học, mục tiêu nào sau đây KHÔNG góp phần khắc phục, hạn chế bớt thách thức trên?",
+    "options": [
+      "Đảm bảo 100% học sinh tham gia hoạt động sinh hoạt tập thể tại lớp học trong tháng 12.",
+      "Đảm bảo 100% học sinh phát biểu ít nhất 1 lần trong tiết học.",
+      "Đảm bảo 100% học sinh có tinh thần tham gia làm việc nhóm trong các hoạt động giáo dục do giáo viên tổ chức.",
+      "Đảm bảo 100% học sinh tích cực giao tiếp, trao đổi trong tiết sinh hoạt lớp."
+    ],
+    "answer": 1,
+    "explanation": "Phát biểu trong tiết học là hoạt động dạy học; các mục tiêu còn lại đều giúp học sinh hoà nhập trong sinh hoạt tập thể."
+  },
+  {
+    "id": "gdh-c5-214",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là một thành tố trong mạch nội dung “Hoạt động hướng nghiệp” (CT 2018)?",
+    "options": [
+      "Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp",
+      "Hoạt động tìm hiểu về nghề nghiệp",
+      "Hoạt động khám phá bản thân",
+      "Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp"
+    ],
+    "answer": 2,
+    "explanation": "Khám phá bản thân thuộc mạch hướng vào bản thân, không thuộc mạch hoạt động hướng nghiệp."
+  },
+  {
+    "id": "gdh-c5-215",
+    "level": "nb",
+    "prompt": "Nội dung hoạt động trải nghiệm được tiến hành theo:",
+    "options": [
+      "quyết định của ban giám hiệu",
+      "mạch nội dung",
+      "định hướng của tổ chuyên môn",
+      "chủ điểm từng tháng"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung hoạt động trải nghiệm được triển khai theo các mạch nội dung."
+  },
+  {
+    "id": "gdh-c5-216",
+    "level": "nb",
+    "prompt": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây KHÔNG thuộc phương pháp đánh giá sản phẩm của học sinh?",
+    "options": [
+      "Bảng khảo sát",
+      "Thang đánh giá",
+      "Bảng kiểm",
+      "Phiếu đánh giá"
+    ],
+    "answer": 0,
+    "explanation": "Thang đánh giá, bảng kiểm, phiếu đánh giá dùng đánh giá sản phẩm; bảng khảo sát thuộc nhóm công cụ khác."
+  },
+  {
+    "id": "gdh-c5-217",
+    "level": "nb",
+    "prompt": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức bao nhiêu tiết trong một năm học?",
+    "options": [
+      "35 tiết",
+      "140 tiết",
+      "105 tiết",
+      "70 tiết"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức 3 tiết mỗi tuần, tổng cộng 105 tiết một năm học."
+  },
+  {
+    "id": "gdh-c5-223",
+    "level": "nb",
+    "prompt": "Cấp học nào trong giáo dục phổ thông giúp học sinh “có những hiểu biết ban đầu vể kỹ thuật và hướng nghiệp.”",
+    "options": [
+      "Đại học",
+      "Trung học phổ thông",
+      "Trung học cơ sở",
+      "Tiểu học"
+    ],
+    "answer": 2,
+    "explanation": "Ở cấp trung học cơ sở, học sinh có những hiểu biết ban đầu về kỹ thuật và hướng nghiệp."
+  },
+  {
+    "id": "gdh-c5-224",
+    "level": "th",
+    "prompt": "Quá trình nhà giáo dục tổ chức cuộc sống, sinh hoạt, học tập, lao động, giao lưu... của học sinh theo đúng các chuẩn mực đạo đức được gọi là gì?",
+    "options": [
+      "Mục đích, nhiệm vụ của quá trình giáo dục",
+      "Nội dung của quá trình giáo dục",
+      "Bản chất của quá trình giáo dục",
+      "Phương pháp, phương tiện của quá trình giáo dục."
+    ],
+    "answer": 3,
+    "explanation": "Nhà giáo dục tổ chức cuộc sống, sinh hoạt, lao động, giao lưu của học sinh theo chuẩn mực đạo đức là phương pháp, phương tiện giáo dục."
+  },
+  {
+    "id": "gdh-c5-225",
+    "level": "nb",
+    "prompt": "Hoạt động trải nghiệm và hướng nghiệp tập trung vào chức năng nào?",
+    "options": [
+      "Phát triển năng lực chuyên môn đặc thù",
+      "Rèn luyện kỹ năng sống và phát triển năng lực tâm lý – xã hội",
+      "Hướng dẫn học sinh tự học",
+      "Tổ chức các bài kiểm tra định kỳ"
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động trải nghiệm, hướng nghiệp tập trung rèn luyện kỹ năng sống và phát triển năng lực tâm lí - xã hội của học sinh."
   }
 ]

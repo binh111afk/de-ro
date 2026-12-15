@@ -2598,5 +2598,980 @@
     ],
     "answer": 3,
     "explanation": "Nhà trường chủ động khởi xướng, kết nối gia đình (cha mẹ học sinh) và lực lượng xã hội (công an địa phương) cùng thực hiện mục tiêu giáo dục chung là minh chứng cho vai trò chủ đạo của nhà trường trong nguyên lý giáo dục."
+  },
+  {
+    "id": "gdh-c2-201",
+    "level": "th",
+    "prompt": "Giáo dục giúp cho mọi thành viên trong xã hội có cơ hội mở mang trí tuệ, trau dồi nhân cách,.. góp phần giúp người lao động khôi phục sức khỏe, năng lượng để làm việc. Điều này thể hiện chức năng gì của giáo dục?",
+    "options": [
+      "Chính trị - tư tưởng",
+      "Văn hóa – xã hội",
+      "Kinh tế - sản xuất",
+      "Quốc phòng – an ninh"
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục đào tạo, bồi dưỡng sức lao động và giúp người lao động phục hồi năng lượng làm việc là biểu hiện của chức năng kinh tế - sản xuất."
+  },
+  {
+    "id": "gdh-c2-202",
+    "level": "vd",
+    "prompt": "Năm 1911, Rutherford đề xuất lên mẫu hành tinh nguyên tử. Năm 1913, Bo đã vận dụng thuyết lượng tử ánh sáng vào hệ thống nguyên tử và đề ra mẫu nguyên tử và hai tiên đề mang tên mình. Điều này thể hiện rõ nhất tính chất gì trong quá trình lĩnh hội kinh nghiệm xã hội?",
+    "options": [
+      "Tính nguyên vẹn",
+      "Tính kế thừa",
+      "Tính phân loại",
+      "Tính tự giác"
+    ],
+    "answer": 1,
+    "explanation": "Bo kế thừa mẫu hành tinh nguyên tử của Rutherford để phát triển mẫu mới, thể hiện tính kế thừa của quá trình lĩnh hội kinh nghiệm xã hội."
+  },
+  {
+    "id": "gdh-c2-203",
+    "level": "th",
+    "prompt": "Giáo dục và nhà trường trong thời kỳ quá độ đi lên chủ nghĩa xã hội ở Việt Nam là công cụ chuyên chính của công nhân. Điều này thể hiện tính chất gì của giáo dục?",
+    "options": [
+      "Tính nhân văn",
+      "Tính xã hội - lịch sử",
+      "Tính giai cấp",
+      "Tính phổ biến và vĩnh hằng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục là công cụ chuyên chính của một giai cấp nhất định nên thể hiện tính giai cấp."
+  },
+  {
+    "id": "gdh-c2-204",
+    "level": "th",
+    "prompt": "Vì sao giáo dục là một hiện tượng tất yếu?",
+    "options": [
+      "Giáo dục tạo ra các giá trị tinh thần phục vụ nhu cầu của con người.",
+      "Giáo dục giúp giúp cho loài người trở thành loài người đúng nghĩa.",
+      "Giáo dục đảm bảo cho loài người có đủ thức ăn để sinh tồn.",
+      "Giáo dục giúp loài người có được những quan điểm phiến diện về thế giới."
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục giúp con người trở thành con người đúng nghĩa, nhờ đó loài người tồn tại và phát triển nên đây là hiện tượng tất yếu."
+  },
+  {
+    "id": "gdh-c2-205",
+    "level": "th",
+    "prompt": "Sau ngày 2/9/1945, nhờ các chính sách kịp thời của Đảng Cộng sản Việt Nam như phong trào Nha Bình dân học vụ,… trình độ dân trí của nhân dân được củng cố và có sự cải thiện. Kết quả là chỉ sau 1 năm phát động, trên 2,5 triệu người biết đọc, biết viết. Điều này thể hiện chức năng gì của giáo dục?",
+    "options": [
+      "Chính trị - tư tưởng",
+      "Kinh tế - sản xuất",
+      "Quốc phòng – an ninh",
+      "Văn hóa – xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Nâng cao dân trí, xoá mù chữ là biểu hiện của chức năng văn hoá - xã hội."
+  },
+  {
+    "id": "gdh-c2-206",
+    "level": "th",
+    "prompt": "Khi xây dựng bài học, nhà giáo dục cần xác định mục đích và mục tiêu giáo dục rõ ràng, cụ thể. Điều này thể hiện:",
+    "options": [
+      "Giáo dục duy trì sự can thiệp đơn lẻ của nhà trường trong việc giáo dục nhân cách.",
+      "Giáo dục can thiệp, điều chỉnh các yếu tố khác của môi trường giáo dục.",
+      "Giáo dục định hướng cho việc tổ chức giáo dục phát triển cá nhân.",
+      "Giáo dục kích thích người học phát triển năng lực tự học, tự bồi dưỡng."
+    ],
+    "answer": 2,
+    "explanation": "Mục đích và mục tiêu giáo dục định hướng cho việc tổ chức giáo dục nhằm phát triển cá nhân."
+  },
+  {
+    "id": "gdh-c2-207",
+    "level": "th",
+    "prompt": "Giáo dục hiện diện trong tất cả các chế độ, các giai đoạn lịch sử. Điều này thể hiện tính chất gì của giáo dục?",
+    "options": [
+      "Tính phổ biến và vĩnh hằng",
+      "Tính nhân văn",
+      "Tính xã hội - lịch sử",
+      "Tính giai cấp"
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục hiện diện ở mọi chế độ, mọi giai đoạn lịch sử là tính phổ biến và vĩnh hằng."
+  },
+  {
+    "id": "gdh-c2-208",
+    "level": "th",
+    "prompt": "Theo Hồ Chí Minh, giáo dục phải góp phần đào tạo ra những người lao động mới, những con người xã hội chủ nghĩa có phẩm chất như thế nào?",
+    "options": [
+      "vừa hồng, vừa chuyên",
+      "vừa giỏi, vừa khiêm nhường.",
+      "vừa đạo đức, vừa tinh thông",
+      "vừa trí, vừa tài"
+    ],
+    "answer": 0,
+    "explanation": "Theo Hồ Chí Minh, con người xã hội chủ nghĩa phải vừa hồng (đạo đức, lí tưởng), vừa chuyên (tài năng, chuyên môn)."
+  },
+  {
+    "id": "gdh-c2-209",
+    "level": "th",
+    "prompt": "Thời kỳ nguyên thủy, loài người muốn tồn tại thì phải học cách săn bắt, hái lượm để sống, điều này nói lên tính chất gì của giáo dục trong giai đoạn này?",
+    "options": [
+      "Tự phát",
+      "Chủ động",
+      "Sinh tồn",
+      "Khoa học"
+    ],
+    "answer": 0,
+    "explanation": "Thời nguyên thủy chưa có nhà trường nên giáo dục diễn ra tự phát trong lao động, sinh hoạt."
+  },
+  {
+    "id": "gdh-c2-210",
+    "level": "th",
+    "prompt": "Nền giáo dục Việt Nam lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng. Điều này thể hiện chức năng gì của giáo dục?",
+    "options": [
+      "Quốc phòng – an ninh",
+      "Kinh tế - sản xuất",
+      "Văn hóa – xã hội",
+      "Chính trị - tư tưởng"
+    ],
+    "answer": 3,
+    "explanation": "Lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng là biểu hiện của chức năng chính trị - tư tưởng."
+  },
+  {
+    "id": "gdh-c2-211",
+    "level": "nb",
+    "prompt": "Giáo dục nhà trường đóng vai trò gì trong việc giáo dục con người?",
+    "options": [
+      "Quan trọng",
+      "Chủ đạo",
+      "Trọng yếu",
+      "Thiết yếu"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục nhà trường giữ vai trò chủ đạo vì có mục đích, nội dung, phương pháp và lực lượng chuyên trách."
+  },
+  {
+    "id": "gdh-c2-212",
+    "level": "nb",
+    "prompt": "Cấu trúc của “Tài” gồm:",
+    "options": [
+      "Năng khiếu – Năng lực - Tài lực – Thiên tài",
+      "Năng khiếu – Năng lực - Tài năng – Thiên bẩm",
+      "Năng khiếu – Năng lực - Tài năng – Thiên tài",
+      "Khả năng – Năng lực - Tài năng – Thiên tài"
+    ],
+    "answer": 2,
+    "explanation": "Cấu trúc của \"Tài\" gồm năng khiếu, năng lực, tài năng, thiên tài."
+  },
+  {
+    "id": "gdh-c2-213",
+    "level": "nb",
+    "prompt": "Đối tượng tác động của giáo viên trong hoạt động sư phạm là:",
+    "options": [
+      "Người đi làm",
+      "Học viên cao học",
+      "Người học",
+      "Trẻ mầm non"
+    ],
+    "answer": 2,
+    "explanation": "Đối tượng tác động của giáo viên trong hoạt động sư phạm là người học."
+  },
+  {
+    "id": "gdh-c2-214",
+    "level": "th",
+    "prompt": "Hãy chọn từ đúng để mô tả mối quan hệ giữa giáo dục trung học phổ thông với việc đào tạo, phát triển nguồn nhân lực ở các trình độ cao hơn?",
+    "options": [
+      "Keo dính",
+      "Xúc tác",
+      "Bản lề",
+      "Bước đệm"
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục trung học phổ thông là bản lề giữa giáo dục phổ thông và đào tạo nguồn nhân lực trình độ cao hơn."
+  },
+  {
+    "id": "gdh-c2-215",
+    "level": "th",
+    "prompt": "Để phục vụ cho guồng máy cai trị, người Pháp đặt mục tiêu hủy diệt nền Nho học, chữ Hán, chữ Nôm, phải triệt bỏ và thay thế bằng chữ Pháp, chữ quốc ngữ cùng một họ mẫu tự La Tinh. Hệ thống thi cử thời phong kiến bị hủy bỏ. Điều này thể hiện tính chất gì của giáo dục?",
+    "options": [
+      "Tính xã hội - lịch sử",
+      "Tính giai cấp",
+      "Tính nhân văn",
+      "Tính phổ biến và vĩnh hằng"
+    ],
+    "answer": 1,
+    "explanation": "Việc thay chữ Hán bằng chữ Pháp, chữ quốc ngữ phục vụ guồng máy cai trị của thực dân, thể hiện tính giai cấp của giáo dục."
+  },
+  {
+    "id": "gdh-c2-216",
+    "level": "th",
+    "prompt": "Điền vào chỗ trống trong câu sau: “Mục đích giáo dục là ________ của cá nhân người được giáo dục đáp ứng yêu cầu của xã hội trong một giai đoạn lịch sử cụ thể.”",
+    "options": [
+      "Hình mẫu nhân cách",
+      "Mô hình sư phạm",
+      "Mô hình nhân cách",
+      "Nhân cách sư phạm"
+    ],
+    "answer": 2,
+    "explanation": "Mục đích giáo dục là mô hình nhân cách của người được giáo dục đáp ứng yêu cầu xã hội trong giai đoạn lịch sử cụ thể."
+  },
+  {
+    "id": "gdh-c2-218",
+    "level": "nb",
+    "prompt": "Đâu là mục đích giáo dục Việt Nam trong giai đoạn hiện nay?",
+    "options": [
+      "Nâng cao trí lực – Đào tạo nhân lực – Bồi dưỡng nhân tài.",
+      "Nâng cao trí lực – Đào tạo sức lao động – Bồi dưỡng người tài.",
+      "Nâng cao dân trí – Đào tạo nhân lực – Bồi dưỡng nhân tài.",
+      "Nâng cao dân trí – Đào tạo nhân lực – Bồi dưỡng tài năng"
+    ],
+    "answer": 2,
+    "explanation": "Mục đích giáo dục Việt Nam hiện nay: nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài."
+  },
+  {
+    "id": "gdh-c2-219",
+    "level": "nb",
+    "prompt": "Theo quan niệm duy vật biện chứng, giáo dục đóng vai trò gì trong sự phát triển nhân cách của con người?",
+    "options": [
+      "tiền đề",
+      "điều kiện",
+      "quyết định",
+      "chủ đạo"
+    ],
+    "answer": 3,
+    "explanation": "Theo quan điểm duy vật biện chứng, giáo dục giữ vai trò chủ đạo trong sự hình thành và phát triển nhân cách."
+  },
+  {
+    "id": "gdh-c2-220",
+    "level": "nb",
+    "prompt": "Nhờ quá trình lĩnh hội, tiếp thu, phát triển những kinh nghiệm xã hội mà nhân cách của con người như thế nào?",
+    "options": [
+      "Có giai đoạn phát triển, có giai đoạn thụt lùi.",
+      "Ngày càng thụt lùi",
+      "Ngày càng phát triển",
+      "Ngày càng ổn định"
+    ],
+    "answer": 2,
+    "explanation": "Nhờ lĩnh hội, tiếp thu và phát triển kinh nghiệm xã hội, nhân cách con người ngày càng phát triển."
+  },
+  {
+    "id": "gdh-c2-221",
+    "level": "th",
+    "prompt": "Điền vào chỗ trống trong câu sau: “Giáo dục xã hội chủ nghĩa góp phần làm cho cấu trúc xã hội trở nên thuần nhất hơn bằng cách xóa bỏ sự _______...”",
+    "options": [
+      "phân chia giai cấp",
+      "phân chia sắc tộc",
+      "cạnh tranh bất bình đẳng",
+      "phân chia thừa mức"
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục xã hội chủ nghĩa làm cho cấu trúc xã hội thuần nhất hơn bằng cách xoá bỏ sự phân chia giai cấp."
+  },
+  {
+    "id": "gdh-c2-222",
+    "level": "nb",
+    "prompt": "Tập thể chính là:",
+    "options": [
+      "Một cộng đồng mang tính chất cục bộ",
+      "Một cộng đồng xã hội đặc biệt",
+      "Một cộng đồng ngắn hạn",
+      "Một cộng đồng xã hội mang tính độc lập, riêng lẻ"
+    ],
+    "answer": 1,
+    "explanation": "Tập thể là một cộng đồng xã hội đặc biệt, có mục đích chung và tổ chức chặt chẽ."
+  },
+  {
+    "id": "gdh-c2-223",
+    "level": "th",
+    "prompt": "Dù trong thời phong kiến, thời kỳ tư bản chủ nghĩa hay thời kỳ định hướng xã hội chủ nghĩa như hiện nay, giáo dục vẫn giúp chăm sóc, răn dạy và giáo dục điều hay lẽ phải cho con người. Điều này thể hiện tính chất gì của giáo dục?",
+    "options": [
+      "Tính xã hội - lịch sử",
+      "Tính nhân văn",
+      "Tính phổ biến và vĩnh hằng",
+      "Tính giai cấp"
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục vẫn chăm sóc, răn dạy con người ở mọi chế độ, thể hiện tính phổ biến và vĩnh hằng."
+  },
+  {
+    "id": "gdh-c2-224",
+    "level": "th",
+    "prompt": "Thời kỳ đầu, công nhân xưởng may A làm việc với năng suất thấp, may ra những chiếc áo thường xuyên bị lỗi. Nhờ sự tận tình tạo điều kiện của công ty cho công nhân trau dồi kỹ năng nghề nghiệp, chỉ sau 3 tháng, công nhân đã làm ra sản phẩm không những nhiều mà còn đẹp. Điều này thể hiện chức năng gì của giáo dục?",
+    "options": [
+      "Kinh tế - sản xuất",
+      "Quốc phòng – an ninh",
+      "Văn hóa – xã hội",
+      "Chính trị - tư tưởng"
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục trau dồi kỹ năng nghề nghiệp, nâng cao năng suất lao động là biểu hiện của chức năng kinh tế - sản xuất."
+  },
+  {
+    "id": "gdh-c2-225",
+    "level": "nb",
+    "prompt": "“Dân trí” được hiểu là gì?",
+    "options": [
+      "Trình độ thành thạo kĩ năng, trình độ văn hóa của người dân trong từng thời kỳ lịch sử nhất định.",
+      "Trình độ hiểu biết, trình độ thẩm thấu của người dân trong từng thời kỳ lịch sử nhất định.",
+      "Trình độ hiểu biết, trình độ văn hóa của người dân trong các thời kỳ lịch sử.",
+      "Trình độ hiểu biết, trình độ văn hóa của người dân trong từng thời kỳ lịch sử nhất định."
+    ],
+    "answer": 3,
+    "explanation": "Dân trí là trình độ hiểu biết và trình độ văn hoá của người dân trong từng thời kỳ lịch sử nhất định."
+  },
+  {
+    "id": "gdh-c2-226",
+    "level": "th",
+    "prompt": "Thời kỳ Bắc thuộc, chế độ bóc lột phương Bắc ép dân ta phải học chữ Hán, nội dung chương trình học và các sách báo dạy chữ Hán được đưa vào trong đời sống người Việt. Điều này thể hiện tính chất gì của giáo dục?",
+    "options": [
+      "Tính giai cấp",
+      "Tính phổ biến và vĩnh hằng",
+      "Tính xã hội - lịch sử",
+      "Tính nhân văn"
+    ],
+    "answer": 0,
+    "explanation": "Chế độ cai trị bắt dân ta học chữ Hán để phục vụ lợi ích của giai cấp thống trị, thể hiện tính giai cấp của giáo dục."
+  },
+  {
+    "id": "gdh-c2-227",
+    "level": "nb",
+    "prompt": "Bản chất chung của giáo dục là:",
+    "options": [
+      "Quá trình xã hội hóa nội dung giảng dạy",
+      "Quá trình xã hội hóa con người",
+      "Quá trình xã hội hóa giáo dục",
+      "Quá trình xã hội hóa thói quen đời sống"
+    ],
+    "answer": 1,
+    "explanation": "Bản chất chung của giáo dục là quá trình xã hội hoá con người."
+  },
+  {
+    "id": "gdh-c2-228",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là mục đích giáo dục trên bình diện xã hội?",
+    "options": [
+      "Nâng cao dân trí",
+      "Giáo dục phẩm chất",
+      "Đào tạo nhân lực",
+      "Bồi dưỡng nhân tài"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục phẩm chất thuộc mục đích trên bình diện cá nhân; bình diện xã hội gồm nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài."
+  },
+  {
+    "id": "gdh-c2-229",
+    "level": "nb",
+    "prompt": "Mối quan hệ giữa mục đích và mục tiêu giáo dục là gì?",
+    "options": [
+      "Giao nhau",
+      "Bao hàm",
+      "Đối chọi",
+      "Mâu thuẫn"
+    ],
+    "answer": 1,
+    "explanation": "Mục đích giáo dục bao hàm mục tiêu giáo dục; mục tiêu là sự cụ thể hoá của mục đích theo cấp học, bậc học."
+  },
+  {
+    "id": "gdh-c2-230",
+    "level": "nb",
+    "prompt": "Nội dung nào sau đây là một trong những thành tố của nguyên lí giáo dục của Việt Nam?",
+    "options": [
+      "Nội dung dạy học gắn liền với nhu cầu người học",
+      "Gắn tính tích cực chủ động của người học và tính chủ đạo của nhà giáo dục",
+      "Lí luận gắn liền với thực tiễn",
+      "Đổi mới giáo dục gắn liền với đổi mới cách thức kiểm tra, đánh giá"
+    ],
+    "answer": 2,
+    "explanation": "Nguyên lí giáo dục Việt Nam gồm học đi đôi với hành, lí luận gắn liền với thực tiễn; giáo dục kết hợp với lao động sản xuất; nhà trường kết hợp với gia đình và xã hội."
+  },
+  {
+    "id": "gdh-c2-231",
+    "level": "th",
+    "prompt": "Để hình thành và phát triển toàn diện của nhân cách của học sinh, họ cần được rèn luyện thông qua con đường chủ đạo, trọng yếu nào sau đây?",
+    "options": [
+      "Giáo dục theo phương thức nhà trường.",
+      "Giáo dục đạo đức",
+      "Giáo dục đời sống.",
+      "Giáo dục gia đình"
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục theo phương thức nhà trường là con đường chủ đạo, có tổ chức, có kế hoạch để phát triển toàn diện nhân cách."
+  },
+  {
+    "id": "gdh-c2-233",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là một thành tố của hoạt động giáo dục?",
+    "options": [
+      "Mục đích giáo dục",
+      "Nội dung giáo dục",
+      "Tiêu chí giáo dục",
+      "Kết quả giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Các thành tố của hoạt động giáo dục gồm mục đích, nội dung, phương pháp, kết quả; \"tiêu chí giáo dục\" không phải thành tố."
+  },
+  {
+    "id": "gdh-c2-235",
+    "level": "th",
+    "prompt": "Nhân cách của người học thuộc về ____ quý giá nhất so với mọi loại sản phẩm khác",
+    "options": [
+      "Sản phẩm tinh thần.",
+      "Sản phẩm vật chất.",
+      "Giá trị tinh thần.",
+      "Giá trị phi vật chất."
+    ],
+    "answer": 0,
+    "explanation": "Nhân cách là sản phẩm tinh thần, quý giá nhất so với mọi loại sản phẩm khác."
+  },
+  {
+    "id": "gdh-c2-236",
+    "level": "th",
+    "prompt": "Giáo dục là hoạt động_____ và _____ xã hội từ thế hệ trước cho thế hệ sau nhằm chuẩn bị cho thế hệ sau tham gia lao động sản xuất và đời sống xã hội",
+    "options": [
+      "Truyền thụ và lĩnh hội kinh nghiệm.",
+      "Truyền thụ và lĩnh hội tri thức.",
+      "Lĩnh hội và truyền thụ tri thức.",
+      "Truyền thụ kinh nghiệm và lĩnh hội tri thức."
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục là hoạt động truyền thụ và lĩnh hội kinh nghiệm xã hội giữa các thế hệ."
+  },
+  {
+    "id": "gdh-c2-237",
+    "level": "nb",
+    "prompt": "Tính chất cơ bản của giáo dục gồm:",
+    "options": [
+      ". (1) Tính phổ biến và vĩnh hằng, (2) Tính nhân văn, (3) Tính văn hóa-xã hội, (4) Tính giai cấp.",
+      "(1) Tính phổ biến và vĩnh hằng, (2) Tính nhân văn, (3) Tính giai cấp..",
+      "(1) Tính phổ biến và vĩnh hằng, (2) Tính nhân văn, (3) Tính xã hội-lịch sử, (4) Tính giai cấp.",
+      "(1) Tính phổ biến và vĩnh hằng, (2) Tính xã hội-lịch sử, (3) Tính giai cấp.."
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục có bốn tính chất cơ bản: phổ biến và vĩnh hằng, nhân văn, xã hội - lịch sử, giai cấp."
+  },
+  {
+    "id": "gdh-c2-238",
+    "level": "nb",
+    "prompt": "Tính xã hội- lịch sử của giáo dục có thể cho thấy giáo dục “______”",
+    "options": [
+      "Phản khoa học.",
+      "Không nhất quán.",
+      "Không nhất thành bất biến.",
+      "Không nhất thành biến."
+    ],
+    "answer": 2,
+    "explanation": "Giáo dục mang tính xã hội - lịch sử nên luôn thay đổi theo thời đại, không nhất thành bất biến."
+  },
+  {
+    "id": "gdh-c2-239",
+    "level": "nb",
+    "prompt": "Nhà trường là_____ , hoạt động giáo dục cũng như môi trường nhà trường là______",
+    "options": [
+      "Trận địa đấu tranh giai cấp, công cụ giai cấp.",
+      "Công cụ chuyên chính giai cấp, trận địa đấu tranh giai cấp.",
+      "Công cụ giai cấp, trận địa đấu tranh giai cấp .",
+      "Công cụ chính trị giai cấp, trận địa đấu tranh giai cấp."
+    ],
+    "answer": 1,
+    "explanation": "Nhà trường là công cụ chuyên chính giai cấp; hoạt động giáo dục và môi trường nhà trường là trận địa đấu tranh giai cấp."
+  },
+  {
+    "id": "gdh-c2-240",
+    "level": "nb",
+    "prompt": "Mục tiêu chung của giáo dục nước ta là?",
+    "options": [
+      "Nâng cao dân trí, bồi dưỡng nhân lực,đào tạo con người.",
+      "Nâng cao dân trí, bồi dưỡng nhân lực.",
+      "Nâng cao dân trí, bồi dưỡng trí lực,đào tạo nhân tài.",
+      "Nâng cao dân trí, bồi dưỡng nhân tài,đào tạo nhân lực."
+    ],
+    "answer": 3,
+    "explanation": "Mục tiêu chung của giáo dục Việt Nam: nâng cao dân trí, bồi dưỡng nhân tài, đào tạo nhân lực."
+  },
+  {
+    "id": "gdh-c2-241",
+    "level": "nb",
+    "prompt": "Chức năng kinh tế-sản xuất của giáo dục thể hiện tập trung nhất thông qua việc giáo dục____",
+    "options": [
+      "Đào tạo nhân lực.",
+      "Con người.",
+      "Đào tạo người có tri thức.",
+      "Nhân cách cho học sinh."
+    ],
+    "answer": 0,
+    "explanation": "Chức năng kinh tế - sản xuất của giáo dục thể hiện tập trung ở việc đào tạo nhân lực."
+  },
+  {
+    "id": "gdh-c2-243",
+    "level": "nb",
+    "prompt": "Nguồn tài nguyên, nguồn vốn sản xuất và nguồn vốn khoa học- công nghệ. Đâu là nguồn vốn được coi là quan trọng nhất?",
+    "options": [
+      "Nguồn vốn tài nguyên.",
+      "Nguồn vốn khoa học- công nghệ.",
+      "Nguồn vốn sản xuất.",
+      "Nguồn vốn nhân lực."
+    ],
+    "answer": 3,
+    "explanation": "Nguồn nhân lực là nguồn vốn quan trọng nhất so với tài nguyên, vốn sản xuất và vốn khoa học - công nghệ."
+  },
+  {
+    "id": "gdh-c2-244",
+    "level": "nb",
+    "prompt": "Yếu tố nào sau đây có vai trò quyết định sự phát triển nhân cách của cá nhân?",
+    "options": [
+      "Môi trường.",
+      "Hoạt động cá nhân.",
+      "Di truyền.",
+      "Giáo dục."
+    ],
+    "answer": 1,
+    "explanation": "Hoạt động cá nhân giữ vai trò quyết định trực tiếp đối với sự phát triển nhân cách của chính cá nhân."
+  },
+  {
+    "id": "gdh-c2-245",
+    "level": "th",
+    "prompt": "Giáo dục không phải là _____, không thể quyết định toàn bộ tiến trình phát triển cá nhân",
+    "options": [
+      "Vạn năng.",
+      "Chủ đạo.",
+      "Tiền đề.",
+      "Quyết định."
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục có vai trò chủ đạo nhưng không phải vạn năng, không quyết định toàn bộ tiến trình phát triển cá nhân."
+  },
+  {
+    "id": "gdh-c2-246",
+    "level": "nb",
+    "prompt": "Có mấy nhóm phương pháp nghiên cứu của Giáo dục học?",
+    "options": [
+      "2.",
+      "3.",
+      "4.",
+      "5."
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp nghiên cứu Giáo dục học gồm 3 nhóm: nghiên cứu lí luận, nghiên cứu thực tiễn và thống kê toán học."
+  },
+  {
+    "id": "gdh-c2-247",
+    "level": "nb",
+    "prompt": "Mục đích, mục tiêu giáo dục có giá trị____ cho toàn bộ hoạt động giáo dục mà còn là ______ đánh giá chất lượng giáo dục",
+    "options": [
+      "Tiêu chuẩn, định hướng.",
+      "Định hướng; tiêu chuẩn, thước đo.",
+      "Tiêu chuẩn, thước đo.",
+      "Định hướng, thước đo."
+    ],
+    "answer": 1,
+    "explanation": "Mục đích, mục tiêu giáo dục có giá trị định hướng cho toàn bộ hoạt động giáo dục và là tiêu chuẩn, thước đo đánh giá chất lượng giáo dục."
+  },
+  {
+    "id": "gdh-c2-248",
+    "level": "nb",
+    "prompt": "Giáo dục phổ thông VN hiện nay được chia thành hai giai đoạn nào?",
+    "options": [
+      "Giai đoạn giáo dục cơ bản và giai đoạn giáo dục định hướng nghề nghiệp .",
+      "Giai đoạn hướng nghiệp và giai đoạn giáo dục tiểu học.",
+      "Giai đoạn giáo dục tiểu học và giai đoạn giáo dục trung học cơ sở.",
+      "Giai đoạn giáo dục tiểu học và giai đoạn giáo dục trung học phổ thông.."
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục phổ thông Việt Nam gồm giai đoạn giáo dục cơ bản và giai đoạn giáo dục định hướng nghề nghiệp."
+  },
+  {
+    "id": "gdh-c2-249",
+    "level": "nb",
+    "prompt": "Có bao nhiêu nguyên lí giáo dục?",
+    "options": [
+      "2.",
+      "3.",
+      "4.",
+      "5."
+    ],
+    "answer": 1,
+    "explanation": "Nguyên lí giáo dục Việt Nam gồm ba nội dung: học đi đôi với hành; giáo dục kết hợp với lao động sản xuất; nhà trường kết hợp với gia đình và xã hội."
+  },
+  {
+    "id": "gdh-c2-250",
+    "level": "nb",
+    "prompt": "Theo mục đích giáo dục trên bình diện cá nhân thì phát triển con người vừa là_______ , vừa là ____ của sự phát triển xã hội",
+    "options": [
+      "Động lực, mục tiêu.",
+      "Động cơ, mục tiêu.",
+      "Mục tiêu, động lực.",
+      "Mục tiêu, động cơ."
+    ],
+    "answer": 2,
+    "explanation": "Phát triển con người vừa là mục tiêu, vừa là động lực của sự phát triển xã hội."
+  },
+  {
+    "id": "gdh-c2-251",
+    "level": "nb",
+    "prompt": "Mục đích giáo dục trên bình diện cá nhân gồm các vấn đề nào?",
+    "options": [
+      "Phẩm chất, nhân cách.",
+      "Phẩm chất, năng lực.",
+      "Năng lực, nhân cách.",
+      "Đạo đức, trí tuệ."
+    ],
+    "answer": 1,
+    "explanation": "Mục đích giáo dục trên bình diện cá nhân là hình thành phẩm chất và năng lực cho người học."
+  },
+  {
+    "id": "gdh-c2-253",
+    "level": "nb",
+    "prompt": "Mục đích giáo dục trên bình diện xã hội gồm mấy mục tiêu?",
+    "options": [
+      "3.",
+      "4.",
+      "2.",
+      "5."
+    ],
+    "answer": 0,
+    "explanation": "Mục đích giáo dục trên bình diện xã hội gồm 3 mục tiêu: nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài."
+  },
+  {
+    "id": "gdh-c2-254",
+    "level": "nb",
+    "prompt": "Tài có câu trúc gồm :",
+    "options": [
+      "Trí lực-tài năng-thiên tài.",
+      "Khiếu-năng lực-thiên tài-tài năng.",
+      "Khiếu-năng lực-thiên tài.",
+      "Trí thức-năng lực-thiên tài-tài năng."
+    ],
+    "answer": 1,
+    "explanation": "Cấu trúc của tài gồm khiếu, năng lực, thiên tài, tài năng; các phương án khác thiếu hoặc sai thành tố."
+  },
+  {
+    "id": "gdh-c2-255",
+    "level": "nb",
+    "prompt": "Mục đích giáo dục là gì?",
+    "options": [
+      "Mô hình nhân cách cần hình thành cho học sinh",
+      "Phương pháp giảng dạy hiệu quả nhất",
+      "Nội dung các môn học cụ thể",
+      "Quy định của nhà trường về kỷ luật"
+    ],
+    "answer": 0,
+    "explanation": "Mục đích giáo dục là mô hình nhân cách cần hình thành ở người học."
+  },
+  {
+    "id": "gdh-c2-256",
+    "level": "nb",
+    "prompt": "Mục tiêu giáo dục ở mỗi quốc gia hoặc cấp học có thể:",
+    "options": [
+      "Luôn giống nhau bất kể thời kỳ",
+      "Thay đổi theo yêu cầu phát triển xã hội",
+      "Được xác định bởi học sinh",
+      "Không thay đổi theo thời gian"
+    ],
+    "answer": 1,
+    "explanation": "Mục tiêu giáo dục thay đổi theo yêu cầu phát triển của xã hội, quốc gia và cấp học."
+  },
+  {
+    "id": "gdh-c2-258",
+    "level": "nb",
+    "prompt": "Hoạt động giáo dục gắn với thực tiễn đời sống nhằm mục đích:",
+    "options": [
+      "Đào tạo học sinh thành chuyên gia trong các lĩnh vực học thuật",
+      "Giáo dục học sinh trở thành công dân và người lao động thích ứng với thực tiễn xã hội",
+      "Giúp học sinh đạt điểm cao trong các kỳ thi quốc gia",
+      "Đào tạo học sinh trở thành nhà lãnh đạo xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục gắn với thực tiễn nhằm đào tạo công dân và người lao động thích ứng với thực tiễn xã hội."
+  },
+  {
+    "id": "gdh-c2-259",
+    "level": "nb",
+    "prompt": "Thực tiễn xã hội đóng vai trò gì trong giáo dục?",
+    "options": [
+      "Chỉ là một nguồn tham khảo cho giáo trình",
+      "Là môi trường và phương tiện góp phần hình thành nhân cách học sinh",
+      "Chỉ ảnh hưởng đến các môn học thực hành",
+      "Là yếu tố ngoại cảnh không ảnh hưởng đến giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Thực tiễn xã hội là môi trường và phương tiện góp phần hình thành nhân cách học sinh."
+  },
+  {
+    "id": "gdh-c2-260",
+    "level": "nb",
+    "prompt": "Nhà trường, gia đình, xã hội là ba lực lượng giáo dục với vai trò:",
+    "options": [
+      "Độc lập hoàn toàn trong tác động lên học sinh",
+      "Tạo nên sức mạnh tổng hợp, tác động đồng bộ lên nhân cách của học sinh",
+      "Cạnh tranh với nhau để tác động lên nhân cách học sinh",
+      "Hỗ trợ một cách không cần phối hợp"
+    ],
+    "answer": 1,
+    "explanation": "Nhà trường, gia đình, xã hội phối hợp đồng bộ tạo sức mạnh tổng hợp tác động lên nhân cách học sinh."
+  },
+  {
+    "id": "gdh-c2-261",
+    "level": "nb",
+    "prompt": "Vai trò chủ đạo trong giáo dục học sinh thuộc về:",
+    "options": [
+      "Gia đình",
+      "Nhà trường",
+      "Xã hội",
+      "Học sinh"
+    ],
+    "answer": 1,
+    "explanation": "Nhà trường có mục đích, nội dung, phương pháp và đội ngũ chuyên trách nên giữ vai trò chủ đạo."
+  },
+  {
+    "id": "gdh-c2-262",
+    "level": "nb",
+    "prompt": "Phương pháp thuyết trình – giảng giải giúp học sinh:",
+    "options": [
+      "Tiếp nhận tri thức và chuẩn mực xã hội một cách hệ thống",
+      "Học cách vận động trong các hoạt động thể chất",
+      "Thực hiện công việc một cách thụ động",
+      "Ghi nhớ tri thức mà không cần hiểu rõ ý nghĩa"
+    ],
+    "answer": 0,
+    "explanation": "Thuyết trình - giảng giải giúp học sinh tiếp nhận tri thức và chuẩn mực xã hội một cách hệ thống."
+  },
+  {
+    "id": "gdh-c2-264",
+    "level": "nb",
+    "prompt": "Trong các yếu tố sau đây, yếu tố nào thể hiện tập trung nhất tính giai cấp của giáo dục?",
+    "options": [
+      "Mục đích giáo dục",
+      "Phương pháp giáo dục",
+      "Nội dung giáo dục",
+      "Hình thức tổ chức giáo dục"
+    ],
+    "answer": 0,
+    "explanation": "Mục đích giáo dục thể hiện tập trung nhất tính giai cấp vì do giai cấp cầm quyền quy định."
+  },
+  {
+    "id": "gdh-c2-265",
+    "level": "nb",
+    "prompt": "Trong các khoa học sau đây khoa học nào được coi là cơ sở tự nhiên của Giáo dục học?",
+    "options": [
+      "Tâm lý học",
+      "Triết học",
+      "Sinh lý học",
+      "Xã hội học"
+    ],
+    "answer": 2,
+    "explanation": "Sinh lí học (đặc biệt sinh lí thần kinh cấp cao) là cơ sở tự nhiên của Giáo dục học."
+  },
+  {
+    "id": "gdh-c2-267",
+    "level": "nb",
+    "prompt": "Trong các yếu tố sau đây, yếu tố nào là điều kiện cho sự hình thành và phát triển nhân cách ?",
+    "options": [
+      "Di truyền",
+      "Môi trường",
+      "Hoạt động cá nhân",
+      "Giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Di truyền là tiền đề, môi trường là điều kiện, giáo dục giữ vai trò chủ đạo, hoạt động cá nhân giữ vai trò quyết định."
+  },
+  {
+    "id": "gdh-c2-268",
+    "level": "nb",
+    "prompt": "Trong các yếu tố sau đây, yếu tố nào giữ vai trò chủ đạo đối với sự hình thành và phát triển nhân cách ?",
+    "options": [
+      "Di truyền",
+      "Môi trường",
+      "Hoạt động cá nhân",
+      "Giáo dục"
+    ],
+    "answer": 3,
+    "explanation": "Giáo dục định hướng, tổ chức và dẫn dắt sự phát triển nhân cách nên giữ vai trò chủ đạo."
+  },
+  {
+    "id": "gdh-c2-269",
+    "level": "nb",
+    "prompt": "Chủ thể của quá trình giáo dục là:",
+    "options": [
+      "Nhà trường",
+      "Nhà giáo dục",
+      "Nhà giáo dục và người được giáo dục",
+      "Người được giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Nhà giáo dục là chủ thể, người được giáo dục là khách thể đồng thời là chủ thể tự giáo dục."
+  },
+  {
+    "id": "gdh-c2-270",
+    "level": "nb",
+    "prompt": "Đây là tính chất nào của giáo dục: giáo dục hướng vào sự phát triển con người, cho con người và vì con người?",
+    "options": [
+      "Tính giai cấp",
+      "Tính dân tộc",
+      "Tính lịch sử",
+      "Tính nhân văn"
+    ],
+    "answer": 3,
+    "explanation": "Giáo dục hướng vào con người, vì con người là biểu hiện của tính nhân văn."
+  },
+  {
+    "id": "gdh-c2-271",
+    "level": "th",
+    "prompt": "Yếu tố nào trong các yếu tố sau đây tạo nên sự khác nhau cơ bản nhất giữa nền giáo dục của các nước?",
+    "options": [
+      "Nội dung giáo dục",
+      "Truyền thống và bản sắc dân tộc",
+      "Phương pháp giáo dục",
+      "Hình thức tổ chức giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Truyền thống và bản sắc dân tộc tạo nên sự khác biệt cơ bản nhất giữa nền giáo dục các nước."
+  },
+  {
+    "id": "gdh-c2-273",
+    "level": "nb",
+    "prompt": "Câu tục ngữ: \"Ở chọn nơi, chơi chọn bạn\" là muốn nói lên ảnh hưởng của yếu tố nào đến sự hình thành và phát triển nhân cách ?",
+    "options": [
+      "Di truyền",
+      "Môi trường",
+      "Giáo dục",
+      "Hoạt động cá nhân"
+    ],
+    "answer": 1,
+    "explanation": "\"Ở chọn nơi, chơi chọn bạn\" nói về ảnh hưởng của môi trường đối với sự hình thành nhân cách."
+  },
+  {
+    "id": "gdh-c2-274",
+    "level": "nb",
+    "prompt": "Chiến lược phát triển giáo dục có liên quan trực tiếp đến :",
+    "options": [
+      "Chiến lược phát triển kinh tế-xã hội.",
+      "Chiến lược phát triển văn hoá",
+      "Chiến lược con người",
+      "Chiến lược phát triển khoa học-công nghệ"
+    ],
+    "answer": 2,
+    "explanation": "Chiến lược phát triển giáo dục gắn trực tiếp với chiến lược con người."
+  },
+  {
+    "id": "gdh-c2-275",
+    "level": "nb",
+    "prompt": "Trong các yếu tố sau đây, yếu tố nào là điểm tập trung cao nhất những đòi hỏi của xã hội đối với sản phẩm giáo dục ?",
+    "options": [
+      "Nội dung giáo dục",
+      "Kiểm tra đánh giá kết quả giáo dục",
+      "Mục đích giáo dục",
+      "Sự tác động qua lại giữa người giáo dục và người được giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Mục đích giáo dục là nơi tập trung cao nhất những đòi hỏi của xã hội đối với sản phẩm giáo dục."
+  },
+  {
+    "id": "gdh-c2-276",
+    "level": "nb",
+    "prompt": "Khoa học nào là cơ sở để ứng dụng hợp lý các nội dung, phương pháp giáo dục?",
+    "options": [
+      "Triết học",
+      "Tâm lý học lứa tuổi và sư phạm",
+      "Xã hội học",
+      "Sinh lý học"
+    ],
+    "answer": 1,
+    "explanation": "Tâm lí học lứa tuổi và sư phạm là cơ sở để ứng dụng hợp lí nội dung, phương pháp giáo dục."
+  },
+  {
+    "id": "gdh-c2-277",
+    "level": "nb",
+    "prompt": "Trong các khoa học sau đây, khoa học nào là cơ sở phương pháp luận của Giáo dục học?",
+    "options": [
+      "Triết học Mác-Lênin",
+      "Sinh lý học",
+      "Tâm lý học",
+      "Điều khiển học"
+    ],
+    "answer": 0,
+    "explanation": "Triết học Mác - Lênin là cơ sở phương pháp luận của Giáo dục học."
+  },
+  {
+    "id": "gdh-c2-278",
+    "level": "th",
+    "prompt": "Kết luận sư phạm sau đây được rút ra từ vai trò của yếu tố nào đối với sự hình thành và phát triển nhân cách: Nhà giáo dục phải tổ chức đúng đắn các loại hình hoạt động và giao lưu cho học sinh để họ chiếm lĩnh các kinh nghiệm lịch sử- xã hội?",
+    "options": [
+      "Di truyền",
+      "Giáo dục",
+      "Hoạt động",
+      "Môi trường"
+    ],
+    "answer": 2,
+    "explanation": "Hoạt động giữ vai trò quyết định, nên nhà giáo dục phải tổ chức đúng đắn các loại hình hoạt động và giao lưu cho học sinh."
+  },
+  {
+    "id": "gdh-c2-279",
+    "level": "nb",
+    "prompt": "Nhà giáo dục và người được giáo dục phải trực tiếp thông qua những yếu tố nào để thực hiện mối quan hệ tác động qua lại lẫn nhau?",
+    "options": [
+      "Mục đích, nhiệm vụ giáo dục",
+      "Nội dung giáo dục",
+      "Phương pháp, phương tiện giáo dục",
+      "Kết quả giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Nhà giáo dục và người được giáo dục tác động qua lại trực tiếp thông qua phương pháp, phương tiện giáo dục."
+  },
+  {
+    "id": "gdh-c2-280",
+    "level": "nb",
+    "prompt": "Trong các yếu tố sau đây, yếu tố nào tạo nên nội dung hoạt động của nhà giáo dục và người được giáo dục?",
+    "options": [
+      "Mục đích, nhiệm vụ giáo dục",
+      "Nội dung giáo dục",
+      "Phương pháp, phương tiện giáo dục",
+      "Kết quả giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung giáo dục là yếu tố tạo nên nội dung hoạt động của nhà giáo dục và người được giáo dục."
+  },
+  {
+    "id": "gdh-c2-281",
+    "level": "nb",
+    "prompt": "Trong các yếu tố sau đây, yếu tố nào gắn bó trực tiếp với hoạt động của chủ thể giáo dục?",
+    "options": [
+      "Mục đích, nhiệm vụ giáo dục",
+      "Nội dung giáo dục",
+      "Phương pháp, phương tiện giáo dục",
+      "Kết quả giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp, phương tiện giáo dục gắn bó trực tiếp với hoạt động của chủ thể giáo dục."
+  },
+  {
+    "id": "gdh-c2-282",
+    "level": "nb",
+    "prompt": "Mâu thuẫn nào là mâu thuẫn cơ bản của quá trình giáo dục?",
+    "options": [
+      "Mâu thuẫn giữa, mục đích, nhiệm vụ giáo dục đã được nâng cao với nội dung giáo dục chưa đổi mới.",
+      "Mâu thuẫn giữa yêu cầu giáo dục ngày càng cao với trình độ được giáo dục và khả năng tự giáo dục còn hạn chế của đối tượng giáo dục.",
+      "Mâu thuẫn giữa nội dung giáo dục đã đổi mới với phương pháp giáo dục còn lạc hậu.",
+      "Mâu thuẫn giữa sự tác động của nhà giáo dục và sự tiếp nhận của người được giáo dục"
+    ],
+    "answer": 1,
+    "explanation": "Mâu thuẫn cơ bản của quá trình giáo dục là giữa yêu cầu giáo dục ngày càng cao với trình độ hiện có và khả năng tự giáo dục của người được giáo dục."
+  },
+  {
+    "id": "gdh-c2-283",
+    "level": "nb",
+    "prompt": "Thời gian đào tạo trình độ thạc sĩ theo định hướng nghiên cứu là bao nhiêu năm?",
+    "options": [
+      "1-2 năm",
+      "3-4 năm",
+      "4-5 năm",
+      "2-3 năm"
+    ],
+    "answer": 0,
+    "explanation": "Theo Luật Giáo dục 2019, thời gian đào tạo trình độ thạc sĩ là từ 1 đến 2 năm."
+  },
+  {
+    "id": "gdh-c2-284",
+    "level": "th",
+    "prompt": "Trong quá trình học tập tại trường, Hoa được tham gia nhiều hoạt động trải nghiệm như thi đua gói bánh ít, làm bánh chưng, thi múa dân gian,.. Qua các hoạt động, Hoa cảm thấy quý trọng hơn các giá trị truyền thống của đất nước. Điều này thể hiện chức năng gì của giáo dục?",
+    "options": [
+      "Kinh tế - sản xuất",
+      "Văn hóa – xã hội",
+      "Chính trị - tư tưởng",
+      "Quốc phòng – an ninh"
+    ],
+    "answer": 1,
+    "explanation": "Hoa quý trọng giá trị truyền thống qua hoạt động trải nghiệm, là biểu hiện của chức năng văn hoá - xã hội."
   }
 ]
