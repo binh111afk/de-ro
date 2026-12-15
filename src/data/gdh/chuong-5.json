@@ -2832,5 +2832,18 @@
     ],
     "answer": 1,
     "explanation": "Hoạt động trải nghiệm, hướng nghiệp tập trung rèn luyện kỹ năng sống và phát triển năng lực tâm lí - xã hội của học sinh."
+  },
+  {
+    "id": "gdh-c5-226",
+    "level": "nb",
+    "prompt": "Tỷ trọng mạch nội dung “Hoạt động hướng vào bản thân” trong chương trình hoạt động trải nghiệm, hướng nghiệp ở cấp THPT là bao nhiêu phần trăm (%)?",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%"
+    ],
+    "answer": 2,
+    "explanation": "Ở cấp THPT, tỷ trọng các mạch nội dung là hướng vào bản thân 30%, hướng đến xã hội 25%, hướng đến tự nhiên 15%, hướng nghiệp 30%."
   }
 ]

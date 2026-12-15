@@ -2871,5 +2871,18 @@
     ],
     "answer": 0,
     "explanation": "Học sinh thường xuyên vi phạm kỷ luật lớp là nhóm học sinh cá biệt."
+  },
+  {
+    "id": "gdh-c4-225",
+    "level": "th",
+    "prompt": "Đâu KHÔNG PHẢI là một trong các thành phần của Hội đồng trường phổ thông?",
+    "options": [
+      "Đại diện các tổ chuyên môn",
+      "Đại diện cơ quan hành chính địa phương",
+      "Đại diện công đoàn",
+      "Đại diện Tổ văn phòng"
+    ],
+    "answer": 1,
+    "explanation": "Hội đồng trường gồm đại diện tổ chức Đảng, ban giám hiệu, công đoàn, Đoàn thanh niên, các tổ chuyên môn và tổ văn phòng; không có đại diện cơ quan hành chính địa phương."
   }
 ]

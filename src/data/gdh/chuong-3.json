@@ -3443,5 +3443,44 @@
     ],
     "answer": 2,
     "explanation": "Để làm rõ khái niệm, quan điểm, hiện tượng đạo đức phức tạp, phương pháp giảng giải là phù hợp nhất."
+  },
+  {
+    "id": "gdh-c3-276",
+    "level": "th",
+    "prompt": "Đâu là đặc trưng riêng biệt, chủ yếu của hoạt động giáo dục?",
+    "options": [
+      "Biểu hiện thông qua hoạt động của con người.",
+      "Đòi hỏi tính kiên trì, lâu dài khi tiến hành.",
+      "Sự diễn ra liên tục một chuỗi các hiện tượng, các tình huống dạy học và giáo dục.",
+      "Thể hiện tính tất yếu trong sự phát triển của xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Đặc trưng riêng của hoạt động giáo dục gồm sự vận động, phát triển liên tục của các hiện tượng, tình huống dạy học và giáo dục."
+  },
+  {
+    "id": "gdh-c3-277",
+    "level": "th",
+    "prompt": "Điều nào sau đây KHÔNG là một đặc trưng chung của hoạt động giáo dục?",
+    "options": [
+      "Độ lâu về thời gian.",
+      "Tuân theo những quy luật khách quan.",
+      "Là một dạng vận động và phát triển liên tục, kế tiếp của các trạng thái.",
+      "Có sự tương tác thống nhất, phối hợp giữa hoạt động của người học và nhà giáo dục."
+    ],
+    "answer": 3,
+    "explanation": "Đặc trưng chung gồm tính định hướng, độ lâu về thời gian, vận động liên tục, chịu tác động của điều kiện bên trong, bên ngoài và tuân theo quy luật khách quan; sự tương tác, phối hợp giữa nhà giáo dục và người được giáo dục thuộc đặc trưng riêng."
+  },
+  {
+    "id": "gdh-c3-278",
+    "level": "nb",
+    "prompt": "Hoạt động giáo dục có bao nhiêu đặc trưng chung ?",
+    "options": [
+      "5.",
+      "6.",
+      "3.",
+      "4."
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động giáo dục có 5 đặc trưng chung: tính định hướng, độ lâu về thời gian, vận động liên tục, chịu tác động của điều kiện bên trong và bên ngoài, tuân theo quy luật khách quan."
   }
 ]
