@@ -5,7 +5,7 @@ import { cn } from '@/lib/cn'
 import { useWelcomePoints } from '@/lib/useWelcomePoints'
 import { loadPricing, pricingPolicySummary } from '@/lib/pricing'
 
-const UPDATED = '18/11/2026'
+const UPDATED = '16/12/2026'
 
 /** Đoạn văn là chuỗi; mảng chuỗi là danh sách gạch đầu dòng; 'contact' chèn khối liên hệ. */
 type Block = string | string[] | 'contact'
@@ -47,6 +47,7 @@ const PRIVACY: Section[] = [
         'Dữ liệu thi online: tên lớp, tên hoặc mã học sinh, bài làm do bạn hoặc học sinh nộp qua liên kết bạn tạo.',
         'Thông tin giao dịch nạp điểm: mã đơn, gói, số tiền, thời gian và nội dung chuyển khoản. Chúng tôi không thu thập số thẻ, mật khẩu hay mã OTP ngân hàng.',
         'Thông tin kỹ thuật cần cho vận hành: lượt dùng AI, số điểm đã dùng, địa chỉ IP khi gọi dịch vụ, dùng để tính điểm và chống lạm dụng.',
+        'Số liệu truy cập: trang đã xem, trang giới thiệu đến, quốc gia hoặc khu vực, loại thiết bị, hệ điều hành và trình duyệt. Công cụ đo không dùng cookie và không theo dõi bạn qua các trang web khác.',
       ],
     ],
   },
@@ -87,7 +88,8 @@ const PRIVACY: Section[] = [
     b: [
       [
         "Người vận hành 'đề rõ', chỉ trong phạm vi cần để vận hành và hỗ trợ.",
-        'Nhà cung cấp hạ tầng: Vercel (máy chủ web), Supabase (xác thực và cơ sở dữ liệu), Cloudflare R2 (lưu trữ tệp).',
+        'Nhà cung cấp hạ tầng: máy chủ web và số liệu truy cập, xác thực và cơ sở dữ liệu, lưu trữ tệp.',
+        'Bot quản lý web, hỗ trợ người vận hành theo dõi hệ thống: chỉ đọc số liệu tổng hợp và thông tin sơ bộ của tài khoản (tên hiển thị hoặc email đã che bớt, số điểm AI còn lại, số đề và slide đã tạo); không đọc mật khẩu hay nội dung đề, slide của bạn và không thay đổi được dữ liệu.',
         'Đối tác công nghệ AI: phần nội dung bạn gửi cho trợ lý (lời nhắn, đề, ảnh) được xử lý tự động để trả kết quả và chỉ phục vụ đúng yêu cầu đó. Một số đối tác vận hành trên hạ tầng máy chủ quốc tế.',
         'Google, khi bạn chọn đăng nhập bằng tài khoản Google; PayOS và ngân hàng nơi bạn chuyển khoản.',
         'Cơ quan nhà nước có thẩm quyền khi có yêu cầu theo quy định của pháp luật.',
