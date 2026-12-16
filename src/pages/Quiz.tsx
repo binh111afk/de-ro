@@ -293,6 +293,9 @@ export default function Quiz() {
   const instant = Boolean(exam.settings?.instantFeedback)
   const isChecked = instant && checked.has(current.id)
   const markChecked = () => setChecked((c) => new Set(c).add(current.id))
+  // chỉ tô câu sai khi đáp án của câu đó đã lộ (chế độ hiện đáp án ngay)
+  const isWrong = (q: Question) =>
+    instant && checked.has(q.id) && isAutoGraded(q) && !isFullyCorrect(q, answers[q.id])
 
   return (
     <div className="min-h-[calc(100dvh-3.5rem)] bg-sunken/35">
@@ -430,7 +433,9 @@ export default function Quiz() {
                       onClick={() => setIndex(i)}
                       className={cn(
                         'tnum flex size-9 items-center justify-center rounded-[5px] text-[12px] font-bold transition-all duration-200',
-                        state === 'answered'
+                        isWrong(q)
+                          ? 'bg-clay-soft text-clay'
+                          : state === 'answered'
                           ? 'bg-sage-soft text-sage'
                           : state === 'current'
                             ? 'bg-ink text-paper shadow-[0_4px_12px_-4px_rgba(35,32,28,0.6)]'
@@ -444,7 +449,8 @@ export default function Quiz() {
               </div>
 
               <div className="mt-5 space-y-2 border-t border-line-2 pt-4">
-                <LegendRow className="bg-sage-soft text-sage" label="Đã trả lời" />
+                <LegendRow className="bg-sage-soft text-sage" label={instant ? 'Đúng / đã trả lời' : 'Đã trả lời'} />
+                {instant ? <LegendRow className="bg-clay-soft text-clay" label="Sai" /> : null}
                 <LegendRow className="bg-ink text-paper" label="Đang xem" />
                 <LegendRow className="bg-sunken text-ink-3" label="Chưa làm" />
               </div>
@@ -510,7 +516,9 @@ export default function Quiz() {
                     }}
                     className={cn(
                       'tnum relative flex h-10 w-full items-center justify-center rounded-[6px] text-[12.5px] font-bold transition-all duration-200',
-                      isAnswered
+                      isWrong(q)
+                        ? 'bg-clay-soft text-clay'
+                        : isAnswered
                         ? 'bg-sage-soft text-sage'
                         : i === index
                           ? 'bg-ink text-paper'
